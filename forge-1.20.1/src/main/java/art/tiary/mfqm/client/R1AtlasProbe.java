@@ -33,8 +33,12 @@ public final class R1AtlasProbe {
             tab.buildContents(new CreativeModeTab.ItemDisplayParameters(mc.level.enabledFeatures(),true,mc.level.registryAccess()));
             stacks = List.copyOf(tab.getDisplayItems());
         }
+        R11WorldProbe.prepare(mc);
         var graphics = event.getGuiGraphics();
         int columns = Math.max(1,(graphics.guiWidth()-8)/18);
+        if (Boolean.getBoolean("mfqm.r11Gallery") && (frames==35 || frames==95))
+            Screenshot.grab(Path.of(dir,"scene-"+frames).toFile(),mc.getMainRenderTarget(),ignored->{});
+        graphics.fill(0,0,graphics.guiWidth(),graphics.guiHeight(),0xff595959);
         for (int i=0;i<stacks.size();i++) graphics.renderItem(stacks.get(i),4+(i%columns)*18,4+(i/columns)*18);
         graphics.flush();
         frames++;
@@ -46,6 +50,17 @@ public final class R1AtlasProbe {
             var model=mc.getItemRenderer().getModel(stack,mc.level,mc.player,0);
             var row=new JsonObject();
             row.addProperty("id",ForgeRegistries.ITEMS.getKey(stack.getItem()).toString());
+            row.addProperty("columns",columns);
+            row.addProperty("scale",mc.getWindow().getGuiScale());
+            row.addProperty("nbt",stack.hasTag()?stack.getTag().toString():"");
+            row.addProperty("locale",mc.getLanguageManager().getSelected());
+            var faces=new JsonArray();
+            for (int i=-1;i<6;i++) {
+                var side=i<0?null:net.minecraft.core.Direction.from3DDataValue(i);
+                for(var quad:model.getQuads(null,side,net.minecraft.util.RandomSource.create(42)))
+                    faces.add(quad.getDirection().getName()+"="+quad.getSprite().contents().name());
+            }
+            row.add("quad_sprites",faces);
             row.addProperty("name",stack.getHoverName().getString());
             row.addProperty("particle",model.getParticleIcon().contents().name().toString());
             row.addProperty("missing_model",model==mc.getModelManager().getMissingModel());
@@ -55,6 +70,8 @@ public final class R1AtlasProbe {
         MfqmReborn.LOGGER.info("R1 GUI stacks={} mucus sprite={} size={}x{} frames={} capture={}",stacks.size(),
                 sprite.contents().name(),sprite.contents().width(),sprite.contents().height(),sprite.contents().getUniqueFrames().count(),frames);
         Files.writeString(output.resolve("atlas-"+frames+".json"),new Gson().toJson(report));
+        var world=R11WorldProbe.inspect(mc);
+        if(!world.isEmpty()) Files.writeString(output.resolve("world-"+frames+".json"),new Gson().toJson(world));
         Screenshot.grab(output.toFile(),mc.getMainRenderTarget(),ignored->{});
         if(frames==40) {
             reloading=true;
