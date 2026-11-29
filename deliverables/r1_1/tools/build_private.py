@@ -37,6 +37,17 @@ with zipfile.ZipFile(jar) as archive:
     for path,digest in manifest["files"].items():
         if hashlib.sha256(archive.read(path)).hexdigest()!=digest:
             raise ValueError(f"Packaged resource differs: {path}")
+gradle_home = Path(os.environ.get("GRADLE_USER_HOME", Path.home()/".gradle"))
+vanilla = gradle_home/"caches/forge_gradle/minecraft_repo/versions/1.20.1/client.jar"
+model_check = "OVERLAY_HASHES_ONLY_NO_VANILLA_CACHE"
+if vanilla.is_file():
+    sys.path.insert(0, str(ROOT/"reconstruction/tooling/r1_1"))
+    from model_graph import Models
+    registries = json.loads((ROOT/"deliverables/r1/logs/r1-runtime.json").read_text(encoding="utf-8"))["registries"]
+    with zipfile.ZipFile(jar) as packaged, zipfile.ZipFile(vanilla) as game:
+        Models(packaged, game).registry(registries)
+    model_check = "REGISTERED_MODEL_ROOTS_PARENTS_ALIASES_SPRITES_VERIFIED"
+
 digest=hashlib.sha256(jar.read_bytes()).hexdigest()
 record=out/"ARTIFACTS.json"
 if args.verify_only:
@@ -60,7 +71,7 @@ result = dict(source_commit=revision,jar_sha256=digest,
               original_jar_sha256=manifest["original_jar_sha256"],verified_entries=manifest["files"],
               mapped_catalog_rows=len(catalog), original_pngs=len(originals),
               original_pngs_without_identical_overlay_payload=len(originals)-matching,
-              model_check="all generated model JSON hashes match packaged entries")
+              model_check=model_check)
 (out/"ARTIFACTS.json").write_text(json.dumps(result,indent=2)+"\n",encoding="utf-8")
 (out/"SHA256SUMS").write_text(digest+"  "+jar.name+"\n",encoding="utf-8")
 print(json.dumps({k:v for k,v in result.items() if k!="verified_entries"},indent=2))

@@ -29,6 +29,8 @@ final class R11WorldProbe {
         mc.player.setYRot(0);
         gallery = server.submit(() -> {
             var level = server.getLevel(dimension);
+            // This opt-in copy is a still-life fixture. Random ticks can remove isolated flowing levels.
+            level.getGameRules().getRule(net.minecraft.world.level.GameRules.RULE_RANDOMTICKING).set(0, server);
             var samples = new ArrayList<Sample>();
             int flags = Block.UPDATE_CLIENTS | Block.UPDATE_KNOWN_SHAPE;
             for (var entry : ForgeRegistries.BLOCKS.getEntries()) {
