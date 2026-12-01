@@ -1,0 +1,47 @@
+{
+  "source_commit": "36c41d3e37428a475ae8231c4f732105b31427a5",
+  "status": "PARTIAL",
+  "junit_pass": 46,
+  "junit_suites": {
+    "art.tiary.mfqm.legacy.PureComponentsTest": 22,
+    "art.tiary.mfqm.legacy.QuicksandContactsTest": 1,
+    "art.tiary.mfqm.physics.MotionMathTest": 5,
+    "art.tiary.mfqm.physics.MudGeometryTest": 4,
+    "art.tiary.mfqm.physics.SinkMathTest": 14
+  },
+  "gametests_pass": 44,
+  "audit_unit_tests": "PASS: logs/tool-tests.log",
+  "production_scenarios": {
+    "private-en": {
+      "before_reload": 153,
+      "after_reload": 153,
+      "installed_sha256": "513d4eacf5661a6cabb367eff7b0da3e0de67c9a4d4900e78a9480e1f9940b12"
+    },
+    "private-zh": {
+      "before_reload": 153,
+      "after_reload": 153,
+      "installed_sha256": "513d4eacf5661a6cabb367eff7b0da3e0de67c9a4d4900e78a9480e1f9940b12"
+    },
+    "online": {
+      "before_reload": 153,
+      "after_reload": 153,
+      "installed_sha256": "513d4eacf5661a6cabb367eff7b0da3e0de67c9a4d4900e78a9480e1f9940b12"
+    },
+    "public-en": {
+      "before_reload": 153,
+      "after_reload": 153,
+      "installed_sha256": "104c626b1741e443abb38edfc605ee59e6599600aa98c92f2e0695d7d8d96460"
+    }
+  },
+  "save_upgrade": "PASS: old mud[depth=2] and chest with 3 mud items, BlockStateTag.depth=2",
+  "dedicated_login": "PASS: local offline server",
+  "legacy_default_client": "PASS",
+  "legacy_world_face_bindings": 38,
+  "legacy_world_pixel_comparison": "NOT_RUN",
+  "alternate_dependencies": "NOT_RUN",
+  "windows": "NOT_RUN",
+  "official_launcher_ui": "NOT_RUN",
+  "human_full_inventory_signoff": "NOT_RUN",
+  "gameplay_equivalence": "NOT_RUN",
+  "initial_gradle_attempt": ":downloadAssets failed on mood3.ogg; final retry passed"
+}

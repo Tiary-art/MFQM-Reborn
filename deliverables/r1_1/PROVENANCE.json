@@ -1,0 +1,286 @@
+{
+  "version": "0.1.1-r1.1-visible",
+  "runtime_source_commit": "36c41d3e37428a475ae8231c4f732105b31427a5",
+  "original_input_sha256": "2a0809e13f2267b0eb981606164e863bc52bcdc326120b0ca27fd845a2f0db6b",
+  "commands": {
+    "baseline": "python reconstruction/tooling/r1_1/baseline.py --r1-private <rebuilt R1 private jar>",
+    "audit": "python reconstruction/tooling/r1_1/audit.py --original <1.1.1.jar> --private <R1.1 private jar> --baseline-private <R1 private jar> --vanilla <Minecraft 1.20.1 client.jar> --old-screen <legacy-inventory.png> --modern-screens <private-en/screenshots>",
+    "matrix": "python reconstruction/tooling/r1_1/matrix.py",
+    "delivery": "python reconstruction/tooling/r1_1/verify_delivery.py --private <R1.1 private jar>",
+    "private_build": "python deliverables/r1_1/tools/build_private.py --jar <1.1.1.jar>",
+    "public_build": "cd forge-1.20.1 && ./gradlew clean test build runGameTestServer --console=plain",
+    "probe": "Production Forge client with -Dmfqm.r1Atlas=<private directory>; disposable singleplayer gallery adds -Dmfqm.r11Gallery=true",
+    "legacy": "Forge 1.7.10-10.13.4.1614 with LegacyVisibleProbe and candidate-stacks.tsv; default config and English locale",
+    "legacy_world": "Separate 1.7.10 client with LegacyWorldProbe and world-blocks.txt in its game directory, pauseOnLostFocus:false",
+    "editorial": "Manually authored from the R1.1 audit, original CFR source locators and the signed-off test logs"
+  },
+  "files": {
+    "reconstruction/mapping/R1_1_LEGACY_UNRESOLVED.csv": {
+      "sha256": "b6644ce6778f6cbf814f260c68014745b93efb00f6644ce77d86350e243709ab",
+      "procedure": "audit"
+    },
+    "reconstruction/mapping/R1_1_RENDER_ASSET_PARITY.csv": {
+      "sha256": "62b54393ceddb5027295abaa45d11aa7e43b16a5ba5ecef443a4a08b6d9864ca",
+      "procedure": "audit"
+    },
+    "reconstruction/mapping/R1_1_USER_ISSUE_STATUS.csv": {
+      "sha256": "081c44ccb9c0f10941a94f4a379344537905a3078cc3a00e1b0822ad23ecec2e",
+      "procedure": "matrix"
+    },
+    "reconstruction/mapping/R1_1_MATRIX_DIFF.csv": {
+      "sha256": "04c96b9903b09d4c8701fc4eca7da32409d3bd7c381a57bc298af4eab774f1f0",
+      "procedure": "matrix"
+    },
+    "reconstruction/mapping/VISIBLE_CONTENT_PARITY_R1_1.csv": {
+      "sha256": "7177da4c99f8ec7286eab8ac97ad4385d112f6ea712ddf7b4211cbdaabed2b55",
+      "procedure": "audit"
+    },
+    "reconstruction/mapping/R1_1_NAME_PROVENANCE.csv": {
+      "sha256": "3c2fca46fb6b3ec0ba44cb8265922e372af6b6de220b20faaf6dc071db24aa81",
+      "procedure": "audit"
+    },
+    "deliverables/r1_1/visual-catalog/GUI_PIXEL_COMPARISON.csv": {
+      "sha256": "ab82b14a6701d3d14d89e19f2d96ddf6adb04e88a947f9a650dce21112f83cd0",
+      "procedure": "audit"
+    },
+    "deliverables/r1_1/visual-catalog/LEGACY_WORLD_FACES.csv": {
+      "sha256": "c41def2a1c51355e76c8304c5eef9d99e4ec412d3eb738201eec60fe6f6f2028",
+      "procedure": "audit"
+    },
+    "deliverables/r1_1/visual-catalog/INDEX.csv": {
+      "sha256": "d720e652794389a09d267da286cde6cc12ca784d5f23829957c05ac643e3772c",
+      "procedure": "audit"
+    },
+    "deliverables/r1_1/visual-catalog/WORLD_STATES.csv": {
+      "sha256": "e39b28e6963dc1d34a15181dbca850ff0862f228956b4afa59721d309f74a013",
+      "procedure": "audit"
+    },
+    "reconstruction/checks/R1_1_COVERAGE.json": {
+      "sha256": "98efa74575bba3def540bfb3c6bc9ad6a8d91b33b2a839dca4741418e96e6ea9",
+      "procedure": "audit"
+    },
+    "reconstruction/checks/R1_1_DIFF_FROM_R1.json": {
+      "sha256": "30828d60469d59aa3c0d3518751eae0cf22bfa228a73db03ac325da6e75bc08b",
+      "procedure": "audit"
+    },
+    "reconstruction/checks/R1_1_TEST_RESULTS.json": {
+      "sha256": "6ebe435746d0d5fc6cb5fb535aad09ca842205507761fc1bd1fb59a1fc682339",
+      "procedure": "delivery"
+    },
+    "reconstruction/checks/R1_1_BASELINE.json": {
+      "sha256": "cebc7a9165d354948f928a006e4027f39dc40807a12fd233e9af53b07236f1d8",
+      "procedure": "baseline"
+    },
+    "reconstruction/checks/R1_1_PUBLIC_PRIVATE_AUDIT.json": {
+      "sha256": "c5f906ac706e4562a25f54aace7373f6d7532f497b6cf71828b2bd26d4df7835",
+      "procedure": "audit"
+    },
+    "deliverables/r1_1/ARTIFACTS.json": {
+      "sha256": "ef58fae86d48e5c105172a62667dd7a6a99e22f889b224c678dcbd791998575c",
+      "procedure": "delivery"
+    },
+    "deliverables/r1_1/SHA256SUMS": {
+      "sha256": "b1c564fe533c23b3a53e8b461198081fc338671dc574936ef418459109233dc8",
+      "procedure": "delivery"
+    },
+    "reconstruction/mapping/USER_OBSERVED_GAPS.csv": {
+      "sha256": "3ba4180d75b954fe991a8f5d2b4fac571730703162bbd71e2655867dcfb02b49",
+      "procedure": "matrix"
+    },
+    "reconstruction/mapping/RESTORATION_MATRIX.csv": {
+      "sha256": "f2bece6938639ff3cf3f8870b85ef4ac4ef682b2cc09e70eae11d6357f1c52a9",
+      "procedure": "matrix"
+    },
+    "reconstruction/reports/R1_1_ORIGINAL_RUNTIME_LIMITS.md": {
+      "sha256": "f11e9df306f1b257d949345a8703135debe212dd07b6f8c79ee5f05440716d9f",
+      "procedure": "editorial"
+    },
+    "reconstruction/reports/R1_1_ITEM_BY_ITEM_RESULTS.md": {
+      "sha256": "f3239270c3194183636c45364ba24ab2dae3ca64798403264b542b023f4c963e",
+      "procedure": "editorial"
+    },
+    "reconstruction/reports/R1_1_REMAINING_GAPS_AND_NEXT_WORK.md": {
+      "sha256": "bb8a4ac1a3eb64fab6d66f21019e5aaf9225ce1a98e4ff8d504ee90c3d49e368",
+      "procedure": "editorial"
+    },
+    "reconstruction/reports/R1_1_COMPATIBILITY_AND_ROLLBACK.md": {
+      "sha256": "ec9c8b7498b1a0d652c3ec01cef853d29b920fa69bdf5879c4ea3846cf9ab02f",
+      "procedure": "editorial"
+    },
+    "reconstruction/reports/R1_1_ASSET_RENDER_RESULTS.md": {
+      "sha256": "761fccaaa8b3040f15b7f64c07d924c04e34716998d85e67fe656c1fe0dde6e2",
+      "procedure": "editorial"
+    },
+    "reconstruction/reports/R1_1_BASELINE_AND_IMPLEMENTATION.md": {
+      "sha256": "a95cdf4832ff833e74a0d0f10adb8fc01e45068dbe7abd54dc11a66af126526f",
+      "procedure": "editorial"
+    },
+    "reconstruction/reports/R1_1_NAME_AND_LOCALE_RESULTS.md": {
+      "sha256": "31a5b8db8eebd8e226a2e5f2c0306f39181c01bff20871ae1918ae378645622f",
+      "procedure": "editorial"
+    },
+    "deliverables/r1_1/COMPLETION_REPORT.zh-CN.md": {
+      "sha256": "ab7772edacfcb4162a6c1c795bbf62ca3c1e288cb7986a1bcce95ba64ff91023",
+      "procedure": "editorial"
+    },
+    "deliverables/r1_1/USER_TEST_GUIDE.zh-CN.md": {
+      "sha256": "d38108b83425e5fef21dbf9a9f99b574584afe840108e8721a7c698b170b51a0",
+      "procedure": "editorial"
+    },
+    "deliverables/r1_1/README.zh-CN.md": {
+      "sha256": "9428e4a9ac7862013dab940153df60bc45f6fdea444c31d3dc310b67c2e7ae34",
+      "procedure": "editorial"
+    },
+    "deliverables/r1_1/logs/public-en-atlas-100.json": {
+      "sha256": "ed7ae82df152065d43830cc30ea10deea1e3685fff98153b698cd152b5c3730d",
+      "procedure": "probe"
+    },
+    "deliverables/r1_1/logs/online-atlas-40.json": {
+      "sha256": "e1f28f0804a39eca25f1b96021082ef1f33af3580d63f5ecae470b907d3dd43f",
+      "procedure": "probe"
+    },
+    "deliverables/r1_1/logs/online-atlas-100.json": {
+      "sha256": "e1f28f0804a39eca25f1b96021082ef1f33af3580d63f5ecae470b907d3dd43f",
+      "procedure": "probe"
+    },
+    "deliverables/r1_1/logs/private-en-atlas-40.json": {
+      "sha256": "db23a977202560d808b1a2b12ad55d8143693e68df5ab93411834175253e24dc",
+      "procedure": "probe"
+    },
+    "deliverables/r1_1/logs/private-en-atlas-100.json": {
+      "sha256": "db23a977202560d808b1a2b12ad55d8143693e68df5ab93411834175253e24dc",
+      "procedure": "probe"
+    },
+    "deliverables/r1_1/logs/private-zh-atlas-40.json": {
+      "sha256": "e981b2350fa3fe4ca3b663f168e012064ab297a81976125fec654dfa675a63da",
+      "procedure": "probe"
+    },
+    "deliverables/r1_1/logs/public-en-atlas-40.json": {
+      "sha256": "ed7ae82df152065d43830cc30ea10deea1e3685fff98153b698cd152b5c3730d",
+      "procedure": "probe"
+    },
+    "deliverables/r1_1/logs/private-zh-atlas-100.json": {
+      "sha256": "e981b2350fa3fe4ca3b663f168e012064ab297a81976125fec654dfa675a63da",
+      "procedure": "probe"
+    },
+    "deliverables/r1_1/logs/private-zh-world.json": {
+      "sha256": "d3db3fa7649b57340efe1db6184deb09e457fb1fb997c6dea776720fed6dc28a",
+      "procedure": "probe"
+    },
+    "deliverables/r1_1/logs/private-en-world.json": {
+      "sha256": "d3db3fa7649b57340efe1db6184deb09e457fb1fb997c6dea776720fed6dc28a",
+      "procedure": "probe"
+    },
+    "deliverables/r1_1/logs/public-en-world.json": {
+      "sha256": "8cec16465cb9a15853c67d479dfa14d2e3ca3f095972fa5e40ea3eb3d59e5684",
+      "procedure": "probe"
+    },
+    "deliverables/r1_1/logs/legacy-world.json": {
+      "sha256": "53bc95b04434b639970a3e60b24ed85b1a9c9dcba586dec853c75bf402d80fb7",
+      "procedure": "legacy_world"
+    },
+    "deliverables/r1_1/logs/private-zh-jar.sha256": {
+      "sha256": "50fada30840645f1d6a02b981e4bc34c9d204a6463e967e0c5c425e99e526d1d",
+      "procedure": "probe"
+    },
+    "deliverables/r1_1/logs/private-en-jar.sha256": {
+      "sha256": "50fada30840645f1d6a02b981e4bc34c9d204a6463e967e0c5c425e99e526d1d",
+      "procedure": "probe"
+    },
+    "deliverables/r1_1/logs/public-en-jar.sha256": {
+      "sha256": "b1c564fe533c23b3a53e8b461198081fc338671dc574936ef418459109233dc8",
+      "procedure": "probe"
+    },
+    "deliverables/r1_1/logs/online-jar.sha256": {
+      "sha256": "50fada30840645f1d6a02b981e4bc34c9d204a6463e967e0c5c425e99e526d1d",
+      "procedure": "probe"
+    },
+    "deliverables/r1_1/logs/legacy-world-client.log": {
+      "sha256": "b7960c630353b005ead26efb77b23b118cf893387c6554ee5dd00f9838d438e7",
+      "procedure": "legacy_world"
+    },
+    "deliverables/r1_1/logs/legacy-visible.json": {
+      "sha256": "720b8182b0b170e1b38aa4b7b469272e8969e9d2494c7335e094941d4fa78372",
+      "procedure": "legacy"
+    },
+    "deliverables/r1_1/logs/legacy-client.log": {
+      "sha256": "8c1ddf524ff99072593d9bc850410e18fbdda7f508e9477a67cf635b4f4749e7",
+      "procedure": "legacy"
+    },
+    "deliverables/r1_1/logs/legacy-candidates.json": {
+      "sha256": "436c9dcacc6b3c16f2392b4a394aab6caffc93fae0832bb75edbc853e318643e",
+      "procedure": "legacy"
+    },
+    "deliverables/r1_1/visual-catalog/candidate-stacks.tsv": {
+      "sha256": "ebe986146e029f38ca6175fbf1f763fd6b492e23e4ba239e64436f2066b9655b",
+      "procedure": "legacy"
+    },
+    "deliverables/r1_1/visual-catalog/world-blocks.txt": {
+      "sha256": "6c7085cdc26acec95bd90a8ff951bb2ffb1f60ae9c086860aa811b35b763d0c1",
+      "procedure": "legacy_world"
+    },
+    "deliverables/r1_1/mfqm-reborn-r1_1-public.jar": {
+      "sha256": "104c626b1741e443abb38edfc605ee59e6599600aa98c92f2e0695d7d8d96460",
+      "procedure": "public_build"
+    },
+    "deliverables/r1_1/logs/TEST-art.tiary.mfqm.physics.MudGeometryTest.xml": {
+      "sha256": "07afef8a1aab4c620cb00b05d63b79e855c184345a623786df036d1ae01fb847",
+      "procedure": "public_build"
+    },
+    "deliverables/r1_1/logs/TEST-art.tiary.mfqm.legacy.PureComponentsTest.xml": {
+      "sha256": "356ee79aee02b1c390353fe8817ec060e4ce1cb12ff7e3934d325b92a16a2404",
+      "procedure": "public_build"
+    },
+    "deliverables/r1_1/logs/TEST-art.tiary.mfqm.physics.SinkMathTest.xml": {
+      "sha256": "4566884130a2ab4b5aa9dcab7ede9039315c413e818e114267de0846eb72ff28",
+      "procedure": "public_build"
+    },
+    "deliverables/r1_1/logs/TEST-art.tiary.mfqm.physics.MotionMathTest.xml": {
+      "sha256": "5e0b40f29ce2400d16965e4931d8c9890e79c28265d808dedcaed0c05b651799",
+      "procedure": "public_build"
+    },
+    "deliverables/r1_1/logs/TEST-art.tiary.mfqm.legacy.QuicksandContactsTest.xml": {
+      "sha256": "c9bafdee780d9ff47eb0d28e5bb7c9a76c184119156cf7d0deb24084ceef425b",
+      "procedure": "public_build"
+    },
+    "deliverables/r1_1/logs/r1-runtime.json": {
+      "sha256": "00be31240004f675b842de1a80e41ad159f05acfd2c57ede8fc0e156a2a552ad",
+      "procedure": "public_build"
+    },
+    "deliverables/r1_1/logs/public-build-gametest.log": {
+      "sha256": "fd5a3292c1d325c2f383e9dac1c9554d0fc98a61199d1031e6f934d236bbaba3",
+      "procedure": "public_build"
+    },
+    "deliverables/r1_1/logs/private-build.log": {
+      "sha256": "499b1d69be4191691897a09a1e393b74f71955177e35205fee80d8adf1dae5b3",
+      "procedure": "private_build"
+    },
+    "deliverables/r1_1/logs/private-import.log": {
+      "sha256": "3217a5a3c967dc8fdcb4b055cf3165931ed72d69880e5b8897a8217cadf25538",
+      "procedure": "private_build"
+    },
+    "deliverables/r1_1/logs/private-verify.log": {
+      "sha256": "3f3235cc2edb9200edd1e3c09e1750a7925b235de63af75059de2ca8a6036fa6",
+      "procedure": "private_build"
+    }
+  },
+  "private_capture_sha256": {
+    "legacy-inventory.png": "9635e7d676ceb6f399cbc95c09c56fe893380ffe4004bf51b0b838bf5c79516f",
+    "online/scene-35/screenshots/2026-11-29_10.17.34.png": "32335b552c95c944298e989a08c2a4fe92ed0bff5e87e672ccde82ea9b3f0a9a",
+    "online/scene-95/screenshots/2026-11-29_10.17.58.png": "ab149e9cd9ccbc145452dac57e83a63674cb0cd79412213ab1e5fe63497a4b06",
+    "online/screenshots/2026-11-29_10.17.34.png": "80dd93c12da1bbdbbd60439dfd4c464c48b92ad853f315cd32c2b7678b34dfa8",
+    "online/screenshots/2026-11-29_10.17.59.png": "dc185622a8059e4830ad88ac51a12dca3444b8596b12eeb0bd77bf4ae47f1b80",
+    "private-en/scene-35/screenshots/2026-11-29_10.14.57.png": "296e510ad9a53dfbaca7e2c61be1a71ae6deaa5102490c1741389a2b5b1f05a8",
+    "private-en/scene-95/screenshots/2026-11-29_10.15.19.png": "fe16e627298acb27242e2ef39744dc03602fd0d302f06cda69bff185c947ce43",
+    "private-en/screenshots/2026-11-29_10.14.58.png": "3f3b916ae21286d605fc87a8d40cf75384aa49e4d1714fcbc8a0f36a4364a98a",
+    "private-en/screenshots/2026-11-29_10.15.20.png": "6bb3e15c7c2fb7138b62ce7e0bbcbdeb47744ac5c6d31a9571476afbc1249f2d",
+    "private-zh/scene-35/screenshots/2026-11-29_10.16.36.png": "acaf4d149db53df2319cd0aabf049c467a436686cd311d2e1657dc2d50a26b49",
+    "private-zh/scene-95/screenshots/2026-11-29_10.16.46.png": "cf965c11b970f88ecdafc9707746137d6cbc9a95c2d1b35600d43cbb0799281c",
+    "private-zh/screenshots/2026-11-29_10.16.36.png": "5cb7e7a442959986d3409c5322c3bc23e307650b0707cf9595bef1a58238c214",
+    "private-zh/screenshots/2026-11-29_10.16.47.png": "85169b79af1f9f717d43f6bd232df21e345b2c3928708a62caf83f7d787e8ec6",
+    "public-en/scene-35/screenshots/2026-11-29_10.19.00.png": "fbc002422661866b9e978a9949841a6733165677e27e6ed8680ae264d3309f61",
+    "public-en/scene-95/screenshots/2026-11-29_10.19.14.png": "00b3c3b07d01c7a4ae8173a05f94710ff8b7dc25c0748c12517914e588e5656c",
+    "public-en/screenshots/2026-11-29_10.19.00.png": "de88450bf28a4ce32b2090e2164b5a3d01d67effe6f4148cd71ab2e3aadd8a5c",
+    "public-en/screenshots/2026-11-29_10.19.14.png": "de88450bf28a4ce32b2090e2164b5a3d01d67effe6f4148cd71ab2e3aadd8a5c"
+  }
+}

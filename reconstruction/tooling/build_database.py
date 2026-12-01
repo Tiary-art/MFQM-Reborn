@@ -68,5 +68,8 @@ def run(root,out):
  if (out/'mapping/CONTENT_PARITY_MATRIX.csv').exists():
   from r1.reconcile import run as reconcile
   reconcile(root,out)
+  if (out/"mapping/VISIBLE_CONTENT_PARITY_R1_1.csv").exists():
+   from r1_1.matrix import run as visible
+   visible(root,out)
 if __name__=='__main__':
  p=argparse.ArgumentParser();p.add_argument('--repo-root',type=Path,required=True);p.add_argument('--out-dir',type=Path,required=True);a=p.parse_args();run(a.repo_root.resolve(),a.out_dir)

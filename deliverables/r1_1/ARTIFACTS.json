@@ -1,0 +1,15 @@
+{
+  "version": "0.1.1-r1.1-visible",
+  "source_commit": "36c41d3e37428a475ae8231c4f732105b31427a5",
+  "minecraft": "1.20.1",
+  "forge": "47.2.0",
+  "jar": "mfqm-reborn-r1_1-public.jar",
+  "mode": "PUBLIC_VANILLA_PLACEHOLDERS",
+  "sha256": "104c626b1741e443abb38edfc605ee59e6599600aa98c92f2e0695d7d8d96460",
+  "bytes": 349552,
+  "build": "forge-1.20.1/gradlew clean test build runGameTestServer",
+  "private_tested_sha256": "513d4eacf5661a6cabb367eff7b0da3e0de67c9a4d4900e78a9480e1f9940b12",
+  "private_output": "local-original-assets/r1_1/mfqm-reborn-r1_1-private.jar",
+  "original_input_sha256": "2a0809e13f2267b0eb981606164e863bc52bcdc326120b0ca27fd845a2f0db6b",
+  "private_overlay_entry_count": 354
+}

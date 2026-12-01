@@ -1,0 +1,13 @@
+{
+  "original_sha256": "2a0809e13f2267b0eb981606164e863bc52bcdc326120b0ca27fd845a2f0db6b",
+  "public_sha256": "104c626b1741e443abb38edfc605ee59e6599600aa98c92f2e0695d7d8d96460",
+  "private_sha256": "513d4eacf5661a6cabb367eff7b0da3e0de67c9a4d4900e78a9480e1f9940b12",
+  "overlay_entries": 354,
+  "public_pngs": 0,
+  "private_pngs": 134,
+  "reachable_models": {
+    "private": 207,
+    "public": 207
+  },
+  "orphans": 0
+}
