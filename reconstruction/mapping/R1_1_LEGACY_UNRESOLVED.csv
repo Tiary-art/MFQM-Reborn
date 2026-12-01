@@ -1,0 +1,22 @@
+tracking_key,original_registry_damage,condition,original_visible_default,blocker,next_action
+stack:e7ad6a189479e08304b8902d,MFQM:Morass#9,static lifecycle call,False,language-table damage beyond explicit append range 1..8,Trace original visibility condition and metadata
+stack:58b8775b3cc6bbfb14fb935b,MFQM:BrownClay#1,static lifecycle call,False,world depth; standard creative override appends only damage 0 and 4,Trace original visibility condition and metadata
+stack:3aa59919778b899490d01afc,MFQM:BrownClay#2,static lifecycle call,False,world depth; standard creative override appends only damage 0 and 4,Trace original visibility condition and metadata
+stack:05eac371ae65f932bacae0d6,MFQM:BrownClay#3,static lifecycle call,False,world depth; standard creative override appends only damage 0 and 4,Trace original visibility condition and metadata
+stack:01a26ed182535fda66bf5206,MFQM:BrownClay#5,static lifecycle call,False,world depth; standard creative override appends only damage 0 and 4,Trace original visibility condition and metadata
+stack:d9993c3a4c4ae90c40a8070d,MFQM:BrownClay#6,static lifecycle call,False,world depth; standard creative override appends only damage 0 and 4,Trace original visibility condition and metadata
+stack:4d50644f6601c8cb27b1cdda,MFQM:BrownClay#7,static lifecycle call,False,world depth; standard creative override appends only damage 0 and 4,Trace original visibility condition and metadata
+stack:11b80ce6b796782efdc9eda2,MFQM:WaxWood#1,static lifecycle call,False,orientation state; standard creative override appends only damage 0 and 4,Trace original visibility condition and metadata
+stack:26d43880536848fe2f917f28,MFQM:WaxWood#2,static lifecycle call,False,orientation state; standard creative override appends only damage 0 and 4,Trace original visibility condition and metadata
+stack:8db1d0592b37171aa8b0831e,MFQM:WaxWood#3,static lifecycle call,False,orientation state; standard creative override appends only damage 0 and 4,Trace original visibility condition and metadata
+stack:c3ec5fdf9c575cf6286821d8,MFQM:WaxWood#5,static lifecycle call,False,orientation state; standard creative override appends only damage 0 and 4,Trace original visibility condition and metadata
+stack:3bc65ef78a31b1def480dc8a,MFQM:WaxWood#6,static lifecycle call,False,orientation state; standard creative override appends only damage 0 and 4,Trace original visibility condition and metadata
+stack:184bea3dae44d5de8cf54be7,MFQM:WaxWood#7,static lifecycle call,False,orientation state; standard creative override appends only damage 0 and 4,Trace original visibility condition and metadata
+stack:a14c8ea772d3f05125ad664b,MFQM:MoorGrass#1,static lifecycle call,False,int overload dispatch unconfirmed; foliage tint and shear/drop variants,Trace original visibility condition and metadata
+stack:cfb51ac84675d5cb734b0de6,MFQM:MoorGrass#2,static lifecycle call,False,int overload dispatch unconfirmed; foliage tint and shear/drop variants,Trace original visibility condition and metadata
+stack:da57f7be50db4dd1f349303a,MFQM:MoorGrass#3,static lifecycle call,False,int overload dispatch unconfirmed; foliage tint and shear/drop variants,Trace original visibility condition and metadata
+stack:97113b5ba0fc9a5cb0dcc18e,MFQM:MoorGrass#4,static lifecycle call,False,int overload dispatch unconfirmed; foliage tint and shear/drop variants,Trace original visibility condition and metadata
+stack:56f5496d91fdd29907b65111,MFQM:MoorGrass#5,static lifecycle call,False,int overload dispatch unconfirmed; foliage tint and shear/drop variants,Trace original visibility condition and metadata
+stack:b14cb67fde5ed6d753ef90be,MFQM:Tendrils#1,static lifecycle call,False,int overload dispatch unconfirmed; crossed plant geometry and placement,Trace original visibility condition and metadata
+stack:8009f77d19c4a94e44f1b093,MFQM:Tendrils#2,static lifecycle call,False,int overload dispatch unconfirmed; crossed plant geometry and placement,Trace original visibility condition and metadata
+stack:5565d0bdc7403daf9452f9a6,MFQM:Tendrils#3,static lifecycle call,False,int overload dispatch unconfirmed; crossed plant geometry and placement,Trace original visibility condition and metadata

@@ -1,0 +1,11 @@
+test_cycles_and_missing_sprite_rejected (__main__.VisibleTests.test_cycles_and_missing_sprite_rejected) ... ok
+test_names_follow_actual_stack (__main__.VisibleTests.test_names_follow_actual_stack) ... ok
+test_nbt_join (__main__.VisibleTests.test_nbt_join) ... ok
+test_orphan (__main__.VisibleTests.test_orphan) ... ok
+test_parent_inherits_child_override (__main__.VisibleTests.test_parent_inherits_child_override) ... ok
+test_wax_faces_and_fluid_flat_dispatch (__main__.VisibleTests.test_wax_faces_and_fluid_flat_dispatch) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.034s
+
+OK

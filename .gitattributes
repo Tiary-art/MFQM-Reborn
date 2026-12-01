@@ -13,3 +13,4 @@ forge-1.20.1/gradlew -whitespace
 
 # Retain exact whitespace in captured R1 build and game logs.
 deliverables/r1/logs/*.log -whitespace
+deliverables/r1_1/logs/*.log -whitespace

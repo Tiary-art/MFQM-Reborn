@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="art.tiary.mfqm.legacy.PureComponentsTest" tests="22" skipped="0" failures="0" errors="0" timestamp="2026-11-29T10:14:43" hostname="203df28536c6" time="2.223">
+  <properties/>
+  <testcase name="originalEightCallbacks()" classname="art.tiary.mfqm.legacy.PureComponentsTest" time="0.049"/>
+  <testcase name="generateSoftSand-r-1-s0" classname="art.tiary.mfqm.legacy.PureComponentsTest" time="0.018"/>
+  <testcase name="generateSoftSand-r-1-s1" classname="art.tiary.mfqm.legacy.PureComponentsTest" time="0.004"/>
+  <testcase name="generateSoftSand-r0-s0" classname="art.tiary.mfqm.legacy.PureComponentsTest" time="0.004"/>
+  <testcase name="generateSoftSand-r0-s1" classname="art.tiary.mfqm.legacy.PureComponentsTest" time="0.001"/>
+  <testcase name="generateSoftSand-r1-s0" classname="art.tiary.mfqm.legacy.PureComponentsTest" time="0.104"/>
+  <testcase name="generateSoftSand-r1-s1" classname="art.tiary.mfqm.legacy.PureComponentsTest" time="0.01"/>
+  <testcase name="generateSoftSand-r4-s0" classname="art.tiary.mfqm.legacy.PureComponentsTest" time="0.036"/>
+  <testcase name="generateSoftSand-r4-s1" classname="art.tiary.mfqm.legacy.PureComponentsTest" time="0.028"/>
+  <testcase name="generateSoftSand-r5-s0" classname="art.tiary.mfqm.legacy.PureComponentsTest" time="0.071"/>
+  <testcase name="generateSoftSand-r5-s1" classname="art.tiary.mfqm.legacy.PureComponentsTest" time="0.025"/>
+  <testcase name="generateSoftSand-r10-s0" classname="art.tiary.mfqm.legacy.PureComponentsTest" time="0.117"/>
+  <testcase name="generateSoftSand-r10-s1" classname="art.tiary.mfqm.legacy.PureComponentsTest" time="0.101"/>
+  <testcase name="generateSoftSand-r18-s0" classname="art.tiary.mfqm.legacy.PureComponentsTest" time="0.406"/>
+  <testcase name="generateSoftSand-r18-s1" classname="art.tiary.mfqm.legacy.PureComponentsTest" time="0.648"/>
+  <testcase name="dry-helper-air-boundary" classname="art.tiary.mfqm.legacy.PureComponentsTest" time="0.108"/>
+  <testcase name="supplement-deny" classname="art.tiary.mfqm.legacy.PureComponentsTest" time="0.028"/>
+  <testcase name="supplement-desert-refuse" classname="art.tiary.mfqm.legacy.PureComponentsTest" time="0.015"/>
+  <testcase name="supplement-protected" classname="art.tiary.mfqm.legacy.PureComponentsTest" time="0.066"/>
+  <testcase name="parent38" classname="art.tiary.mfqm.legacy.PureComponentsTest" time="0.006"/>
+  <testcase name="cleanupIsolationAndNegativeLevels()" classname="art.tiary.mfqm.legacy.PureComponentsTest" time="0.011"/>
+  <testcase name="all112MathVectors()" classname="art.tiary.mfqm.legacy.PureComponentsTest" time="0.019"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -12,8 +12,8 @@ name_parity_on_identified_calls,210,0,0,0,0,210,0,0.0
 behavior_parity_on_catalogued_cases,6,0,0,0,0,6,0,0.0
 original_oracle_replay_r0_on_catalogued_cases,6,0,0,0,0,6,0,0.0
 multiplayer_on_modern_registered_objects,244,0,0,0,0,244,0,0.0
-modern_static_inventory,396,396,0,0,0,0,0,100.0
-modern_full_semantic_review,396,0,396,0,0,0,0,0.0
-approximation_candidates,396,0,396,0,0,0,0,0.0
-safe_replacements,396,0,0,396,0,0,0,0.0
+modern_static_inventory,397,397,0,0,0,0,0,100.0
+modern_full_semantic_review,397,0,397,0,0,0,0,0.0
+approximation_candidates,397,0,397,0,0,0,0,0.0
+safe_replacements,397,0,0,397,0,0,0,0.0
 actual_visual_acceptance_r0,244,0,0,0,0,244,0,0.0

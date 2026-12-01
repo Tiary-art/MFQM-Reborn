@@ -1,0 +1,20 @@
+{
+  "commit": "b6465ce872aafac30a5bdc84ed6b5f969bd2a723",
+  "files": {
+    "deliverables/r1/mfqm-reborn-r1-public.jar": "ddb1636a189686e79f57e6dc454af3e681664c17ed338b2d0449145cd94488ee",
+    "deliverables/r1/logs/r1-runtime.json": "162381dbcb1298b0cee5dc39a2e0d880b239092daf5e12261850a97c19739709",
+    "reconstruction/mapping/RESTORATION_MATRIX.csv": "edfb11ef0631558cc7b55a77b1ae1e797eee205a7b1c76ff3e3d261e15d433ce",
+    "reconstruction/mapping/CONTENT_PARITY_MATRIX.csv": "4c4ebf676249353595504f7d401f6f1ce88c1f67e7a9a601b671757ab7f1da2b",
+    "reconstruction/mapping/USER_OBSERVED_GAPS.csv": "ec78d2967a7419d971171505dd62d4ae588adae71dc78d7a8256c3ab168870f9",
+    "reconstruction/checks/R1_VALIDATION.json": "fa4f64f083d3e1375da55cf5160263f12f4665dfa433a89a5be67cccf7994084",
+    "reconstruction/checks/R1_JAR_ASSET_AUDIT.json": "2eda40a662822c1c951f17c371b8e04a1bcc9457456be2be49870a53e6751a68",
+    "deliverables/r1/tools/build_private.py": "52c0658b9612f33c40015d76254911d37048667320206e3a38174a6e5c4f352d"
+  },
+  "private_rebuild_sha256": "0e61774ae553fc9b736298a5cb4d5ca465d130a4145bb4bfe7035e9352fb028d",
+  "input_sha256": "2a0809e13f2267b0eb981606164e863bc52bcdc326120b0ca27fd845a2f0db6b",
+  "user_screenshot": "Referenced in request; actual screenshot and pack order unavailable",
+  "creative": 153,
+  "candidates": 174,
+  "unmapped": 21,
+  "restoration_matrix": 3510
+}

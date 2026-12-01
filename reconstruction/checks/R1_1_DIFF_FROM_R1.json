@@ -1,0 +1,788 @@
+{
+  "registries": "IDENTICAL",
+  "creative_id_nbt_order": "IDENTICAL",
+  "locales": {
+    "en_us": [
+      {
+        "path": "block.mfqm.chocolate",
+        "before": "Solid Chocolate",
+        "after": "Chocolate",
+        "classification": "INTENTIONAL_FIX"
+      },
+      {
+        "path": "block.mfqm.dev_test_block",
+        "before": "MFQM Development Test Block (No Sinking Physics)",
+        "after": "MFQM Development Test Block",
+        "classification": "INTENTIONAL_FIX"
+      },
+      {
+        "path": "block.mfqm.gas",
+        "before": "Gas",
+        "after": "Poison Gas",
+        "classification": "INTENTIONAL_FIX"
+      },
+      {
+        "path": "block.mfqm.meat_wall",
+        "before": "Meat Wall",
+        "after": "Flesh",
+        "classification": "INTENTIONAL_FIX"
+      },
+      {
+        "path": "block.mfqm.moor",
+        "before": "Moor",
+        "after": "Temp Morass Converter",
+        "classification": "INTENTIONAL_FIX"
+      },
+      {
+        "path": "block.mfqm.morass",
+        "before": "Morass",
+        "after": "Moor",
+        "classification": "INTENTIONAL_FIX"
+      },
+      {
+        "path": "block.mfqm.soft_gravel",
+        "before": "SoftGravel",
+        "after": "Soft Gravel",
+        "classification": "INTENTIONAL_FIX"
+      },
+      {
+        "path": "item.mfqm.meat_wall_10",
+        "before": "Meat Wall Anus",
+        "after": "Meat Wall Gland",
+        "classification": "INTENTIONAL_FIX"
+      },
+      {
+        "path": "item.mfqm.morass_1",
+        "before": "Morass",
+        "after": "Moor",
+        "classification": "INTENTIONAL_FIX"
+      },
+      {
+        "path": "item.mfqm.morass_2",
+        "before": "Morass",
+        "after": "Moor",
+        "classification": "INTENTIONAL_FIX"
+      },
+      {
+        "path": "item.mfqm.morass_3",
+        "before": "Morass",
+        "after": "Moor",
+        "classification": "INTENTIONAL_FIX"
+      },
+      {
+        "path": "item.mfqm.morass_4",
+        "before": "Morass",
+        "after": "Moor",
+        "classification": "INTENTIONAL_FIX"
+      },
+      {
+        "path": "item.mfqm.morass_5",
+        "before": "Morass",
+        "after": "Moor",
+        "classification": "INTENTIONAL_FIX"
+      },
+      {
+        "path": "item.mfqm.morass_6",
+        "before": "Morass",
+        "after": "Moor",
+        "classification": "INTENTIONAL_FIX"
+      },
+      {
+        "path": "item.mfqm.morass_7",
+        "before": "Morass",
+        "after": "Moor",
+        "classification": "INTENTIONAL_FIX"
+      },
+      {
+        "path": "item.mfqm.morass_8",
+        "before": "Morass",
+        "after": "Moor",
+        "classification": "INTENTIONAL_FIX"
+      },
+      {
+        "path": "item.mfqm.soft_gravel_1",
+        "before": "SoftGravel",
+        "after": "Silt Sludge",
+        "classification": "INTENTIONAL_FIX"
+      }
+    ],
+    "zh_cn": [
+      {
+        "path": "block.mfqm.acid",
+        "before": "Acid（暂用原版材质）",
+        "after": "酸液",
+        "classification": "INTENTIONAL_FIX"
+      },
+      {
+        "path": "block.mfqm.blossom",
+        "before": "植物墙0",
+        "after": "植物墙",
+        "classification": "INTENTIONAL_FIX"
+      },
+      {
+        "path": "block.mfqm.blossom_slab",
+        "before": "植物墙0",
+        "after": "植物墙台阶",
+        "classification": "INTENTIONAL_FIX"
+      },
+      {
+        "path": "block.mfqm.bog",
+        "before": "Bog（暂用原版材质）",
+        "after": "泥沼",
+        "classification": "INTENTIONAL_FIX"
+      },
+      {
+        "path": "block.mfqm.chocolate",
+        "before": "ChocolateBlock（暂用原版材质）",
+        "after": "巧克力",
+        "classification": "INTENTIONAL_FIX"
+      },
+      {
+        "path": "block.mfqm.corrupted_sand",
+        "before": "CorruptedSand（暂用原版材质）",
+        "after": "腐化沙",
+        "classification": "INTENTIONAL_FIX"
+      },
+      {
+        "path": "block.mfqm.custom_lily_pad",
+        "before": "CustomLilyPad（暂用原版材质）",
+        "after": "睡莲",
+        "classification": "INTENTIONAL_FIX"
+      },
+      {
+        "path": "block.mfqm.dense_webbing",
+        "before": "DenseWebbing（暂用原版材质）",
+        "after": "密集蛛网",
+        "classification": "INTENTIONAL_FIX"
+      },
+      {
+        "path": "block.mfqm.dev_test_block",
+        "before": "MFQM 开发测试方块（无陷落物理）",
+        "after": "开发测试方块",
+        "classification": "INTENTIONAL_FIX"
+      },
+      {
+        "path": "block.mfqm.dry_quicksand",
+        "before": "DryQuicksand（暂用原版材质）",
+        "after": "干流沙",
+        "classification": "INTENTIONAL_FIX"
+      },
+      {
+        "path": "block.mfqm.gas",
+        "before": "Gas（暂用原版材质）",
+        "after": "毒气",
+        "classification": "INTENTIONAL_FIX"
+      },
+      {
+        "path": "block.mfqm.h_peat",
+        "before": "HPeat（暂用原版材质）",
+        "after": "泥炭",
+        "classification": "INTENTIONAL_FIX"
+      },
+      {
+        "path": "block.mfqm.hardened_clay",
+        "before": "HardenedClay（暂用原版材质）",
+        "after": "硬化黏土",
+        "classification": "INTENTIONAL_FIX"
+      },
+      {
+        "path": "block.mfqm.honey",
+        "before": "Honey（暂用原版材质）",
+        "after": "蜂蜜",
+        "classification": "INTENTIONAL_FIX"
+      },
+      {
+        "path": "block.mfqm.jungle_quicksand",
+        "before": "JungleQuicksand（暂用原版材质）",
+        "after": "丛林流沙",
+        "classification": "INTENTIONAL_FIX"
+      },
+      {
+        "path": "block.mfqm.larvae",
+        "before": "Larvae（暂用原版材质）",
+        "after": "幼虫",
+        "classification": "INTENTIONAL_FIX"
+      },
+      {
+        "path": "block.mfqm.leaves_pile",
+        "before": "LeavesPile（暂用原版材质）",
+        "after": "枯叶堆",
+        "classification": "INTENTIONAL_FIX"
+      },
+      {
+        "path": "block.mfqm.liquid_chocolate",
+        "before": "LiquidChocolate（暂用原版材质）",
+        "after": "液态巧克力",
+        "classification": "INTENTIONAL_FIX"
+      },
+      {
+        "path": "block.mfqm.liquid_mire",
+        "before": "LiquidMire0（暂用原版材质）",
+        "after": "液态泥潭",
+        "classification": "INTENTIONAL_FIX"
+      },
+      {
+        "path": "block.mfqm.lure_block",
+        "before": "LureBlock（暂用原版材质）",
+        "after": "诱香花",
+        "classification": "INTENTIONAL_FIX"
+      },
+      {
+        "path": "block.mfqm.meat_wall",
+        "before": "肉壁0",
+        "after": "血肉",
+        "classification": "INTENTIONAL_FIX"
+      },
+      {
+        "path": "block.mfqm.mire",
+        "before": "Mire（暂用原版材质）",
+        "after": "泥潭",
+        "classification": "INTENTIONAL_FIX"
+      },
+      {
+        "path": "block.mfqm.moor",
+        "before": "Moor（暂用原版材质）",
+        "after": "临时泥沼转换方块",
+        "classification": "INTENTIONAL_FIX"
+      },
+      {
+        "path": "block.mfqm.moor_grass",
+        "before": "MoorGrass（暂用原版材质）",
+        "after": "沼泽草",
+        "classification": "INTENTIONAL_FIX"
+      },
+      {
+        "path": "block.mfqm.mucus",
+        "before": "Mucus（暂用原版材质）",
+        "after": "黏浆",
+        "classification": "INTENTIONAL_FIX"
+      },
+      {
+        "path": "block.mfqm.mud",
+        "before": "泥浆（核心近似）",
+        "after": "泥浆",
+        "classification": "INTENTIONAL_FIX"
+      },
+      {
+        "path": "block.mfqm.quicksand",
+        "before": "普通流沙（核心近似）",
+        "after": "普通流沙",
+        "classification": "INTENTIONAL_FIX"
+      },
+      {
+        "path": "block.mfqm.sandstone_trap",
+        "before": "SandstoneTrapBlock（暂用原版材质）",
+        "after": "砂岩陷阱",
+        "classification": "INTENTIONAL_FIX"
+      },
+      {
+        "path": "block.mfqm.sinking_clay",
+        "before": "SinkingClay（暂用原版材质）",
+        "after": "下陷黏土",
+        "classification": "INTENTIONAL_FIX"
+      },
+      {
+        "path": "block.mfqm.sinking_slime",
+        "before": "SinkingSlime（暂用原版材质）",
+        "after": "下陷黏液",
+        "classification": "INTENTIONAL_FIX"
+      },
+      {
+        "path": "block.mfqm.sinky_liquid",
+        "before": "SinkyLiquid（暂用原版材质）",
+        "after": "下陷液",
+        "classification": "INTENTIONAL_FIX"
+      },
+      {
+        "path": "block.mfqm.slurry",
+        "before": "Slurry（暂用原版材质）",
+        "after": "稀泥浆",
+        "classification": "INTENTIONAL_FIX"
+      },
+      {
+        "path": "block.mfqm.soft_quicksand",
+        "before": "松软流沙（核心近似）",
+        "after": "松软流沙",
+        "classification": "INTENTIONAL_FIX"
+      },
+      {
+        "path": "block.mfqm.soft_snow",
+        "before": "SoftSnow（暂用原版材质）",
+        "after": "松软积雪",
+        "classification": "INTENTIONAL_FIX"
+      },
+      {
+        "path": "block.mfqm.solid_honey",
+        "before": "SolidHoney（暂用原版材质）",
+        "after": "固态蜂蜜",
+        "classification": "INTENTIONAL_FIX"
+      },
+      {
+        "path": "block.mfqm.stable_liquid_mire",
+        "before": "LiquidMire1（暂用原版材质）",
+        "after": "稳定液态泥潭",
+        "classification": "INTENTIONAL_FIX"
+      },
+      {
+        "path": "block.mfqm.swallowing_flesh",
+        "before": "SwallowingFlesh（暂用原版材质）",
+        "after": "吞噬血肉",
+        "classification": "INTENTIONAL_FIX"
+      },
+      {
+        "path": "block.mfqm.tangle_root_moss",
+        "before": "TangleRootMoss（暂用原版材质）",
+        "after": "缠根苔藓",
+        "classification": "INTENTIONAL_FIX"
+      },
+      {
+        "path": "block.mfqm.tar",
+        "before": "Tar（暂用原版材质）",
+        "after": "焦油",
+        "classification": "INTENTIONAL_FIX"
+      },
+      {
+        "path": "block.mfqm.temp_meat",
+        "before": "TempMeat（暂用原版材质）",
+        "after": "临时肉块",
+        "classification": "INTENTIONAL_FIX"
+      },
+      {
+        "path": "block.mfqm.temp_vore",
+        "before": "TempVore（暂用原版材质）",
+        "after": "临时吞噬洞",
+        "classification": "INTENTIONAL_FIX"
+      },
+      {
+        "path": "block.mfqm.tendrils",
+        "before": "Tendrils（暂用原版材质）",
+        "after": "卷须",
+        "classification": "INTENTIONAL_FIX"
+      },
+      {
+        "path": "block.mfqm.wax",
+        "before": "Wax（暂用原版材质）",
+        "after": "蜡",
+        "classification": "INTENTIONAL_FIX"
+      },
+      {
+        "path": "block.mfqm.wet_peat",
+        "before": "WetPeat（暂用原版材质）",
+        "after": "湿泥炭",
+        "classification": "INTENTIONAL_FIX"
+      },
+      {
+        "path": "item.mfqm.dry_quicksand_bucket",
+        "before": "DryQuicksand桶（原版占位）",
+        "after": "干流沙桶",
+        "classification": "INTENTIONAL_FIX"
+      },
+      {
+        "path": "item.mfqm.liquid_mire_bucket",
+        "before": "LiquidMire0桶（原版占位）",
+        "after": "液态泥潭桶",
+        "classification": "INTENTIONAL_FIX"
+      },
+      {
+        "path": "item.mfqm.meat_wall_10",
+        "before": "肉壁10",
+        "after": "肉壁腺体",
+        "classification": "INTENTIONAL_FIX"
+      },
+      {
+        "path": "item.mfqm.sinky_liquid_bucket",
+        "before": "SinkyLiquid桶（原版占位）",
+        "after": "下陷液桶",
+        "classification": "INTENTIONAL_FIX"
+      },
+      {
+        "path": "item.mfqm.slurry_bucket",
+        "before": "泥浆桶",
+        "after": "稀泥浆桶",
+        "classification": "INTENTIONAL_FIX"
+      },
+      {
+        "path": "item.mfqm.soft_gravel_1",
+        "before": "松软砂砾",
+        "after": "淤泥",
+        "classification": "INTENTIONAL_FIX"
+      }
+    ]
+  },
+  "public_assets": [
+    {
+      "path": "assets/mfqm/lang/en_us.json",
+      "before": "bfc99189c39f9476964348087d4c541478dcdb8d1396b0b7a216def70fde2dff",
+      "after": "4db9fe275b8865caf46a2bb18071dc2ba698b1dcdacf7c2c81220d1eab3c0abb",
+      "classification": "INTENTIONAL_FIX"
+    },
+    {
+      "path": "assets/mfqm/lang/zh_cn.json",
+      "before": "302a5b50cdb1bdccbe181a6acd86b4df0ead51d005f38ee1e360574421ac329f",
+      "after": "ce581b354a1fd75b64b3da1366b5a54e5006cfaf4c37bf76225c128a745ade1a",
+      "classification": "INTENTIONAL_FIX"
+    }
+  ],
+  "private_assets": [
+    {
+      "path": "assets/mfqm/lang/en_us.json",
+      "before": "bfc99189c39f9476964348087d4c541478dcdb8d1396b0b7a216def70fde2dff",
+      "after": "4db9fe275b8865caf46a2bb18071dc2ba698b1dcdacf7c2c81220d1eab3c0abb",
+      "classification": "INTENTIONAL_FIX"
+    },
+    {
+      "path": "assets/mfqm/lang/zh_cn.json",
+      "before": "302a5b50cdb1bdccbe181a6acd86b4df0ead51d005f38ee1e360574421ac329f",
+      "after": "ce581b354a1fd75b64b3da1366b5a54e5006cfaf4c37bf76225c128a745ade1a",
+      "classification": "INTENTIONAL_FIX"
+    },
+    {
+      "path": "assets/mfqm/models/block/blossom_slab.json",
+      "before": "971baa6942b8770388d4975fa0cbd3c1cf2cfa1acc3fbb8fe6b8b907693181c7",
+      "after": "ec01713a68b06bd412862f79d1a0f5fa3ba45d9fe747cb9ff242526f2692955a",
+      "classification": "INTENTIONAL_FIX"
+    },
+    {
+      "path": "assets/mfqm/models/block/blossom_slab_double.json",
+      "before": "ed2f5d3b81a838a4695afc7278639a2fa383bc086ac6cd3ef6a26e8b9bf6867d",
+      "after": "7b6c264cea57058940b649ba3288d617bce81e0158a5466018c3889d37a7d48a",
+      "classification": "INTENTIONAL_FIX"
+    },
+    {
+      "path": "assets/mfqm/models/block/blossom_slab_top.json",
+      "before": "2b6e41b43f5931fcc4c9be8b068930d7a0e7df429b466a0052eda069fe38ab87",
+      "after": "90f0904eb8519ea2a96b66b11dc8755068fce80d4d3153952b7888b40facae54",
+      "classification": "INTENTIONAL_FIX"
+    },
+    {
+      "path": "assets/mfqm/models/block/custom_lily_pad.json",
+      "before": "a23604daef907d6a9317a3cebdf05b1fdfe0b86f8d8d347583740baceb41e357",
+      "after": "937117b69e292d3301d0733e7aaf5d65986028a5e0d6e0d27530fc708ba52d09",
+      "classification": "INTENTIONAL_FIX"
+    },
+    {
+      "path": "assets/mfqm/models/block/gas.json",
+      "before": "0122d96352d43a60b916645b543feb257ab3cea16f6a2afa83b32f5511972216",
+      "after": "7bee84ada882c73c3964be93ddb89466788fd7589b20d5b4dd64b3def016e2c8",
+      "classification": "INTENTIONAL_FIX"
+    },
+    {
+      "path": "assets/mfqm/models/block/hardened_clay.json",
+      "before": "e71bf55d783305ac1d7e4dc14bf11d929e473bcde7f94eb64da9f08d2662887d",
+      "after": "06e131bd4537ddf9987108e80e55e55b618dce7eaf59418d49753bde89e5dcb4",
+      "classification": "INTENTIONAL_FIX"
+    },
+    {
+      "path": "assets/mfqm/models/block/larvae.json",
+      "before": "09d73184abed23e162680b19c31049ac76307c8c82d409807a5c11e831fd48d5",
+      "after": "81566b6d10c003de0b5dcbb78e3cc200c0eb485c4598b0288bbfebc9d7b1c759",
+      "classification": "INTENTIONAL_FIX"
+    },
+    {
+      "path": "assets/mfqm/models/block/leaves_pile.json",
+      "before": "4c2d131afbcfd04ab9fd920302eb5def260081b3282539d100c0d5ebf87d7a94",
+      "after": "0db26614a78d701e365862faae942091e6732e647354f8c41ca234ca11a7b908",
+      "classification": "INTENTIONAL_FIX"
+    },
+    {
+      "path": "assets/mfqm/models/block/lure_block.json",
+      "before": "0b7daa8b84a714c4dfdbf9012a38ee11945b72fda3a0aa23eeb4014d70574dcc",
+      "after": "be9b6baed1e9016f0ca6f96c1684103bb61079f662440f201fb0af6083bf8298",
+      "classification": "INTENTIONAL_FIX"
+    },
+    {
+      "path": "assets/mfqm/models/block/mire.json",
+      "before": "a195b10affaf042a3c348e376fcb8ef3a0ef5d03f32cb0d9a6884e6960ece948",
+      "after": "4bdc26ffc8f7be8704ce3345c4cb8e784a07d8ad2f783d6d3b3dc35d812559ad",
+      "classification": "INTENTIONAL_FIX"
+    },
+    {
+      "path": "assets/mfqm/models/block/moor_grass.json",
+      "before": "b120f9d50cf9fe568f368e99c34bf5b452d16a777033009f7dcd0bd4227f2a64",
+      "after": "5405b629b44ddf9e62f0e4e477f00c7c4d75646d3fc23a43c768afc003fed602",
+      "classification": "INTENTIONAL_FIX"
+    },
+    {
+      "path": "assets/mfqm/models/block/sandstone_trap.json",
+      "before": "c6220e471a48c51f5867b80809ab1cc66108e2f468c2da3022c2a77572d5ecac",
+      "after": "3de681549ea831b97bfc41b684ccc053c8c9c07ee71452d8d14a86b80f8d5cc5",
+      "classification": "INTENTIONAL_FIX"
+    },
+    {
+      "path": "assets/mfqm/models/block/sinking_clay.json",
+      "before": "713a6e7eb1be0f339ad744a4477ae68e6c531b9b8443067d481b232fc3a6d04d",
+      "after": "a155acda74ac31eccae3288fa2056ce34b40567eaac9a56aa481a5bf63d1a55b",
+      "classification": "INTENTIONAL_FIX"
+    },
+    {
+      "path": "assets/mfqm/models/block/tangle_root_moss.json",
+      "before": "ed2f5d3b81a838a4695afc7278639a2fa383bc086ac6cd3ef6a26e8b9bf6867d",
+      "after": "9b2e65223ec4e922a8ecb26910dc41e7f6aaccb9e5dc4a859b0a2584d4cb137f",
+      "classification": "INTENTIONAL_FIX"
+    },
+    {
+      "path": "assets/mfqm/models/block/tendrils.json",
+      "before": "a48341937efdc3a49d446a6378a95933342c8c18274c6f861e548caf7450efba",
+      "after": "bd41e7d7293200037875c8675450a60e1111d3aa835bec1b4d6322985c69ac68",
+      "classification": "INTENTIONAL_FIX"
+    },
+    {
+      "path": "assets/mfqm/models/block/wax.json",
+      "before": "d84d28e6e21dba375a4a3deec4fb3c202b90a02369c8dc721f4fdd1ee095865e",
+      "after": "37e8d191141dd7856ddaf7a0e827c84c82dbd908a624f2073553bc3cd533f51f",
+      "classification": "INTENTIONAL_FIX"
+    },
+    {
+      "path": "assets/mfqm/models/block/wet_peat.json",
+      "before": "db65490101e5ee1bc27b5f33471faf484f8376c49402f1781956bf4e4e539046",
+      "after": "bae657917224f01ed8c89c25ba999a20c6fc21a43b7dc4c8b298492608947b35",
+      "classification": "INTENTIONAL_FIX"
+    },
+    {
+      "path": "assets/mfqm/models/item/acid.json",
+      "before": "311c830cc95350efa957a781c0bcd1b28e2aa7d9b3e5c15edb6d228bac2b11b8",
+      "after": "8140957bb3a932d03768ba3e8a82683b762d54bf51c60a890cfdd1c82c6ee0bb",
+      "classification": "INTENTIONAL_FIX"
+    },
+    {
+      "path": "assets/mfqm/models/item/bog.json",
+      "before": "46cc144dfe6fa5ba75235296eee439c3976fdbc40ff28311f93f72a75fda90a4",
+      "after": "2e46717acfd6d492858fdbf725bd1e2791d24e8a666b476bfa084bf2eea93a8a",
+      "classification": "INTENTIONAL_FIX"
+    },
+    {
+      "path": "assets/mfqm/models/item/custom_lily_pad.json",
+      "before": "aca839ce4eadba2eb74a8cda2b845ffb31f2ed9b736424b70581e4783e10e058",
+      "after": "b06875a7a1cd0be0e84964b32d08b22a316f979bd3cd0550a1f967170b5e8711",
+      "classification": "INTENTIONAL_FIX"
+    },
+    {
+      "path": "assets/mfqm/models/item/dry_quicksand.json",
+      "before": "8eda4b0b2077bc0a02efc0bb174e972fb98164bdf1118a3f642453d57656e4ba",
+      "after": "1894f27088e44d21f995acdff30e4caa0e166dfbf97cf7f3fbf07491735fdcbf",
+      "classification": "INTENTIONAL_FIX"
+    },
+    {
+      "path": "assets/mfqm/models/item/honey.json",
+      "before": "6ff235f029e91c8f957907b65a14852a0ba6236d732680b864f16d6aee8a50b7",
+      "after": "53699c8b645b93412527fac884392a810e3cb9e06e02ffdd43c461817af29448",
+      "classification": "INTENTIONAL_FIX"
+    },
+    {
+      "path": "assets/mfqm/models/item/jungle_quicksand.json",
+      "before": "c1f326a44335da8d18da61fe87155e064e3d1f66123c4064b094c80f2f21f239",
+      "after": "4afb432336f59efc1ae8ba8c1ce6812f91074eea6d8a8eb8baa0495b43e19540",
+      "classification": "INTENTIONAL_FIX"
+    },
+    {
+      "path": "assets/mfqm/models/item/larvae.json",
+      "before": "8b76ead10998dd0af905d02ded282b164579e5b1aa11a06e38b08ee67745656d",
+      "after": "81566b6d10c003de0b5dcbb78e3cc200c0eb485c4598b0288bbfebc9d7b1c759",
+      "classification": "INTENTIONAL_FIX"
+    },
+    {
+      "path": "assets/mfqm/models/item/leaves_pile.json",
+      "before": "64d35893a5b2eceb0d69e1ae2a09e689c2b89cceff1171d3c89bcab6074d9ca3",
+      "after": "efc2463c19bf452df269735c84526355f6c1f5a857ab7a3489917dce7408c02c",
+      "classification": "INTENTIONAL_FIX"
+    },
+    {
+      "path": "assets/mfqm/models/item/liquid_chocolate.json",
+      "before": "9e5c75ca106fd1a33ed16970af403e800af0786dc0308e46b9a5f4c38ce69257",
+      "after": "5bec16bcd023ba017d1de192da805f2d4ce88a49391682b973fbedd82f299bc6",
+      "classification": "INTENTIONAL_FIX"
+    },
+    {
+      "path": "assets/mfqm/models/item/liquid_mire.json",
+      "before": "a708323f834be634c8a2c2d73867c0da5cc77ed69d9764b9f194a0b38a26f6c1",
+      "after": "ca35ce0be68e88ae2532e758b50e07bee1c8d4d10da9759f58f85b359b4b8486",
+      "classification": "INTENTIONAL_FIX"
+    },
+    {
+      "path": "assets/mfqm/models/item/moor_grass.json",
+      "before": "1560e1c114746f4e4519b86cf84bc9b42bdff359a2dcdc4bb02a3d78520bc575",
+      "after": "2e74717cae5ca4b14bee934d117ed9a3f94bc162127cb39c09ed812507f5be6d",
+      "classification": "INTENTIONAL_FIX"
+    },
+    {
+      "path": "assets/mfqm/models/item/mucus.json",
+      "before": "33934fbb2551775516c51a096379cfa6da99ab84913e99cafcb5dba387c7829a",
+      "after": "4ca0b47a1660c22b477a28133fba4e04ba5ded89e1896e6831c9070d6380fa1c",
+      "classification": "INTENTIONAL_FIX"
+    },
+    {
+      "path": "assets/mfqm/models/item/sinking_slime.json",
+      "before": "5467a6691aa8ae5f4a0269c13c39fb54f1e2af50b93fd241b4d62e0836720c63",
+      "after": "34b80c2ed0a0a28fb28221d2ce752952be7a06acbf26561516e5ae2a9ea88fe6",
+      "classification": "INTENTIONAL_FIX"
+    },
+    {
+      "path": "assets/mfqm/models/item/sinky_liquid.json",
+      "before": "8b20142424a1caf75531592a1aa0357cc995370b58499f2d598cfe959561b527",
+      "after": "f2cab52e660916db6097caeab9e6032535a4631338638fa11e9564bbb2f220cf",
+      "classification": "INTENTIONAL_FIX"
+    },
+    {
+      "path": "assets/mfqm/models/item/slurry.json",
+      "before": "9f4258d657f634b5e1efd0b2300106f46860590201aeb77d150ff575a3b86d4f",
+      "after": "5ddb64b8811f9681a497da79902804043e188e123d460ebd20cdba9c65f2c144",
+      "classification": "INTENTIONAL_FIX"
+    },
+    {
+      "path": "assets/mfqm/models/item/stable_liquid_mire.json",
+      "before": "cff87c0821faa47e6abedadf9f62431ea6743229d7890762ef401d8e5b4ddd4e",
+      "after": "ca35ce0be68e88ae2532e758b50e07bee1c8d4d10da9759f58f85b359b4b8486",
+      "classification": "INTENTIONAL_FIX"
+    },
+    {
+      "path": "assets/mfqm/models/item/tangle_root_moss.json",
+      "before": "9f75b222a05276e2f19cb82deeaa3054f2f72be509f6abd4874a651b64314a8b",
+      "after": "a3ecd835a2e1506fece77daf306d814beea5db22b88198fbbe292110d0904dc7",
+      "classification": "INTENTIONAL_FIX"
+    },
+    {
+      "path": "assets/mfqm/models/item/tar.json",
+      "before": "6067b2cff092f49cf4067da052a33f24ea437e8026a56cb4116b987aa1a6061c",
+      "after": "e775ef86f97f8b9a974149e3ea83085023b34eb057a4f50dded3e6dddc455c70",
+      "classification": "INTENTIONAL_FIX"
+    },
+    {
+      "path": "assets/mfqm/models/item/temp_meat.json",
+      "before": "80befe7e65f908cc7b6857e5a22c8d73004ede4bb06dfa44b0ea451743b114f1",
+      "after": "8140957bb3a932d03768ba3e8a82683b762d54bf51c60a890cfdd1c82c6ee0bb",
+      "classification": "INTENTIONAL_FIX"
+    },
+    {
+      "path": "assets/mfqm/models/item/temp_vore.json",
+      "before": "e102500f2ffa50668039d0369565d592248b05c85430e9578ea235edc59a0fd7",
+      "after": "8140957bb3a932d03768ba3e8a82683b762d54bf51c60a890cfdd1c82c6ee0bb",
+      "classification": "INTENTIONAL_FIX"
+    },
+    {
+      "path": "assets/mfqm/models/item/tendrils.json",
+      "before": "2b561d2c83a00817b5256a6fd6fe6877a32077761597948680db1b23831a1f20",
+      "after": "2dfd851b348f6d589ce4dcee64cf3d1717d5d36e68f39e6cbab31f0e2df55797",
+      "classification": "INTENTIONAL_FIX"
+    },
+    {
+      "path": "assets/mfqm/textures/block/original/blossom6.png",
+      "before": null,
+      "after": "7accd63f18505c18de9c587164af4d677b1ef21273e1e6a0b97f354987f6552b",
+      "classification": "INTENTIONAL_FIX"
+    },
+    {
+      "path": "assets/mfqm/textures/block/original/clay0_0.png",
+      "before": null,
+      "after": "891ab5bfd4b5a4e7ccd43be8f7b44a1696bcd307077199e703094c2f92d98dea",
+      "classification": "INTENTIONAL_FIX"
+    },
+    {
+      "path": "assets/mfqm/textures/block/original/clay3.png",
+      "before": null,
+      "after": "ae7acb3c50a400ae60d9571fd8652ebba188dc3d3de2c604d18041d269014eb0",
+      "classification": "INTENTIONAL_FIX"
+    },
+    {
+      "path": "assets/mfqm/textures/block/original/clay4.png",
+      "before": null,
+      "after": "20137e6c27cf61f96e2419fa6a795923c97b3549d9a4e9eafaeac983be77301d",
+      "classification": "INTENTIONAL_FIX"
+    },
+    {
+      "path": "assets/mfqm/textures/block/original/gas0.png",
+      "before": null,
+      "after": "b4a45257830cf5d0e9f2ca6ab5edc548be99049c81be8dd2d3987e0543112ede",
+      "classification": "INTENTIONAL_FIX"
+    },
+    {
+      "path": "assets/mfqm/textures/block/original/gas0.png.mcmeta",
+      "before": null,
+      "after": "491ea51d46bc1f0c0ff11ed9293461cc67de293c7672abbc45f67563f8fe1f1a",
+      "classification": "INTENTIONAL_FIX"
+    },
+    {
+      "path": "assets/mfqm/textures/block/original/larvae.png",
+      "before": null,
+      "after": "3a5775be5d1ddfad3166af7404f87ce7c98c04c8030c675823dad7c0b8578555",
+      "classification": "INTENTIONAL_FIX"
+    },
+    {
+      "path": "assets/mfqm/textures/block/original/larvae.png.mcmeta",
+      "before": null,
+      "after": "449c709b976a3b76f6eefeb2e095f490c7c86b0ef843c0ff32d882add6ea510c",
+      "classification": "INTENTIONAL_FIX"
+    },
+    {
+      "path": "assets/mfqm/textures/block/original/mire0.png",
+      "before": null,
+      "after": "e8697cee41f3359142a27d583b0f015044b7085491673575b956ac5d34390c2c",
+      "classification": "INTENTIONAL_FIX"
+    },
+    {
+      "path": "assets/mfqm/textures/block/original/mire4.png",
+      "before": null,
+      "after": "ea0608150cc4163d3febf1a2a944757bc720996ddb31a54fc7df7bffd2c61bf1",
+      "classification": "INTENTIONAL_FIX"
+    },
+    {
+      "path": "assets/mfqm/textures/block/original/mire_side0.png",
+      "before": null,
+      "after": "9eb2d39ce8ef704a6c4cf133f0e5343c2da68ebda436657c3b15e1d1639d674d",
+      "classification": "INTENTIONAL_FIX"
+    },
+    {
+      "path": "assets/mfqm/textures/block/original/moss_front.png",
+      "before": null,
+      "after": "38874fd06f74489024bdc341ceefe349cef6e438744011990f4c5094aaeee6cf",
+      "classification": "INTENTIONAL_FIX"
+    },
+    {
+      "path": "assets/mfqm/textures/block/original/moss_front.png.mcmeta",
+      "before": null,
+      "after": "76bbd478a392be087104f1e288d1730f3516aceb9106b0eff917d0147db7ba10",
+      "classification": "INTENTIONAL_FIX"
+    },
+    {
+      "path": "assets/mfqm/textures/block/original/moss_up.png",
+      "before": null,
+      "after": "2d6cdd0cda44bd4888b372ae1faf0a12c42b4390e7047a856bf8313ee733e162",
+      "classification": "INTENTIONAL_FIX"
+    },
+    {
+      "path": "assets/mfqm/textures/block/original/moss_up.png.mcmeta",
+      "before": null,
+      "after": "449c709b976a3b76f6eefeb2e095f490c7c86b0ef843c0ff32d882add6ea510c",
+      "classification": "INTENTIONAL_FIX"
+    },
+    {
+      "path": "assets/mfqm/textures/block/original/peat0.png",
+      "before": null,
+      "after": "f72283b8b7dc6fe278fe37d205f6ed0a3ae59def6f17a018be2b5c06087c01d1",
+      "classification": "INTENTIONAL_FIX"
+    },
+    {
+      "path": "assets/mfqm/textures/block/original/tent0.png",
+      "before": null,
+      "after": "1afa2e6abad26a6dffb8ff2b8f828878df5450a89b9cdeb5b14cf5be4b1a059f",
+      "classification": "INTENTIONAL_FIX"
+    },
+    {
+      "path": "assets/mfqm/textures/block/original/tent0.png.mcmeta",
+      "before": null,
+      "after": "121ca9a4fd0e71590b218e611e3354f466b3e19fffd06d8a2dcfdef82e26fc7b",
+      "classification": "INTENTIONAL_FIX"
+    },
+    {
+      "path": "assets/mfqm/textures/block/original/wax0.png",
+      "before": null,
+      "after": "db1b3d545acdb762c46eb2dde5645f4c9e20f7a23420ac35b46beea5789d2e8a",
+      "classification": "INTENTIONAL_FIX"
+    },
+    {
+      "path": "assets/mfqm/textures/block/original/wax0s.png",
+      "before": null,
+      "after": "ae829de47ae0361dd73fafc3df9d2ced3287328ef9fb6c18691464cf0afda9de",
+      "classification": "INTENTIONAL_FIX"
+    }
+  ]
+}

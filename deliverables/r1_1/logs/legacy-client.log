@@ -1,0 +1,205 @@
+[10:18:00] [main/INFO] [LaunchWrapper]: Loading tweak class name cpw.mods.fml.common.launcher.FMLTweaker
+[10:18:01] [main/INFO] [LaunchWrapper]: Using primary tweak class name cpw.mods.fml.common.launcher.FMLTweaker
+[10:18:01] [main/INFO] [LaunchWrapper]: Calling tweak class cpw.mods.fml.common.launcher.FMLTweaker
+[10:18:01] [main/INFO] [FML]: Forge Mod Loader version 7.99.40.1614 for Minecraft 1.7.10 loading
+[10:18:01] [main/INFO] [FML]: Java is OpenJDK 64-Bit Server VM, version 1.8.0_514, running on Linux:amd64:6.18.57, installed at /workspace/tools/jdk8u514-b01-jre
+[10:18:01] [main/INFO] [LaunchWrapper]: Loading tweak class name cpw.mods.fml.common.launcher.FMLInjectionAndSortingTweaker
+[10:18:01] [main/INFO] [LaunchWrapper]: Loading tweak class name cpw.mods.fml.common.launcher.FMLDeobfTweaker
+[10:18:01] [main/INFO] [LaunchWrapper]: Calling tweak class cpw.mods.fml.common.launcher.FMLInjectionAndSortingTweaker
+[10:18:01] [main/INFO] [LaunchWrapper]: Calling tweak class cpw.mods.fml.common.launcher.FMLInjectionAndSortingTweaker
+[10:18:01] [main/INFO] [LaunchWrapper]: Calling tweak class cpw.mods.fml.relauncher.CoreModManager$FMLPluginWrapper
+[10:18:04] [main/INFO] [FML]: Found valid fingerprint for Minecraft. Certificate fingerprint cd99959656f753dc28d863b46769f7f8fbaefcfc
+[10:18:04] [main/ERROR] [FML]: FML appears to be missing any signature data. This is not a good thing
+[10:18:04] [main/INFO] [LaunchWrapper]: Calling tweak class cpw.mods.fml.relauncher.CoreModManager$FMLPluginWrapper
+[10:18:04] [main/INFO] [LaunchWrapper]: Calling tweak class cpw.mods.fml.common.launcher.FMLDeobfTweaker
+[10:18:05] [main/INFO] [LaunchWrapper]: Loading tweak class name cpw.mods.fml.common.launcher.TerminalTweaker
+[10:18:05] [main/INFO] [LaunchWrapper]: Calling tweak class cpw.mods.fml.common.launcher.TerminalTweaker
+[10:18:06] [main/INFO] [LaunchWrapper]: Launching wrapped minecraft {net.minecraft.client.main.Main}
+[10:18:09] [main/INFO]: Setting user: R11Audit
+[10:18:12] [Client thread/INFO]: LWJGL Version: 2.9.1
+Failed to create /home/agent/.cache/mesa_shader_cache for shader cache (Read-only file system)---disabling.
+Failed to create /home/agent/.cache/mesa_shader_cache_db for shader cache (Read-only file system)---disabling.
+[10:18:13] [Client thread/INFO] [STDOUT]: [tv.twitch.StandardCoreAPI:<init>:16]: If on Windows, make sure to provide all of the necessary dll's as specified in the twitchsdk README. Also, make sure to set the PATH environment variable to point to the directory containing the dll's.
+[10:18:13] [Client thread/ERROR]: Couldn't initialize twitch stream
+[10:18:14] [Client thread/INFO] [FML]: Could not load splash.properties, will create a default one
+[10:18:14] [Client thread/INFO] [STDOUT]: [cpw.mods.fml.client.SplashProgress:start:188]: ---- Minecraft Crash Report ----
+// Who set us up the TNT?
+
+Time: 11/29/26 10:18 AM
+Description: Loading screen debug info
+
+This is just a prompt for computer specs to be printed. THIS IS NOT A ERROR
+
+
+A detailed walkthrough of the error, its code path and all known details is as follows:
+---------------------------------------------------------------------------------------
+
+-- System Details --
+Details:
+	Minecraft Version: 1.7.10
+	Operating System: Linux (amd64) version 6.18.57
+	Java Version: 1.8.0_514, Temurin
+	Java VM Version: OpenJDK 64-Bit Server VM (mixed mode), Temurin
+	Memory: 138872128 bytes (132 MB) / 270532608 bytes (258 MB) up to 522190848 bytes (498 MB)
+	JVM Flags: 2 total; -XX:ActiveProcessorCount=2 -Xmx560m
+	AABB Pool Size: 0 (0 bytes; 0 MB) allocated, 0 (0 bytes; 0 MB) used
+	IntCache: cache: 0, tcache: 0, allocated: 0, tallocated: 0
+	FML: 
+	GL info: ' Vendor: 'Mesa' Version: '4.5 (Compatibility Profile) Mesa 25.0.7-2+deb13u1' Renderer: 'llvmpipe (LLVM 19.1.7, 256 bits)'
+[10:18:14] [Client thread/INFO] [MinecraftForge]: Attempting early MinecraftForge initialization
+[10:18:14] [Client thread/INFO] [FML]: MinecraftForge v10.13.4.1614 Initialized
+[10:18:14] [Client thread/INFO] [FML]: Replaced 183 ore recipies
+[10:18:14] [Client thread/INFO] [MinecraftForge]: Completed early MinecraftForge initialization
+[10:18:15] [Client thread/INFO] [FML]: Found 0 mods from the command line. Injecting into mod discoverer
+[10:18:15] [Client thread/INFO] [FML]: Searching /workspace/tools/legacy/mods for mods
+[10:18:24] [Client thread/INFO] [FML]: Forge Mod Loader has identified 5 mods to load
+[10:18:24] [Client thread/INFO] [FML]: Attempting connection with missing mods [mcp, FML, Forge, MFQM, mfqmvisibleaudit] at CLIENT
+[10:18:24] [Client thread/INFO] [FML]: Attempting connection with missing mods [mcp, FML, Forge, MFQM, mfqmvisibleaudit] at SERVER
+[10:18:26] [Client thread/INFO]: Reloading ResourceManager: Default, FMLFileResourcePack:Forge Mod Loader, FMLFileResourcePack:Minecraft Forge, FMLFileResourcePack:More Fun Quicksand Mod, FMLFileResourcePack:Visible inventory evidence
+[10:18:26] [Client thread/INFO] [FML]: Processing ObjectHolder annotations
+[10:18:26] [Client thread/INFO] [FML]: Found 341 ObjectHolder annotations
+[10:18:26] [Client thread/INFO] [FML]: Identifying ItemStackHolder annotations
+[10:18:26] [Client thread/INFO] [FML]: Found 0 ItemStackHolder annotations
+[10:18:26] [Client thread/INFO] [FML]: Configured a dormant chunk cache size of 0
+[10:18:26] [Client thread/INFO] [STDOUT]: [MoreFunQuicksandMod.main.MFQM:preInit:903]: (MFQM)BiomesOPlenty not found
+[10:18:27] [Client thread/INFO] [FML]: Applying holder lookups
+[10:18:27] [Client thread/INFO] [FML]: Holder lookups applied
+[10:18:27] [Client thread/INFO] [FML]: Injecting itemstacks
+[10:18:27] [Client thread/INFO] [FML]: Itemstack injection complete
+[10:18:27] [Sound Library Loader/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]: 
+[10:18:27] [Sound Library Loader/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]: Starting up SoundSystem...
+[10:18:27] [Thread-7/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]: Initializing LWJGL OpenAL
+[10:18:27] [Thread-7/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]:     (The LWJGL binding of OpenAL.  For more information, see http://www.lwjgl.org)
+Failed to create secure directory (/home/agent/.config/pulse): Read-only file system
+ALSA lib confmisc.c:855:(parse_card) cannot find card '0'
+ALSA lib conf.c:5205:(_snd_config_evaluate) function snd_func_card_inum returned error: No such file or directory
+ALSA lib confmisc.c:422:(snd_func_concat) error evaluating strings
+ALSA lib conf.c:5205:(_snd_config_evaluate) function snd_func_concat returned error: No such file or directory
+ALSA lib confmisc.c:1342:(snd_func_refer) error evaluating name
+ALSA lib conf.c:5205:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+ALSA lib conf.c:5728:(snd_config_expand) Evaluate error: No such file or directory
+ALSA lib pcm.c:2722:(snd_pcm_open_noupdate) Unknown PCM default
+AL lib: (EE) alsa_open_playback: Could not open playback device 'default': No such file or directory
+[10:18:27] [Thread-7/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:errorMessage:131]: Error in class 'LibraryLWJGLOpenAL'
+[10:18:27] [Thread-7/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:errorMessage:132]:     Unable to initialize OpenAL.  Probable cause: OpenAL not supported.
+[10:18:27] [Thread-7/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:importantMessage:90]:     ERROR MESSAGE:
+[10:18:27] [Thread-7/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]:         Could not locate OpenAL library.
+[10:18:27] [Thread-7/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:importantMessage:90]:     STACK TRACE:
+[10:18:27] [Thread-7/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]:         org.lwjgl.openal.AL.create(AL.java:151)
+[10:18:27] [Thread-7/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]:         org.lwjgl.openal.AL.create(AL.java:102)
+[10:18:27] [Thread-7/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]:         org.lwjgl.openal.AL.create(AL.java:201)
+[10:18:27] [Thread-7/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]:         paulscode.sound.libraries.LibraryLWJGLOpenAL.init(LibraryLWJGLOpenAL.java:164)
+[10:18:27] [Thread-7/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]:         paulscode.sound.SoundSystem.CommandNewLibrary(SoundSystem.java:1576)
+[10:18:27] [Thread-7/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]:         paulscode.sound.SoundSystem.CommandQueue(SoundSystem.java:2572)
+[10:18:27] [Thread-7/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]:         paulscode.sound.CommandThread.run(CommandThread.java:121)
+[10:18:27] [Sound Library Loader/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:importantMessage:90]:     ERROR MESSAGE:
+[10:18:27] [Sound Library Loader/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]:         Could not locate OpenAL library.
+[10:18:27] [Sound Library Loader/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]: 
+[10:18:27] [Sound Library Loader/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]: Starting up SoundSystem...
+[10:18:28] [Thread-9/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]: Switching to No Sound
+[10:18:28] [Thread-9/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]:     (Silent Mode)
+[10:18:28] [Client thread/INFO]: Created: 16x16 textures/blocks-atlas
+[10:18:28] [Client thread/INFO]: Created: 16x16 textures/items-atlas
+[10:18:28] [Client thread/INFO] [FML]: Injecting itemstacks
+[10:18:28] [Client thread/INFO] [FML]: Itemstack injection complete
+[10:18:28] [Client thread/INFO] [STDOUT]: [MoreFunQuicksandMod.main.MFQM:postInit:2186]: (MFQM)Fertilizer not founded
+[10:18:28] [Client thread/INFO] [STDOUT]: [MoreFunQuicksandMod.main.MFQM:postInit:2431]: (MFQM)Customizning water color for swamps...
+[10:18:28] [Client thread/INFO] [STDOUT]: [MoreFunQuicksandMod.main.client.ClientProxy:registerRenderInformation:28]: (MFQM)Init rope render
+[10:18:28] [Client thread/INFO] [STDOUT]: [MoreFunQuicksandMod.main.client.ClientProxy:registerRenderInformation:31]: (MFQM)Init hook render
+[10:18:28] [Client thread/INFO] [STDOUT]: [MoreFunQuicksandMod.main.client.ClientProxy:registerRenderInformation:34]: (MFQM)Init long stick render
+[10:18:28] [Client thread/INFO] [STDOUT]: [MoreFunQuicksandMod.main.client.ClientProxy:registerRenderInformation:37]: (MFQM)Init slime hole render
+[10:18:28] [Client thread/INFO] [STDOUT]: [MoreFunQuicksandMod.main.client.ClientProxy:registerRenderInformation:40]: (MFQM)Init tentacles render
+[10:18:28] [Client thread/INFO] [STDOUT]: [MoreFunQuicksandMod.main.client.ClientProxy:registerRenderInformation:43]: (MFQM)Init mud tentacles render
+[10:18:28] [Client thread/INFO] [STDOUT]: [MoreFunQuicksandMod.main.client.ClientProxy:registerRenderInformation:46]: (MFQM)Init vore slime render
+[10:18:28] [Client thread/INFO] [STDOUT]: [MoreFunQuicksandMod.main.client.ClientProxy:registerRenderInformation:49]: (MFQM)Init muddy blob render
+[10:18:28] [Client thread/INFO] [STDOUT]: [MoreFunQuicksandMod.main.client.ClientProxy:registerRenderInformation:52]: (MFQM)Init tar slime render
+[10:18:28] [Client thread/INFO] [STDOUT]: [MoreFunQuicksandMod.main.client.ClientProxy:registerRenderInformation:55]: (MFQM)Init sandy blob render
+[10:18:28] [Client thread/INFO] [STDOUT]: [MoreFunQuicksandMod.main.client.ClientProxy:registerRenderInformation:58]: (MFQM)Init bee render
+[10:18:28] [Sound Library Loader/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]: 
+[10:18:28] [Sound Library Loader/INFO]: Sound engine started
+[10:18:28] [Client thread/INFO] [STDOUT]: [MoreFunQuicksandMod.main.client.ClientProxy:registerRenderInformation:61]: (MFQM)Init Larvae render
+[10:18:28] [Client thread/INFO] [STDOUT]: [MoreFunQuicksandMod.main.client.ClientProxy:registerRenderInformation:64]: (MFQM)Init Meat wall render
+[10:18:28] [Client thread/INFO] [STDOUT]: [MoreFunQuicksandMod.main.client.ClientProxy:registerRenderInformation:67]: (MFQM)Init Plant wall render
+[10:18:28] [Client thread/INFO] [STDOUT]: [MoreFunQuicksandMod.main.client.ClientProxy:registerRenderInformation:70]: (MFQM)Init bubble render
+[10:18:28] [Client thread/INFO] [STDOUT]: [MoreFunQuicksandMod.main.client.ClientProxy:registerRenderInformation:73]: (MFQM)Init tar treads render
+[10:18:28] [Client thread/INFO] [STDOUT]: [MoreFunQuicksandMod.main.MFQM:postInit:2500]: (MFQM)Init complete
+[10:18:28] [Client thread/INFO] [STDOUT]: [MoreFunQuicksandMod.main.MFQM:Init:1800]: (MFQM)Registered World Generation!
+[10:18:28] [Client thread/INFO] [FML]: Forge Mod Loader has successfully loaded 5 mods
+[10:18:28] [Client thread/INFO]: Reloading ResourceManager: Default, FMLFileResourcePack:Forge Mod Loader, FMLFileResourcePack:Minecraft Forge, FMLFileResourcePack:More Fun Quicksand Mod, FMLFileResourcePack:Visible inventory evidence
+[10:18:30] [Client thread/INFO]: Created: 512x512 textures/blocks-atlas
+[10:18:30] [Client thread/INFO]: Created: 512x256 textures/items-atlas
+[10:18:30] [Client thread/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]: 
+[10:18:30] [Client thread/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]: SoundSystem shutting down...
+[10:18:31] [Client thread/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:importantMessage:90]:     Author: Paul Lamb, www.paulscode.com
+[10:18:31] [Client thread/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]: 
+[10:18:31] [Sound Library Loader/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]: 
+[10:18:31] [Sound Library Loader/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]: Starting up SoundSystem...
+[10:18:31] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: java.net.ConnectException: Connection refused (Connection refused)
+[10:18:31] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at java.net.PlainSocketImpl.socketConnect(Native Method)
+[10:18:31] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at java.net.AbstractPlainSocketImpl.doConnect(AbstractPlainSocketImpl.java:350)
+[10:18:31] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at java.net.AbstractPlainSocketImpl.connectToAddress(AbstractPlainSocketImpl.java:206)
+[10:18:31] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at java.net.AbstractPlainSocketImpl.connect(AbstractPlainSocketImpl.java:188)
+[10:18:31] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:405)
+[10:18:31] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at java.net.Socket.connect(Socket.java:607)
+[10:18:31] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at java.net.Socket.connect(Socket.java:556)
+[10:18:31] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at sun.net.NetworkClient.doConnect(NetworkClient.java:180)
+[10:18:31] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at sun.net.www.http.HttpClient.openServer(HttpClient.java:473)
+[10:18:31] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at sun.net.www.http.HttpClient.openServer(HttpClient.java:568)
+[10:18:31] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at sun.net.www.http.HttpClient.<init>(HttpClient.java:254)
+[10:18:31] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at sun.net.www.http.HttpClient.New(HttpClient.java:349)
+[10:18:31] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at sun.net.www.http.HttpClient.New(HttpClient.java:367)
+[10:18:31] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(HttpURLConnection.java:1248)
+[10:18:31] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1182)
+[10:18:31] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at sun.net.www.protocol.http.HttpURLConnection$6.run(HttpURLConnection.java:1066)
+[10:18:31] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at sun.net.www.protocol.http.HttpURLConnection$6.run(HttpURLConnection.java:1064)
+[10:18:31] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at java.security.AccessController.doPrivileged(Native Method)
+[10:18:31] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at java.security.AccessController.doPrivilegedWithCombiner(AccessController.java:784)
+[10:18:31] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1063)
+[10:18:31] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:1010)
+[10:18:31] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at sun.net.www.protocol.http.HttpURLConnection.getInputStream0(HttpURLConnection.java:1591)
+[10:18:31] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at sun.net.www.protocol.http.HttpURLConnection.access$200(HttpURLConnection.java:94)
+[10:18:31] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at sun.net.www.protocol.http.HttpURLConnection$9.run(HttpURLConnection.java:1512)
+[10:18:31] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at sun.net.www.protocol.http.HttpURLConnection$9.run(HttpURLConnection.java:1510)
+[10:18:31] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at java.security.AccessController.doPrivileged(Native Method)
+[10:18:31] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at java.security.AccessController.doPrivilegedWithCombiner(AccessController.java:784)
+[10:18:31] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at sun.net.www.protocol.http.HttpURLConnection.getInputStream(HttpURLConnection.java:1509)
+[10:18:31] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at java.net.URL.openStream(URL.java:1093)
+[10:18:31] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at net.minecraftforge.common.ForgeVersion$1.run(ForgeVersion.java:90)
+[10:18:31] [Thread-11/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]: Initializing LWJGL OpenAL
+[10:18:31] [Thread-11/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]:     (The LWJGL binding of OpenAL.  For more information, see http://www.lwjgl.org)
+Failed to create secure directory (/home/agent/.config/pulse): Read-only file system
+ALSA lib confmisc.c:855:(parse_card) cannot find card '0'
+ALSA lib conf.c:5205:(_snd_config_evaluate) function snd_func_card_inum returned error: No such file or directory
+ALSA lib confmisc.c:422:(snd_func_concat) error evaluating strings
+ALSA lib conf.c:5205:(_snd_config_evaluate) function snd_func_concat returned error: No such file or directory
+ALSA lib confmisc.c:1342:(snd_func_refer) error evaluating name
+ALSA lib conf.c:5205:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+ALSA lib conf.c:5728:(snd_config_expand) Evaluate error: No such file or directory
+ALSA lib pcm.c:2722:(snd_pcm_open_noupdate) Unknown PCM default
+AL lib: (EE) alsa_open_playback: Could not open playback device 'default': No such file or directory
+[10:18:31] [Thread-11/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:errorMessage:131]: Error in class 'LibraryLWJGLOpenAL'
+[10:18:31] [Thread-11/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:errorMessage:132]:     Unable to initialize OpenAL.  Probable cause: OpenAL not supported.
+[10:18:31] [Thread-11/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:importantMessage:90]:     ERROR MESSAGE:
+[10:18:31] [Thread-11/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]:         Could not locate OpenAL library.
+[10:18:31] [Thread-11/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:importantMessage:90]:     STACK TRACE:
+[10:18:31] [Thread-11/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]:         org.lwjgl.openal.AL.create(AL.java:151)
+[10:18:31] [Thread-11/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]:         org.lwjgl.openal.AL.create(AL.java:102)
+[10:18:31] [Thread-11/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]:         org.lwjgl.openal.AL.create(AL.java:201)
+[10:18:31] [Thread-11/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]:         paulscode.sound.libraries.LibraryLWJGLOpenAL.init(LibraryLWJGLOpenAL.java:164)
+[10:18:31] [Thread-11/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]:         paulscode.sound.SoundSystem.CommandNewLibrary(SoundSystem.java:1576)
+[10:18:31] [Thread-11/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]:         paulscode.sound.SoundSystem.CommandQueue(SoundSystem.java:2572)
+[10:18:31] [Thread-11/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]:         paulscode.sound.CommandThread.run(CommandThread.java:121)
+[10:18:31] [Sound Library Loader/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:importantMessage:90]:     ERROR MESSAGE:
+[10:18:31] [Sound Library Loader/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]:         Could not locate OpenAL library.
+[10:18:31] [Sound Library Loader/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]: 
+[10:18:31] [Sound Library Loader/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]: Starting up SoundSystem...
+[10:18:31] [Thread-13/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]: Switching to No Sound
+[10:18:31] [Thread-13/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]:     (Silent Mode)
+[10:18:32] [Sound Library Loader/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]: 
+[10:18:32] [Sound Library Loader/INFO]: Sound engine started
+[10:18:34] [Client thread/INFO] [STDOUT]: [mfqm.audit.LegacyVisibleProbe:inventory:79]: MFQM audit recorded 174 candidate stacks and 139 tab appearances
+[10:18:34] [Client thread/INFO]: Stopping!
+[10:18:34] [Client thread/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]: 
+[10:18:34] [Client thread/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]: SoundSystem shutting down...
+[10:18:35] [Client thread/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:importantMessage:90]:     Author: Paul Lamb, www.paulscode.com
+[10:18:35] [Client thread/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]: 

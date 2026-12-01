@@ -1,0 +1,30 @@
+{
+  "world_retained_per_scenario": {
+    "private-en": 255,
+    "private-zh": 255,
+    "public-en": 255
+  },
+  "old_candidates": 174,
+  "old_default_visible": 139,
+  "mapped_candidates": 153,
+  "old_visible_mapped": 139,
+  "hidden_unmapped": 21,
+  "registry_entries": 244,
+  "modern_creative": 153,
+  "ledger_rows": 177,
+  "resolved_original_names": 174,
+  "runtime_bilingual_names": 153,
+  "gui_nonuniform": 152,
+  "gui_pairs": 150,
+  "pixel_identical_nonuniform": 0,
+  "world_states": 255,
+  "world_states_retained": 255,
+  "full_world_parity": 0,
+  "behavior_pairs": 0,
+  "original_resources": 300,
+  "png_files": 247,
+  "unknown_use": 48,
+  "legacy_world_states_requested": 49,
+  "legacy_world_meta0_retained": 41,
+  "legacy_world_face_binding_sets_matched": 38
+}

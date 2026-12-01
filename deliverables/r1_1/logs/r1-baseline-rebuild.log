@@ -1,0 +1,45 @@
+{
+  "mode": "PRIVATE_IMPORT",
+  "files": 289,
+  "pngs": 119,
+  "confirmed_registry_ids": 25,
+  "output": "/workspace/mfqm-r1/local-original-assets/r1/resources",
+  "private_artifact": "NOT_FOR_PUBLIC_DISTRIBUTION"
+}
+{"status": "VERIFIED_ORIGINAL_BYTES_AND_REFERENCES", "files": 289, "original_jar_unchanged": true}
+{
+  "source_commit": "b6465ce872aafac30a5bdc84ed6b5f969bd2a723",
+  "jar_sha256": "0e61774ae553fc9b736298a5cb4d5ca465d130a4145bb4bfe7035e9352fb028d",
+  "original_jar_sha256": "2a0809e13f2267b0eb981606164e863bc52bcdc326120b0ca27fd845a2f0db6b",
+  "mapped_catalog_rows": 110,
+  "original_pngs": 247,
+  "original_pngs_without_identical_overlay_payload": 128,
+  "model_check": "all generated model JSON hashes match packaged entries"
+}
+Verified 289 entries in /workspace/mfqm-r1/local-original-assets/r1/mfqm-reborn-r1-private.jar
+SHA256 0e61774ae553fc9b736298a5cb4d5ca465d130a4145bb4bfe7035e9352fb028d
+{
+  "status": "PASS_WITHIN_CHECKED_SCOPE",
+  "registries": 244,
+  "retained_base_ids": 153,
+  "new_ids": 91,
+  "indexed_legacy_stacks": 174,
+  "unmapped_stacks": 21,
+  "simulated_brown_clay": [
+    0,
+    4
+  ],
+  "simulated_morass_int_overload": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "original_input": "PINNED_SHA_VERIFIED",
+  "private_package": "PASS",
+  "universe_closed": false
+}

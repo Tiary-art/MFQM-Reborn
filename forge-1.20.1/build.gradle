@@ -54,7 +54,11 @@ tasks.named('test', Test).configure { useJUnitPlatform() }
 
 tasks.named('processResources', ProcessResources).configure {
     inputs.property 'mod_version', mod_version
-    filesMatching('META-INF/mods.toml') { expand mod_version: mod_version }
+    def textureMode = project.hasProperty('mfqmOriginalAssets') ?
+        'Private local build with verified original textures.' :
+        'Public placeholder build using vanilla Minecraft textures.'
+    inputs.property 'textureMode', textureMode
+    filesMatching('META-INF/mods.toml') { expand mod_version: mod_version, texture_mode: textureMode }
 }
 
 tasks.withType(JavaCompile).configureEach {
