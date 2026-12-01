@@ -89,7 +89,7 @@ for action,active in [("build",False),("clean",True)]:
         commands.extend(f"setblock {xyz(p)} {s}" for p,s in cells.items())
         for item,state,x,y,z,zone,_ in stations:
             label=json.dumps(json.dumps({"text":item+" | "+state},separators=(",",":")))
-            commands.append(f'summon minecraft:text_display {x+.5} {y+1.4} {z+.5} {{Tags:["r2a_station"],billboard:"center",text:{label},line_width:260}}')
+            commands.append(f'summon minecraft:text_display {x+.5} {y+1.4} {z+.5} {{Tags:["r2a_station"],billboard:"center",alignment:"center",text:{label},line_width:260}}')
         commands += [f"data modify {store} active set value 1b","say R2A_FIELD_BUILT"]
     commands += [f"data remove {store} ok", f"data remove {store} phase"]
     function("internal/"+action,[dim+f'if data {store} {{phase:"{action}"}} run '+s for s in commands])

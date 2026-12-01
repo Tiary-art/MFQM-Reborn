@@ -17,6 +17,21 @@ public final class ReleaseScenario {
     static final BlockPos FLOW=new BlockPos(8,94,8);
     static final BlockPos SAMPLE=FLOW.offset(2,0,1);
     private static int ticks;
+    private static boolean ready, placed, poured;
+    @SubscribeEvent public static void commands(net.minecraftforge.event.RegisterCommandsEvent event) {
+        if(!Boolean.getBoolean("r2afixture.releaseScenario")) return;
+        var root=net.minecraft.commands.Commands.literal("r2a_fixture")
+                .requires(source->source.getEntity() instanceof ServerPlayer p && p.getGameProfile().getName().equals("R2Audit"));
+        for(String ack:java.util.List.of("ready","placed","poured")) {
+            root.then(net.minecraft.commands.Commands.literal(ack).executes(ctx->{
+                if(ack.equals("ready")) ready=true;
+                if(ack.equals("placed")) placed=true;
+                if(ack.equals("poured")) poured=true;
+                return 1;
+            }));
+        }
+        event.getDispatcher().register(root);
+    }
     static ItemStack item(String path) {
         return new ItemStack(ForgeRegistries.ITEMS.getValue(new ResourceLocation("mfqm",path)));
     }
@@ -25,6 +40,7 @@ public final class ReleaseScenario {
         ServerPlayer player=event.getServer().getPlayerList().getPlayerByName("R2Audit");
         if(player==null || player.serverLevel()!=event.getServer().overworld()) return;
         var level=player.serverLevel();
+        if(!ready || (ticks==59 && !placed) || (ticks==109 && !poured)) return;
         ++ticks;
         if(ticks==16) {
             for(var p:BlockPos.betweenClosed(FLOW.offset(-1,-2,-2),FLOW.offset(3,4,4))) level.setBlock(p,Blocks.AIR.defaultBlockState(),2);
@@ -39,7 +55,9 @@ public final class ReleaseScenario {
             player.onUpdateAbilities();
             player.teleportTo(level,8.5,92.74,11.2,180,0);
             player.getInventory().selected=0;
+            player.connection.send(new net.minecraft.network.protocol.game.ClientboundSetCarriedItemPacket(0));
             player.getInventory().setItem(0,item("blossom_7"));
+            player.getMainHandItem().getOrCreateTag().putBoolean("r2aProbe",true);
             player.containerMenu.broadcastChanges();
         }
         if(ticks==60) {
