@@ -1,7 +1,52 @@
 {
   "variants": {
-    "": {
+    "variant=0": {
       "model": "mfqm:block/sinking_rug"
+    },
+    "variant=1": {
+      "model": "mfqm:item/sinking_rug_orange"
+    },
+    "variant=2": {
+      "model": "mfqm:item/sinking_rug_magenta"
+    },
+    "variant=3": {
+      "model": "mfqm:item/sinking_rug_light_blue"
+    },
+    "variant=4": {
+      "model": "mfqm:item/sinking_rug_yellow"
+    },
+    "variant=5": {
+      "model": "mfqm:item/sinking_rug_lime"
+    },
+    "variant=6": {
+      "model": "mfqm:item/sinking_rug_pink"
+    },
+    "variant=7": {
+      "model": "mfqm:item/sinking_rug_gray"
+    },
+    "variant=8": {
+      "model": "mfqm:item/sinking_rug_light_gray"
+    },
+    "variant=9": {
+      "model": "mfqm:item/sinking_rug_cyan"
+    },
+    "variant=10": {
+      "model": "mfqm:item/sinking_rug_purple"
+    },
+    "variant=11": {
+      "model": "mfqm:item/sinking_rug_blue"
+    },
+    "variant=12": {
+      "model": "mfqm:item/sinking_rug_brown"
+    },
+    "variant=13": {
+      "model": "mfqm:item/sinking_rug_green"
+    },
+    "variant=14": {
+      "model": "mfqm:item/sinking_rug_red"
+    },
+    "variant=15": {
+      "model": "mfqm:item/sinking_rug_black"
     }
   }
 }

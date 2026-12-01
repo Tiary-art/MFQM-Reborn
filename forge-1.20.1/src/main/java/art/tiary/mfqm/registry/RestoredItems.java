@@ -29,6 +29,15 @@ public final class RestoredItems {
                 var id = row.get("id").getAsString();
                 result.add(ModItems.ITEMS.register(id, () -> {
                     var properties = new Item.Properties().stacksTo(row.get("stack").getAsInt());
+                    if (kind.equals("sample") && row.get("owner").getAsString().startsWith("Block")) {
+                        var original = row.get("legacy").getAsString();
+                        var family = art.tiary.mfqm.content.LegacyCatalog.ALL.stream()
+                                .filter(spec -> spec.legacyId().equals(original)).findFirst().orElseThrow();
+                        return new art.tiary.mfqm.content.LegacyVariants.Sample(family.id(),row.get("damage").getAsInt(),
+                                ModBlocks.LEGACY.get(family.id()).get(),properties);
+                    }
+                    if (id.equals("brown_clay_bucket") || id.equals("mineral_clay_bucket") || id.equals("bucket_of_sand"))
+                        return new art.tiary.mfqm.content.SolidMaterialBucket(id, properties.craftRemainder(net.minecraft.world.item.Items.BUCKET));
                     if (kind.equals("food")) {
                         var food = row.getAsJsonArray("food");
                         var builder = new FoodProperties.Builder().nutrition(food.get(0).getAsInt())

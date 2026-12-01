@@ -44,7 +44,8 @@ public final class R1ContentGameTests {
             stacks.add(row);
         }
         for (var entry : ModItems.RESTORED) {
-            helper.assertTrue(seen.contains(entry.get()) && !(entry.get() instanceof BlockItem), "new independent stack " + entry.getId());
+            helper.assertTrue(seen.contains(entry.get()) && (!(entry.get() instanceof BlockItem blockItem) ||
+                    (blockItem instanceof art.tiary.mfqm.content.LegacyVariants.Sample && blockItem.getBlock().asItem() != blockItem)), "new independent stack " + entry.getId());
         }
         helper.assertTrue(!seen.contains(ModItems.DEV_TEST_BLOCK.get()),"dev content in player tab");
         output.add("creative",stacks);

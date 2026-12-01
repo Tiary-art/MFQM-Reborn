@@ -26,9 +26,9 @@ public final class LegacyFluids {
     static {
         for(var s:LegacyCatalog.ALL) if(!s.fluid().isEmpty()) {
             RegistryObject<FluidType> type=TYPES.register(s.id(),()->new MaterialType(s));
-            RegistryObject<FlowingFluid> source=FLUIDS.register(s.id(),()->new ForgeFlowingFluid.Source(properties(s.id())));
-            RegistryObject<FlowingFluid> flowing=FLUIDS.register("flowing_"+s.id(),()->new ForgeFlowingFluid.Flowing(properties(s.id())));
-            RegistryObject<Item> bucket=ModItems.ITEMS.register(s.id()+"_bucket",()->new BucketItem(source,new Item.Properties().craftRemainder(Items.BUCKET).stacksTo(1)));
+            RegistryObject<FlowingFluid> source=FLUIDS.register(s.id(),()->new SafeMaterialFluid.Still(properties(s.id())));
+            RegistryObject<FlowingFluid> flowing=FLUIDS.register("flowing_"+s.id(),()->new SafeMaterialFluid.Moving(properties(s.id())));
+            RegistryObject<Item> bucket=ModItems.ITEMS.register(s.id()+"_bucket",()->new MaterialBucket(source,new Item.Properties().craftRemainder(Items.BUCKET).stacksTo(1)));
             ALL.put(s.id(),new Family(s,type,source,flowing,bucket));
         }
     }

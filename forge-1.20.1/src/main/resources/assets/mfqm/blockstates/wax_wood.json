@@ -1,7 +1,34 @@
 {
   "variants": {
-    "": {
+    "variant=0": {
       "model": "mfqm:block/wax_wood"
+    },
+    "variant=1": {
+      "model": "mfqm:block/wax_wood",
+      "y": 90
+    },
+    "variant=2": {
+      "model": "mfqm:block/wax_wood",
+      "y": 180
+    },
+    "variant=3": {
+      "model": "mfqm:block/wax_wood",
+      "y": 270
+    },
+    "variant=4": {
+      "model": "mfqm:item/wax_wood_4"
+    },
+    "variant=5": {
+      "model": "mfqm:item/wax_wood_4",
+      "y": 90
+    },
+    "variant=6": {
+      "model": "mfqm:item/wax_wood_4",
+      "y": 180
+    },
+    "variant=7": {
+      "model": "mfqm:item/wax_wood_4",
+      "y": 270
     }
   }
 }

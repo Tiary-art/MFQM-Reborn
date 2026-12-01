@@ -22,6 +22,8 @@ public final class LegacyBlocks {
     public static Block create(LegacyCatalog.Spec s) {
         var p = BlockBehaviour.Properties.copy(Blocks.DIRT).strength(s.hardness()).lightLevel(state -> s.emission());
         if (s.drop().equals("EMPTY")) p.noLootTable();
+        var variant = LegacyVariants.create(s, p);
+        if (variant != null) return variant;
         return switch (s.kind()) {
             case SINKING -> new MaterialBlock(s, p);
             case VISCOUS -> new LegacyFluids.MaterialLiquid(s,p);
@@ -34,7 +36,7 @@ public final class LegacyBlocks {
             default -> new Solid(s, p);
         };
     }
-    public static final class MaterialBlock extends SinkingBlock {
+    public static class MaterialBlock extends SinkingBlock {
         private final LegacyCatalog.Spec spec;
         MaterialBlock(LegacyCatalog.Spec spec, BlockBehaviour.Properties p) { super(spec.profile(), p); this.spec = spec; }
         @Override public double motionScale() { return spec.motionScale(); }

@@ -1,3 +1,22 @@
 {
-  "parent": "mfqm:block/soft_quicksand"
+  "parent": "mfqm:block/soft_quicksand",
+  "display": {
+    "ground": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        3,
+        0
+      ],
+      "scale": [
+        0.25,
+        0.25,
+        0.25
+      ]
+    }
+  }
 }

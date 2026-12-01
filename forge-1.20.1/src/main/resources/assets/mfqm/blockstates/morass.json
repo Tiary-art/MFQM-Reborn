@@ -1,7 +1,31 @@
 {
   "variants": {
-    "": {
+    "variant=0": {
       "model": "mfqm:block/morass"
+    },
+    "variant=1": {
+      "model": "mfqm:item/morass_1"
+    },
+    "variant=2": {
+      "model": "mfqm:item/morass_2"
+    },
+    "variant=3": {
+      "model": "mfqm:item/morass_3"
+    },
+    "variant=4": {
+      "model": "mfqm:item/morass_4"
+    },
+    "variant=5": {
+      "model": "mfqm:item/morass_5"
+    },
+    "variant=6": {
+      "model": "mfqm:item/morass_6"
+    },
+    "variant=7": {
+      "model": "mfqm:item/morass_7"
+    },
+    "variant=8": {
+      "model": "mfqm:item/morass_8"
     }
   }
 }

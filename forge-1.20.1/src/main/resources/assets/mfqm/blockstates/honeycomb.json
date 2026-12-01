@@ -1,7 +1,13 @@
 {
   "variants": {
-    "": {
+    "variant=0": {
       "model": "mfqm:block/honeycomb"
+    },
+    "variant=1": {
+      "model": "mfqm:item/honeycomb_empty"
+    },
+    "variant=2": {
+      "model": "mfqm:item/honeycomb_filled"
     }
   }
 }
