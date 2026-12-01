@@ -27,14 +27,14 @@ public final class ReleaseClient {
             com.mojang.logging.LogUtils.getLogger().info("R2A_CLIENT PLACE result={}",result);
             placed=true;
         }
-        if(!poured && id.equals("mfqm:bog_bucket") && ++held>=8) {
+        if(placed && !poured && id.equals("mfqm:bog_bucket") && ++held>=8) {
             mc.player.setXRot(0); mc.player.setYRot(180);
             mc.player.connection.send(new ServerboundMovePlayerPacket.Rot(180,0,false));
             var result=mc.gameMode.useItem(mc.player,InteractionHand.MAIN_HAND);
             com.mojang.logging.LogUtils.getLogger().info("R2A_CLIENT POUR result={} eye={} fluid={}",result,mc.player.getEyePosition(),mc.level.getFluidState(ReleaseScenario.FLOW));
             poured=true;
         }
-        if(poured && ++after==85) {
+        if(poured && ++after==135) {
             com.mojang.logging.LogUtils.getLogger().info("R2A_CLIENT FINAL source={} sample={} held={}",mc.level.getFluidState(ReleaseScenario.FLOW).isSource(),mc.level.getBlockState(ReleaseScenario.SAMPLE),mc.player.getMainHandItem());
             mc.stop();
         }

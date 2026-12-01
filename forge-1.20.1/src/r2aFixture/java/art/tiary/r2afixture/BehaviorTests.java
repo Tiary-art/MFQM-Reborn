@@ -126,7 +126,7 @@ public final class BehaviorTests {
             Fixture.DEVICE.get().defaultBlockState().setValue(BlockStateProperties.HORIZONTAL_FACING,Direction.WEST)};
         int families=0;
         for(var family:LegacyFluids.ALL.values()) {
-            var source=family.source().get().defaultFluidState();
+            var source=family.source().get().getSource(false);
             var bucket=family.bucket().get();
             for (int y:new int[]{level.getMinBuildHeight()-1,level.getMaxBuildHeight()}) {
                 h.assertTrue(!SafeMaterialFluid.available(level,new BlockPos(dst.getX(),y,dst.getZ()),source.getType()),"height");
@@ -152,6 +152,7 @@ public final class BehaviorTests {
             Fixture.denied=dst;
             try {
                 int before=Fixture.denials;
+                h.assertTrue(level.getFluidState(src)==source,"live source state "+level.getFluidState(src)+" expected "+source);
                 source.tick(level,src);
                 h.assertTrue(level.isEmptyBlock(dst) && Fixture.denials>before,"denied natural "+id);
                 h.assertTrue(!pour(level,dst,new ItemStack(bucket),false).getResult().consumesAction() && level.isEmptyBlock(dst),"denied bucket "+id);
