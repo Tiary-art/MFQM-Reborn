@@ -9,6 +9,14 @@ group = mod_group_id
 base { archivesName = 'mfqm-reborn' }
 java.toolchain.languageVersion = JavaLanguageVersion.of(17)
 
+// A second mod for integration tests. Never part of the main JAR.
+sourceSets {
+    r2aFixture {
+        compileClasspath += sourceSets.main.output + sourceSets.main.compileClasspath
+        runtimeClasspath += sourceSets.main.output + sourceSets.main.runtimeClasspath
+    }
+}
+
 minecraft {
     mappings channel: 'official', version: minecraft_version
     copyIdeResources = true
@@ -39,6 +47,7 @@ minecraft {
         }
         server { args '--nogui' }
         gameTestServer {
+            mods { r2afixture { source sourceSets.r2aFixture } }
             workingDirectory project.file(project.findProperty("phase7GameTestDir") ?: "run/gameTestServer")
             property 'mfqm.phase7Vectors', project.file('src/test/resources/phase6').absolutePath
         }
@@ -100,3 +109,9 @@ tasks.named('processResources', ProcessResources).configure {
         }
     }
 }
+
+tasks.register('r2aFixtureJar', Jar) {
+    archiveClassifier = 'r2a-fixture'
+    from sourceSets.r2aFixture.output
+}
+reobf { r2aFixtureJar {} }

@@ -1,0 +1,7 @@
+modLoader="javafml"
+loaderVersion="[47,48)"
+license="All Rights Reserved"
+[[mods]]
+modId="r2afixture"
+version="1"
+displayName="R2-A Compatibility Fixture"

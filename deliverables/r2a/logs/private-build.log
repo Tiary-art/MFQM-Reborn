@@ -1,0 +1,20 @@
+{
+  "mode": "PRIVATE_IMPORT",
+  "files": 364,
+  "pngs": 134,
+  "confirmed_registry_ids": 25,
+  "output": "/workspace/r2a/local-original-assets/r2a/resources",
+  "private_artifact": "NOT_FOR_PUBLIC_DISTRIBUTION"
+}
+{"status": "VERIFIED_ORIGINAL_BYTES_AND_REFERENCES", "files": 364, "original_jar_unchanged": true}
+{
+  "source_commit": "9ec088d2e8ffbf862af7e475d6ec79f5a7a87151",
+  "jar_sha256": "c40c6ee89889a76ecf9f4697cbf916aa19ca1fcc6fc4db09fc5c42a127868197",
+  "original_jar_sha256": "2a0809e13f2267b0eb981606164e863bc52bcdc326120b0ca27fd845a2f0db6b",
+  "mapped_catalog_rows": 110,
+  "original_pngs": 247,
+  "original_pngs_without_identical_overlay_payload": 113,
+  "model_check": "REGISTERED_MODEL_ROOTS_PARENTS_ALIASES_SPRITES_VERIFIED"
+}
+Verified 364 entries in /workspace/r2a/local-original-assets/r2a/mfqm-reborn-r2a-private.jar
+SHA256 c40c6ee89889a76ecf9f4697cbf916aa19ca1fcc6fc4db09fc5c42a127868197

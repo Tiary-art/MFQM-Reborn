@@ -1,0 +1,11 @@
+id,topic,original_symbol,modern_area,symptom,risk_dependency,stage,test,user_evidence,status
+MEC-01,泥渍逐深度增长与清洗,"CustomVarPlayer.getMuddyTime / MuddyEvent",client / state,接触深度与分段显示,跨端存档状态,R2-B,相同玩家逐级浸入、离开、清洗,R2-A 任务书用户描述；本次未收到独立图片文件,OPEN
+MEC-02,按材料选择污渍,CustomVarPlayer.getMuddyType / CustomRenderPlayerEvent,client / state,遮罩未按材料区分,依赖 MEC-01 和原纹理索引,R2-B,同一深度交换三种材料并比较遮罩与层数,R2-A 任务书用户描述；本次未收到独立图片文件,OPEN
+MEC-03,表面形态随陷入改变,BlockMud / BlockSoftQuicksand,physics / client,碰撞深度与表面图像时序不同,材料状态持久化,R2-B,记录进入、挣扎和离开前后的面与 BlockState,R2-A 任务书用户描述；本次未收到独立图片文件,OPEN
+MEC-04,泥浆气泡,BlockMud / ItemLongStick / EntityBubble,content / client,不同触发路径的气泡缺失,客户端重复粒子,R2-B,按接触、右键、长棍分别计数与记录出生 tick,R2-A 任务书用户描述；本次未收到独立图片文件,OPEN
+MEC-05,卷须阻力,BlockTent.func_149670_a,LegacyBlocks.Plant,行走限制不匹配,运动结算顺序,R2-B,测定负载、步速、冲刺进出卷须轨迹,R2-A 任务书用户描述；本次未收到独立图片文件,OPEN
+MEC-06,沥青拉丝与回拉,BlockTar / EntityTarTreads,LegacyFluids / physics,视觉与服务端拉回缺少联动,状态在客户端与专服不同步,R2-B,走出、跳出、停下并比较速度时间序列,R2-A 任务书用户描述；本次未收到独立图片文件,OPEN
+MEC-07,陷落、挣扎、浮力、脱困和伤害,各材料 func_149670_a / MFQM 实体辅助方法,physics / integration,统一近似与原材料差异,B1 与 Phase7/8 稳定性,R2-B,按材料、深度、输入、船及乘客比较轨迹与伤害 tick,R2-A 任务书用户描述；本次未收到独立图片文件,OPEN
+MEC-08,工具装备药水救援,ItemLongStick / ItemRescue / ItemMyPotion 等,registry/RestoredItems,22 个非方块样本尚无专属行为或配方,消耗、耐久、玩家状态持久化,R2-C,成功、失败、重连各验一次数量和状态,R2-A 任务书用户描述；本次未收到独立图片文件,OPEN
+MEC-09,实体、蛋及 AI,MFQM registerModEntity / registerEntityEgg,现代注册表,缺少相应安全 EntityType,AI 渲染及自然生成开关,R2-C,仅在安全实体实现后逐蛋召唤、保存并重启,R2-A 任务书用户描述；本次未收到独立图片文件,OPEN
+MEC-10,可放置材料的后续用户发现,10 个 metadata 方块家族,content/LegacyVariants,放置后特殊碰撞、邻居和依赖行为仍待比对,依赖本轮的测试场和定位坐标,R2-B/C,记录物品 ID、位置、朝向、状态、触发及期望,R2-A 任务书用户描述；本次未收到独立图片文件,OPEN

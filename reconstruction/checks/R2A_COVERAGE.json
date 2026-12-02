@@ -1,0 +1,14 @@
+{
+  "sample_denominator": 80,
+  "placeable_variants": 55,
+  "original_world_families": 10,
+  "observed_variant_useOn": 55,
+  "solid_bucket_tests": 3,
+  "remaining_nonblock_samples": 22,
+  "fluid_denominator": 13,
+  "cross_mod_fixture_families": 13,
+  "per_family_protected_states": 19,
+  "long_run_memory": "NOT_RUN",
+  "windows": "NOT_RUN",
+  "complete_original_mechanism_count": "UNKNOWN"
+}

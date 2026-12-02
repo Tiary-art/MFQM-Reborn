@@ -1,7 +1,37 @@
 {
   "variants": {
-    "": {
+    "variant=0": {
       "model": "mfqm:block/meat_wall"
+    },
+    "variant=1": {
+      "model": "mfqm:item/meat_wall_1"
+    },
+    "variant=2": {
+      "model": "mfqm:item/meat_wall_2"
+    },
+    "variant=3": {
+      "model": "mfqm:item/meat_wall_3"
+    },
+    "variant=4": {
+      "model": "mfqm:item/meat_wall_4"
+    },
+    "variant=5": {
+      "model": "mfqm:item/meat_wall_5"
+    },
+    "variant=6": {
+      "model": "mfqm:item/meat_wall_6"
+    },
+    "variant=7": {
+      "model": "mfqm:item/meat_wall_7"
+    },
+    "variant=8": {
+      "model": "mfqm:item/meat_wall_8"
+    },
+    "variant=9": {
+      "model": "mfqm:item/meat_wall_9"
+    },
+    "variant=10": {
+      "model": "mfqm:item/meat_wall_10"
     }
   }
 }

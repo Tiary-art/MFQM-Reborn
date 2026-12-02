@@ -1,7 +1,10 @@
 {
   "variants": {
-    "": {
+    "variant=0": {
       "model": "mfqm:block/brown_clay"
+    },
+    "variant=1": {
+      "model": "mfqm:item/mineral_clay"
     }
   }
 }

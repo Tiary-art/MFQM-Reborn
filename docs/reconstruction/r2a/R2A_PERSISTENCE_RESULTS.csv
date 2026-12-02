@@ -1,0 +1,69 @@
+item_or_fluid,placed_before_exit,read_after_restart,result,evidence
+mineral_clay,Block{mfqm:brown_clay}[variant=1],Block{mfqm:brown_clay}[variant=1],PASS,disk-plant.log + disk-read.log
+soft_ash,Block{mfqm:soft_snow}[variant=1],Block{mfqm:soft_snow}[variant=1],PASS,disk-plant.log + disk-read.log
+honeycomb_empty,Block{mfqm:honeycomb}[variant=1],Block{mfqm:honeycomb}[variant=1],PASS,disk-plant.log + disk-read.log
+honeycomb_filled,Block{mfqm:honeycomb}[variant=2],Block{mfqm:honeycomb}[variant=2],PASS,disk-plant.log + disk-read.log
+soft_gravel_1,Block{mfqm:soft_gravel}[variant=1],Block{mfqm:soft_gravel}[variant=1],PASS,disk-plant.log + disk-read.log
+blossom_1,Block{mfqm:blossom}[variant=1],Block{mfqm:blossom}[variant=1],PASS,disk-plant.log + disk-read.log
+blossom_2,Block{mfqm:blossom}[variant=2],Block{mfqm:blossom}[variant=2],PASS,disk-plant.log + disk-read.log
+blossom_3,Block{mfqm:blossom}[variant=3],Block{mfqm:blossom}[variant=3],PASS,disk-plant.log + disk-read.log
+blossom_4,Block{mfqm:blossom}[variant=4],Block{mfqm:blossom}[variant=4],PASS,disk-plant.log + disk-read.log
+blossom_5,Block{mfqm:blossom}[variant=5],Block{mfqm:blossom}[variant=5],PASS,disk-plant.log + disk-read.log
+blossom_6,Block{mfqm:blossom}[variant=6],Block{mfqm:blossom}[variant=6],PASS,disk-plant.log + disk-read.log
+blossom_7,Block{mfqm:blossom}[variant=7],Block{mfqm:blossom}[variant=7],PASS,disk-plant.log + disk-read.log
+blossom_8,Block{mfqm:blossom}[variant=8],Block{mfqm:blossom}[variant=8],PASS,disk-plant.log + disk-read.log
+blossom_9,Block{mfqm:blossom}[variant=9],Block{mfqm:blossom}[variant=9],PASS,disk-plant.log + disk-read.log
+blossom_10,Block{mfqm:blossom}[variant=10],Block{mfqm:blossom}[variant=10],PASS,disk-plant.log + disk-read.log
+blossom_11,Block{mfqm:blossom}[variant=11],Block{mfqm:blossom}[variant=11],PASS,disk-plant.log + disk-read.log
+blossom_slab_1,"Block{mfqm:blossom_slab}[type=bottom,variant=1,waterlogged=false]","Block{mfqm:blossom_slab}[type=bottom,variant=1,waterlogged=false]",PASS,disk-plant.log + disk-read.log
+blossom_slab_2,"Block{mfqm:blossom_slab}[type=bottom,variant=2,waterlogged=false]","Block{mfqm:blossom_slab}[type=bottom,variant=2,waterlogged=false]",PASS,disk-plant.log + disk-read.log
+blossom_slab_3,"Block{mfqm:blossom_slab}[type=bottom,variant=3,waterlogged=false]","Block{mfqm:blossom_slab}[type=bottom,variant=3,waterlogged=false]",PASS,disk-plant.log + disk-read.log
+blossom_slab_4,"Block{mfqm:blossom_slab}[type=bottom,variant=4,waterlogged=false]","Block{mfqm:blossom_slab}[type=bottom,variant=4,waterlogged=false]",PASS,disk-plant.log + disk-read.log
+blossom_slab_5,"Block{mfqm:blossom_slab}[type=bottom,variant=5,waterlogged=false]","Block{mfqm:blossom_slab}[type=bottom,variant=5,waterlogged=false]",PASS,disk-plant.log + disk-read.log
+meat_wall_1,Block{mfqm:meat_wall}[variant=1],Block{mfqm:meat_wall}[variant=1],PASS,disk-plant.log + disk-read.log
+meat_wall_2,Block{mfqm:meat_wall}[variant=2],Block{mfqm:meat_wall}[variant=2],PASS,disk-plant.log + disk-read.log
+meat_wall_3,Block{mfqm:meat_wall}[variant=3],Block{mfqm:meat_wall}[variant=3],PASS,disk-plant.log + disk-read.log
+meat_wall_4,Block{mfqm:meat_wall}[variant=4],Block{mfqm:meat_wall}[variant=4],PASS,disk-plant.log + disk-read.log
+meat_wall_5,Block{mfqm:meat_wall}[variant=5],Block{mfqm:meat_wall}[variant=5],PASS,disk-plant.log + disk-read.log
+meat_wall_6,Block{mfqm:meat_wall}[variant=6],Block{mfqm:meat_wall}[variant=6],PASS,disk-plant.log + disk-read.log
+meat_wall_7,Block{mfqm:meat_wall}[variant=7],Block{mfqm:meat_wall}[variant=7],PASS,disk-plant.log + disk-read.log
+meat_wall_8,Block{mfqm:meat_wall}[variant=8],Block{mfqm:meat_wall}[variant=8],PASS,disk-plant.log + disk-read.log
+meat_wall_9,Block{mfqm:meat_wall}[variant=9],Block{mfqm:meat_wall}[variant=9],PASS,disk-plant.log + disk-read.log
+meat_wall_10,Block{mfqm:meat_wall}[variant=10],Block{mfqm:meat_wall}[variant=10],PASS,disk-plant.log + disk-read.log
+wax_wood_4,Block{mfqm:wax_wood}[variant=6],Block{mfqm:wax_wood}[variant=6],PASS,disk-plant.log + disk-read.log
+sinking_rug_orange,Block{mfqm:sinking_rug}[variant=1],Block{mfqm:sinking_rug}[variant=1],PASS,disk-plant.log + disk-read.log
+sinking_rug_magenta,Block{mfqm:sinking_rug}[variant=2],Block{mfqm:sinking_rug}[variant=2],PASS,disk-plant.log + disk-read.log
+sinking_rug_light_blue,Block{mfqm:sinking_rug}[variant=3],Block{mfqm:sinking_rug}[variant=3],PASS,disk-plant.log + disk-read.log
+sinking_rug_yellow,Block{mfqm:sinking_rug}[variant=4],Block{mfqm:sinking_rug}[variant=4],PASS,disk-plant.log + disk-read.log
+sinking_rug_lime,Block{mfqm:sinking_rug}[variant=5],Block{mfqm:sinking_rug}[variant=5],PASS,disk-plant.log + disk-read.log
+sinking_rug_pink,Block{mfqm:sinking_rug}[variant=6],Block{mfqm:sinking_rug}[variant=6],PASS,disk-plant.log + disk-read.log
+sinking_rug_gray,Block{mfqm:sinking_rug}[variant=7],Block{mfqm:sinking_rug}[variant=7],PASS,disk-plant.log + disk-read.log
+sinking_rug_light_gray,Block{mfqm:sinking_rug}[variant=8],Block{mfqm:sinking_rug}[variant=8],PASS,disk-plant.log + disk-read.log
+sinking_rug_cyan,Block{mfqm:sinking_rug}[variant=9],Block{mfqm:sinking_rug}[variant=9],PASS,disk-plant.log + disk-read.log
+sinking_rug_purple,Block{mfqm:sinking_rug}[variant=10],Block{mfqm:sinking_rug}[variant=10],PASS,disk-plant.log + disk-read.log
+sinking_rug_blue,Block{mfqm:sinking_rug}[variant=11],Block{mfqm:sinking_rug}[variant=11],PASS,disk-plant.log + disk-read.log
+sinking_rug_brown,Block{mfqm:sinking_rug}[variant=12],Block{mfqm:sinking_rug}[variant=12],PASS,disk-plant.log + disk-read.log
+sinking_rug_green,Block{mfqm:sinking_rug}[variant=13],Block{mfqm:sinking_rug}[variant=13],PASS,disk-plant.log + disk-read.log
+sinking_rug_red,Block{mfqm:sinking_rug}[variant=14],Block{mfqm:sinking_rug}[variant=14],PASS,disk-plant.log + disk-read.log
+sinking_rug_black,Block{mfqm:sinking_rug}[variant=15],Block{mfqm:sinking_rug}[variant=15],PASS,disk-plant.log + disk-read.log
+morass_1,Block{mfqm:morass}[variant=1],Block{mfqm:morass}[variant=1],PASS,disk-plant.log + disk-read.log
+morass_2,Block{mfqm:morass}[variant=2],Block{mfqm:morass}[variant=2],PASS,disk-plant.log + disk-read.log
+morass_3,Block{mfqm:morass}[variant=3],Block{mfqm:morass}[variant=3],PASS,disk-plant.log + disk-read.log
+morass_4,Block{mfqm:morass}[variant=4],Block{mfqm:morass}[variant=4],PASS,disk-plant.log + disk-read.log
+morass_5,Block{mfqm:morass}[variant=5],Block{mfqm:morass}[variant=5],PASS,disk-plant.log + disk-read.log
+morass_6,Block{mfqm:morass}[variant=6],Block{mfqm:morass}[variant=6],PASS,disk-plant.log + disk-read.log
+morass_7,Block{mfqm:morass}[variant=7],Block{mfqm:morass}[variant=7],PASS,disk-plant.log + disk-read.log
+morass_8,Block{mfqm:morass}[variant=8],Block{mfqm:morass}[variant=8],PASS,disk-plant.log + disk-read.log
+bog,own source with adjacent spread,Block{mfqm:bog}[level=0],PASS,disk-read.log: restored flow upgraded via survival bucket
+dry_quicksand,own source with adjacent spread,Block{mfqm:dry_quicksand}[level=0],PASS,disk-read.log: restored flow upgraded via survival bucket
+jungle_quicksand,own source with adjacent spread,Block{mfqm:jungle_quicksand}[level=0],PASS,disk-read.log: restored flow upgraded via survival bucket
+liquid_mire,own source with adjacent spread,Block{mfqm:liquid_mire}[level=0],PASS,disk-read.log: restored flow upgraded via survival bucket
+stable_liquid_mire,own source with adjacent spread,Block{mfqm:stable_liquid_mire}[level=0],PASS,disk-read.log: restored flow upgraded via survival bucket
+sinky_liquid,own source with adjacent spread,Block{mfqm:sinky_liquid}[level=0],PASS,disk-read.log: restored flow upgraded via survival bucket
+sinking_slime,own source with adjacent spread,Block{mfqm:sinking_slime}[level=0],PASS,disk-read.log: restored flow upgraded via survival bucket
+mucus,own source with adjacent spread,Block{mfqm:mucus}[level=0],PASS,disk-read.log: restored flow upgraded via survival bucket
+tar,own source with adjacent spread,Block{mfqm:tar}[level=0],PASS,disk-read.log: restored flow upgraded via survival bucket
+acid,own source with adjacent spread,Block{mfqm:acid}[level=0],PASS,disk-read.log: restored flow upgraded via survival bucket
+slurry,own source with adjacent spread,Block{mfqm:slurry}[level=0],PASS,disk-read.log: restored flow upgraded via survival bucket
+honey,own source with adjacent spread,Block{mfqm:honey}[level=0],PASS,disk-read.log: restored flow upgraded via survival bucket
+liquid_chocolate,own source with adjacent spread,Block{mfqm:liquid_chocolate}[level=0],PASS,disk-read.log: restored flow upgraded via survival bucket

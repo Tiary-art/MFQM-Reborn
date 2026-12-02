@@ -35,7 +35,9 @@ public final class CoreSinkingBlock extends SinkingBlock {
             if (f.is(net.minecraft.tags.FluidTags.LAVA)) {
                 var target=profile()==MaterialProfile.SOFT_QUICKSAND ? Blocks.SAND.defaultBlockState()
                     : art.tiary.mfqm.registry.ModBlocks.LEGACY.get("dry_quicksand").get().defaultBlockState();
-                l.setBlockAndUpdate(p,target); return;
+                if (art.tiary.mfqm.content.SafeMaterialFluid.authorized(l,n,p,target) && l.getBlockState(p)==state)
+                    l.setBlockAndUpdate(p,target);
+                return;
             }
             if (f.is(net.minecraft.tags.FluidTags.WATER)) return;
         }
@@ -43,10 +45,13 @@ public final class CoreSinkingBlock extends SinkingBlock {
         BlockPos below=p.below();
         if (below.getY()<l.getMinBuildHeight() || !l.hasChunkAt(below)) return;
         var destination=l.getBlockState(below);
-        if (!destination.canBeReplaced() || !destination.getFluidState().isEmpty() || l.getBlockEntity(below)!=null
+        if (!art.tiary.mfqm.content.SafeMaterialFluid.emptyCell(destination) || !destination.getFluidState().isEmpty() || l.getBlockEntity(below)!=null
                 || !destination.getCollisionShape(l,below).isEmpty()) return;
         // Main-thread atomic relocation: one cell, no entity, no duplication, same stable registry ID.
-        l.setBlock(below,filled(state,l,below),3);
-        l.removeBlock(p,false);
+        var proposed = filled(state,l,below);
+        if (art.tiary.mfqm.content.SafeMaterialFluid.authorized(l,p,below,proposed)
+                && art.tiary.mfqm.content.SafeMaterialFluid.vacant(l,below) && l.getBlockState(p)==state
+                && l.setBlock(below,proposed,3) && l.getBlockState(p)==state)
+            l.removeBlock(p,false);
     }
 }

@@ -1,0 +1,323 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. See https://docs.gradle.org/8.1.1/userguide/gradle_daemon.html#sec:disabling_the_daemon.
+Daemon will be stopped at the end of the build 
+> Task :compileJava UP-TO-DATE
+> Task :processResources UP-TO-DATE
+> Task :classes UP-TO-DATE
+> Task :downloadMcpConfig
+> Task :extractSrg UP-TO-DATE
+> Task :createSrgToMcp UP-TO-DATE
+> Task :downloadMCMeta UP-TO-DATE
+> Task :downloadAssets UP-TO-DATE
+> Task :extractNatives UP-TO-DATE
+> Task :makeSrcDirs
+> Task :prepareRuns
+> Task :prepareRunGameTestServer
+> Task :compileR2aFixtureJava UP-TO-DATE
+> Task :processR2aFixtureResources UP-TO-DATE
+> Task :r2aFixtureClasses UP-TO-DATE
+> Task :prepareRunGameTestServerCompile UP-TO-DATE
+
+> Task :runGameTestServer
+2026-12-01 15:59:16,749 main WARN Advanced terminal features are not available in this environment
+[15:59:17] [main/INFO] [cp.mo.mo.Launcher/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgegametestserveruserdev, --gameDir, ., --fml.forgeVersion, 47.2.0, --fml.mcVersion, 1.20.1, --fml.forgeGroup, net.minecraftforge, --fml.mcpVersion, 20230612.114412]
+[15:59:17] [main/INFO] [cp.mo.mo.Launcher/MODLAUNCHER]: ModLauncher 10.0.9+10.0.9+main.dcd20f30 starting: java version 17.0.21.1 by Eclipse Adoptium; OS Linux arch amd64 version 6.18.64
+[15:59:17] [main/INFO] [ne.mi.fm.lo.ImmediateWindowHandler/]: ImmediateWindowProvider not loading because launch target is forgegametestserveruserdev
+[15:59:17] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.5 Source=union:/workspace/tools/gradle/caches/modules-2/files-2.1/org.spongepowered/mixin/0.8.5/9d1c0c3a304ae6697ecd477218fa61b850bf57fc/mixin-0.8.5.jar%23116!/ Service=ModLauncher Env=SERVER
+[15:59:18] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file /workspace/tools/gradle/caches/modules-2/files-2.1/net.minecraftforge/javafmllanguage/1.20.1-47.2.0/7f9181f85acc66547685a72020713fc8cbde98/javafmllanguage-1.20.1-47.2.0.jar is missing mods.toml file
+[15:59:18] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file /workspace/tools/gradle/caches/modules-2/files-2.1/net.minecraftforge/lowcodelanguage/1.20.1-47.2.0/7872f5205685fdd26fae39b1be79b0e60ca5b7bd/lowcodelanguage-1.20.1-47.2.0.jar is missing mods.toml file
+[15:59:18] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file /workspace/tools/gradle/caches/modules-2/files-2.1/net.minecraftforge/mclanguage/1.20.1-47.2.0/d501d161cabed08b3c139a2c6217b02a39f3c3e9/mclanguage-1.20.1-47.2.0.jar is missing mods.toml file
+[15:59:18] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file /workspace/tools/gradle/caches/modules-2/files-2.1/net.minecraftforge/fmlcore/1.20.1-47.2.0/ffd3c6debac0a388c9e33ac43c9f5eafb91cb466/fmlcore-1.20.1-47.2.0.jar is missing mods.toml file
+[15:59:18] [main/INFO] [ne.mi.fm.lo.mo.JarInJarDependencyLocator/]: No dependencies to load found. Skipping!
+[15:59:21] [main/INFO] [cp.mo.mo.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgegametestserveruserdev' with arguments [--gameDir, .]
+[15:59:35] [modloading-worker-0/INFO] [ne.mi.co.ForgeMod/FORGEMOD]: Forge mod loading, version 47.2.0, for MC 1.20.1 with MCP 20230612.114412
+[15:59:35] [modloading-worker-0/INFO] [ne.mi.co.MinecraftForge/FORGE]: MinecraftForge v47.2.0 Initialized
+[15:59:36] [modloading-worker-0/INFO] [ar.ti.mf.MfqmReborn/]: MFQM Task 003 initialized; three server-authoritative core materials, static-evidence approximation
+[15:59:36] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [forge] Starting version check at https://files.minecraftforge.net/net/minecraftforge/forge/promotions_slim.json
+[15:59:38] [main/INFO] [mojang/YggdrasilAuthenticationService]: Environment: authHost='https://authserver.mojang.com', accountsHost='https://api.mojang.com', sessionHost='https://sessionserver.mojang.com', servicesHost='https://api.minecraftservices.com', name='PROD'
+[15:59:40] [main/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'union:/workspace/tools/gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.20.1-47.2.0_mapped_official_1.20.1/forge-1.20.1-47.2.0_mapped_official_1.20.1.jar%23181!/assets/.mcassetsroot' uses unexpected schema
+[15:59:40] [main/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'union:/workspace/tools/gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.20.1-47.2.0_mapped_official_1.20.1/forge-1.20.1-47.2.0_mapped_official_1.20.1.jar%23181!/data/.mcassetsroot' uses unexpected schema
+[15:59:42] [Forge Version Check/WARN] [ne.mi.fm.VersionChecker/]: Failed to process update information
+java.net.ConnectException: null
+	at jdk.internal.net.http.HttpClientImpl.send(HttpClientImpl.java:900) ~[java.net.http:?] {}
+	at jdk.internal.net.http.HttpClientFacade.send(HttpClientFacade.java:133) ~[java.net.http:?] {}
+	at net.minecraftforge.fml.VersionChecker$1.openUrlString(VersionChecker.java:139) ~[fmlcore-1.20.1-47.2.0.jar%23185!/:?] {}
+	at net.minecraftforge.fml.VersionChecker$1.process(VersionChecker.java:177) ~[fmlcore-1.20.1-47.2.0.jar%23185!/:?] {}
+	at java.lang.Iterable.forEach(Iterable.java:75) ~[?:?] {}
+	at net.minecraftforge.fml.VersionChecker$1.run(VersionChecker.java:114) ~[fmlcore-1.20.1-47.2.0.jar%23185!/:?] {}
+Caused by: java.net.ConnectException
+	at jdk.internal.net.http.common.Utils.toConnectException(Utils.java:1107) ~[java.net.http:?] {}
+	at jdk.internal.net.http.PlainHttpConnection.connectAsync(PlainHttpConnection.java:203) ~[java.net.http:?] {}
+	at jdk.internal.net.http.PlainHttpConnection.checkRetryConnect(PlainHttpConnection.java:238) ~[java.net.http:?] {}
+	at jdk.internal.net.http.PlainHttpConnection.lambda$connectAsync$1(PlainHttpConnection.java:214) ~[java.net.http:?] {}
+	at java.util.concurrent.CompletableFuture.uniHandle(CompletableFuture.java:934) ~[?:?] {}
+	at java.util.concurrent.CompletableFuture$UniHandle.tryFire(CompletableFuture.java:911) ~[?:?] {}
+	at java.util.concurrent.CompletableFuture.postComplete(CompletableFuture.java:510) ~[?:?] {}
+	at java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1773) ~[?:?] {}
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136) ~[?:?] {}
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635) ~[?:?] {}
+	at java.lang.Thread.run(Thread.java:840) ~[?:?] {}
+Caused by: java.nio.channels.ClosedChannelException
+	at sun.nio.ch.SocketChannelImpl.ensureOpen(SocketChannelImpl.java:195) ~[?:?] {}
+	at sun.nio.ch.SocketChannelImpl.beginConnect(SocketChannelImpl.java:760) ~[?:?] {}
+	at sun.nio.ch.SocketChannelImpl.connect(SocketChannelImpl.java:848) ~[?:?] {}
+	at jdk.internal.net.http.PlainHttpConnection.lambda$connectAsync$0(PlainHttpConnection.java:187) ~[java.net.http:?] {}
+	at java.security.AccessController.doPrivileged(AccessController.java:569) ~[?:?] {}
+	at jdk.internal.net.http.PlainHttpConnection.connectAsync(PlainHttpConnection.java:189) ~[java.net.http:?] {}
+	at jdk.internal.net.http.PlainHttpConnection.checkRetryConnect(PlainHttpConnection.java:238) ~[java.net.http:?] {}
+	at jdk.internal.net.http.PlainHttpConnection.lambda$connectAsync$1(PlainHttpConnection.java:214) ~[java.net.http:?] {}
+	at java.util.concurrent.CompletableFuture.uniHandle(CompletableFuture.java:934) ~[?:?] {}
+	at java.util.concurrent.CompletableFuture$UniHandle.tryFire(CompletableFuture.java:911) ~[?:?] {}
+	at java.util.concurrent.CompletableFuture.postComplete(CompletableFuture.java:510) ~[?:?] {}
+	at java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1773) ~[?:?] {}
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136) ~[?:?] {}
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635) ~[?:?] {}
+	at java.lang.Thread.run(Thread.java:840) ~[?:?] {}
+[15:59:44] [Yggdrasil Key Fetcher/ERROR] [mojang/YggdrasilServicesKeyInfo]: Failed to request yggdrasil public key
+com.mojang.authlib.exceptions.AuthenticationUnavailableException: Cannot contact authentication server
+	at com.mojang.authlib.yggdrasil.YggdrasilAuthenticationService.makeRequest(YggdrasilAuthenticationService.java:119) ~[authlib-4.0.43.jar%23121!/:?] {}
+	at com.mojang.authlib.yggdrasil.YggdrasilAuthenticationService.makeRequest(YggdrasilAuthenticationService.java:91) ~[authlib-4.0.43.jar%23121!/:?] {}
+	at com.mojang.authlib.yggdrasil.YggdrasilServicesKeyInfo.fetch(YggdrasilServicesKeyInfo.java:94) ~[authlib-4.0.43.jar%23121!/:?] {}
+	at com.mojang.authlib.yggdrasil.YggdrasilServicesKeyInfo.lambda$get$1(YggdrasilServicesKeyInfo.java:81) ~[authlib-4.0.43.jar%23121!/:?] {}
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539) ~[?:?] {}
+	at java.util.concurrent.FutureTask.runAndReset(FutureTask.java:305) ~[?:?] {}
+	at java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:305) ~[?:?] {}
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136) ~[?:?] {}
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635) ~[?:?] {}
+	at java.lang.Thread.run(Thread.java:840) ~[?:?] {}
+Caused by: java.net.ConnectException: Connection refused
+	at sun.nio.ch.Net.pollConnect(Native Method) ~[?:?] {}
+	at sun.nio.ch.Net.pollConnectNow(Net.java:684) ~[?:?] {}
+	at sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:554) ~[?:?] {}
+	at sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:602) ~[?:?] {}
+	at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:351) ~[?:?] {}
+	at java.net.Socket.connect(Socket.java:633) ~[?:?] {}
+	at sun.security.ssl.SSLSocketImpl.connect(SSLSocketImpl.java:304) ~[?:?] {}
+	at sun.net.NetworkClient.doConnect(NetworkClient.java:178) ~[?:?] {}
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:541) ~[?:?] {}
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:646) ~[?:?] {}
+	at sun.net.www.protocol.https.HttpsClient.<init>(HttpsClient.java:267) ~[?:?] {}
+	at sun.net.www.protocol.https.HttpsClient.New(HttpsClient.java:381) ~[?:?] {}
+	at sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.getNewHttpClient(AbstractDelegateHttpsURLConnection.java:196) ~[?:?] {}
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1310) ~[?:?] {}
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1151) ~[?:?] {}
+	at sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:1080) ~[?:?] {}
+	at sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.connect(AbstractDelegateHttpsURLConnection.java:181) ~[?:?] {}
+	at sun.net.www.protocol.http.HttpURLConnection.getInputStream0(HttpURLConnection.java:1719) ~[?:?] {}
+	at sun.net.www.protocol.http.HttpURLConnection.getInputStream(HttpURLConnection.java:1644) ~[?:?] {}
+	at sun.net.www.protocol.https.HttpsURLConnectionImpl.getInputStream(HttpsURLConnectionImpl.java:224) ~[?:?] {}
+	at com.mojang.authlib.HttpAuthenticationService.performGetRequest(HttpAuthenticationService.java:140) ~[authlib-4.0.43.jar%23121!/:?] {}
+	at com.mojang.authlib.yggdrasil.YggdrasilAuthenticationService.makeRequest(YggdrasilAuthenticationService.java:96) ~[authlib-4.0.43.jar%23121!/:?] {}
+	... 9 more
+[15:59:45] [main/INFO] [minecraft/RecipeManager]: Loaded 7 recipes
+[15:59:46] [main/INFO] [minecraft/AdvancementList]: Loaded 1271 advancements
+[15:59:47] [main/INFO] [ne.mi.ga.ForgeGameTestHooks/]: Enabled Gametest Namespaces: [mfqm]
+[15:59:58] [Server thread/INFO] [minecraft/MinecraftServer]: Preparing start region for dimension minecraft:overworld
+[16:00:08] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[16:00:08] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[16:00:08] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[16:00:08] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[16:00:08] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[16:00:08] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[16:00:09] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[16:00:09] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[16:00:09] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[16:00:09] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[16:00:09] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[16:00:09] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[16:00:09] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[16:00:09] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[16:00:09] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[16:00:09] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[16:00:09] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[16:00:09] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[16:00:09] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[16:00:09] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[16:00:09] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[16:00:09] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[16:00:09] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[16:00:09] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[16:00:10] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[16:00:10] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[16:00:11] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[16:00:11] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[16:00:12] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[16:00:12] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[16:00:13] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[16:00:13] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[16:00:14] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[16:00:14] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[16:00:15] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[16:00:15] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[16:00:16] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 78%
+[16:00:17] [Server thread/INFO] [minecraft/LoggerChunkProgressListener]: Time elapsed: 19063 ms
+[16:00:17] [Server thread/INFO] [minecraft/GameTestServer]: Started game test server
+[16:00:17] [Server thread/INFO] [ne.mi.se.pe.PermissionAPI/]: Successfully initialized permission handler forge:default_handler
+[16:00:18] [Server thread/INFO] [minecraft/GameTestBatchRunner]: Running test batch 'phase8_neighbors:1' (1 tests)...
+[16:00:18] [Server thread/INFO] [minecraft/GameTestServer]: 47 tests are now running!
+[16:00:19] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 2355ms or 47 ticks behind
+[16:00:20] [Server thread/INFO] [ar.ti.mf.MfqmReborn/]: PHASE8_NEIGHBOR api_writes=1 falling_entities=1 pure_events_exclude_falling=true
+[16:00:24] [Server thread/INFO] [minecraft/GameTestBatchRunner]: Running test batch 'defaultBatch:1' (37 tests)...
+[16:00:24] [Server thread/INFO] [ar.ti.mf.MfqmReborn/]: PHASE8_TEST_CONFIG_WATCH_DISABLED ./world/serverconfig/mfqm-server.toml (GameTest fixtures only)
+[16:00:27] [Server thread/INFO] [ar.ti.r2.BehaviorTests/]: R2A_PLACE mineral_clay state={Name:"mfqm:brown_clay",Properties:{variant:"1"}} normal=[4 clay_ball] silk=[1 mineral_clay]
+[16:00:27] [Server thread/INFO] [ar.ti.r2.BehaviorTests/]: R2A_PLACE soft_ash state={Name:"mfqm:soft_snow",Properties:{variant:"1"}} normal=[] silk=[1 soft_ash]
+[16:00:27] [Server thread/INFO] [ar.ti.r2.BehaviorTests/]: R2A_PLACE honeycomb_empty state={Name:"mfqm:honeycomb",Properties:{variant:"1"}} normal=[1 emptycomb] silk=[1 honeycomb]
+[16:00:27] [Server thread/INFO] [ar.ti.r2.BehaviorTests/]: R2A_PLACE honeycomb_filled state={Name:"mfqm:honeycomb",Properties:{variant:"2"}} normal=[0 air] silk=[1 honeycomb]
+[16:00:27] [Server thread/INFO] [ar.ti.r2.BehaviorTests/]: R2A_PLACE soft_gravel_1 state={Name:"mfqm:soft_gravel",Properties:{variant:"1"}} normal=[1 sand, 3 clay_ball] silk=[1 soft_gravel_1]
+[16:00:27] [Server thread/INFO] [ar.ti.r2.BehaviorTests/]: R2A_PLACE blossom_1 state={Name:"mfqm:blossom",Properties:{variant:"1"}} normal=[] silk=[1 blossom_1]
+[16:00:27] [Server thread/INFO] [ar.ti.r2.BehaviorTests/]: R2A_PLACE blossom_2 state={Name:"mfqm:blossom",Properties:{variant:"2"}} normal=[] silk=[1 blossom_2]
+[16:00:27] [Server thread/INFO] [ar.ti.r2.BehaviorTests/]: R2A_PLACE blossom_3 state={Name:"mfqm:blossom",Properties:{variant:"3"}} normal=[] silk=[1 blossom_3]
+[16:00:27] [Server thread/INFO] [ar.ti.r2.BehaviorTests/]: R2A_PLACE blossom_4 state={Name:"mfqm:blossom",Properties:{variant:"4"}} normal=[] silk=[1 blossom_4]
+[16:00:27] [Server thread/INFO] [ar.ti.r2.BehaviorTests/]: R2A_PLACE blossom_5 state={Name:"mfqm:blossom",Properties:{variant:"5"}} normal=[] silk=[1 blossom_5]
+[16:00:27] [Server thread/INFO] [ar.ti.r2.BehaviorTests/]: R2A_PLACE blossom_6 state={Name:"mfqm:blossom",Properties:{variant:"6"}} normal=[] silk=[1 blossom_6]
+[16:00:27] [Server thread/INFO] [ar.ti.r2.BehaviorTests/]: R2A_PLACE blossom_7 state={Name:"mfqm:blossom",Properties:{variant:"7"}} normal=[] silk=[1 blossom_7]
+[16:00:27] [Server thread/INFO] [ar.ti.r2.BehaviorTests/]: R2A_PLACE blossom_8 state={Name:"mfqm:blossom",Properties:{variant:"8"}} normal=[] silk=[1 blossom_8]
+[16:00:27] [Server thread/INFO] [ar.ti.r2.BehaviorTests/]: R2A_PLACE blossom_9 state={Name:"mfqm:blossom",Properties:{variant:"9"}} normal=[] silk=[1 blossom_9]
+[16:00:27] [Server thread/INFO] [ar.ti.r2.BehaviorTests/]: R2A_PLACE blossom_10 state={Name:"mfqm:blossom",Properties:{variant:"10"}} normal=[] silk=[1 blossom_10]
+[16:00:27] [Server thread/INFO] [ar.ti.r2.BehaviorTests/]: R2A_PLACE blossom_11 state={Name:"mfqm:blossom",Properties:{variant:"11"}} normal=[] silk=[]
+[16:00:27] [Server thread/INFO] [ar.ti.r2.BehaviorTests/]: R2A_PLACE blossom_slab_1 state={Name:"mfqm:blossom_slab",Properties:{type:"bottom",variant:"1",waterlogged:"false"}} normal=[] silk=[1 blossom_slab_1]
+[16:00:27] [Server thread/INFO] [ar.ti.r2.BehaviorTests/]: R2A_PLACE blossom_slab_2 state={Name:"mfqm:blossom_slab",Properties:{type:"bottom",variant:"2",waterlogged:"false"}} normal=[] silk=[1 blossom_slab_2]
+[16:00:27] [Server thread/INFO] [ar.ti.r2.BehaviorTests/]: R2A_PLACE blossom_slab_3 state={Name:"mfqm:blossom_slab",Properties:{type:"bottom",variant:"3",waterlogged:"false"}} normal=[] silk=[1 blossom_slab_3]
+[16:00:27] [Server thread/INFO] [ar.ti.r2.BehaviorTests/]: R2A_PLACE blossom_slab_4 state={Name:"mfqm:blossom_slab",Properties:{type:"bottom",variant:"4",waterlogged:"false"}} normal=[] silk=[1 blossom_slab_4]
+[16:00:27] [Server thread/INFO] [ar.ti.r2.BehaviorTests/]: R2A_PLACE blossom_slab_5 state={Name:"mfqm:blossom_slab",Properties:{type:"bottom",variant:"5",waterlogged:"false"}} normal=[] silk=[1 blossom_slab_5]
+[16:00:27] [Server thread/INFO] [ar.ti.r2.BehaviorTests/]: R2A_PLACE meat_wall_1 state={Name:"mfqm:meat_wall",Properties:{variant:"1"}} normal=[1 meat_wall] silk=[1 meat_wall_1]
+[16:00:27] [Server thread/INFO] [ar.ti.r2.BehaviorTests/]: R2A_PLACE meat_wall_2 state={Name:"mfqm:meat_wall",Properties:{variant:"2"}} normal=[1 meat_wall] silk=[1 meat_wall_2]
+[16:00:27] [Server thread/INFO] [ar.ti.r2.BehaviorTests/]: R2A_PLACE meat_wall_3 state={Name:"mfqm:meat_wall",Properties:{variant:"3"}} normal=[1 meat_wall] silk=[1 meat_wall_3]
+[16:00:27] [Server thread/INFO] [ar.ti.r2.BehaviorTests/]: R2A_PLACE meat_wall_4 state={Name:"mfqm:meat_wall",Properties:{variant:"4"}} normal=[1 meat_wall] silk=[1 meat_wall_4]
+[16:00:27] [Server thread/INFO] [ar.ti.r2.BehaviorTests/]: R2A_PLACE meat_wall_5 state={Name:"mfqm:meat_wall",Properties:{variant:"5"}} normal=[1 meat_wall] silk=[1 meat_wall_5]
+[16:00:27] [Server thread/INFO] [ar.ti.r2.BehaviorTests/]: R2A_PLACE meat_wall_6 state={Name:"mfqm:meat_wall",Properties:{variant:"6"}} normal=[1 meat_wall] silk=[1 meat_wall_6]
+[16:00:27] [Server thread/INFO] [ar.ti.r2.BehaviorTests/]: R2A_PLACE meat_wall_7 state={Name:"mfqm:meat_wall",Properties:{variant:"7"}} normal=[1 meat_wall] silk=[1 meat_wall_7]
+[16:00:27] [Server thread/INFO] [ar.ti.r2.BehaviorTests/]: R2A_PLACE meat_wall_8 state={Name:"mfqm:meat_wall",Properties:{variant:"8"}} normal=[1 meat_wall] silk=[1 meat_wall_8]
+[16:00:27] [Server thread/INFO] [ar.ti.r2.BehaviorTests/]: R2A_PLACE meat_wall_9 state={Name:"mfqm:meat_wall",Properties:{variant:"9"}} normal=[1 meat_wall] silk=[1 meat_wall_9]
+[16:00:27] [Server thread/INFO] [ar.ti.r2.BehaviorTests/]: R2A_PLACE meat_wall_10 state={Name:"mfqm:meat_wall",Properties:{variant:"10"}} normal=[1 meat_wall] silk=[1 meat_wall]
+[16:00:27] [Server thread/INFO] [ar.ti.r2.BehaviorTests/]: R2A_PLACE wax_wood_4 state={Name:"mfqm:wax_wood",Properties:{variant:"6"}} normal=[1 jungle_log, 1 wax_piece] silk=[1 wax_wood_4]
+[16:00:27] [Server thread/INFO] [ar.ti.r2.BehaviorTests/]: R2A_PLACE wax_wood_4 state={Name:"mfqm:wax_wood",Properties:{variant:"7"}} normal=[1 jungle_log, 2 wax_piece] silk=[1 wax_wood_4]
+[16:00:27] [Server thread/INFO] [ar.ti.r2.BehaviorTests/]: R2A_PLACE wax_wood_4 state={Name:"mfqm:wax_wood",Properties:{variant:"4"}} normal=[1 jungle_log, 2 wax_piece] silk=[1 wax_wood_4]
+[16:00:27] [Server thread/INFO] [ar.ti.r2.BehaviorTests/]: R2A_PLACE wax_wood_4 state={Name:"mfqm:wax_wood",Properties:{variant:"5"}} normal=[1 jungle_log, 2 wax_piece] silk=[1 wax_wood_4]
+[16:00:27] [Server thread/INFO] [ar.ti.r2.BehaviorTests/]: R2A_PLACE sinking_rug_orange state={Name:"mfqm:sinking_rug",Properties:{variant:"1"}} normal=[1 sinking_rug_orange] silk=[1 sinking_rug_orange]
+[16:00:27] [Server thread/INFO] [ar.ti.r2.BehaviorTests/]: R2A_PLACE sinking_rug_magenta state={Name:"mfqm:sinking_rug",Properties:{variant:"2"}} normal=[1 sinking_rug_magenta] silk=[1 sinking_rug_magenta]
+[16:00:27] [Server thread/INFO] [ar.ti.r2.BehaviorTests/]: R2A_PLACE sinking_rug_light_blue state={Name:"mfqm:sinking_rug",Properties:{variant:"3"}} normal=[1 sinking_rug_light_blue] silk=[1 sinking_rug_light_blue]
+[16:00:27] [Server thread/INFO] [ar.ti.r2.BehaviorTests/]: R2A_PLACE sinking_rug_yellow state={Name:"mfqm:sinking_rug",Properties:{variant:"4"}} normal=[1 sinking_rug_yellow] silk=[1 sinking_rug_yellow]
+[16:00:27] [Server thread/INFO] [ar.ti.r2.BehaviorTests/]: R2A_PLACE sinking_rug_lime state={Name:"mfqm:sinking_rug",Properties:{variant:"5"}} normal=[1 sinking_rug_lime] silk=[1 sinking_rug_lime]
+[16:00:27] [Server thread/INFO] [ar.ti.r2.BehaviorTests/]: R2A_PLACE sinking_rug_pink state={Name:"mfqm:sinking_rug",Properties:{variant:"6"}} normal=[1 sinking_rug_pink] silk=[1 sinking_rug_pink]
+[16:00:27] [Server thread/INFO] [ar.ti.r2.BehaviorTests/]: R2A_PLACE sinking_rug_gray state={Name:"mfqm:sinking_rug",Properties:{variant:"7"}} normal=[1 sinking_rug_gray] silk=[1 sinking_rug_gray]
+[16:00:27] [Server thread/INFO] [ar.ti.r2.BehaviorTests/]: R2A_PLACE sinking_rug_light_gray state={Name:"mfqm:sinking_rug",Properties:{variant:"8"}} normal=[1 sinking_rug_light_gray] silk=[1 sinking_rug_light_gray]
+[16:00:27] [Server thread/INFO] [ar.ti.r2.BehaviorTests/]: R2A_PLACE sinking_rug_cyan state={Name:"mfqm:sinking_rug",Properties:{variant:"9"}} normal=[1 sinking_rug_cyan] silk=[1 sinking_rug_cyan]
+[16:00:27] [Server thread/INFO] [ar.ti.r2.BehaviorTests/]: R2A_PLACE sinking_rug_purple state={Name:"mfqm:sinking_rug",Properties:{variant:"10"}} normal=[1 sinking_rug_purple] silk=[1 sinking_rug_purple]
+[16:00:27] [Server thread/INFO] [ar.ti.r2.BehaviorTests/]: R2A_PLACE sinking_rug_blue state={Name:"mfqm:sinking_rug",Properties:{variant:"11"}} normal=[1 sinking_rug_blue] silk=[1 sinking_rug_blue]
+[16:00:27] [Server thread/INFO] [ar.ti.r2.BehaviorTests/]: R2A_PLACE sinking_rug_brown state={Name:"mfqm:sinking_rug",Properties:{variant:"12"}} normal=[1 sinking_rug_brown] silk=[1 sinking_rug_brown]
+[16:00:27] [Server thread/INFO] [ar.ti.r2.BehaviorTests/]: R2A_PLACE sinking_rug_green state={Name:"mfqm:sinking_rug",Properties:{variant:"13"}} normal=[1 sinking_rug_green] silk=[1 sinking_rug_green]
+[16:00:27] [Server thread/INFO] [ar.ti.r2.BehaviorTests/]: R2A_PLACE sinking_rug_red state={Name:"mfqm:sinking_rug",Properties:{variant:"14"}} normal=[1 sinking_rug_red] silk=[1 sinking_rug_red]
+[16:00:27] [Server thread/INFO] [ar.ti.r2.BehaviorTests/]: R2A_PLACE sinking_rug_black state={Name:"mfqm:sinking_rug",Properties:{variant:"15"}} normal=[1 sinking_rug_black] silk=[1 sinking_rug_black]
+[16:00:27] [Server thread/INFO] [ar.ti.r2.BehaviorTests/]: R2A_PLACE morass_1 state={Name:"mfqm:morass",Properties:{variant:"1"}} normal=[1 peat_item] silk=[1 morass_1]
+[16:00:27] [Server thread/INFO] [ar.ti.r2.BehaviorTests/]: R2A_PLACE morass_2 state={Name:"mfqm:morass",Properties:{variant:"2"}} normal=[1 peat_item] silk=[1 morass_2]
+[16:00:27] [Server thread/INFO] [ar.ti.r2.BehaviorTests/]: R2A_PLACE morass_3 state={Name:"mfqm:morass",Properties:{variant:"3"}} normal=[1 peat_item] silk=[1 morass_3]
+[16:00:27] [Server thread/INFO] [ar.ti.r2.BehaviorTests/]: R2A_PLACE morass_4 state={Name:"mfqm:morass",Properties:{variant:"4"}} normal=[1 peat_item] silk=[1 morass_4]
+[16:00:27] [Server thread/INFO] [ar.ti.r2.BehaviorTests/]: R2A_PLACE morass_5 state={Name:"mfqm:morass",Properties:{variant:"5"}} normal=[1 peat_item] silk=[1 morass_5]
+[16:00:27] [Server thread/INFO] [ar.ti.r2.BehaviorTests/]: R2A_PLACE morass_6 state={Name:"mfqm:morass",Properties:{variant:"6"}} normal=[1 peat_item] silk=[1 morass_6]
+[16:00:27] [Server thread/INFO] [ar.ti.r2.BehaviorTests/]: R2A_PLACE morass_7 state={Name:"mfqm:morass",Properties:{variant:"7"}} normal=[1 peat_item] silk=[1 morass_7]
+[16:00:27] [Server thread/INFO] [ar.ti.r2.BehaviorTests/]: R2A_PLACE morass_8 state={Name:"mfqm:morass",Properties:{variant:"8"}} normal=[1 peat_item] silk=[1 morass_8]
+[16:00:27] [Server thread/INFO] [ar.ti.r2.BehaviorTests/]: R2A_SOLID_BUCKET bucket_of_sand placed=Block{minecraft:sand} survivalReturned=empty_bucket
+[16:00:27] [Server thread/INFO] [ar.ti.r2.BehaviorTests/]: R2A_SOLID_BUCKET mineral_clay_bucket placed=Block{mfqm:brown_clay}[variant=1] survivalReturned=empty_bucket
+[16:00:27] [Server thread/INFO] [ar.ti.r2.BehaviorTests/]: R2A_SOLID_BUCKET brown_clay_bucket placed=Block{mfqm:brown_clay}[variant=0] survivalReturned=empty_bucket
+[16:00:27] [Server thread/INFO] [ar.ti.r2.BehaviorTests/]: R2A_FLUID bog targets=19 ticksPerTarget=100 stateNBT=unchanged drops=0 veto=pass naturalSpread=pass upgrade=pass sourceRepeat=pass pickup=pass creative=pass
+[16:00:27] [Server thread/INFO] [ar.ti.r2.BehaviorTests/]: R2A_FLUID dry_quicksand targets=19 ticksPerTarget=100 stateNBT=unchanged drops=0 veto=pass naturalSpread=pass upgrade=pass sourceRepeat=pass pickup=pass creative=pass
+[16:00:27] [Server thread/INFO] [ar.ti.r2.BehaviorTests/]: R2A_FLUID jungle_quicksand targets=19 ticksPerTarget=100 stateNBT=unchanged drops=0 veto=pass naturalSpread=pass upgrade=pass sourceRepeat=pass pickup=pass creative=pass
+[16:00:27] [Server thread/INFO] [ar.ti.r2.BehaviorTests/]: R2A_FLUID liquid_mire targets=19 ticksPerTarget=100 stateNBT=unchanged drops=0 veto=pass naturalSpread=pass upgrade=pass sourceRepeat=pass pickup=pass creative=pass
+[16:00:27] [Server thread/INFO] [ar.ti.r2.BehaviorTests/]: R2A_FLUID stable_liquid_mire targets=19 ticksPerTarget=100 stateNBT=unchanged drops=0 veto=pass naturalSpread=pass upgrade=pass sourceRepeat=pass pickup=pass creative=pass
+[16:00:27] [Server thread/INFO] [ar.ti.r2.BehaviorTests/]: R2A_FLUID sinky_liquid targets=19 ticksPerTarget=100 stateNBT=unchanged drops=0 veto=pass naturalSpread=pass upgrade=pass sourceRepeat=pass pickup=pass creative=pass
+[16:00:27] [Server thread/INFO] [ar.ti.r2.BehaviorTests/]: R2A_FLUID sinking_slime targets=19 ticksPerTarget=100 stateNBT=unchanged drops=0 veto=pass naturalSpread=pass upgrade=pass sourceRepeat=pass pickup=pass creative=pass
+[16:00:28] [Server thread/INFO] [ar.ti.r2.BehaviorTests/]: R2A_FLUID mucus targets=19 ticksPerTarget=100 stateNBT=unchanged drops=0 veto=pass naturalSpread=pass upgrade=pass sourceRepeat=pass pickup=pass creative=pass
+[16:00:28] [Server thread/INFO] [ar.ti.r2.BehaviorTests/]: R2A_FLUID tar targets=19 ticksPerTarget=100 stateNBT=unchanged drops=0 veto=pass naturalSpread=pass upgrade=pass sourceRepeat=pass pickup=pass creative=pass
+[16:00:28] [Server thread/INFO] [ar.ti.r2.BehaviorTests/]: R2A_FLUID acid targets=19 ticksPerTarget=100 stateNBT=unchanged drops=0 veto=pass naturalSpread=pass upgrade=pass sourceRepeat=pass pickup=pass creative=pass
+[16:00:28] [Server thread/INFO] [ar.ti.r2.BehaviorTests/]: R2A_FLUID slurry targets=19 ticksPerTarget=100 stateNBT=unchanged drops=0 veto=pass naturalSpread=pass upgrade=pass sourceRepeat=pass pickup=pass creative=pass
+[16:00:28] [Server thread/INFO] [ar.ti.r2.BehaviorTests/]: R2A_FLUID honey targets=19 ticksPerTarget=100 stateNBT=unchanged drops=0 veto=pass naturalSpread=pass upgrade=pass sourceRepeat=pass pickup=pass creative=pass
+[16:00:28] [Server thread/INFO] [ar.ti.r2.BehaviorTests/]: R2A_FLUID liquid_chocolate targets=19 ticksPerTarget=100 stateNBT=unchanged drops=0 veto=pass naturalSpread=pass upgrade=pass sourceRepeat=pass pickup=pass creative=pass
+[16:00:28] [Server thread/INFO] [ar.ti.mf.MfqmReborn/]: PHASE8_DRY_CHUNK chunks=4 events=443 same_state_false=12 oracle=Phase6_pure_core_not_full_native_callback
+[16:00:28] [Server thread/INFO] [ar.ti.mf.MfqmReborn/]: PHASE7_DRY_NATIVE events=401 same_state_false=12 final_cells=56
+[16:00:29] [Server thread/INFO] [minecraft/GameTestServer]: [+++_++_+++__+++++++_++_+++_+++++++++++         ]
+[16:00:31] [Server thread/INFO] [minecraft/GameTestServer]: [+++_++_+++__+++++++_++++++_+++++++++++         ]
+[16:00:32] [Server thread/INFO] [minecraft/GameTestServer]: [+++_++_++++++++++++_++++++++++++++++++         ]
+[16:00:32] [Server thread/INFO] [minecraft/GameTestServer]: [+++_++_++++++++++++_++++++++++++++++++         ]
+[16:00:33] [Server thread/INFO] [ar.ti.mf.MfqmReborn/]: MFQM_TEST_MUD_SUPPORT centerY=-55.43243456038126 edgeY=-55.29981849484167 centerDepth=3 edgeDepth=0
+[16:00:33] [Server thread/INFO] [minecraft/GameTestServer]: [+++++++++++++++++++_++++++++++++++++++         ]
+[16:00:33] [Server thread/INFO] [minecraft/GameTestBatchRunner]: Running test batch 'phase7_player:1' (1 tests)...
+[16:00:33] [Server thread/INFO] [minecraft/GameTestBatchRunner]: Running test batch 'phase7_hold:1' (1 tests)...
+[16:00:33] [Server thread/INFO] [ar.ti.mf.MfqmReborn/]: PHASE7_HOLD_TEST_ENTITY 89a71a0a-d9dd-4ce5-ab4f-231c44ad4ea9
+[16:00:33] [Server thread/INFO] [ar.ti.mf.MfqmReborn/]: PHASE7_CONTACT entity=89a71a0a-d9dd-4ce5-ab4f-231c44ad4ea9 tick=650 level=145
+[16:00:33] [Server thread/INFO] [ar.ti.mf.MfqmReborn/]: PHASE7_STUCK entity=89a71a0a-d9dd-4ce5-ab4f-231c44ad4ea9 tick=650 level=0 remaining=1 attribute=0.00924556213017752
+[16:00:34] [Server thread/INFO] [ar.ti.mf.MfqmReborn/]: PHASE7_STUCK entity=89a71a0a-d9dd-4ce5-ab4f-231c44ad4ea9 tick=651 level=0 remaining=0 attribute=0.00924556213017752
+[16:00:34] [Server thread/INFO] [ar.ti.mf.MfqmReborn/]: PHASE7_STUCK entity=89a71a0a-d9dd-4ce5-ab4f-231c44ad4ea9 tick=652 level=-1 remaining=0 attribute=0.25
+[16:00:34] [Server thread/INFO] [minecraft/GameTestBatchRunner]: Running test batch 'phase8_rollback:1' (1 tests)...
+[16:00:34] [Server thread/INFO] [ar.ti.mf.MfqmReborn/]: PHASE8_ROLLBACK_SETUP enabled=true alive=true exempt=false removed=false
+[16:00:34] [Server thread/INFO] [ar.ti.mf.MfqmReborn/]: PHASE7_CONTACT entity=c897a472-c9ba-40c2-85c9-35e070293848 tick=655 level=145
+[16:00:34] [Server thread/INFO] [ar.ti.mf.MfqmReborn/]: PHASE7_STUCK entity=c897a472-c9ba-40c2-85c9-35e070293848 tick=655 level=0 remaining=0 attribute=0.011094674556213024
+[16:00:34] [Server thread/INFO] [ar.ti.mf.MfqmReborn/]: PHASE7_CLEAR entity=c897a472-c9ba-40c2-85c9-35e070293848 tick=655 enabled=false exempt=false caller=TRANSFORMER/mfqm@0.2.0-r2a/art.tiary.mfqm.integration.StuckAdapter.disableAll(StuckAdapter.java:112)
+[16:00:34] [Server thread/INFO] [minecraft/MinecraftServer]: Experimental contact/lease/test-world entries disabled; owned leases cleared. Existing terrain is not rolled back.
+[16:00:34] [Server thread/INFO] [minecraft/GameTestBatchRunner]: Running test batch 'phase8_auto:1' (1 tests)...
+[16:00:34] [Server thread/INFO] [ar.ti.mf.MfqmReborn/]: PHASE8_AUTO entity=ef0eed74-fa33-46ca-bb93-4f02ef70279e tick=657 material=quicksand pos=176, -56, 96 entityY=-55.8071 km=0.6929000000000016 metadata=not-used above=false twoAbove=false rng=contact-projection-independent level=85
+[16:00:34] [Server thread/INFO] [ar.ti.mf.MfqmReborn/]: PHASE7_CONTACT entity=ef0eed74-fa33-46ca-bb93-4f02ef70279e tick=657 level=85
+[16:00:34] [Server thread/INFO] [ar.ti.mf.MfqmReborn/]: PHASE7_STUCK entity=ef0eed74-fa33-46ca-bb93-4f02ef70279e tick=657 level=0 remaining=0 attribute=0.02162629757785467
+[16:00:34] [Server thread/INFO] [ar.ti.mf.MfqmReborn/]: PHASE8_AUTO entity=ef0eed74-fa33-46ca-bb93-4f02ef70279e tick=658 material=quicksand pos=176, -56, 96 entityY=-55.814214199999995 km=0.685785800000005 metadata=not-used above=false twoAbove=false rng=contact-projection-independent level=86
+[16:00:34] [Server thread/INFO] [ar.ti.mf.MfqmReborn/]: PHASE7_CONTACT entity=ef0eed74-fa33-46ca-bb93-4f02ef70279e tick=658 level=86
+[16:00:34] [Server thread/INFO] [ar.ti.mf.MfqmReborn/]: PHASE7_STUCK entity=ef0eed74-fa33-46ca-bb93-4f02ef70279e tick=658 level=0 remaining=0 attribute=0.021249649380785218
+[16:00:34] [Server thread/INFO] [ar.ti.mf.MfqmReborn/]: PHASE8_AUTO entity=ef0eed74-fa33-46ca-bb93-4f02ef70279e tick=659 material=quicksand pos=176, -56, 96 entityY=-55.8213426284 km=0.6786573716000035 metadata=not-used above=false twoAbove=false rng=contact-projection-independent level=87
+[16:00:34] [Server thread/INFO] [ar.ti.mf.MfqmReborn/]: PHASE7_CONTACT entity=ef0eed74-fa33-46ca-bb93-4f02ef70279e tick=659 level=87
+[16:00:34] [Server thread/INFO] [ar.ti.mf.MfqmReborn/]: PHASE7_STUCK entity=ef0eed74-fa33-46ca-bb93-4f02ef70279e tick=659 level=0 remaining=0 attribute=0.020882755855524737
+[16:00:34] [Server thread/INFO] [ar.ti.mf.MfqmReborn/]: PHASE8_AUTO entity=ef0eed74-fa33-46ca-bb93-4f02ef70279e tick=660 material=quicksand pos=176, -56, 96 entityY=-55.8284853136568 km=0.6715146863432011 metadata=not-used above=false twoAbove=false rng=contact-projection-independent level=87
+[16:00:34] [Server thread/INFO] [ar.ti.mf.MfqmReborn/]: PHASE7_CONTACT entity=ef0eed74-fa33-46ca-bb93-4f02ef70279e tick=660 level=87
+[16:00:34] [Server thread/INFO] [ar.ti.mf.MfqmReborn/]: PHASE7_STUCK entity=ef0eed74-fa33-46ca-bb93-4f02ef70279e tick=660 level=0 remaining=0 attribute=0.020882755855524737
+[16:00:34] [Server thread/INFO] [minecraft/GameTestServer]: [+++++++++++++++++++++++++++++++++++++++++_     ]
+[16:00:34] [Server thread/INFO] [ar.ti.mf.MfqmReborn/]: PHASE8_AUTO entity=ef0eed74-fa33-46ca-bb93-4f02ef70279e tick=661 material=quicksand pos=176, -56, 96 entityY=-55.83564228428411 km=0.6643577157158873 metadata=not-used above=false twoAbove=false rng=contact-projection-independent level=88
+[16:00:34] [Server thread/INFO] [ar.ti.mf.MfqmReborn/]: PHASE7_CONTACT entity=ef0eed74-fa33-46ca-bb93-4f02ef70279e tick=661 level=88
+[16:00:34] [Server thread/INFO] [ar.ti.mf.MfqmReborn/]: PHASE7_STUCK entity=ef0eed74-fa33-46ca-bb93-4f02ef70279e tick=661 level=0 remaining=0 attribute=0.02052528304365317
+[16:00:34] [Server thread/INFO] [ar.ti.mf.MfqmReborn/]: PHASE8_AUTO_PROOF entity=ef0eed74-fa33-46ca-bb93-4f02ef70279e tick=661 amount=-0.9178988678253873
+[16:00:34] [Server thread/INFO] [ar.ti.mf.MfqmReborn/]: PHASE7_STUCK entity=ef0eed74-fa33-46ca-bb93-4f02ef70279e tick=662 level=-1 remaining=0 attribute=0.25
+[16:00:34] [Server thread/INFO] [minecraft/GameTestBatchRunner]: Running test batch 'phase7_registered:1' (1 tests)...
+[16:00:35] [Server thread/INFO] [ar.ti.mf.MfqmReborn/]: PHASE7_REGISTERED_LEASE_START enabled=true worldTick=669 updated=669 level=0 remaining=0
+[16:00:35] [Server thread/INFO] [ar.ti.mf.MfqmReborn/]: PHASE7_REGISTERED_LEASE_END enabled=true worldTick=671 no-state
+[16:00:35] [Server thread/INFO] [minecraft/GameTestBatchRunner]: Running test batch 'phase7_lease:1' (1 tests)...
+[16:00:35] [Server thread/INFO] [ar.ti.mf.MfqmReborn/]: PHASE8_LEASE_SETUP enabled=true alive=true exempt=false
+[16:00:35] [Server thread/INFO] [minecraft/GameTestBatchRunner]: Running test batch 'phase8_mixed:1' (1 tests)...
+[16:00:35] [Server thread/INFO] [minecraft/GameTestServer]: [++++++++++++++++++++++++++++++++++++++++++++_  ]
+[16:00:36] [Server thread/INFO] [minecraft/GameTestBatchRunner]: Running test batch 'phase8_visibility:1' (1 tests)...
+[16:00:36] [Server thread/INFO] [ar.ti.mf.MfqmReborn/]: PHASE8_RELEASE start=685 end=687 visible=false modifier=false
+[16:00:37] [Server thread/INFO] [minecraft/GameTestBatchRunner]: Running test batch 'phase7_motion:1' (1 tests)...
+[16:00:38] [Server thread/INFO] [minecraft/GameTestServer]: [++++++++++++++++++++++++++++++++++++++++++++++_]
+[16:00:39] [Server thread/INFO] [minecraft/GameTestServer]: [++++++++++++++++++++++++++++++++++++++++++++++_]
+[16:00:39] [Server thread/INFO] [minecraft/GameTestServer]: [+++++++++++++++++++++++++++++++++++++++++++++++]
+[16:00:39] [Server thread/INFO] [minecraft/GameTestServer]: ========= 47 GAME TESTS COMPLETE ======================
+[16:00:39] [Server thread/INFO] [minecraft/GameTestServer]: All 47 required tests passed :)
+[16:00:39] [Server thread/INFO] [minecraft/GameTestServer]: ====================================================
+[16:00:39] [Server thread/INFO] [minecraft/MinecraftServer]: Stopping server
+[16:00:39] [Server thread/INFO] [minecraft/MinecraftServer]: Saving players
+[16:00:39] [Server thread/INFO] [minecraft/MinecraftServer]: Saving worlds
+[16:00:44] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[16:00:50] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[16:00:50] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[16:00:50] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[16:00:50] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[16:00:50] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[16:00:50] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
+[16:00:51] [Server thread/ERROR] [ne.mi.fm.co.ConfigFileTypeHandler/]: Failed to remove config ./world/serverconfig/forge-server.toml from tracker!
+java.lang.NullPointerException: Cannot read field "watchedFileCount" because "watchedDir" is null
+	at com.electronwill.nightconfig.core.file.FileWatcher.removeWatch(FileWatcher.java:134) ~[core-3.6.4.jar%23110!/:?] {}
+	at net.minecraftforge.fml.config.ConfigFileTypeHandler.unload(ConfigFileTypeHandler.java:63) ~[fmlcore-1.20.1-47.2.0.jar%23185!/:?] {}
+	at net.minecraftforge.fml.config.ConfigTracker.closeConfig(ConfigTracker.java:70) ~[fmlcore-1.20.1-47.2.0.jar%23185!/:?] {}
+	at net.minecraftforge.fml.config.ConfigTracker.lambda$unloadConfigs$2(ConfigTracker.java:55) ~[fmlcore-1.20.1-47.2.0.jar%23185!/:?] {}
+	at java.lang.Iterable.forEach(Iterable.java:75) ~[?:?] {}
+	at java.util.Collections$SynchronizedCollection.forEach(Collections.java:2132) ~[?:?] {}
+	at net.minecraftforge.fml.config.ConfigTracker.unloadConfigs(ConfigTracker.java:55) ~[fmlcore-1.20.1-47.2.0.jar%23185!/:?] {}
+	at net.minecraftforge.server.ServerLifecycleHooks.handleServerStopped(ServerLifecycleHooks.java:143) ~[forge-1.20.1-47.2.0_mapped_official_1.20.1.jar%23180%23188!/:?] {re:classloading}
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:697) ~[forge-1.20.1-47.2.0_mapped_official_1.20.1.jar%23181!/:?] {re:classloading,pl:accesstransformer:B}
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:251) ~[forge-1.20.1-47.2.0_mapped_official_1.20.1.jar%23181!/:?] {re:classloading,pl:accesstransformer:B}
+	at java.lang.Thread.run(Thread.java:840) ~[?:?] {}
+[16:00:51] [Server thread/INFO] [minecraft/GameTestServer]: Game test server shutting down
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+See https://docs.gradle.org/8.1.1/userguide/command_line_interface.html#sec:command_line_warnings
+
+BUILD SUCCESSFUL in 1m 48s
+12 actionable tasks: 3 executed, 9 up-to-date

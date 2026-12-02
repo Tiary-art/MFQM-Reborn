@@ -1,0 +1,272 @@
+2026-12-01 15:59:15,788 main WARN Advanced terminal features are not available in this environment
+[15:59:15] [main/INFO] [cp.mo.mo.Launcher/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgeserver, --fml.forgeVersion, 47.2.0, --fml.mcVersion, 1.20.1, --fml.forgeGroup, net.minecraftforge, --fml.mcpVersion, 20230612.114412, nogui]
+[15:59:15] [main/INFO] [cp.mo.mo.Launcher/MODLAUNCHER]: ModLauncher 10.0.9+10.0.9+main.dcd20f30 starting: java version 17.0.21.1 by Eclipse Adoptium; OS Linux arch amd64 version 6.18.64
+[15:59:16] [main/INFO] [ne.mi.fm.lo.ImmediateWindowHandler/]: ImmediateWindowProvider not loading because launch target is forgeserver
+[15:59:16] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.5 Source=union:/workspace/r2-server/libraries/org/spongepowered/mixin/0.8.5/mixin-0.8.5.jar%2365!/ Service=ModLauncher Env=SERVER
+[15:59:17] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file /workspace/r2-server/libraries/net/minecraftforge/fmlcore/1.20.1-47.2.0/fmlcore-1.20.1-47.2.0.jar is missing mods.toml file
+[15:59:17] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file /workspace/r2-server/libraries/net/minecraftforge/javafmllanguage/1.20.1-47.2.0/javafmllanguage-1.20.1-47.2.0.jar is missing mods.toml file
+[15:59:17] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file /workspace/r2-server/libraries/net/minecraftforge/lowcodelanguage/1.20.1-47.2.0/lowcodelanguage-1.20.1-47.2.0.jar is missing mods.toml file
+[15:59:17] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file /workspace/r2-server/libraries/net/minecraftforge/mclanguage/1.20.1-47.2.0/mclanguage-1.20.1-47.2.0.jar is missing mods.toml file
+[15:59:17] [main/INFO] [ne.mi.fm.lo.mo.JarInJarDependencyLocator/]: No dependencies to load found. Skipping!
+[15:59:20] [main/INFO] [cp.mo.mo.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgeserver' with arguments [nogui]
+[15:59:35] [modloading-worker-0/INFO] [ne.mi.co.ForgeMod/FORGEMOD]: Forge mod loading, version 47.2.0, for MC 1.20.1 with MCP 20230612.114412
+[15:59:35] [modloading-worker-0/INFO] [ne.mi.co.MinecraftForge/FORGE]: MinecraftForge v47.2.0 Initialized
+[15:59:36] [modloading-worker-0/INFO] [ar.ti.mf.MfqmReborn/]: MFQM Task 003 initialized; three server-authoritative core materials, static-evidence approximation
+[15:59:37] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [forge] Starting version check at https://files.minecraftforge.net/net/minecraftforge/forge/promotions_slim.json
+[15:59:39] [main/INFO] [mojang/YggdrasilAuthenticationService]: Environment: authHost='https://authserver.mojang.com', accountsHost='https://api.mojang.com', sessionHost='https://sessionserver.mojang.com', servicesHost='https://api.minecraftservices.com', name='PROD'
+[15:59:40] [main/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'union:/workspace/r2-server/libraries/net/minecraft/server/1.20.1-20230612.114412/server-1.20.1-20230612.114412-srg.jar%23105!/assets/.mcassetsroot' uses unexpected schema
+[15:59:40] [main/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'union:/workspace/r2-server/libraries/net/minecraft/server/1.20.1-20230612.114412/server-1.20.1-20230612.114412-srg.jar%23105!/data/.mcassetsroot' uses unexpected schema
+[15:59:42] [Forge Version Check/WARN] [ne.mi.fm.VersionChecker/]: Failed to process update information
+java.net.ConnectException: null
+	at jdk.internal.net.http.HttpClientImpl.send(HttpClientImpl.java:900) ~[java.net.http:?] {}
+	at jdk.internal.net.http.HttpClientFacade.send(HttpClientFacade.java:133) ~[java.net.http:?] {}
+	at net.minecraftforge.fml.VersionChecker$1.openUrlString(VersionChecker.java:139) ~[fmlcore-1.20.1-47.2.0.jar%23106!/:?] {}
+	at net.minecraftforge.fml.VersionChecker$1.process(VersionChecker.java:177) ~[fmlcore-1.20.1-47.2.0.jar%23106!/:?] {}
+	at java.lang.Iterable.forEach(Iterable.java:75) ~[?:?] {}
+	at net.minecraftforge.fml.VersionChecker$1.run(VersionChecker.java:114) ~[fmlcore-1.20.1-47.2.0.jar%23106!/:?] {}
+Caused by: java.net.ConnectException
+	at jdk.internal.net.http.common.Utils.toConnectException(Utils.java:1107) ~[java.net.http:?] {}
+	at jdk.internal.net.http.PlainHttpConnection.connectAsync(PlainHttpConnection.java:203) ~[java.net.http:?] {}
+	at jdk.internal.net.http.PlainHttpConnection.checkRetryConnect(PlainHttpConnection.java:238) ~[java.net.http:?] {}
+	at jdk.internal.net.http.PlainHttpConnection.lambda$connectAsync$1(PlainHttpConnection.java:214) ~[java.net.http:?] {}
+	at java.util.concurrent.CompletableFuture.uniHandle(CompletableFuture.java:934) ~[?:?] {}
+	at java.util.concurrent.CompletableFuture$UniHandle.tryFire(CompletableFuture.java:911) ~[?:?] {}
+	at java.util.concurrent.CompletableFuture.postComplete(CompletableFuture.java:510) ~[?:?] {}
+	at java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1773) ~[?:?] {}
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136) ~[?:?] {}
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635) ~[?:?] {}
+	at java.lang.Thread.run(Thread.java:840) ~[?:?] {}
+Caused by: java.nio.channels.ClosedChannelException
+	at sun.nio.ch.SocketChannelImpl.ensureOpen(SocketChannelImpl.java:195) ~[?:?] {}
+	at sun.nio.ch.SocketChannelImpl.beginConnect(SocketChannelImpl.java:760) ~[?:?] {}
+	at sun.nio.ch.SocketChannelImpl.connect(SocketChannelImpl.java:848) ~[?:?] {}
+	at jdk.internal.net.http.PlainHttpConnection.lambda$connectAsync$0(PlainHttpConnection.java:187) ~[java.net.http:?] {}
+	at java.security.AccessController.doPrivileged(AccessController.java:569) ~[?:?] {}
+	at jdk.internal.net.http.PlainHttpConnection.connectAsync(PlainHttpConnection.java:189) ~[java.net.http:?] {}
+	at jdk.internal.net.http.PlainHttpConnection.checkRetryConnect(PlainHttpConnection.java:238) ~[java.net.http:?] {}
+	at jdk.internal.net.http.PlainHttpConnection.lambda$connectAsync$1(PlainHttpConnection.java:214) ~[java.net.http:?] {}
+	at java.util.concurrent.CompletableFuture.uniHandle(CompletableFuture.java:934) ~[?:?] {}
+	at java.util.concurrent.CompletableFuture$UniHandle.tryFire(CompletableFuture.java:911) ~[?:?] {}
+	at java.util.concurrent.CompletableFuture.postComplete(CompletableFuture.java:510) ~[?:?] {}
+	at java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1773) ~[?:?] {}
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136) ~[?:?] {}
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635) ~[?:?] {}
+	at java.lang.Thread.run(Thread.java:840) ~[?:?] {}
+[15:59:44] [Yggdrasil Key Fetcher/ERROR] [mojang/YggdrasilServicesKeyInfo]: Failed to request yggdrasil public key
+com.mojang.authlib.exceptions.AuthenticationUnavailableException: Cannot contact authentication server
+	at com.mojang.authlib.yggdrasil.YggdrasilAuthenticationService.makeRequest(YggdrasilAuthenticationService.java:119) ~[authlib-4.0.43.jar%2375!/:?] {}
+	at com.mojang.authlib.yggdrasil.YggdrasilAuthenticationService.makeRequest(YggdrasilAuthenticationService.java:91) ~[authlib-4.0.43.jar%2375!/:?] {}
+	at com.mojang.authlib.yggdrasil.YggdrasilServicesKeyInfo.fetch(YggdrasilServicesKeyInfo.java:94) ~[authlib-4.0.43.jar%2375!/:?] {}
+	at com.mojang.authlib.yggdrasil.YggdrasilServicesKeyInfo.lambda$get$1(YggdrasilServicesKeyInfo.java:81) ~[authlib-4.0.43.jar%2375!/:?] {}
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539) ~[?:?] {}
+	at java.util.concurrent.FutureTask.runAndReset(FutureTask.java:305) ~[?:?] {}
+	at java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:305) ~[?:?] {}
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136) ~[?:?] {}
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635) ~[?:?] {}
+	at java.lang.Thread.run(Thread.java:840) ~[?:?] {}
+Caused by: java.net.ConnectException: Connection refused
+	at sun.nio.ch.Net.pollConnect(Native Method) ~[?:?] {}
+	at sun.nio.ch.Net.pollConnectNow(Net.java:684) ~[?:?] {}
+	at sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:554) ~[?:?] {}
+	at sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:602) ~[?:?] {}
+	at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:351) ~[?:?] {}
+	at java.net.Socket.connect(Socket.java:633) ~[?:?] {}
+	at sun.security.ssl.SSLSocketImpl.connect(SSLSocketImpl.java:304) ~[?:?] {}
+	at sun.net.NetworkClient.doConnect(NetworkClient.java:178) ~[?:?] {}
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:541) ~[?:?] {}
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:646) ~[?:?] {}
+	at sun.net.www.protocol.https.HttpsClient.<init>(HttpsClient.java:267) ~[?:?] {}
+	at sun.net.www.protocol.https.HttpsClient.New(HttpsClient.java:381) ~[?:?] {}
+	at sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.getNewHttpClient(AbstractDelegateHttpsURLConnection.java:196) ~[?:?] {}
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1310) ~[?:?] {}
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1151) ~[?:?] {}
+	at sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:1080) ~[?:?] {}
+	at sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.connect(AbstractDelegateHttpsURLConnection.java:181) ~[?:?] {}
+	at sun.net.www.protocol.http.HttpURLConnection.getInputStream0(HttpURLConnection.java:1719) ~[?:?] {}
+	at sun.net.www.protocol.http.HttpURLConnection.getInputStream(HttpURLConnection.java:1644) ~[?:?] {}
+	at sun.net.www.protocol.https.HttpsURLConnectionImpl.getInputStream(HttpsURLConnectionImpl.java:224) ~[?:?] {}
+	at com.mojang.authlib.HttpAuthenticationService.performGetRequest(HttpAuthenticationService.java:140) ~[authlib-4.0.43.jar%2375!/:?] {}
+	at com.mojang.authlib.yggdrasil.YggdrasilAuthenticationService.makeRequest(YggdrasilAuthenticationService.java:96) ~[authlib-4.0.43.jar%2375!/:?] {}
+	... 9 more
+[15:59:46] [main/INFO] [minecraft/RecipeManager]: Loaded 7 recipes
+[15:59:47] [main/INFO] [minecraft/AdvancementList]: Loaded 1271 advancements
+[15:59:48] [Server thread/INFO] [minecraft/DedicatedServer]: Starting minecraft server version 1.20.1
+[15:59:48] [Server thread/INFO] [minecraft/DedicatedServer]: Loading properties
+[15:59:48] [Server thread/INFO] [minecraft/DedicatedServer]: Default game type: CREATIVE
+[15:59:48] [Server thread/INFO] [minecraft/MinecraftServer]: Generating keypair
+[15:59:48] [Server thread/INFO] [minecraft/DedicatedServer]: Starting Minecraft server on 127.0.0.1:25589
+[15:59:48] [Server thread/INFO] [minecraft/ServerConnectionListener]: Using epoll channel type
+[15:59:49] [Server thread/WARN] [minecraft/DedicatedServer]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[15:59:49] [Server thread/WARN] [minecraft/DedicatedServer]: The server will make no attempt to authenticate usernames. Beware.
+[15:59:49] [Server thread/WARN] [minecraft/DedicatedServer]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[15:59:49] [Server thread/WARN] [minecraft/DedicatedServer]: To change this, set "online-mode" to "true" in the server.properties file.
+[15:59:49] [Server thread/INFO] [minecraft/DedicatedServer]: Preparing level "R11Test"
+[15:59:50] [Server thread/INFO] [minecraft/MinecraftServer]: Preparing start region for dimension minecraft:overworld
+[15:59:56] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[15:59:56] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[15:59:56] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[15:59:56] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[15:59:56] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[15:59:56] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[15:59:56] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[15:59:56] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[15:59:56] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[15:59:56] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[15:59:56] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[15:59:56] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[15:59:56] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[15:59:56] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[15:59:57] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[15:59:57] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[15:59:58] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[15:59:58] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[15:59:59] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[15:59:59] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[16:00:00] [Server thread/INFO] [minecraft/LoggerChunkProgressListener]: Time elapsed: 10315 ms
+[16:00:00] [Server thread/INFO] [minecraft/DedicatedServer]: Done (11.196s)! For help, type "help"
+[16:00:00] [Server thread/INFO] [ne.mi.se.pe.PermissionAPI/]: Successfully initialized permission handler forge:default_handler
+[16:00:01] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] MIGRATED_DEPTH_2
+[16:00:01] [Server thread/INFO] [minecraft/MinecraftServer]: 1, 90, 0 has the following block data: [{Slot: 0b, id: "mfqm:mud", Count: 3b, tag: {BlockStateTag: {depth: "2"}}}, {Slot: 1b, id: "mfqm:blossom_7", Count: 2b, tag: {r2a_old: 1b}}, {Slot: 2b, id: "mfqm:bog_bucket", Count: 1b}]
+[16:00:03] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 2032ms or 40 ticks behind
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:mud mfqm:mud[depth=0]
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:mud mfqm:mud[depth=1]
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:mud mfqm:mud[depth=2]
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:mud mfqm:mud[depth=3]
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:bog mfqm:bog
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:soft_snow mfqm:soft_snow[variant=0]
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:soft_ash mfqm:soft_snow[variant=1]
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:dry_quicksand mfqm:dry_quicksand
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:soft_quicksand mfqm:soft_quicksand
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:morass mfqm:morass[variant=0]
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:morass_1 mfqm:morass[variant=1]
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:morass_2 mfqm:morass[variant=2]
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:morass_3 mfqm:morass[variant=3]
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:morass_4 mfqm:morass[variant=4]
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:morass_5 mfqm:morass[variant=5]
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:morass_6 mfqm:morass[variant=6]
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:morass_7 mfqm:morass[variant=7]
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:morass_8 mfqm:morass[variant=8]
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:wet_peat mfqm:wet_peat
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:h_peat mfqm:h_peat
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:brown_clay mfqm:brown_clay[variant=0]
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:mineral_clay mfqm:brown_clay[variant=1]
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:wax mfqm:wax
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:quicksand mfqm:quicksand
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:sandstone_trap mfqm:sandstone_trap
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:jungle_quicksand mfqm:jungle_quicksand
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:liquid_mire mfqm:liquid_mire
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:stable_liquid_mire mfqm:stable_liquid_mire
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:sinky_liquid mfqm:sinky_liquid
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:sinking_slime mfqm:sinking_slime
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:mucus mfqm:mucus
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:mire mfqm:mire
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:moor mfqm:moor
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:hardened_clay mfqm:hardened_clay
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:sinking_clay mfqm:sinking_clay
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:tangle_root_moss mfqm:tangle_root_moss
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:dense_webbing mfqm:dense_webbing
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:tar mfqm:tar
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:larvae mfqm:larvae
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:corrupted_sand mfqm:corrupted_sand
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:swallowing_flesh mfqm:swallowing_flesh
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:acid mfqm:acid
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:slurry mfqm:slurry
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:gas mfqm:gas
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:soft_gravel mfqm:soft_gravel[variant=0]
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:soft_gravel_1 mfqm:soft_gravel[variant=1]
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:honey mfqm:honey
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:solid_honey mfqm:solid_honey
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:honeycomb mfqm:honeycomb[variant=0]
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:honeycomb_empty mfqm:honeycomb[variant=1]
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:honeycomb_filled mfqm:honeycomb[variant=2]
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:liquid_chocolate mfqm:liquid_chocolate
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:chocolate mfqm:chocolate
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:sinking_rug mfqm:sinking_rug[variant=0]
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:sinking_rug_orange mfqm:sinking_rug[variant=1]
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:sinking_rug_magenta mfqm:sinking_rug[variant=2]
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:sinking_rug_light_blue mfqm:sinking_rug[variant=3]
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:sinking_rug_yellow mfqm:sinking_rug[variant=4]
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:sinking_rug_lime mfqm:sinking_rug[variant=5]
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:sinking_rug_pink mfqm:sinking_rug[variant=6]
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:sinking_rug_gray mfqm:sinking_rug[variant=7]
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:sinking_rug_light_gray mfqm:sinking_rug[variant=8]
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:sinking_rug_cyan mfqm:sinking_rug[variant=9]
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:sinking_rug_purple mfqm:sinking_rug[variant=10]
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:sinking_rug_blue mfqm:sinking_rug[variant=11]
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:sinking_rug_brown mfqm:sinking_rug[variant=12]
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:sinking_rug_green mfqm:sinking_rug[variant=13]
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:sinking_rug_red mfqm:sinking_rug[variant=14]
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:sinking_rug_black mfqm:sinking_rug[variant=15]
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:lure_block mfqm:lure_block
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:blossom mfqm:blossom[variant=0]
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:blossom_1 mfqm:blossom[variant=1]
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:blossom_2 mfqm:blossom[variant=2]
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:blossom_3 mfqm:blossom[variant=3]
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:blossom_4 mfqm:blossom[variant=4]
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:blossom_5 mfqm:blossom[variant=5]
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:blossom_6 mfqm:blossom[variant=6]
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:blossom_7 mfqm:blossom[variant=7]
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:blossom_8 mfqm:blossom[variant=8]
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:blossom_9 mfqm:blossom[variant=9]
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:blossom_10 mfqm:blossom[variant=10]
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:blossom_11 mfqm:blossom[variant=11]
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:blossom_slab mfqm:blossom_slab[variant=0,type=top]
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:blossom_slab_1 mfqm:blossom_slab[variant=1,type=bottom]
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:blossom_slab_2 mfqm:blossom_slab[variant=2,type=bottom]
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:blossom_slab_3 mfqm:blossom_slab[variant=3,type=bottom]
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:blossom_slab_4 mfqm:blossom_slab[variant=4,type=bottom]
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:blossom_slab_5 mfqm:blossom_slab[variant=5,type=bottom]
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:temp_vore mfqm:temp_vore
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:meat_wall mfqm:meat_wall[variant=0]
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:meat_wall_1 mfqm:meat_wall[variant=1]
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:meat_wall_2 mfqm:meat_wall[variant=2]
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:meat_wall_3 mfqm:meat_wall[variant=3]
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:meat_wall_4 mfqm:meat_wall[variant=4]
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:meat_wall_5 mfqm:meat_wall[variant=5]
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:meat_wall_6 mfqm:meat_wall[variant=6]
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:meat_wall_7 mfqm:meat_wall[variant=7]
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:meat_wall_8 mfqm:meat_wall[variant=8]
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:meat_wall_9 mfqm:meat_wall[variant=9]
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:meat_wall_10 mfqm:meat_wall[variant=10]
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:temp_meat mfqm:temp_meat
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:wax_wood mfqm:wax_wood[variant=0]
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:wax_wood_4 mfqm:wax_wood[variant=4]
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:custom_lily_pad mfqm:custom_lily_pad
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:moor_grass mfqm:moor_grass
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:tendrils mfqm:tendrils
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_DISK mfqm:leaves_pile mfqm:leaves_pile
+[16:00:08] [Server thread/INFO] [minecraft/MinecraftServer]: Text Display has the following entity data: '{"text":"honeycomb_filled | mfqm:honeycomb[variant=2]"}'
+[16:00:09] [Server thread/INFO] [minecraft/MinecraftServer]: Changed the block at 3, 102, 3
+[16:00:09] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_FIELD_ABORT occupied, changed, or unloaded
+[16:00:09] [Server thread/INFO] [minecraft/MinecraftServer]: Executed 19199 command(s) from function 'r2a:clean_confirm'
+[16:00:09] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_CLEAN_REFUSED_CHANGED
+[16:00:09] [Server thread/INFO] [minecraft/MinecraftServer]: Changed the block at 3, 102, 3
+[16:00:10] [Server thread/INFO] [minecraft/MinecraftServer]: [Not Secure] [Server] R2A_FIELD_CLEANED
+[16:00:10] [Server thread/INFO] [minecraft/MinecraftServer]: Executed 19728 command(s) from function 'r2a:clean_confirm'
+[16:00:10] [Server thread/INFO] [minecraft/MinecraftServer]: Storage r2a:lab has the following contents: {}
+[16:01:17] [Server thread/INFO] [minecraft/PlayerList]: R2Audit[/127.0.0.1:59604] logged in with entity id 121 at (7.5, -60.0, -7.5)
+[16:01:17] [Server thread/INFO] [minecraft/MinecraftServer]: R2Audit joined the game
+[16:01:21] [Server thread/INFO] [ar.ti.r2.ReleaseScenario/]: R2A_RELEASE BEFORE tick=60 pos=BlockPos{x=8, y=94, z=8} block=Block{mfqm:bog}[level=2] fluid=art.tiary.mfqm.content.SafeMaterialFluid$Moving@4fa78886[falling=false,level=6] source=false occupiedByBE=false sample=Block{minecraft:air}
+[16:01:23] [Server thread/INFO] [ar.ti.r2.ReleaseScenario/]: R2A_RELEASE AFTER tick=110 pos=BlockPos{x=8, y=94, z=8} block=Block{mfqm:bog}[level=2] source=false front=Block{r2afixture:wire} sample=Block{minecraft:air} held=1 bog_bucket
+[16:03:09] [Server thread/INFO] [minecraft/ServerGamePacketListenerImpl]: R2Audit lost connection: Disconnected
+[16:03:09] [Server thread/INFO] [minecraft/MinecraftServer]: R2Audit left the game
+[16:03:09] [Server thread/INFO] [minecraft/MinecraftServer]: Saving the game (this may take a moment!)
+[16:03:09] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (R11Test): All chunks are saved
+[16:03:09] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[16:03:09] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[16:03:09] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (lab): All chunks are saved
+[16:03:09] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
+[16:03:09] [Server thread/INFO] [minecraft/MinecraftServer]: Saved the game
+[16:03:09] [Server thread/INFO] [minecraft/MinecraftServer]: Stopping the server
+[16:03:09] [Server thread/INFO] [minecraft/MinecraftServer]: Stopping server
+[16:03:09] [Server thread/INFO] [minecraft/MinecraftServer]: Saving players
+[16:03:09] [Server thread/INFO] [minecraft/MinecraftServer]: Saving worlds
+[16:03:15] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[R11Test]'/minecraft:overworld
+[16:03:17] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[R11Test]'/minecraft:the_nether
+[16:03:17] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[R11Test]'/minecraft:the_end
+[16:03:17] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[R11Test]'/r2a:lab
+[16:03:17] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (R11Test): All chunks are saved
+[16:03:17] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[16:03:17] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[16:03:17] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (lab): All chunks are saved
+[16:03:17] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved

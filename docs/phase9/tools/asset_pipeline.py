@@ -24,7 +24,7 @@ def png_info(data,sidecar=None):
 def source_for(spec):
  p=ROOT/'research/original-phase3/evidence/source'/(spec['legacy_class']+'.cfr.txt')
  return p if p.exists()else None
-def plan(jar, r11=False):
+def plan(jar, r11=False, r2a=False):
  output={};mapping=[];inventory=[];bindings={};catalog=json.loads((ROOT/'forge-1.20.1/src/main/resources/data/mfqm/legacy_block_catalog.json').read_text(encoding='utf-8'))
  with zipfile.ZipFile(jar)as z:
   names=set(z.namelist());target_sources={}
@@ -84,10 +84,14 @@ def plan(jar, r11=False):
   from private_models import overlay
   catalog_path=ROOT/'forge-1.20.1/src/main/resources/data/mfqm/r1_content.json'
   overlay(z,json.loads(catalog_path.read_text(encoding='utf-8')),output)
-  if r11:
+  if r11 or r2a:
    sys.path.insert(0,str(ROOT/'reconstruction/tooling/r1_1'))
    from appearance import overlay as visible_overlay
    visible_overlay(z,output)
+  if r2a:
+   sys.path.insert(0,str(ROOT/"reconstruction/tooling/r2a"))
+   from variant_resources import private_overlay
+   private_overlay(output)
   output['assets/mfqm/original_texture_bindings.json']=jsonbytes({'mode':'PRIVATE_ORIGINAL_ASSETS_BUILD','original_jar_sha256':EXPECTED,'fluids':bindings})
  for row in inventory:
   original=row['original_path'];base=original[:-7]if original.endswith('.mcmeta')else original
@@ -106,7 +110,7 @@ def write_csv(path,rows):
  keys=list(dict.fromkeys(k for row in rows for k in row));path.parent.mkdir(parents=True,exist_ok=True)
  with path.open('w',newline='',encoding='utf-8')as f:w=csv.DictWriter(f,fieldnames=keys,lineterminator='\n');w.writeheader();w.writerows(rows)
 def main():
- ap=argparse.ArgumentParser(description=__doc__);ap.add_argument('--jar',type=Path,default=os.environ.get('MFQM_ORIGINAL_JAR'));ap.add_argument('--output',type=Path,default=ROOT/'local-original-assets/resources');ap.add_argument('--dry-run',action='store_true');ap.add_argument('--verify',action='store_true');ap.add_argument('--clean-generated',action='store_true');ap.add_argument('--audit',action='store_true');ap.add_argument('--r1-1',action='store_true',dest='r11');a=ap.parse_args();dest=output_root(a.output);manifest=dest/'.mfqm-import-manifest.json';prior=json.loads(manifest.read_text(encoding='utf-8'))if manifest.exists()else{'files':{}}
+ ap=argparse.ArgumentParser(description=__doc__);ap.add_argument('--jar',type=Path,default=os.environ.get('MFQM_ORIGINAL_JAR'));ap.add_argument('--output',type=Path,default=ROOT/'local-original-assets/resources');ap.add_argument('--dry-run',action='store_true');ap.add_argument('--verify',action='store_true');ap.add_argument('--clean-generated',action='store_true');ap.add_argument('--audit',action='store_true');ap.add_argument('--r1-1',action='store_true',dest='r11');ap.add_argument('--r2a',action='store_true');a=ap.parse_args();dest=output_root(a.output);manifest=dest/'.mfqm-import-manifest.json';prior=json.loads(manifest.read_text(encoding='utf-8'))if manifest.exists()else{'files':{}}
  # Validate every registered path before reading or deleting any generated file.
  for rel in prior['files']:
   p=PurePosixPath(rel)
@@ -126,7 +130,7 @@ def main():
  if a.jar is None:ap.error('BLOCKED_PRIVATE_INPUT: supply --jar or MFQM_ORIGINAL_JAR')
  jar=Path(a.jar).resolve();before=sha(jar.read_bytes())
  if before!=EXPECTED:raise ValueError('Original JAR SHA mismatch; no substitute assets accepted')
- files,inventory,mapping=plan(jar,a.r11)
+ files,inventory,mapping=plan(jar,a.r11,a.r2a)
  if a.audit:
   write_csv(ROOT/'docs/phase9/ORIGINAL_ASSET_INVENTORY.csv',inventory);write_csv(ROOT/'docs/phase9/TEXTURE_MAPPING.csv',mapping)
  # All target IDs must use modern lowercase paths, and every generated mfqm texture reference must resolve.
