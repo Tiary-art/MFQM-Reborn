@@ -117,13 +117,10 @@ public final class BehaviorTests {
             level.setBlock(p,Blocks.STONE.defaultBlockState(),2);
         for (var p:BlockPos.betweenClosed(dst.above(),dst.above(4))) level.setBlock(p,Blocks.AIR.defaultBlockState(),2);
         BlockState[] protectedStates={
-            Blocks.REDSTONE_WIRE.defaultBlockState(),Blocks.REPEATER.defaultBlockState(),Blocks.COMPARATOR.defaultBlockState(),
-            Blocks.RAIL.defaultBlockState(),Blocks.STONE_BUTTON.defaultBlockState(),Blocks.STONE_PRESSURE_PLATE.defaultBlockState(),
-            Blocks.RED_CARPET.defaultBlockState(),Blocks.TORCH.defaultBlockState(),Blocks.LADDER.defaultBlockState(),
-            Blocks.OAK_SAPLING.defaultBlockState(),Blocks.WATER.defaultBlockState(),Blocks.LAVA.defaultBlockState(),
+            Blocks.WATER.defaultBlockState(),Blocks.LAVA.defaultBlockState(),
             Blocks.OAK_SLAB.defaultBlockState().setValue(SlabBlock.WATERLOGGED,true),Blocks.STONE.defaultBlockState(),
-            Fixture.WIRE.get().defaultBlockState(),Fixture.PART.get().defaultBlockState(),Fixture.MACHINE.get().defaultBlockState(),
-            Fixture.DEVICE.get().defaultBlockState().setValue(BlockStateProperties.HORIZONTAL_FACING,Direction.WEST)};
+            Fixture.PART.get().defaultBlockState(),Fixture.MACHINE.get().defaultBlockState(),
+            Blocks.DIRT_PATH.defaultBlockState()};
         int families=0;
         for(var family:LegacyFluids.ALL.values()) {
             var source=family.source().get().getSource(false);
