@@ -1,248 +1,729 @@
-family,target,exposure,observed,preservation,result,evidence
-mfqm:bog,minecraft:redstone_wire,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID bog
-mfqm:bog,minecraft:repeater,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID bog
-mfqm:bog,minecraft:comparator,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,full before/after tag,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID bog
-mfqm:bog,minecraft:rail,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID bog
-mfqm:bog,minecraft:stone_button,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID bog
-mfqm:bog,minecraft:stone_pressure_plate,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID bog
-mfqm:bog,minecraft:red_carpet,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID bog
-mfqm:bog,minecraft:torch,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID bog
-mfqm:bog,minecraft:ladder,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID bog
-mfqm:bog,minecraft:oak_sapling,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID bog
-mfqm:bog,minecraft:water,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID bog
-mfqm:bog,minecraft:lava,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID bog
-mfqm:bog,minecraft:oak_slab[waterlogged=true],100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID bog
-mfqm:bog,minecraft:stone,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID bog
-mfqm:bog,r2afixture:wire,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID bog
-mfqm:bog,r2afixture:assembly_part,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID bog
-mfqm:bog,r2afixture:machine,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,full before/after tag,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID bog
-mfqm:bog,r2afixture:device[facing=west],100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID bog
-mfqm:bog,mfqm:tar,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID bog
-mfqm:dry_quicksand,minecraft:redstone_wire,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID dry_quicksand
-mfqm:dry_quicksand,minecraft:repeater,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID dry_quicksand
-mfqm:dry_quicksand,minecraft:comparator,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,full before/after tag,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID dry_quicksand
-mfqm:dry_quicksand,minecraft:rail,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID dry_quicksand
-mfqm:dry_quicksand,minecraft:stone_button,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID dry_quicksand
-mfqm:dry_quicksand,minecraft:stone_pressure_plate,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID dry_quicksand
-mfqm:dry_quicksand,minecraft:red_carpet,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID dry_quicksand
-mfqm:dry_quicksand,minecraft:torch,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID dry_quicksand
-mfqm:dry_quicksand,minecraft:ladder,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID dry_quicksand
-mfqm:dry_quicksand,minecraft:oak_sapling,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID dry_quicksand
-mfqm:dry_quicksand,minecraft:water,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID dry_quicksand
-mfqm:dry_quicksand,minecraft:lava,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID dry_quicksand
-mfqm:dry_quicksand,minecraft:oak_slab[waterlogged=true],100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID dry_quicksand
-mfqm:dry_quicksand,minecraft:stone,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID dry_quicksand
-mfqm:dry_quicksand,r2afixture:wire,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID dry_quicksand
-mfqm:dry_quicksand,r2afixture:assembly_part,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID dry_quicksand
-mfqm:dry_quicksand,r2afixture:machine,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,full before/after tag,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID dry_quicksand
-mfqm:dry_quicksand,r2afixture:device[facing=west],100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID dry_quicksand
-mfqm:dry_quicksand,mfqm:bog,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID dry_quicksand
-mfqm:jungle_quicksand,minecraft:redstone_wire,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID jungle_quicksand
-mfqm:jungle_quicksand,minecraft:repeater,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID jungle_quicksand
-mfqm:jungle_quicksand,minecraft:comparator,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,full before/after tag,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID jungle_quicksand
-mfqm:jungle_quicksand,minecraft:rail,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID jungle_quicksand
-mfqm:jungle_quicksand,minecraft:stone_button,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID jungle_quicksand
-mfqm:jungle_quicksand,minecraft:stone_pressure_plate,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID jungle_quicksand
-mfqm:jungle_quicksand,minecraft:red_carpet,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID jungle_quicksand
-mfqm:jungle_quicksand,minecraft:torch,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID jungle_quicksand
-mfqm:jungle_quicksand,minecraft:ladder,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID jungle_quicksand
-mfqm:jungle_quicksand,minecraft:oak_sapling,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID jungle_quicksand
-mfqm:jungle_quicksand,minecraft:water,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID jungle_quicksand
-mfqm:jungle_quicksand,minecraft:lava,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID jungle_quicksand
-mfqm:jungle_quicksand,minecraft:oak_slab[waterlogged=true],100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID jungle_quicksand
-mfqm:jungle_quicksand,minecraft:stone,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID jungle_quicksand
-mfqm:jungle_quicksand,r2afixture:wire,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID jungle_quicksand
-mfqm:jungle_quicksand,r2afixture:assembly_part,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID jungle_quicksand
-mfqm:jungle_quicksand,r2afixture:machine,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,full before/after tag,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID jungle_quicksand
-mfqm:jungle_quicksand,r2afixture:device[facing=west],100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID jungle_quicksand
-mfqm:jungle_quicksand,mfqm:bog,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID jungle_quicksand
-mfqm:liquid_mire,minecraft:redstone_wire,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID liquid_mire
-mfqm:liquid_mire,minecraft:repeater,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID liquid_mire
-mfqm:liquid_mire,minecraft:comparator,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,full before/after tag,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID liquid_mire
-mfqm:liquid_mire,minecraft:rail,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID liquid_mire
-mfqm:liquid_mire,minecraft:stone_button,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID liquid_mire
-mfqm:liquid_mire,minecraft:stone_pressure_plate,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID liquid_mire
-mfqm:liquid_mire,minecraft:red_carpet,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID liquid_mire
-mfqm:liquid_mire,minecraft:torch,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID liquid_mire
-mfqm:liquid_mire,minecraft:ladder,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID liquid_mire
-mfqm:liquid_mire,minecraft:oak_sapling,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID liquid_mire
-mfqm:liquid_mire,minecraft:water,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID liquid_mire
-mfqm:liquid_mire,minecraft:lava,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID liquid_mire
-mfqm:liquid_mire,minecraft:oak_slab[waterlogged=true],100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID liquid_mire
-mfqm:liquid_mire,minecraft:stone,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID liquid_mire
-mfqm:liquid_mire,r2afixture:wire,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID liquid_mire
-mfqm:liquid_mire,r2afixture:assembly_part,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID liquid_mire
-mfqm:liquid_mire,r2afixture:machine,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,full before/after tag,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID liquid_mire
-mfqm:liquid_mire,r2afixture:device[facing=west],100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID liquid_mire
-mfqm:liquid_mire,mfqm:bog,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID liquid_mire
-mfqm:stable_liquid_mire,minecraft:redstone_wire,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID stable_liquid_mire
-mfqm:stable_liquid_mire,minecraft:repeater,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID stable_liquid_mire
-mfqm:stable_liquid_mire,minecraft:comparator,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,full before/after tag,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID stable_liquid_mire
-mfqm:stable_liquid_mire,minecraft:rail,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID stable_liquid_mire
-mfqm:stable_liquid_mire,minecraft:stone_button,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID stable_liquid_mire
-mfqm:stable_liquid_mire,minecraft:stone_pressure_plate,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID stable_liquid_mire
-mfqm:stable_liquid_mire,minecraft:red_carpet,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID stable_liquid_mire
-mfqm:stable_liquid_mire,minecraft:torch,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID stable_liquid_mire
-mfqm:stable_liquid_mire,minecraft:ladder,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID stable_liquid_mire
-mfqm:stable_liquid_mire,minecraft:oak_sapling,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID stable_liquid_mire
-mfqm:stable_liquid_mire,minecraft:water,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID stable_liquid_mire
-mfqm:stable_liquid_mire,minecraft:lava,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID stable_liquid_mire
-mfqm:stable_liquid_mire,minecraft:oak_slab[waterlogged=true],100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID stable_liquid_mire
-mfqm:stable_liquid_mire,minecraft:stone,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID stable_liquid_mire
-mfqm:stable_liquid_mire,r2afixture:wire,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID stable_liquid_mire
-mfqm:stable_liquid_mire,r2afixture:assembly_part,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID stable_liquid_mire
-mfqm:stable_liquid_mire,r2afixture:machine,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,full before/after tag,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID stable_liquid_mire
-mfqm:stable_liquid_mire,r2afixture:device[facing=west],100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID stable_liquid_mire
-mfqm:stable_liquid_mire,mfqm:bog,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID stable_liquid_mire
-mfqm:sinky_liquid,minecraft:redstone_wire,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID sinky_liquid
-mfqm:sinky_liquid,minecraft:repeater,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID sinky_liquid
-mfqm:sinky_liquid,minecraft:comparator,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,full before/after tag,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID sinky_liquid
-mfqm:sinky_liquid,minecraft:rail,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID sinky_liquid
-mfqm:sinky_liquid,minecraft:stone_button,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID sinky_liquid
-mfqm:sinky_liquid,minecraft:stone_pressure_plate,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID sinky_liquid
-mfqm:sinky_liquid,minecraft:red_carpet,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID sinky_liquid
-mfqm:sinky_liquid,minecraft:torch,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID sinky_liquid
-mfqm:sinky_liquid,minecraft:ladder,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID sinky_liquid
-mfqm:sinky_liquid,minecraft:oak_sapling,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID sinky_liquid
-mfqm:sinky_liquid,minecraft:water,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID sinky_liquid
-mfqm:sinky_liquid,minecraft:lava,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID sinky_liquid
-mfqm:sinky_liquid,minecraft:oak_slab[waterlogged=true],100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID sinky_liquid
-mfqm:sinky_liquid,minecraft:stone,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID sinky_liquid
-mfqm:sinky_liquid,r2afixture:wire,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID sinky_liquid
-mfqm:sinky_liquid,r2afixture:assembly_part,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID sinky_liquid
-mfqm:sinky_liquid,r2afixture:machine,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,full before/after tag,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID sinky_liquid
-mfqm:sinky_liquid,r2afixture:device[facing=west],100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID sinky_liquid
-mfqm:sinky_liquid,mfqm:bog,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID sinky_liquid
-mfqm:sinking_slime,minecraft:redstone_wire,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID sinking_slime
-mfqm:sinking_slime,minecraft:repeater,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID sinking_slime
-mfqm:sinking_slime,minecraft:comparator,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,full before/after tag,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID sinking_slime
-mfqm:sinking_slime,minecraft:rail,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID sinking_slime
-mfqm:sinking_slime,minecraft:stone_button,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID sinking_slime
-mfqm:sinking_slime,minecraft:stone_pressure_plate,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID sinking_slime
-mfqm:sinking_slime,minecraft:red_carpet,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID sinking_slime
-mfqm:sinking_slime,minecraft:torch,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID sinking_slime
-mfqm:sinking_slime,minecraft:ladder,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID sinking_slime
-mfqm:sinking_slime,minecraft:oak_sapling,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID sinking_slime
-mfqm:sinking_slime,minecraft:water,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID sinking_slime
-mfqm:sinking_slime,minecraft:lava,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID sinking_slime
-mfqm:sinking_slime,minecraft:oak_slab[waterlogged=true],100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID sinking_slime
-mfqm:sinking_slime,minecraft:stone,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID sinking_slime
-mfqm:sinking_slime,r2afixture:wire,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID sinking_slime
-mfqm:sinking_slime,r2afixture:assembly_part,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID sinking_slime
-mfqm:sinking_slime,r2afixture:machine,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,full before/after tag,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID sinking_slime
-mfqm:sinking_slime,r2afixture:device[facing=west],100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID sinking_slime
-mfqm:sinking_slime,mfqm:bog,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID sinking_slime
-mfqm:mucus,minecraft:redstone_wire,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID mucus
-mfqm:mucus,minecraft:repeater,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID mucus
-mfqm:mucus,minecraft:comparator,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,full before/after tag,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID mucus
-mfqm:mucus,minecraft:rail,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID mucus
-mfqm:mucus,minecraft:stone_button,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID mucus
-mfqm:mucus,minecraft:stone_pressure_plate,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID mucus
-mfqm:mucus,minecraft:red_carpet,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID mucus
-mfqm:mucus,minecraft:torch,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID mucus
-mfqm:mucus,minecraft:ladder,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID mucus
-mfqm:mucus,minecraft:oak_sapling,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID mucus
-mfqm:mucus,minecraft:water,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID mucus
-mfqm:mucus,minecraft:lava,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID mucus
-mfqm:mucus,minecraft:oak_slab[waterlogged=true],100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID mucus
-mfqm:mucus,minecraft:stone,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID mucus
-mfqm:mucus,r2afixture:wire,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID mucus
-mfqm:mucus,r2afixture:assembly_part,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID mucus
-mfqm:mucus,r2afixture:machine,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,full before/after tag,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID mucus
-mfqm:mucus,r2afixture:device[facing=west],100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID mucus
-mfqm:mucus,mfqm:bog,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID mucus
-mfqm:tar,minecraft:redstone_wire,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID tar
-mfqm:tar,minecraft:repeater,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID tar
-mfqm:tar,minecraft:comparator,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,full before/after tag,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID tar
-mfqm:tar,minecraft:rail,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID tar
-mfqm:tar,minecraft:stone_button,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID tar
-mfqm:tar,minecraft:stone_pressure_plate,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID tar
-mfqm:tar,minecraft:red_carpet,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID tar
-mfqm:tar,minecraft:torch,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID tar
-mfqm:tar,minecraft:ladder,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID tar
-mfqm:tar,minecraft:oak_sapling,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID tar
-mfqm:tar,minecraft:water,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID tar
-mfqm:tar,minecraft:lava,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID tar
-mfqm:tar,minecraft:oak_slab[waterlogged=true],100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID tar
-mfqm:tar,minecraft:stone,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID tar
-mfqm:tar,r2afixture:wire,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID tar
-mfqm:tar,r2afixture:assembly_part,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID tar
-mfqm:tar,r2afixture:machine,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,full before/after tag,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID tar
-mfqm:tar,r2afixture:device[facing=west],100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID tar
-mfqm:tar,mfqm:bog,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID tar
-mfqm:acid,minecraft:redstone_wire,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID acid
-mfqm:acid,minecraft:repeater,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID acid
-mfqm:acid,minecraft:comparator,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,full before/after tag,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID acid
-mfqm:acid,minecraft:rail,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID acid
-mfqm:acid,minecraft:stone_button,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID acid
-mfqm:acid,minecraft:stone_pressure_plate,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID acid
-mfqm:acid,minecraft:red_carpet,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID acid
-mfqm:acid,minecraft:torch,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID acid
-mfqm:acid,minecraft:ladder,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID acid
-mfqm:acid,minecraft:oak_sapling,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID acid
-mfqm:acid,minecraft:water,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID acid
-mfqm:acid,minecraft:lava,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID acid
-mfqm:acid,minecraft:oak_slab[waterlogged=true],100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID acid
-mfqm:acid,minecraft:stone,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID acid
-mfqm:acid,r2afixture:wire,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID acid
-mfqm:acid,r2afixture:assembly_part,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID acid
-mfqm:acid,r2afixture:machine,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,full before/after tag,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID acid
-mfqm:acid,r2afixture:device[facing=west],100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID acid
-mfqm:acid,mfqm:bog,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID acid
-mfqm:slurry,minecraft:redstone_wire,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID slurry
-mfqm:slurry,minecraft:repeater,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID slurry
-mfqm:slurry,minecraft:comparator,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,full before/after tag,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID slurry
-mfqm:slurry,minecraft:rail,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID slurry
-mfqm:slurry,minecraft:stone_button,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID slurry
-mfqm:slurry,minecraft:stone_pressure_plate,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID slurry
-mfqm:slurry,minecraft:red_carpet,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID slurry
-mfqm:slurry,minecraft:torch,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID slurry
-mfqm:slurry,minecraft:ladder,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID slurry
-mfqm:slurry,minecraft:oak_sapling,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID slurry
-mfqm:slurry,minecraft:water,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID slurry
-mfqm:slurry,minecraft:lava,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID slurry
-mfqm:slurry,minecraft:oak_slab[waterlogged=true],100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID slurry
-mfqm:slurry,minecraft:stone,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID slurry
-mfqm:slurry,r2afixture:wire,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID slurry
-mfqm:slurry,r2afixture:assembly_part,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID slurry
-mfqm:slurry,r2afixture:machine,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,full before/after tag,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID slurry
-mfqm:slurry,r2afixture:device[facing=west],100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID slurry
-mfqm:slurry,mfqm:bog,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID slurry
-mfqm:honey,minecraft:redstone_wire,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID honey
-mfqm:honey,minecraft:repeater,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID honey
-mfqm:honey,minecraft:comparator,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,full before/after tag,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID honey
-mfqm:honey,minecraft:rail,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID honey
-mfqm:honey,minecraft:stone_button,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID honey
-mfqm:honey,minecraft:stone_pressure_plate,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID honey
-mfqm:honey,minecraft:red_carpet,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID honey
-mfqm:honey,minecraft:torch,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID honey
-mfqm:honey,minecraft:ladder,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID honey
-mfqm:honey,minecraft:oak_sapling,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID honey
-mfqm:honey,minecraft:water,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID honey
-mfqm:honey,minecraft:lava,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID honey
-mfqm:honey,minecraft:oak_slab[waterlogged=true],100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID honey
-mfqm:honey,minecraft:stone,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID honey
-mfqm:honey,r2afixture:wire,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID honey
-mfqm:honey,r2afixture:assembly_part,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID honey
-mfqm:honey,r2afixture:machine,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,full before/after tag,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID honey
-mfqm:honey,r2afixture:device[facing=west],100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID honey
-mfqm:honey,mfqm:bog,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID honey
-mfqm:liquid_chocolate,minecraft:redstone_wire,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID liquid_chocolate
-mfqm:liquid_chocolate,minecraft:repeater,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID liquid_chocolate
-mfqm:liquid_chocolate,minecraft:comparator,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,full before/after tag,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID liquid_chocolate
-mfqm:liquid_chocolate,minecraft:rail,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID liquid_chocolate
-mfqm:liquid_chocolate,minecraft:stone_button,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID liquid_chocolate
-mfqm:liquid_chocolate,minecraft:stone_pressure_plate,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID liquid_chocolate
-mfqm:liquid_chocolate,minecraft:red_carpet,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID liquid_chocolate
-mfqm:liquid_chocolate,minecraft:torch,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID liquid_chocolate
-mfqm:liquid_chocolate,minecraft:ladder,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID liquid_chocolate
-mfqm:liquid_chocolate,minecraft:oak_sapling,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID liquid_chocolate
-mfqm:liquid_chocolate,minecraft:water,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID liquid_chocolate
-mfqm:liquid_chocolate,minecraft:lava,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID liquid_chocolate
-mfqm:liquid_chocolate,minecraft:oak_slab[waterlogged=true],100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID liquid_chocolate
-mfqm:liquid_chocolate,minecraft:stone,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID liquid_chocolate
-mfqm:liquid_chocolate,r2afixture:wire,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID liquid_chocolate
-mfqm:liquid_chocolate,r2afixture:assembly_part,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID liquid_chocolate
-mfqm:liquid_chocolate,r2afixture:machine,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,full before/after tag,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID liquid_chocolate
-mfqm:liquid_chocolate,r2afixture:device[facing=west],100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID liquid_chocolate
-mfqm:liquid_chocolate,mfqm:bog,100 direct FluidState.tick calls,unchanged BlockState; no local ItemEntity,state equality,PASS,deliverables/r2a/logs/final-gametests.log R2A_FLUID liquid_chocolate
+family,direction,rule,before,after,item_drop_count,block_entity_nbt_preserved,result,evidence
+minecraft:water,east,STRUCTURE,Block{minecraft:stone},Block{minecraft:stone},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:bog,east,STRUCTURE,Block{minecraft:stone},Block{minecraft:stone},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:dry_quicksand,east,STRUCTURE,Block{minecraft:stone},Block{minecraft:stone},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:jungle_quicksand,east,STRUCTURE,Block{minecraft:stone},Block{minecraft:stone},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_mire,east,STRUCTURE,Block{minecraft:stone},Block{minecraft:stone},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:stable_liquid_mire,east,STRUCTURE,Block{minecraft:stone},Block{minecraft:stone},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinky_liquid,east,STRUCTURE,Block{minecraft:stone},Block{minecraft:stone},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinking_slime,east,STRUCTURE,Block{minecraft:stone},Block{minecraft:stone},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:mucus,east,STRUCTURE,Block{minecraft:stone},Block{minecraft:stone},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:tar,east,STRUCTURE,Block{minecraft:stone},Block{minecraft:stone},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:acid,east,STRUCTURE,Block{minecraft:stone},Block{minecraft:stone},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:slurry,east,STRUCTURE,Block{minecraft:stone},Block{minecraft:stone},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:honey,east,STRUCTURE,Block{minecraft:stone},Block{minecraft:stone},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_chocolate,east,STRUCTURE,Block{minecraft:stone},Block{minecraft:stone},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+minecraft:water,east,STRUCTURE,Block{minecraft:dirt_path},Block{minecraft:dirt_path},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:bog,east,STRUCTURE,Block{minecraft:dirt_path},Block{minecraft:dirt_path},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:dry_quicksand,east,STRUCTURE,Block{minecraft:dirt_path},Block{minecraft:dirt_path},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:jungle_quicksand,east,STRUCTURE,Block{minecraft:dirt_path},Block{minecraft:dirt_path},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_mire,east,STRUCTURE,Block{minecraft:dirt_path},Block{minecraft:dirt_path},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:stable_liquid_mire,east,STRUCTURE,Block{minecraft:dirt_path},Block{minecraft:dirt_path},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinky_liquid,east,STRUCTURE,Block{minecraft:dirt_path},Block{minecraft:dirt_path},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinking_slime,east,STRUCTURE,Block{minecraft:dirt_path},Block{minecraft:dirt_path},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:mucus,east,STRUCTURE,Block{minecraft:dirt_path},Block{minecraft:dirt_path},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:tar,east,STRUCTURE,Block{minecraft:dirt_path},Block{minecraft:dirt_path},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:acid,east,STRUCTURE,Block{minecraft:dirt_path},Block{minecraft:dirt_path},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:slurry,east,STRUCTURE,Block{minecraft:dirt_path},Block{minecraft:dirt_path},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:honey,east,STRUCTURE,Block{minecraft:dirt_path},Block{minecraft:dirt_path},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_chocolate,east,STRUCTURE,Block{minecraft:dirt_path},Block{minecraft:dirt_path},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+minecraft:water,east,WATERLOGGABLE,"Block{minecraft:oak_fence}[east=false,north=false,south=false,waterlogged=false,west=false]","Block{minecraft:oak_fence}[east=false,north=false,south=false,waterlogged=false,west=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:bog,east,WATERLOGGABLE,"Block{minecraft:oak_fence}[east=false,north=false,south=false,waterlogged=false,west=false]","Block{minecraft:oak_fence}[east=false,north=false,south=false,waterlogged=false,west=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:dry_quicksand,east,WATERLOGGABLE,"Block{minecraft:oak_fence}[east=false,north=false,south=false,waterlogged=false,west=false]","Block{minecraft:oak_fence}[east=false,north=false,south=false,waterlogged=false,west=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:jungle_quicksand,east,WATERLOGGABLE,"Block{minecraft:oak_fence}[east=false,north=false,south=false,waterlogged=false,west=false]","Block{minecraft:oak_fence}[east=false,north=false,south=false,waterlogged=false,west=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_mire,east,WATERLOGGABLE,"Block{minecraft:oak_fence}[east=false,north=false,south=false,waterlogged=false,west=false]","Block{minecraft:oak_fence}[east=false,north=false,south=false,waterlogged=false,west=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:stable_liquid_mire,east,WATERLOGGABLE,"Block{minecraft:oak_fence}[east=false,north=false,south=false,waterlogged=false,west=false]","Block{minecraft:oak_fence}[east=false,north=false,south=false,waterlogged=false,west=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinky_liquid,east,WATERLOGGABLE,"Block{minecraft:oak_fence}[east=false,north=false,south=false,waterlogged=false,west=false]","Block{minecraft:oak_fence}[east=false,north=false,south=false,waterlogged=false,west=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinking_slime,east,WATERLOGGABLE,"Block{minecraft:oak_fence}[east=false,north=false,south=false,waterlogged=false,west=false]","Block{minecraft:oak_fence}[east=false,north=false,south=false,waterlogged=false,west=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:mucus,east,WATERLOGGABLE,"Block{minecraft:oak_fence}[east=false,north=false,south=false,waterlogged=false,west=false]","Block{minecraft:oak_fence}[east=false,north=false,south=false,waterlogged=false,west=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:tar,east,WATERLOGGABLE,"Block{minecraft:oak_fence}[east=false,north=false,south=false,waterlogged=false,west=false]","Block{minecraft:oak_fence}[east=false,north=false,south=false,waterlogged=false,west=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:acid,east,WATERLOGGABLE,"Block{minecraft:oak_fence}[east=false,north=false,south=false,waterlogged=false,west=false]","Block{minecraft:oak_fence}[east=false,north=false,south=false,waterlogged=false,west=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:slurry,east,WATERLOGGABLE,"Block{minecraft:oak_fence}[east=false,north=false,south=false,waterlogged=false,west=false]","Block{minecraft:oak_fence}[east=false,north=false,south=false,waterlogged=false,west=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:honey,east,WATERLOGGABLE,"Block{minecraft:oak_fence}[east=false,north=false,south=false,waterlogged=false,west=false]","Block{minecraft:oak_fence}[east=false,north=false,south=false,waterlogged=false,west=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_chocolate,east,WATERLOGGABLE,"Block{minecraft:oak_fence}[east=false,north=false,south=false,waterlogged=false,west=false]","Block{minecraft:oak_fence}[east=false,north=false,south=false,waterlogged=false,west=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+minecraft:water,east,WATERLOGGABLE,"Block{minecraft:stone_slab}[type=bottom,waterlogged=false]","Block{minecraft:stone_slab}[type=bottom,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:bog,east,WATERLOGGABLE,"Block{minecraft:stone_slab}[type=bottom,waterlogged=false]","Block{minecraft:stone_slab}[type=bottom,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:dry_quicksand,east,WATERLOGGABLE,"Block{minecraft:stone_slab}[type=bottom,waterlogged=false]","Block{minecraft:stone_slab}[type=bottom,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:jungle_quicksand,east,WATERLOGGABLE,"Block{minecraft:stone_slab}[type=bottom,waterlogged=false]","Block{minecraft:stone_slab}[type=bottom,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_mire,east,WATERLOGGABLE,"Block{minecraft:stone_slab}[type=bottom,waterlogged=false]","Block{minecraft:stone_slab}[type=bottom,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:stable_liquid_mire,east,WATERLOGGABLE,"Block{minecraft:stone_slab}[type=bottom,waterlogged=false]","Block{minecraft:stone_slab}[type=bottom,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinky_liquid,east,WATERLOGGABLE,"Block{minecraft:stone_slab}[type=bottom,waterlogged=false]","Block{minecraft:stone_slab}[type=bottom,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinking_slime,east,WATERLOGGABLE,"Block{minecraft:stone_slab}[type=bottom,waterlogged=false]","Block{minecraft:stone_slab}[type=bottom,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:mucus,east,WATERLOGGABLE,"Block{minecraft:stone_slab}[type=bottom,waterlogged=false]","Block{minecraft:stone_slab}[type=bottom,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:tar,east,WATERLOGGABLE,"Block{minecraft:stone_slab}[type=bottom,waterlogged=false]","Block{minecraft:stone_slab}[type=bottom,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:acid,east,WATERLOGGABLE,"Block{minecraft:stone_slab}[type=bottom,waterlogged=false]","Block{minecraft:stone_slab}[type=bottom,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:slurry,east,WATERLOGGABLE,"Block{minecraft:stone_slab}[type=bottom,waterlogged=false]","Block{minecraft:stone_slab}[type=bottom,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:honey,east,WATERLOGGABLE,"Block{minecraft:stone_slab}[type=bottom,waterlogged=false]","Block{minecraft:stone_slab}[type=bottom,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_chocolate,east,WATERLOGGABLE,"Block{minecraft:stone_slab}[type=bottom,waterlogged=false]","Block{minecraft:stone_slab}[type=bottom,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+minecraft:water,east,WATERLOGGABLE,"Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]","Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:bog,east,WATERLOGGABLE,"Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]","Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:dry_quicksand,east,WATERLOGGABLE,"Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]","Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:jungle_quicksand,east,WATERLOGGABLE,"Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]","Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_mire,east,WATERLOGGABLE,"Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]","Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:stable_liquid_mire,east,WATERLOGGABLE,"Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]","Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinky_liquid,east,WATERLOGGABLE,"Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]","Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinking_slime,east,WATERLOGGABLE,"Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]","Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:mucus,east,WATERLOGGABLE,"Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]","Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:tar,east,WATERLOGGABLE,"Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]","Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:acid,east,WATERLOGGABLE,"Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]","Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:slurry,east,WATERLOGGABLE,"Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]","Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:honey,east,WATERLOGGABLE,"Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]","Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_chocolate,east,WATERLOGGABLE,"Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]","Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+minecraft:water,east,WATERLOGGABLE,"Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=true]","Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=true]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:bog,east,WATERLOGGABLE,"Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=true]","Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=true]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:dry_quicksand,east,WATERLOGGABLE,"Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=true]","Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=true]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:jungle_quicksand,east,WATERLOGGABLE,"Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=true]","Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=true]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_mire,east,WATERLOGGABLE,"Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=true]","Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=true]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:stable_liquid_mire,east,WATERLOGGABLE,"Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=true]","Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=true]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinky_liquid,east,WATERLOGGABLE,"Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=true]","Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=true]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinking_slime,east,WATERLOGGABLE,"Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=true]","Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=true]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:mucus,east,WATERLOGGABLE,"Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=true]","Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=true]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:tar,east,WATERLOGGABLE,"Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=true]","Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=true]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:acid,east,WATERLOGGABLE,"Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=true]","Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=true]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:slurry,east,WATERLOGGABLE,"Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=true]","Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=true]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:honey,east,WATERLOGGABLE,"Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=true]","Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=true]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_chocolate,east,WATERLOGGABLE,"Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=true]","Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=true]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+minecraft:water,east,WASH,"Block{minecraft:redstone_wire}[east=none,north=none,power=0,south=none,west=none]",Block{minecraft:water}[level=1],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:bog,east,WASH,"Block{minecraft:redstone_wire}[east=none,north=none,power=0,south=none,west=none]",Block{mfqm:bog}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:dry_quicksand,east,WASH,"Block{minecraft:redstone_wire}[east=none,north=none,power=0,south=none,west=none]",Block{mfqm:dry_quicksand}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:jungle_quicksand,east,WASH,"Block{minecraft:redstone_wire}[east=none,north=none,power=0,south=none,west=none]",Block{mfqm:jungle_quicksand}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_mire,east,WASH,"Block{minecraft:redstone_wire}[east=none,north=none,power=0,south=none,west=none]",Block{mfqm:liquid_mire}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:stable_liquid_mire,east,WASH,"Block{minecraft:redstone_wire}[east=none,north=none,power=0,south=none,west=none]",Block{mfqm:stable_liquid_mire}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinky_liquid,east,WASH,"Block{minecraft:redstone_wire}[east=none,north=none,power=0,south=none,west=none]",Block{mfqm:sinky_liquid}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinking_slime,east,WASH,"Block{minecraft:redstone_wire}[east=none,north=none,power=0,south=none,west=none]",Block{mfqm:sinking_slime}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:mucus,east,WASH,"Block{minecraft:redstone_wire}[east=none,north=none,power=0,south=none,west=none]",Block{mfqm:mucus}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:tar,east,WASH,"Block{minecraft:redstone_wire}[east=none,north=none,power=0,south=none,west=none]",Block{mfqm:tar}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:acid,east,WASH,"Block{minecraft:redstone_wire}[east=none,north=none,power=0,south=none,west=none]",Block{mfqm:acid}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:slurry,east,WASH,"Block{minecraft:redstone_wire}[east=none,north=none,power=0,south=none,west=none]",Block{mfqm:slurry}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:honey,east,WASH,"Block{minecraft:redstone_wire}[east=none,north=none,power=0,south=none,west=none]",Block{mfqm:honey}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_chocolate,east,WASH,"Block{minecraft:redstone_wire}[east=none,north=none,power=0,south=none,west=none]",Block{mfqm:liquid_chocolate}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+minecraft:water,east,WASH,Block{minecraft:torch},Block{minecraft:water}[level=1],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:bog,east,WASH,Block{minecraft:torch},Block{mfqm:bog}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:dry_quicksand,east,WASH,Block{minecraft:torch},Block{mfqm:dry_quicksand}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:jungle_quicksand,east,WASH,Block{minecraft:torch},Block{mfqm:jungle_quicksand}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_mire,east,WASH,Block{minecraft:torch},Block{mfqm:liquid_mire}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:stable_liquid_mire,east,WASH,Block{minecraft:torch},Block{mfqm:stable_liquid_mire}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinky_liquid,east,WASH,Block{minecraft:torch},Block{mfqm:sinky_liquid}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinking_slime,east,WASH,Block{minecraft:torch},Block{mfqm:sinking_slime}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:mucus,east,WASH,Block{minecraft:torch},Block{mfqm:mucus}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:tar,east,WASH,Block{minecraft:torch},Block{mfqm:tar}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:acid,east,WASH,Block{minecraft:torch},Block{mfqm:acid}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:slurry,east,WASH,Block{minecraft:torch},Block{mfqm:slurry}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:honey,east,WASH,Block{minecraft:torch},Block{mfqm:honey}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_chocolate,east,WASH,Block{minecraft:torch},Block{mfqm:liquid_chocolate}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+minecraft:water,east,WASH,Block{minecraft:dandelion},Block{minecraft:water}[level=1],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:bog,east,WASH,Block{minecraft:dandelion},Block{mfqm:bog}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:dry_quicksand,east,WASH,Block{minecraft:dandelion},Block{mfqm:dry_quicksand}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:jungle_quicksand,east,WASH,Block{minecraft:dandelion},Block{mfqm:jungle_quicksand}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_mire,east,WASH,Block{minecraft:dandelion},Block{mfqm:liquid_mire}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:stable_liquid_mire,east,WASH,Block{minecraft:dandelion},Block{mfqm:stable_liquid_mire}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinky_liquid,east,WASH,Block{minecraft:dandelion},Block{mfqm:sinky_liquid}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinking_slime,east,WASH,Block{minecraft:dandelion},Block{mfqm:sinking_slime}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:mucus,east,WASH,Block{minecraft:dandelion},Block{mfqm:mucus}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:tar,east,WASH,Block{minecraft:dandelion},Block{mfqm:tar}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:acid,east,WASH,Block{minecraft:dandelion},Block{mfqm:acid}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:slurry,east,WASH,Block{minecraft:dandelion},Block{mfqm:slurry}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:honey,east,WASH,Block{minecraft:dandelion},Block{mfqm:honey}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_chocolate,east,WASH,Block{minecraft:dandelion},Block{mfqm:liquid_chocolate}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+minecraft:water,east,WASH,Block{minecraft:oak_sapling}[stage=0],Block{minecraft:water}[level=1],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:bog,east,WASH,Block{minecraft:oak_sapling}[stage=0],Block{mfqm:bog}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:dry_quicksand,east,WASH,Block{minecraft:oak_sapling}[stage=0],Block{mfqm:dry_quicksand}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:jungle_quicksand,east,WASH,Block{minecraft:oak_sapling}[stage=0],Block{mfqm:jungle_quicksand}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_mire,east,WASH,Block{minecraft:oak_sapling}[stage=0],Block{mfqm:liquid_mire}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:stable_liquid_mire,east,WASH,Block{minecraft:oak_sapling}[stage=0],Block{mfqm:stable_liquid_mire}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinky_liquid,east,WASH,Block{minecraft:oak_sapling}[stage=0],Block{mfqm:sinky_liquid}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinking_slime,east,WASH,Block{minecraft:oak_sapling}[stage=0],Block{mfqm:sinking_slime}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:mucus,east,WASH,Block{minecraft:oak_sapling}[stage=0],Block{mfqm:mucus}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:tar,east,WASH,Block{minecraft:oak_sapling}[stage=0],Block{mfqm:tar}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:acid,east,WASH,Block{minecraft:oak_sapling}[stage=0],Block{mfqm:acid}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:slurry,east,WASH,Block{minecraft:oak_sapling}[stage=0],Block{mfqm:slurry}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:honey,east,WASH,Block{minecraft:oak_sapling}[stage=0],Block{mfqm:honey}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_chocolate,east,WASH,Block{minecraft:oak_sapling}[stage=0],Block{mfqm:liquid_chocolate}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+minecraft:water,east,WATER_CONTROL,"Block{minecraft:repeater}[delay=1,facing=north,locked=false,powered=false]",Block{minecraft:water}[level=1],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:bog,east,WATER_CONTROL,"Block{minecraft:repeater}[delay=1,facing=north,locked=false,powered=false]",Block{mfqm:bog}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:dry_quicksand,east,WATER_CONTROL,"Block{minecraft:repeater}[delay=1,facing=north,locked=false,powered=false]",Block{mfqm:dry_quicksand}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:jungle_quicksand,east,WATER_CONTROL,"Block{minecraft:repeater}[delay=1,facing=north,locked=false,powered=false]",Block{mfqm:jungle_quicksand}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_mire,east,WATER_CONTROL,"Block{minecraft:repeater}[delay=1,facing=north,locked=false,powered=false]",Block{mfqm:liquid_mire}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:stable_liquid_mire,east,WATER_CONTROL,"Block{minecraft:repeater}[delay=1,facing=north,locked=false,powered=false]",Block{mfqm:stable_liquid_mire}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinky_liquid,east,WATER_CONTROL,"Block{minecraft:repeater}[delay=1,facing=north,locked=false,powered=false]",Block{mfqm:sinky_liquid}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinking_slime,east,WATER_CONTROL,"Block{minecraft:repeater}[delay=1,facing=north,locked=false,powered=false]",Block{mfqm:sinking_slime}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:mucus,east,WATER_CONTROL,"Block{minecraft:repeater}[delay=1,facing=north,locked=false,powered=false]",Block{mfqm:mucus}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:tar,east,WATER_CONTROL,"Block{minecraft:repeater}[delay=1,facing=north,locked=false,powered=false]",Block{mfqm:tar}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:acid,east,WATER_CONTROL,"Block{minecraft:repeater}[delay=1,facing=north,locked=false,powered=false]",Block{mfqm:acid}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:slurry,east,WATER_CONTROL,"Block{minecraft:repeater}[delay=1,facing=north,locked=false,powered=false]",Block{mfqm:slurry}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:honey,east,WATER_CONTROL,"Block{minecraft:repeater}[delay=1,facing=north,locked=false,powered=false]",Block{mfqm:honey}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_chocolate,east,WATER_CONTROL,"Block{minecraft:repeater}[delay=1,facing=north,locked=false,powered=false]",Block{mfqm:liquid_chocolate}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+minecraft:water,east,PROTECT,"Block{minecraft:comparator}[facing=north,mode=compare,powered=false]",Block{minecraft:water}[level=1],1,false,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:bog,east,PROTECT,"Block{minecraft:comparator}[facing=north,mode=compare,powered=false]","Block{minecraft:comparator}[facing=north,mode=compare,powered=false]",0,true,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:dry_quicksand,east,PROTECT,"Block{minecraft:comparator}[facing=north,mode=compare,powered=false]","Block{minecraft:comparator}[facing=north,mode=compare,powered=false]",0,true,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:jungle_quicksand,east,PROTECT,"Block{minecraft:comparator}[facing=north,mode=compare,powered=false]","Block{minecraft:comparator}[facing=north,mode=compare,powered=false]",0,true,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_mire,east,PROTECT,"Block{minecraft:comparator}[facing=north,mode=compare,powered=false]","Block{minecraft:comparator}[facing=north,mode=compare,powered=false]",0,true,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:stable_liquid_mire,east,PROTECT,"Block{minecraft:comparator}[facing=north,mode=compare,powered=false]","Block{minecraft:comparator}[facing=north,mode=compare,powered=false]",0,true,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinky_liquid,east,PROTECT,"Block{minecraft:comparator}[facing=north,mode=compare,powered=false]","Block{minecraft:comparator}[facing=north,mode=compare,powered=false]",0,true,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinking_slime,east,PROTECT,"Block{minecraft:comparator}[facing=north,mode=compare,powered=false]","Block{minecraft:comparator}[facing=north,mode=compare,powered=false]",0,true,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:mucus,east,PROTECT,"Block{minecraft:comparator}[facing=north,mode=compare,powered=false]","Block{minecraft:comparator}[facing=north,mode=compare,powered=false]",0,true,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:tar,east,PROTECT,"Block{minecraft:comparator}[facing=north,mode=compare,powered=false]","Block{minecraft:comparator}[facing=north,mode=compare,powered=false]",0,true,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:acid,east,PROTECT,"Block{minecraft:comparator}[facing=north,mode=compare,powered=false]","Block{minecraft:comparator}[facing=north,mode=compare,powered=false]",0,true,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:slurry,east,PROTECT,"Block{minecraft:comparator}[facing=north,mode=compare,powered=false]","Block{minecraft:comparator}[facing=north,mode=compare,powered=false]",0,true,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:honey,east,PROTECT,"Block{minecraft:comparator}[facing=north,mode=compare,powered=false]","Block{minecraft:comparator}[facing=north,mode=compare,powered=false]",0,true,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_chocolate,east,PROTECT,"Block{minecraft:comparator}[facing=north,mode=compare,powered=false]","Block{minecraft:comparator}[facing=north,mode=compare,powered=false]",0,true,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+minecraft:water,east,WATER_CONTROL,"Block{minecraft:rail}[shape=north_south,waterlogged=false]","Block{minecraft:rail}[shape=north_south,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:bog,east,WATER_CONTROL,"Block{minecraft:rail}[shape=north_south,waterlogged=false]","Block{minecraft:rail}[shape=north_south,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:dry_quicksand,east,WATER_CONTROL,"Block{minecraft:rail}[shape=north_south,waterlogged=false]","Block{minecraft:rail}[shape=north_south,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:jungle_quicksand,east,WATER_CONTROL,"Block{minecraft:rail}[shape=north_south,waterlogged=false]","Block{minecraft:rail}[shape=north_south,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_mire,east,WATER_CONTROL,"Block{minecraft:rail}[shape=north_south,waterlogged=false]","Block{minecraft:rail}[shape=north_south,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:stable_liquid_mire,east,WATER_CONTROL,"Block{minecraft:rail}[shape=north_south,waterlogged=false]","Block{minecraft:rail}[shape=north_south,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinky_liquid,east,WATER_CONTROL,"Block{minecraft:rail}[shape=north_south,waterlogged=false]","Block{minecraft:rail}[shape=north_south,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinking_slime,east,WATER_CONTROL,"Block{minecraft:rail}[shape=north_south,waterlogged=false]","Block{minecraft:rail}[shape=north_south,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:mucus,east,WATER_CONTROL,"Block{minecraft:rail}[shape=north_south,waterlogged=false]","Block{minecraft:rail}[shape=north_south,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:tar,east,WATER_CONTROL,"Block{minecraft:rail}[shape=north_south,waterlogged=false]","Block{minecraft:rail}[shape=north_south,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:acid,east,WATER_CONTROL,"Block{minecraft:rail}[shape=north_south,waterlogged=false]","Block{minecraft:rail}[shape=north_south,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:slurry,east,WATER_CONTROL,"Block{minecraft:rail}[shape=north_south,waterlogged=false]","Block{minecraft:rail}[shape=north_south,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:honey,east,WATER_CONTROL,"Block{minecraft:rail}[shape=north_south,waterlogged=false]","Block{minecraft:rail}[shape=north_south,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_chocolate,east,WATER_CONTROL,"Block{minecraft:rail}[shape=north_south,waterlogged=false]","Block{minecraft:rail}[shape=north_south,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+minecraft:water,east,WATER_CONTROL,"Block{minecraft:stone_button}[face=wall,facing=north,powered=false]",Block{minecraft:water}[level=1],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:bog,east,WATER_CONTROL,"Block{minecraft:stone_button}[face=wall,facing=north,powered=false]",Block{mfqm:bog}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:dry_quicksand,east,WATER_CONTROL,"Block{minecraft:stone_button}[face=wall,facing=north,powered=false]",Block{mfqm:dry_quicksand}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:jungle_quicksand,east,WATER_CONTROL,"Block{minecraft:stone_button}[face=wall,facing=north,powered=false]",Block{mfqm:jungle_quicksand}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_mire,east,WATER_CONTROL,"Block{minecraft:stone_button}[face=wall,facing=north,powered=false]",Block{mfqm:liquid_mire}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:stable_liquid_mire,east,WATER_CONTROL,"Block{minecraft:stone_button}[face=wall,facing=north,powered=false]",Block{mfqm:stable_liquid_mire}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinky_liquid,east,WATER_CONTROL,"Block{minecraft:stone_button}[face=wall,facing=north,powered=false]",Block{mfqm:sinky_liquid}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinking_slime,east,WATER_CONTROL,"Block{minecraft:stone_button}[face=wall,facing=north,powered=false]",Block{mfqm:sinking_slime}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:mucus,east,WATER_CONTROL,"Block{minecraft:stone_button}[face=wall,facing=north,powered=false]",Block{mfqm:mucus}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:tar,east,WATER_CONTROL,"Block{minecraft:stone_button}[face=wall,facing=north,powered=false]",Block{mfqm:tar}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:acid,east,WATER_CONTROL,"Block{minecraft:stone_button}[face=wall,facing=north,powered=false]",Block{mfqm:acid}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:slurry,east,WATER_CONTROL,"Block{minecraft:stone_button}[face=wall,facing=north,powered=false]",Block{mfqm:slurry}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:honey,east,WATER_CONTROL,"Block{minecraft:stone_button}[face=wall,facing=north,powered=false]",Block{mfqm:honey}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_chocolate,east,WATER_CONTROL,"Block{minecraft:stone_button}[face=wall,facing=north,powered=false]",Block{mfqm:liquid_chocolate}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+minecraft:water,east,WATER_CONTROL,Block{minecraft:stone_pressure_plate}[powered=false],Block{minecraft:stone_pressure_plate}[powered=false],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:bog,east,WATER_CONTROL,Block{minecraft:stone_pressure_plate}[powered=false],Block{minecraft:stone_pressure_plate}[powered=false],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:dry_quicksand,east,WATER_CONTROL,Block{minecraft:stone_pressure_plate}[powered=false],Block{minecraft:stone_pressure_plate}[powered=false],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:jungle_quicksand,east,WATER_CONTROL,Block{minecraft:stone_pressure_plate}[powered=false],Block{minecraft:stone_pressure_plate}[powered=false],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_mire,east,WATER_CONTROL,Block{minecraft:stone_pressure_plate}[powered=false],Block{minecraft:stone_pressure_plate}[powered=false],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:stable_liquid_mire,east,WATER_CONTROL,Block{minecraft:stone_pressure_plate}[powered=false],Block{minecraft:stone_pressure_plate}[powered=false],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinky_liquid,east,WATER_CONTROL,Block{minecraft:stone_pressure_plate}[powered=false],Block{minecraft:stone_pressure_plate}[powered=false],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinking_slime,east,WATER_CONTROL,Block{minecraft:stone_pressure_plate}[powered=false],Block{minecraft:stone_pressure_plate}[powered=false],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:mucus,east,WATER_CONTROL,Block{minecraft:stone_pressure_plate}[powered=false],Block{minecraft:stone_pressure_plate}[powered=false],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:tar,east,WATER_CONTROL,Block{minecraft:stone_pressure_plate}[powered=false],Block{minecraft:stone_pressure_plate}[powered=false],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:acid,east,WATER_CONTROL,Block{minecraft:stone_pressure_plate}[powered=false],Block{minecraft:stone_pressure_plate}[powered=false],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:slurry,east,WATER_CONTROL,Block{minecraft:stone_pressure_plate}[powered=false],Block{minecraft:stone_pressure_plate}[powered=false],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:honey,east,WATER_CONTROL,Block{minecraft:stone_pressure_plate}[powered=false],Block{minecraft:stone_pressure_plate}[powered=false],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_chocolate,east,WATER_CONTROL,Block{minecraft:stone_pressure_plate}[powered=false],Block{minecraft:stone_pressure_plate}[powered=false],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+minecraft:water,east,WATER_CONTROL,Block{minecraft:red_carpet},Block{minecraft:water}[level=1],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:bog,east,WATER_CONTROL,Block{minecraft:red_carpet},Block{mfqm:bog}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:dry_quicksand,east,WATER_CONTROL,Block{minecraft:red_carpet},Block{mfqm:dry_quicksand}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:jungle_quicksand,east,WATER_CONTROL,Block{minecraft:red_carpet},Block{mfqm:jungle_quicksand}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_mire,east,WATER_CONTROL,Block{minecraft:red_carpet},Block{mfqm:liquid_mire}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:stable_liquid_mire,east,WATER_CONTROL,Block{minecraft:red_carpet},Block{mfqm:stable_liquid_mire}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinky_liquid,east,WATER_CONTROL,Block{minecraft:red_carpet},Block{mfqm:sinky_liquid}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinking_slime,east,WATER_CONTROL,Block{minecraft:red_carpet},Block{mfqm:sinking_slime}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:mucus,east,WATER_CONTROL,Block{minecraft:red_carpet},Block{mfqm:mucus}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:tar,east,WATER_CONTROL,Block{minecraft:red_carpet},Block{mfqm:tar}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:acid,east,WATER_CONTROL,Block{minecraft:red_carpet},Block{mfqm:acid}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:slurry,east,WATER_CONTROL,Block{minecraft:red_carpet},Block{mfqm:slurry}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:honey,east,WATER_CONTROL,Block{minecraft:red_carpet},Block{mfqm:honey}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_chocolate,east,WATER_CONTROL,Block{minecraft:red_carpet},Block{mfqm:liquid_chocolate}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+minecraft:water,east,WATER_CONTROL,"Block{minecraft:ladder}[facing=north,waterlogged=false]","Block{minecraft:ladder}[facing=north,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:bog,east,WATER_CONTROL,"Block{minecraft:ladder}[facing=north,waterlogged=false]","Block{minecraft:ladder}[facing=north,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:dry_quicksand,east,WATER_CONTROL,"Block{minecraft:ladder}[facing=north,waterlogged=false]","Block{minecraft:ladder}[facing=north,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:jungle_quicksand,east,WATER_CONTROL,"Block{minecraft:ladder}[facing=north,waterlogged=false]","Block{minecraft:ladder}[facing=north,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_mire,east,WATER_CONTROL,"Block{minecraft:ladder}[facing=north,waterlogged=false]","Block{minecraft:ladder}[facing=north,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:stable_liquid_mire,east,WATER_CONTROL,"Block{minecraft:ladder}[facing=north,waterlogged=false]","Block{minecraft:ladder}[facing=north,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinky_liquid,east,WATER_CONTROL,"Block{minecraft:ladder}[facing=north,waterlogged=false]","Block{minecraft:ladder}[facing=north,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinking_slime,east,WATER_CONTROL,"Block{minecraft:ladder}[facing=north,waterlogged=false]","Block{minecraft:ladder}[facing=north,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:mucus,east,WATER_CONTROL,"Block{minecraft:ladder}[facing=north,waterlogged=false]","Block{minecraft:ladder}[facing=north,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:tar,east,WATER_CONTROL,"Block{minecraft:ladder}[facing=north,waterlogged=false]","Block{minecraft:ladder}[facing=north,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:acid,east,WATER_CONTROL,"Block{minecraft:ladder}[facing=north,waterlogged=false]","Block{minecraft:ladder}[facing=north,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:slurry,east,WATER_CONTROL,"Block{minecraft:ladder}[facing=north,waterlogged=false]","Block{minecraft:ladder}[facing=north,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:honey,east,WATER_CONTROL,"Block{minecraft:ladder}[facing=north,waterlogged=false]","Block{minecraft:ladder}[facing=north,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_chocolate,east,WATER_CONTROL,"Block{minecraft:ladder}[facing=north,waterlogged=false]","Block{minecraft:ladder}[facing=north,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+minecraft:water,east,WATER_CONTROL,Block{r2afixture:device}[facing=west],Block{minecraft:water}[level=1],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:bog,east,WATER_CONTROL,Block{r2afixture:device}[facing=west],Block{mfqm:bog}[level=2],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:dry_quicksand,east,WATER_CONTROL,Block{r2afixture:device}[facing=west],Block{mfqm:dry_quicksand}[level=2],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:jungle_quicksand,east,WATER_CONTROL,Block{r2afixture:device}[facing=west],Block{mfqm:jungle_quicksand}[level=2],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_mire,east,WATER_CONTROL,Block{r2afixture:device}[facing=west],Block{mfqm:liquid_mire}[level=2],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:stable_liquid_mire,east,WATER_CONTROL,Block{r2afixture:device}[facing=west],Block{mfqm:stable_liquid_mire}[level=2],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinky_liquid,east,WATER_CONTROL,Block{r2afixture:device}[facing=west],Block{mfqm:sinky_liquid}[level=2],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinking_slime,east,WATER_CONTROL,Block{r2afixture:device}[facing=west],Block{mfqm:sinking_slime}[level=2],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:mucus,east,WATER_CONTROL,Block{r2afixture:device}[facing=west],Block{mfqm:mucus}[level=2],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:tar,east,WATER_CONTROL,Block{r2afixture:device}[facing=west],Block{mfqm:tar}[level=2],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:acid,east,WATER_CONTROL,Block{r2afixture:device}[facing=west],Block{mfqm:acid}[level=2],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:slurry,east,WATER_CONTROL,Block{r2afixture:device}[facing=west],Block{mfqm:slurry}[level=2],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:honey,east,WATER_CONTROL,Block{r2afixture:device}[facing=west],Block{mfqm:honey}[level=2],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_chocolate,east,WATER_CONTROL,Block{r2afixture:device}[facing=west],Block{mfqm:liquid_chocolate}[level=2],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+minecraft:water,east,WASH,Block{r2afixture:wire},Block{minecraft:water}[level=1],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:bog,east,WASH,Block{r2afixture:wire},Block{mfqm:bog}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:dry_quicksand,east,WASH,Block{r2afixture:wire},Block{mfqm:dry_quicksand}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:jungle_quicksand,east,WASH,Block{r2afixture:wire},Block{mfqm:jungle_quicksand}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_mire,east,WASH,Block{r2afixture:wire},Block{mfqm:liquid_mire}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:stable_liquid_mire,east,WASH,Block{r2afixture:wire},Block{mfqm:stable_liquid_mire}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinky_liquid,east,WASH,Block{r2afixture:wire},Block{mfqm:sinky_liquid}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinking_slime,east,WASH,Block{r2afixture:wire},Block{mfqm:sinking_slime}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:mucus,east,WASH,Block{r2afixture:wire},Block{mfqm:mucus}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:tar,east,WASH,Block{r2afixture:wire},Block{mfqm:tar}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:acid,east,WASH,Block{r2afixture:wire},Block{mfqm:acid}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:slurry,east,WASH,Block{r2afixture:wire},Block{mfqm:slurry}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:honey,east,WASH,Block{r2afixture:wire},Block{mfqm:honey}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_chocolate,east,WASH,Block{r2afixture:wire},Block{mfqm:liquid_chocolate}[level=2],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+minecraft:water,east,WATERLOGGABLE,"Block{r2afixture:frame}[east=false,north=false,south=false,waterlogged=false,west=false]","Block{r2afixture:frame}[east=false,north=false,south=false,waterlogged=false,west=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:bog,east,WATERLOGGABLE,"Block{r2afixture:frame}[east=false,north=false,south=false,waterlogged=false,west=false]","Block{r2afixture:frame}[east=false,north=false,south=false,waterlogged=false,west=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:dry_quicksand,east,WATERLOGGABLE,"Block{r2afixture:frame}[east=false,north=false,south=false,waterlogged=false,west=false]","Block{r2afixture:frame}[east=false,north=false,south=false,waterlogged=false,west=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:jungle_quicksand,east,WATERLOGGABLE,"Block{r2afixture:frame}[east=false,north=false,south=false,waterlogged=false,west=false]","Block{r2afixture:frame}[east=false,north=false,south=false,waterlogged=false,west=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_mire,east,WATERLOGGABLE,"Block{r2afixture:frame}[east=false,north=false,south=false,waterlogged=false,west=false]","Block{r2afixture:frame}[east=false,north=false,south=false,waterlogged=false,west=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:stable_liquid_mire,east,WATERLOGGABLE,"Block{r2afixture:frame}[east=false,north=false,south=false,waterlogged=false,west=false]","Block{r2afixture:frame}[east=false,north=false,south=false,waterlogged=false,west=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinky_liquid,east,WATERLOGGABLE,"Block{r2afixture:frame}[east=false,north=false,south=false,waterlogged=false,west=false]","Block{r2afixture:frame}[east=false,north=false,south=false,waterlogged=false,west=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinking_slime,east,WATERLOGGABLE,"Block{r2afixture:frame}[east=false,north=false,south=false,waterlogged=false,west=false]","Block{r2afixture:frame}[east=false,north=false,south=false,waterlogged=false,west=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:mucus,east,WATERLOGGABLE,"Block{r2afixture:frame}[east=false,north=false,south=false,waterlogged=false,west=false]","Block{r2afixture:frame}[east=false,north=false,south=false,waterlogged=false,west=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:tar,east,WATERLOGGABLE,"Block{r2afixture:frame}[east=false,north=false,south=false,waterlogged=false,west=false]","Block{r2afixture:frame}[east=false,north=false,south=false,waterlogged=false,west=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:acid,east,WATERLOGGABLE,"Block{r2afixture:frame}[east=false,north=false,south=false,waterlogged=false,west=false]","Block{r2afixture:frame}[east=false,north=false,south=false,waterlogged=false,west=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:slurry,east,WATERLOGGABLE,"Block{r2afixture:frame}[east=false,north=false,south=false,waterlogged=false,west=false]","Block{r2afixture:frame}[east=false,north=false,south=false,waterlogged=false,west=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:honey,east,WATERLOGGABLE,"Block{r2afixture:frame}[east=false,north=false,south=false,waterlogged=false,west=false]","Block{r2afixture:frame}[east=false,north=false,south=false,waterlogged=false,west=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_chocolate,east,WATERLOGGABLE,"Block{r2afixture:frame}[east=false,north=false,south=false,waterlogged=false,west=false]","Block{r2afixture:frame}[east=false,north=false,south=false,waterlogged=false,west=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+minecraft:water,east,PROTECT,Block{r2afixture:assembly_part},Block{minecraft:water}[level=1],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:bog,east,PROTECT,Block{r2afixture:assembly_part},Block{r2afixture:assembly_part},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:dry_quicksand,east,PROTECT,Block{r2afixture:assembly_part},Block{r2afixture:assembly_part},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:jungle_quicksand,east,PROTECT,Block{r2afixture:assembly_part},Block{r2afixture:assembly_part},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_mire,east,PROTECT,Block{r2afixture:assembly_part},Block{r2afixture:assembly_part},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:stable_liquid_mire,east,PROTECT,Block{r2afixture:assembly_part},Block{r2afixture:assembly_part},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinky_liquid,east,PROTECT,Block{r2afixture:assembly_part},Block{r2afixture:assembly_part},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinking_slime,east,PROTECT,Block{r2afixture:assembly_part},Block{r2afixture:assembly_part},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:mucus,east,PROTECT,Block{r2afixture:assembly_part},Block{r2afixture:assembly_part},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:tar,east,PROTECT,Block{r2afixture:assembly_part},Block{r2afixture:assembly_part},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:acid,east,PROTECT,Block{r2afixture:assembly_part},Block{r2afixture:assembly_part},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:slurry,east,PROTECT,Block{r2afixture:assembly_part},Block{r2afixture:assembly_part},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:honey,east,PROTECT,Block{r2afixture:assembly_part},Block{r2afixture:assembly_part},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_chocolate,east,PROTECT,Block{r2afixture:assembly_part},Block{r2afixture:assembly_part},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+minecraft:water,east,PROTECT,Block{r2afixture:machine},Block{minecraft:water}[level=1],0,false,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:bog,east,PROTECT,Block{r2afixture:machine},Block{r2afixture:machine},0,true,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:dry_quicksand,east,PROTECT,Block{r2afixture:machine},Block{r2afixture:machine},0,true,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:jungle_quicksand,east,PROTECT,Block{r2afixture:machine},Block{r2afixture:machine},0,true,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_mire,east,PROTECT,Block{r2afixture:machine},Block{r2afixture:machine},0,true,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:stable_liquid_mire,east,PROTECT,Block{r2afixture:machine},Block{r2afixture:machine},0,true,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinky_liquid,east,PROTECT,Block{r2afixture:machine},Block{r2afixture:machine},0,true,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinking_slime,east,PROTECT,Block{r2afixture:machine},Block{r2afixture:machine},0,true,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:mucus,east,PROTECT,Block{r2afixture:machine},Block{r2afixture:machine},0,true,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:tar,east,PROTECT,Block{r2afixture:machine},Block{r2afixture:machine},0,true,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:acid,east,PROTECT,Block{r2afixture:machine},Block{r2afixture:machine},0,true,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:slurry,east,PROTECT,Block{r2afixture:machine},Block{r2afixture:machine},0,true,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:honey,east,PROTECT,Block{r2afixture:machine},Block{r2afixture:machine},0,true,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_chocolate,east,PROTECT,Block{r2afixture:machine},Block{r2afixture:machine},0,true,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+minecraft:water,east,PROTECT,Block{mfqm:quicksand}[filled=false],Block{minecraft:water}[level=1],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:bog,east,PROTECT,Block{mfqm:quicksand}[filled=false],Block{mfqm:quicksand}[filled=false],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:dry_quicksand,east,PROTECT,Block{mfqm:quicksand}[filled=false],Block{mfqm:quicksand}[filled=false],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:jungle_quicksand,east,PROTECT,Block{mfqm:quicksand}[filled=false],Block{mfqm:quicksand}[filled=false],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_mire,east,PROTECT,Block{mfqm:quicksand}[filled=false],Block{mfqm:quicksand}[filled=false],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:stable_liquid_mire,east,PROTECT,Block{mfqm:quicksand}[filled=false],Block{mfqm:quicksand}[filled=false],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinky_liquid,east,PROTECT,Block{mfqm:quicksand}[filled=false],Block{mfqm:quicksand}[filled=false],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinking_slime,east,PROTECT,Block{mfqm:quicksand}[filled=false],Block{mfqm:quicksand}[filled=false],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:mucus,east,PROTECT,Block{mfqm:quicksand}[filled=false],Block{mfqm:quicksand}[filled=false],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:tar,east,PROTECT,Block{mfqm:quicksand}[filled=false],Block{mfqm:quicksand}[filled=false],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:acid,east,PROTECT,Block{mfqm:quicksand}[filled=false],Block{mfqm:quicksand}[filled=false],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:slurry,east,PROTECT,Block{mfqm:quicksand}[filled=false],Block{mfqm:quicksand}[filled=false],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:honey,east,PROTECT,Block{mfqm:quicksand}[filled=false],Block{mfqm:quicksand}[filled=false],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_chocolate,east,PROTECT,Block{mfqm:quicksand}[filled=false],Block{mfqm:quicksand}[filled=false],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+minecraft:water,east,PROTECT,Block{mfqm:mud}[depth=0],Block{minecraft:water}[level=1],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:bog,east,PROTECT,Block{mfqm:mud}[depth=0],Block{mfqm:mud}[depth=0],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:dry_quicksand,east,PROTECT,Block{mfqm:mud}[depth=0],Block{mfqm:mud}[depth=0],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:jungle_quicksand,east,PROTECT,Block{mfqm:mud}[depth=0],Block{mfqm:mud}[depth=0],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_mire,east,PROTECT,Block{mfqm:mud}[depth=0],Block{mfqm:mud}[depth=0],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:stable_liquid_mire,east,PROTECT,Block{mfqm:mud}[depth=0],Block{mfqm:mud}[depth=0],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinky_liquid,east,PROTECT,Block{mfqm:mud}[depth=0],Block{mfqm:mud}[depth=0],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinking_slime,east,PROTECT,Block{mfqm:mud}[depth=0],Block{mfqm:mud}[depth=0],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:mucus,east,PROTECT,Block{mfqm:mud}[depth=0],Block{mfqm:mud}[depth=0],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:tar,east,PROTECT,Block{mfqm:mud}[depth=0],Block{mfqm:mud}[depth=0],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:acid,east,PROTECT,Block{mfqm:mud}[depth=0],Block{mfqm:mud}[depth=0],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:slurry,east,PROTECT,Block{mfqm:mud}[depth=0],Block{mfqm:mud}[depth=0],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:honey,east,PROTECT,Block{mfqm:mud}[depth=0],Block{mfqm:mud}[depth=0],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_chocolate,east,PROTECT,Block{mfqm:mud}[depth=0],Block{mfqm:mud}[depth=0],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+minecraft:water,east,CHANNEL,Block{r2afixture:channel}[powered=false],Block{r2afixture:channel}[powered=true],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:bog,east,CHANNEL,Block{r2afixture:channel}[powered=false],Block{r2afixture:channel}[powered=true],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:dry_quicksand,east,CHANNEL,Block{r2afixture:channel}[powered=false],Block{r2afixture:channel}[powered=true],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:jungle_quicksand,east,CHANNEL,Block{r2afixture:channel}[powered=false],Block{r2afixture:channel}[powered=true],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_mire,east,CHANNEL,Block{r2afixture:channel}[powered=false],Block{r2afixture:channel}[powered=true],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:stable_liquid_mire,east,CHANNEL,Block{r2afixture:channel}[powered=false],Block{r2afixture:channel}[powered=true],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinky_liquid,east,CHANNEL,Block{r2afixture:channel}[powered=false],Block{r2afixture:channel}[powered=true],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinking_slime,east,CHANNEL,Block{r2afixture:channel}[powered=false],Block{r2afixture:channel}[powered=true],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:mucus,east,CHANNEL,Block{r2afixture:channel}[powered=false],Block{r2afixture:channel}[powered=true],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:tar,east,CHANNEL,Block{r2afixture:channel}[powered=false],Block{r2afixture:channel}[powered=true],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:acid,east,CHANNEL,Block{r2afixture:channel}[powered=false],Block{r2afixture:channel}[powered=true],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:slurry,east,CHANNEL,Block{r2afixture:channel}[powered=false],Block{r2afixture:channel}[powered=true],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:honey,east,CHANNEL,Block{r2afixture:channel}[powered=false],Block{r2afixture:channel}[powered=true],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_chocolate,east,CHANNEL,Block{r2afixture:channel}[powered=false],Block{r2afixture:channel}[powered=true],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+minecraft:water,east,VETO,Block{minecraft:torch},Block{minecraft:water}[level=1],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:bog,east,VETO,Block{minecraft:torch},Block{minecraft:torch},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:dry_quicksand,east,VETO,Block{minecraft:torch},Block{minecraft:torch},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:jungle_quicksand,east,VETO,Block{minecraft:torch},Block{minecraft:torch},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_mire,east,VETO,Block{minecraft:torch},Block{minecraft:torch},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:stable_liquid_mire,east,VETO,Block{minecraft:torch},Block{minecraft:torch},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinky_liquid,east,VETO,Block{minecraft:torch},Block{minecraft:torch},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinking_slime,east,VETO,Block{minecraft:torch},Block{minecraft:torch},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:mucus,east,VETO,Block{minecraft:torch},Block{minecraft:torch},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:tar,east,VETO,Block{minecraft:torch},Block{minecraft:torch},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:acid,east,VETO,Block{minecraft:torch},Block{minecraft:torch},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:slurry,east,VETO,Block{minecraft:torch},Block{minecraft:torch},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:honey,east,VETO,Block{minecraft:torch},Block{minecraft:torch},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_chocolate,east,VETO,Block{minecraft:torch},Block{minecraft:torch},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+minecraft:water,down,STRUCTURE,Block{minecraft:stone},Block{minecraft:stone},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:bog,down,STRUCTURE,Block{minecraft:stone},Block{minecraft:stone},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:dry_quicksand,down,STRUCTURE,Block{minecraft:stone},Block{minecraft:stone},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:jungle_quicksand,down,STRUCTURE,Block{minecraft:stone},Block{minecraft:stone},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_mire,down,STRUCTURE,Block{minecraft:stone},Block{minecraft:stone},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:stable_liquid_mire,down,STRUCTURE,Block{minecraft:stone},Block{minecraft:stone},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinky_liquid,down,STRUCTURE,Block{minecraft:stone},Block{minecraft:stone},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinking_slime,down,STRUCTURE,Block{minecraft:stone},Block{minecraft:stone},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:mucus,down,STRUCTURE,Block{minecraft:stone},Block{minecraft:stone},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:tar,down,STRUCTURE,Block{minecraft:stone},Block{minecraft:stone},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:acid,down,STRUCTURE,Block{minecraft:stone},Block{minecraft:stone},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:slurry,down,STRUCTURE,Block{minecraft:stone},Block{minecraft:stone},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:honey,down,STRUCTURE,Block{minecraft:stone},Block{minecraft:stone},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_chocolate,down,STRUCTURE,Block{minecraft:stone},Block{minecraft:stone},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+minecraft:water,down,STRUCTURE,Block{minecraft:dirt_path},Block{minecraft:dirt_path},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:bog,down,STRUCTURE,Block{minecraft:dirt_path},Block{minecraft:dirt_path},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:dry_quicksand,down,STRUCTURE,Block{minecraft:dirt_path},Block{minecraft:dirt_path},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:jungle_quicksand,down,STRUCTURE,Block{minecraft:dirt_path},Block{minecraft:dirt_path},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_mire,down,STRUCTURE,Block{minecraft:dirt_path},Block{minecraft:dirt_path},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:stable_liquid_mire,down,STRUCTURE,Block{minecraft:dirt_path},Block{minecraft:dirt_path},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinky_liquid,down,STRUCTURE,Block{minecraft:dirt_path},Block{minecraft:dirt_path},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinking_slime,down,STRUCTURE,Block{minecraft:dirt_path},Block{minecraft:dirt_path},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:mucus,down,STRUCTURE,Block{minecraft:dirt_path},Block{minecraft:dirt_path},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:tar,down,STRUCTURE,Block{minecraft:dirt_path},Block{minecraft:dirt_path},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:acid,down,STRUCTURE,Block{minecraft:dirt_path},Block{minecraft:dirt_path},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:slurry,down,STRUCTURE,Block{minecraft:dirt_path},Block{minecraft:dirt_path},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:honey,down,STRUCTURE,Block{minecraft:dirt_path},Block{minecraft:dirt_path},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_chocolate,down,STRUCTURE,Block{minecraft:dirt_path},Block{minecraft:dirt_path},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+minecraft:water,down,WATERLOGGABLE,"Block{minecraft:oak_fence}[east=false,north=false,south=false,waterlogged=false,west=false]","Block{minecraft:oak_fence}[east=false,north=false,south=false,waterlogged=false,west=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:bog,down,WATERLOGGABLE,"Block{minecraft:oak_fence}[east=false,north=false,south=false,waterlogged=false,west=false]","Block{minecraft:oak_fence}[east=false,north=false,south=false,waterlogged=false,west=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:dry_quicksand,down,WATERLOGGABLE,"Block{minecraft:oak_fence}[east=false,north=false,south=false,waterlogged=false,west=false]","Block{minecraft:oak_fence}[east=false,north=false,south=false,waterlogged=false,west=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:jungle_quicksand,down,WATERLOGGABLE,"Block{minecraft:oak_fence}[east=false,north=false,south=false,waterlogged=false,west=false]","Block{minecraft:oak_fence}[east=false,north=false,south=false,waterlogged=false,west=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_mire,down,WATERLOGGABLE,"Block{minecraft:oak_fence}[east=false,north=false,south=false,waterlogged=false,west=false]","Block{minecraft:oak_fence}[east=false,north=false,south=false,waterlogged=false,west=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:stable_liquid_mire,down,WATERLOGGABLE,"Block{minecraft:oak_fence}[east=false,north=false,south=false,waterlogged=false,west=false]","Block{minecraft:oak_fence}[east=false,north=false,south=false,waterlogged=false,west=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinky_liquid,down,WATERLOGGABLE,"Block{minecraft:oak_fence}[east=false,north=false,south=false,waterlogged=false,west=false]","Block{minecraft:oak_fence}[east=false,north=false,south=false,waterlogged=false,west=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinking_slime,down,WATERLOGGABLE,"Block{minecraft:oak_fence}[east=false,north=false,south=false,waterlogged=false,west=false]","Block{minecraft:oak_fence}[east=false,north=false,south=false,waterlogged=false,west=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:mucus,down,WATERLOGGABLE,"Block{minecraft:oak_fence}[east=false,north=false,south=false,waterlogged=false,west=false]","Block{minecraft:oak_fence}[east=false,north=false,south=false,waterlogged=false,west=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:tar,down,WATERLOGGABLE,"Block{minecraft:oak_fence}[east=false,north=false,south=false,waterlogged=false,west=false]","Block{minecraft:oak_fence}[east=false,north=false,south=false,waterlogged=false,west=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:acid,down,WATERLOGGABLE,"Block{minecraft:oak_fence}[east=false,north=false,south=false,waterlogged=false,west=false]","Block{minecraft:oak_fence}[east=false,north=false,south=false,waterlogged=false,west=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:slurry,down,WATERLOGGABLE,"Block{minecraft:oak_fence}[east=false,north=false,south=false,waterlogged=false,west=false]","Block{minecraft:oak_fence}[east=false,north=false,south=false,waterlogged=false,west=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:honey,down,WATERLOGGABLE,"Block{minecraft:oak_fence}[east=false,north=false,south=false,waterlogged=false,west=false]","Block{minecraft:oak_fence}[east=false,north=false,south=false,waterlogged=false,west=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_chocolate,down,WATERLOGGABLE,"Block{minecraft:oak_fence}[east=false,north=false,south=false,waterlogged=false,west=false]","Block{minecraft:oak_fence}[east=false,north=false,south=false,waterlogged=false,west=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+minecraft:water,down,WATERLOGGABLE,"Block{minecraft:stone_slab}[type=bottom,waterlogged=false]","Block{minecraft:stone_slab}[type=bottom,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:bog,down,WATERLOGGABLE,"Block{minecraft:stone_slab}[type=bottom,waterlogged=false]","Block{minecraft:stone_slab}[type=bottom,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:dry_quicksand,down,WATERLOGGABLE,"Block{minecraft:stone_slab}[type=bottom,waterlogged=false]","Block{minecraft:stone_slab}[type=bottom,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:jungle_quicksand,down,WATERLOGGABLE,"Block{minecraft:stone_slab}[type=bottom,waterlogged=false]","Block{minecraft:stone_slab}[type=bottom,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_mire,down,WATERLOGGABLE,"Block{minecraft:stone_slab}[type=bottom,waterlogged=false]","Block{minecraft:stone_slab}[type=bottom,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:stable_liquid_mire,down,WATERLOGGABLE,"Block{minecraft:stone_slab}[type=bottom,waterlogged=false]","Block{minecraft:stone_slab}[type=bottom,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinky_liquid,down,WATERLOGGABLE,"Block{minecraft:stone_slab}[type=bottom,waterlogged=false]","Block{minecraft:stone_slab}[type=bottom,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinking_slime,down,WATERLOGGABLE,"Block{minecraft:stone_slab}[type=bottom,waterlogged=false]","Block{minecraft:stone_slab}[type=bottom,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:mucus,down,WATERLOGGABLE,"Block{minecraft:stone_slab}[type=bottom,waterlogged=false]","Block{minecraft:stone_slab}[type=bottom,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:tar,down,WATERLOGGABLE,"Block{minecraft:stone_slab}[type=bottom,waterlogged=false]","Block{minecraft:stone_slab}[type=bottom,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:acid,down,WATERLOGGABLE,"Block{minecraft:stone_slab}[type=bottom,waterlogged=false]","Block{minecraft:stone_slab}[type=bottom,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:slurry,down,WATERLOGGABLE,"Block{minecraft:stone_slab}[type=bottom,waterlogged=false]","Block{minecraft:stone_slab}[type=bottom,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:honey,down,WATERLOGGABLE,"Block{minecraft:stone_slab}[type=bottom,waterlogged=false]","Block{minecraft:stone_slab}[type=bottom,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_chocolate,down,WATERLOGGABLE,"Block{minecraft:stone_slab}[type=bottom,waterlogged=false]","Block{minecraft:stone_slab}[type=bottom,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+minecraft:water,down,WATERLOGGABLE,"Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]","Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:bog,down,WATERLOGGABLE,"Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]","Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:dry_quicksand,down,WATERLOGGABLE,"Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]","Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:jungle_quicksand,down,WATERLOGGABLE,"Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]","Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_mire,down,WATERLOGGABLE,"Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]","Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:stable_liquid_mire,down,WATERLOGGABLE,"Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]","Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinky_liquid,down,WATERLOGGABLE,"Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]","Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinking_slime,down,WATERLOGGABLE,"Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]","Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:mucus,down,WATERLOGGABLE,"Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]","Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:tar,down,WATERLOGGABLE,"Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]","Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:acid,down,WATERLOGGABLE,"Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]","Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:slurry,down,WATERLOGGABLE,"Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]","Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:honey,down,WATERLOGGABLE,"Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]","Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_chocolate,down,WATERLOGGABLE,"Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]","Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+minecraft:water,down,WATERLOGGABLE,"Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=true]","Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=true]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:bog,down,WATERLOGGABLE,"Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=true]","Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=true]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:dry_quicksand,down,WATERLOGGABLE,"Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=true]","Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=true]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:jungle_quicksand,down,WATERLOGGABLE,"Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=true]","Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=true]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_mire,down,WATERLOGGABLE,"Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=true]","Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=true]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:stable_liquid_mire,down,WATERLOGGABLE,"Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=true]","Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=true]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinky_liquid,down,WATERLOGGABLE,"Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=true]","Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=true]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinking_slime,down,WATERLOGGABLE,"Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=true]","Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=true]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:mucus,down,WATERLOGGABLE,"Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=true]","Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=true]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:tar,down,WATERLOGGABLE,"Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=true]","Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=true]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:acid,down,WATERLOGGABLE,"Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=true]","Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=true]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:slurry,down,WATERLOGGABLE,"Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=true]","Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=true]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:honey,down,WATERLOGGABLE,"Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=true]","Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=true]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_chocolate,down,WATERLOGGABLE,"Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=true]","Block{minecraft:oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=true]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+minecraft:water,down,WASH,"Block{minecraft:redstone_wire}[east=none,north=none,power=0,south=none,west=none]",Block{minecraft:water}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:bog,down,WASH,"Block{minecraft:redstone_wire}[east=none,north=none,power=0,south=none,west=none]",Block{mfqm:bog}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:dry_quicksand,down,WASH,"Block{minecraft:redstone_wire}[east=none,north=none,power=0,south=none,west=none]",Block{mfqm:dry_quicksand}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:jungle_quicksand,down,WASH,"Block{minecraft:redstone_wire}[east=none,north=none,power=0,south=none,west=none]",Block{mfqm:jungle_quicksand}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_mire,down,WASH,"Block{minecraft:redstone_wire}[east=none,north=none,power=0,south=none,west=none]",Block{mfqm:liquid_mire}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:stable_liquid_mire,down,WASH,"Block{minecraft:redstone_wire}[east=none,north=none,power=0,south=none,west=none]",Block{mfqm:stable_liquid_mire}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinky_liquid,down,WASH,"Block{minecraft:redstone_wire}[east=none,north=none,power=0,south=none,west=none]",Block{mfqm:sinky_liquid}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinking_slime,down,WASH,"Block{minecraft:redstone_wire}[east=none,north=none,power=0,south=none,west=none]",Block{mfqm:sinking_slime}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:mucus,down,WASH,"Block{minecraft:redstone_wire}[east=none,north=none,power=0,south=none,west=none]",Block{mfqm:mucus}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:tar,down,WASH,"Block{minecraft:redstone_wire}[east=none,north=none,power=0,south=none,west=none]",Block{mfqm:tar}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:acid,down,WASH,"Block{minecraft:redstone_wire}[east=none,north=none,power=0,south=none,west=none]",Block{mfqm:acid}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:slurry,down,WASH,"Block{minecraft:redstone_wire}[east=none,north=none,power=0,south=none,west=none]",Block{mfqm:slurry}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:honey,down,WASH,"Block{minecraft:redstone_wire}[east=none,north=none,power=0,south=none,west=none]",Block{mfqm:honey}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_chocolate,down,WASH,"Block{minecraft:redstone_wire}[east=none,north=none,power=0,south=none,west=none]",Block{mfqm:liquid_chocolate}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+minecraft:water,down,WASH,Block{minecraft:torch},Block{minecraft:water}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:bog,down,WASH,Block{minecraft:torch},Block{mfqm:bog}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:dry_quicksand,down,WASH,Block{minecraft:torch},Block{mfqm:dry_quicksand}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:jungle_quicksand,down,WASH,Block{minecraft:torch},Block{mfqm:jungle_quicksand}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_mire,down,WASH,Block{minecraft:torch},Block{mfqm:liquid_mire}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:stable_liquid_mire,down,WASH,Block{minecraft:torch},Block{mfqm:stable_liquid_mire}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinky_liquid,down,WASH,Block{minecraft:torch},Block{mfqm:sinky_liquid}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinking_slime,down,WASH,Block{minecraft:torch},Block{mfqm:sinking_slime}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:mucus,down,WASH,Block{minecraft:torch},Block{mfqm:mucus}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:tar,down,WASH,Block{minecraft:torch},Block{mfqm:tar}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:acid,down,WASH,Block{minecraft:torch},Block{mfqm:acid}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:slurry,down,WASH,Block{minecraft:torch},Block{mfqm:slurry}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:honey,down,WASH,Block{minecraft:torch},Block{mfqm:honey}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_chocolate,down,WASH,Block{minecraft:torch},Block{mfqm:liquid_chocolate}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+minecraft:water,down,WASH,Block{minecraft:dandelion},Block{minecraft:water}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:bog,down,WASH,Block{minecraft:dandelion},Block{mfqm:bog}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:dry_quicksand,down,WASH,Block{minecraft:dandelion},Block{mfqm:dry_quicksand}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:jungle_quicksand,down,WASH,Block{minecraft:dandelion},Block{mfqm:jungle_quicksand}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_mire,down,WASH,Block{minecraft:dandelion},Block{mfqm:liquid_mire}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:stable_liquid_mire,down,WASH,Block{minecraft:dandelion},Block{mfqm:stable_liquid_mire}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinky_liquid,down,WASH,Block{minecraft:dandelion},Block{mfqm:sinky_liquid}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinking_slime,down,WASH,Block{minecraft:dandelion},Block{mfqm:sinking_slime}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:mucus,down,WASH,Block{minecraft:dandelion},Block{mfqm:mucus}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:tar,down,WASH,Block{minecraft:dandelion},Block{mfqm:tar}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:acid,down,WASH,Block{minecraft:dandelion},Block{mfqm:acid}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:slurry,down,WASH,Block{minecraft:dandelion},Block{mfqm:slurry}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:honey,down,WASH,Block{minecraft:dandelion},Block{mfqm:honey}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_chocolate,down,WASH,Block{minecraft:dandelion},Block{mfqm:liquid_chocolate}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+minecraft:water,down,WASH,Block{minecraft:oak_sapling}[stage=0],Block{minecraft:water}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:bog,down,WASH,Block{minecraft:oak_sapling}[stage=0],Block{mfqm:bog}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:dry_quicksand,down,WASH,Block{minecraft:oak_sapling}[stage=0],Block{mfqm:dry_quicksand}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:jungle_quicksand,down,WASH,Block{minecraft:oak_sapling}[stage=0],Block{mfqm:jungle_quicksand}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_mire,down,WASH,Block{minecraft:oak_sapling}[stage=0],Block{mfqm:liquid_mire}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:stable_liquid_mire,down,WASH,Block{minecraft:oak_sapling}[stage=0],Block{mfqm:stable_liquid_mire}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinky_liquid,down,WASH,Block{minecraft:oak_sapling}[stage=0],Block{mfqm:sinky_liquid}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinking_slime,down,WASH,Block{minecraft:oak_sapling}[stage=0],Block{mfqm:sinking_slime}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:mucus,down,WASH,Block{minecraft:oak_sapling}[stage=0],Block{mfqm:mucus}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:tar,down,WASH,Block{minecraft:oak_sapling}[stage=0],Block{mfqm:tar}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:acid,down,WASH,Block{minecraft:oak_sapling}[stage=0],Block{mfqm:acid}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:slurry,down,WASH,Block{minecraft:oak_sapling}[stage=0],Block{mfqm:slurry}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:honey,down,WASH,Block{minecraft:oak_sapling}[stage=0],Block{mfqm:honey}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_chocolate,down,WASH,Block{minecraft:oak_sapling}[stage=0],Block{mfqm:liquid_chocolate}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+minecraft:water,down,WATER_CONTROL,"Block{minecraft:repeater}[delay=1,facing=north,locked=false,powered=false]",Block{minecraft:water}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:bog,down,WATER_CONTROL,"Block{minecraft:repeater}[delay=1,facing=north,locked=false,powered=false]",Block{mfqm:bog}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:dry_quicksand,down,WATER_CONTROL,"Block{minecraft:repeater}[delay=1,facing=north,locked=false,powered=false]",Block{mfqm:dry_quicksand}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:jungle_quicksand,down,WATER_CONTROL,"Block{minecraft:repeater}[delay=1,facing=north,locked=false,powered=false]",Block{mfqm:jungle_quicksand}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_mire,down,WATER_CONTROL,"Block{minecraft:repeater}[delay=1,facing=north,locked=false,powered=false]",Block{mfqm:liquid_mire}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:stable_liquid_mire,down,WATER_CONTROL,"Block{minecraft:repeater}[delay=1,facing=north,locked=false,powered=false]",Block{mfqm:stable_liquid_mire}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinky_liquid,down,WATER_CONTROL,"Block{minecraft:repeater}[delay=1,facing=north,locked=false,powered=false]",Block{mfqm:sinky_liquid}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinking_slime,down,WATER_CONTROL,"Block{minecraft:repeater}[delay=1,facing=north,locked=false,powered=false]",Block{mfqm:sinking_slime}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:mucus,down,WATER_CONTROL,"Block{minecraft:repeater}[delay=1,facing=north,locked=false,powered=false]",Block{mfqm:mucus}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:tar,down,WATER_CONTROL,"Block{minecraft:repeater}[delay=1,facing=north,locked=false,powered=false]",Block{mfqm:tar}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:acid,down,WATER_CONTROL,"Block{minecraft:repeater}[delay=1,facing=north,locked=false,powered=false]",Block{mfqm:acid}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:slurry,down,WATER_CONTROL,"Block{minecraft:repeater}[delay=1,facing=north,locked=false,powered=false]",Block{mfqm:slurry}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:honey,down,WATER_CONTROL,"Block{minecraft:repeater}[delay=1,facing=north,locked=false,powered=false]",Block{mfqm:honey}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_chocolate,down,WATER_CONTROL,"Block{minecraft:repeater}[delay=1,facing=north,locked=false,powered=false]",Block{mfqm:liquid_chocolate}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+minecraft:water,down,PROTECT,"Block{minecraft:comparator}[facing=north,mode=compare,powered=false]",Block{minecraft:water}[level=8],1,false,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:bog,down,PROTECT,"Block{minecraft:comparator}[facing=north,mode=compare,powered=false]","Block{minecraft:comparator}[facing=north,mode=compare,powered=false]",0,true,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:dry_quicksand,down,PROTECT,"Block{minecraft:comparator}[facing=north,mode=compare,powered=false]","Block{minecraft:comparator}[facing=north,mode=compare,powered=false]",0,true,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:jungle_quicksand,down,PROTECT,"Block{minecraft:comparator}[facing=north,mode=compare,powered=false]","Block{minecraft:comparator}[facing=north,mode=compare,powered=false]",0,true,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_mire,down,PROTECT,"Block{minecraft:comparator}[facing=north,mode=compare,powered=false]","Block{minecraft:comparator}[facing=north,mode=compare,powered=false]",0,true,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:stable_liquid_mire,down,PROTECT,"Block{minecraft:comparator}[facing=north,mode=compare,powered=false]","Block{minecraft:comparator}[facing=north,mode=compare,powered=false]",0,true,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinky_liquid,down,PROTECT,"Block{minecraft:comparator}[facing=north,mode=compare,powered=false]","Block{minecraft:comparator}[facing=north,mode=compare,powered=false]",0,true,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinking_slime,down,PROTECT,"Block{minecraft:comparator}[facing=north,mode=compare,powered=false]","Block{minecraft:comparator}[facing=north,mode=compare,powered=false]",0,true,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:mucus,down,PROTECT,"Block{minecraft:comparator}[facing=north,mode=compare,powered=false]","Block{minecraft:comparator}[facing=north,mode=compare,powered=false]",0,true,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:tar,down,PROTECT,"Block{minecraft:comparator}[facing=north,mode=compare,powered=false]","Block{minecraft:comparator}[facing=north,mode=compare,powered=false]",0,true,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:acid,down,PROTECT,"Block{minecraft:comparator}[facing=north,mode=compare,powered=false]","Block{minecraft:comparator}[facing=north,mode=compare,powered=false]",0,true,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:slurry,down,PROTECT,"Block{minecraft:comparator}[facing=north,mode=compare,powered=false]","Block{minecraft:comparator}[facing=north,mode=compare,powered=false]",0,true,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:honey,down,PROTECT,"Block{minecraft:comparator}[facing=north,mode=compare,powered=false]","Block{minecraft:comparator}[facing=north,mode=compare,powered=false]",0,true,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_chocolate,down,PROTECT,"Block{minecraft:comparator}[facing=north,mode=compare,powered=false]","Block{minecraft:comparator}[facing=north,mode=compare,powered=false]",0,true,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+minecraft:water,down,WATER_CONTROL,"Block{minecraft:rail}[shape=north_south,waterlogged=false]","Block{minecraft:rail}[shape=north_south,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:bog,down,WATER_CONTROL,"Block{minecraft:rail}[shape=north_south,waterlogged=false]","Block{minecraft:rail}[shape=north_south,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:dry_quicksand,down,WATER_CONTROL,"Block{minecraft:rail}[shape=north_south,waterlogged=false]","Block{minecraft:rail}[shape=north_south,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:jungle_quicksand,down,WATER_CONTROL,"Block{minecraft:rail}[shape=north_south,waterlogged=false]","Block{minecraft:rail}[shape=north_south,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_mire,down,WATER_CONTROL,"Block{minecraft:rail}[shape=north_south,waterlogged=false]","Block{minecraft:rail}[shape=north_south,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:stable_liquid_mire,down,WATER_CONTROL,"Block{minecraft:rail}[shape=north_south,waterlogged=false]","Block{minecraft:rail}[shape=north_south,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinky_liquid,down,WATER_CONTROL,"Block{minecraft:rail}[shape=north_south,waterlogged=false]","Block{minecraft:rail}[shape=north_south,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinking_slime,down,WATER_CONTROL,"Block{minecraft:rail}[shape=north_south,waterlogged=false]","Block{minecraft:rail}[shape=north_south,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:mucus,down,WATER_CONTROL,"Block{minecraft:rail}[shape=north_south,waterlogged=false]","Block{minecraft:rail}[shape=north_south,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:tar,down,WATER_CONTROL,"Block{minecraft:rail}[shape=north_south,waterlogged=false]","Block{minecraft:rail}[shape=north_south,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:acid,down,WATER_CONTROL,"Block{minecraft:rail}[shape=north_south,waterlogged=false]","Block{minecraft:rail}[shape=north_south,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:slurry,down,WATER_CONTROL,"Block{minecraft:rail}[shape=north_south,waterlogged=false]","Block{minecraft:rail}[shape=north_south,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:honey,down,WATER_CONTROL,"Block{minecraft:rail}[shape=north_south,waterlogged=false]","Block{minecraft:rail}[shape=north_south,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_chocolate,down,WATER_CONTROL,"Block{minecraft:rail}[shape=north_south,waterlogged=false]","Block{minecraft:rail}[shape=north_south,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+minecraft:water,down,WATER_CONTROL,"Block{minecraft:stone_button}[face=wall,facing=north,powered=false]",Block{minecraft:water}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:bog,down,WATER_CONTROL,"Block{minecraft:stone_button}[face=wall,facing=north,powered=false]",Block{mfqm:bog}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:dry_quicksand,down,WATER_CONTROL,"Block{minecraft:stone_button}[face=wall,facing=north,powered=false]",Block{mfqm:dry_quicksand}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:jungle_quicksand,down,WATER_CONTROL,"Block{minecraft:stone_button}[face=wall,facing=north,powered=false]",Block{mfqm:jungle_quicksand}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_mire,down,WATER_CONTROL,"Block{minecraft:stone_button}[face=wall,facing=north,powered=false]",Block{mfqm:liquid_mire}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:stable_liquid_mire,down,WATER_CONTROL,"Block{minecraft:stone_button}[face=wall,facing=north,powered=false]",Block{mfqm:stable_liquid_mire}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinky_liquid,down,WATER_CONTROL,"Block{minecraft:stone_button}[face=wall,facing=north,powered=false]",Block{mfqm:sinky_liquid}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinking_slime,down,WATER_CONTROL,"Block{minecraft:stone_button}[face=wall,facing=north,powered=false]",Block{mfqm:sinking_slime}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:mucus,down,WATER_CONTROL,"Block{minecraft:stone_button}[face=wall,facing=north,powered=false]",Block{mfqm:mucus}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:tar,down,WATER_CONTROL,"Block{minecraft:stone_button}[face=wall,facing=north,powered=false]",Block{mfqm:tar}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:acid,down,WATER_CONTROL,"Block{minecraft:stone_button}[face=wall,facing=north,powered=false]",Block{mfqm:acid}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:slurry,down,WATER_CONTROL,"Block{minecraft:stone_button}[face=wall,facing=north,powered=false]",Block{mfqm:slurry}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:honey,down,WATER_CONTROL,"Block{minecraft:stone_button}[face=wall,facing=north,powered=false]",Block{mfqm:honey}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_chocolate,down,WATER_CONTROL,"Block{minecraft:stone_button}[face=wall,facing=north,powered=false]",Block{mfqm:liquid_chocolate}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+minecraft:water,down,WATER_CONTROL,Block{minecraft:stone_pressure_plate}[powered=false],Block{minecraft:stone_pressure_plate}[powered=false],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:bog,down,WATER_CONTROL,Block{minecraft:stone_pressure_plate}[powered=false],Block{minecraft:stone_pressure_plate}[powered=false],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:dry_quicksand,down,WATER_CONTROL,Block{minecraft:stone_pressure_plate}[powered=false],Block{minecraft:stone_pressure_plate}[powered=false],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:jungle_quicksand,down,WATER_CONTROL,Block{minecraft:stone_pressure_plate}[powered=false],Block{minecraft:stone_pressure_plate}[powered=false],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_mire,down,WATER_CONTROL,Block{minecraft:stone_pressure_plate}[powered=false],Block{minecraft:stone_pressure_plate}[powered=false],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:stable_liquid_mire,down,WATER_CONTROL,Block{minecraft:stone_pressure_plate}[powered=false],Block{minecraft:stone_pressure_plate}[powered=false],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinky_liquid,down,WATER_CONTROL,Block{minecraft:stone_pressure_plate}[powered=false],Block{minecraft:stone_pressure_plate}[powered=false],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinking_slime,down,WATER_CONTROL,Block{minecraft:stone_pressure_plate}[powered=false],Block{minecraft:stone_pressure_plate}[powered=false],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:mucus,down,WATER_CONTROL,Block{minecraft:stone_pressure_plate}[powered=false],Block{minecraft:stone_pressure_plate}[powered=false],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:tar,down,WATER_CONTROL,Block{minecraft:stone_pressure_plate}[powered=false],Block{minecraft:stone_pressure_plate}[powered=false],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:acid,down,WATER_CONTROL,Block{minecraft:stone_pressure_plate}[powered=false],Block{minecraft:stone_pressure_plate}[powered=false],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:slurry,down,WATER_CONTROL,Block{minecraft:stone_pressure_plate}[powered=false],Block{minecraft:stone_pressure_plate}[powered=false],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:honey,down,WATER_CONTROL,Block{minecraft:stone_pressure_plate}[powered=false],Block{minecraft:stone_pressure_plate}[powered=false],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_chocolate,down,WATER_CONTROL,Block{minecraft:stone_pressure_plate}[powered=false],Block{minecraft:stone_pressure_plate}[powered=false],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+minecraft:water,down,WATER_CONTROL,Block{minecraft:red_carpet},Block{minecraft:water}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:bog,down,WATER_CONTROL,Block{minecraft:red_carpet},Block{mfqm:bog}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:dry_quicksand,down,WATER_CONTROL,Block{minecraft:red_carpet},Block{mfqm:dry_quicksand}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:jungle_quicksand,down,WATER_CONTROL,Block{minecraft:red_carpet},Block{mfqm:jungle_quicksand}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_mire,down,WATER_CONTROL,Block{minecraft:red_carpet},Block{mfqm:liquid_mire}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:stable_liquid_mire,down,WATER_CONTROL,Block{minecraft:red_carpet},Block{mfqm:stable_liquid_mire}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinky_liquid,down,WATER_CONTROL,Block{minecraft:red_carpet},Block{mfqm:sinky_liquid}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinking_slime,down,WATER_CONTROL,Block{minecraft:red_carpet},Block{mfqm:sinking_slime}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:mucus,down,WATER_CONTROL,Block{minecraft:red_carpet},Block{mfqm:mucus}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:tar,down,WATER_CONTROL,Block{minecraft:red_carpet},Block{mfqm:tar}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:acid,down,WATER_CONTROL,Block{minecraft:red_carpet},Block{mfqm:acid}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:slurry,down,WATER_CONTROL,Block{minecraft:red_carpet},Block{mfqm:slurry}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:honey,down,WATER_CONTROL,Block{minecraft:red_carpet},Block{mfqm:honey}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_chocolate,down,WATER_CONTROL,Block{minecraft:red_carpet},Block{mfqm:liquid_chocolate}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+minecraft:water,down,WATER_CONTROL,"Block{minecraft:ladder}[facing=north,waterlogged=false]","Block{minecraft:ladder}[facing=north,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:bog,down,WATER_CONTROL,"Block{minecraft:ladder}[facing=north,waterlogged=false]","Block{minecraft:ladder}[facing=north,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:dry_quicksand,down,WATER_CONTROL,"Block{minecraft:ladder}[facing=north,waterlogged=false]","Block{minecraft:ladder}[facing=north,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:jungle_quicksand,down,WATER_CONTROL,"Block{minecraft:ladder}[facing=north,waterlogged=false]","Block{minecraft:ladder}[facing=north,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_mire,down,WATER_CONTROL,"Block{minecraft:ladder}[facing=north,waterlogged=false]","Block{minecraft:ladder}[facing=north,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:stable_liquid_mire,down,WATER_CONTROL,"Block{minecraft:ladder}[facing=north,waterlogged=false]","Block{minecraft:ladder}[facing=north,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinky_liquid,down,WATER_CONTROL,"Block{minecraft:ladder}[facing=north,waterlogged=false]","Block{minecraft:ladder}[facing=north,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinking_slime,down,WATER_CONTROL,"Block{minecraft:ladder}[facing=north,waterlogged=false]","Block{minecraft:ladder}[facing=north,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:mucus,down,WATER_CONTROL,"Block{minecraft:ladder}[facing=north,waterlogged=false]","Block{minecraft:ladder}[facing=north,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:tar,down,WATER_CONTROL,"Block{minecraft:ladder}[facing=north,waterlogged=false]","Block{minecraft:ladder}[facing=north,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:acid,down,WATER_CONTROL,"Block{minecraft:ladder}[facing=north,waterlogged=false]","Block{minecraft:ladder}[facing=north,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:slurry,down,WATER_CONTROL,"Block{minecraft:ladder}[facing=north,waterlogged=false]","Block{minecraft:ladder}[facing=north,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:honey,down,WATER_CONTROL,"Block{minecraft:ladder}[facing=north,waterlogged=false]","Block{minecraft:ladder}[facing=north,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_chocolate,down,WATER_CONTROL,"Block{minecraft:ladder}[facing=north,waterlogged=false]","Block{minecraft:ladder}[facing=north,waterlogged=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+minecraft:water,down,WATER_CONTROL,Block{r2afixture:device}[facing=west],Block{minecraft:water}[level=8],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:bog,down,WATER_CONTROL,Block{r2afixture:device}[facing=west],Block{mfqm:bog}[level=8],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:dry_quicksand,down,WATER_CONTROL,Block{r2afixture:device}[facing=west],Block{mfqm:dry_quicksand}[level=8],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:jungle_quicksand,down,WATER_CONTROL,Block{r2afixture:device}[facing=west],Block{mfqm:jungle_quicksand}[level=8],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_mire,down,WATER_CONTROL,Block{r2afixture:device}[facing=west],Block{mfqm:liquid_mire}[level=8],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:stable_liquid_mire,down,WATER_CONTROL,Block{r2afixture:device}[facing=west],Block{mfqm:stable_liquid_mire}[level=8],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinky_liquid,down,WATER_CONTROL,Block{r2afixture:device}[facing=west],Block{mfqm:sinky_liquid}[level=8],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinking_slime,down,WATER_CONTROL,Block{r2afixture:device}[facing=west],Block{mfqm:sinking_slime}[level=8],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:mucus,down,WATER_CONTROL,Block{r2afixture:device}[facing=west],Block{mfqm:mucus}[level=8],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:tar,down,WATER_CONTROL,Block{r2afixture:device}[facing=west],Block{mfqm:tar}[level=8],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:acid,down,WATER_CONTROL,Block{r2afixture:device}[facing=west],Block{mfqm:acid}[level=8],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:slurry,down,WATER_CONTROL,Block{r2afixture:device}[facing=west],Block{mfqm:slurry}[level=8],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:honey,down,WATER_CONTROL,Block{r2afixture:device}[facing=west],Block{mfqm:honey}[level=8],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_chocolate,down,WATER_CONTROL,Block{r2afixture:device}[facing=west],Block{mfqm:liquid_chocolate}[level=8],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+minecraft:water,down,WASH,Block{r2afixture:wire},Block{minecraft:water}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:bog,down,WASH,Block{r2afixture:wire},Block{mfqm:bog}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:dry_quicksand,down,WASH,Block{r2afixture:wire},Block{mfqm:dry_quicksand}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:jungle_quicksand,down,WASH,Block{r2afixture:wire},Block{mfqm:jungle_quicksand}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_mire,down,WASH,Block{r2afixture:wire},Block{mfqm:liquid_mire}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:stable_liquid_mire,down,WASH,Block{r2afixture:wire},Block{mfqm:stable_liquid_mire}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinky_liquid,down,WASH,Block{r2afixture:wire},Block{mfqm:sinky_liquid}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinking_slime,down,WASH,Block{r2afixture:wire},Block{mfqm:sinking_slime}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:mucus,down,WASH,Block{r2afixture:wire},Block{mfqm:mucus}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:tar,down,WASH,Block{r2afixture:wire},Block{mfqm:tar}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:acid,down,WASH,Block{r2afixture:wire},Block{mfqm:acid}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:slurry,down,WASH,Block{r2afixture:wire},Block{mfqm:slurry}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:honey,down,WASH,Block{r2afixture:wire},Block{mfqm:honey}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_chocolate,down,WASH,Block{r2afixture:wire},Block{mfqm:liquid_chocolate}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+minecraft:water,down,WATERLOGGABLE,"Block{r2afixture:frame}[east=false,north=false,south=false,waterlogged=false,west=false]","Block{r2afixture:frame}[east=false,north=false,south=false,waterlogged=false,west=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:bog,down,WATERLOGGABLE,"Block{r2afixture:frame}[east=false,north=false,south=false,waterlogged=false,west=false]","Block{r2afixture:frame}[east=false,north=false,south=false,waterlogged=false,west=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:dry_quicksand,down,WATERLOGGABLE,"Block{r2afixture:frame}[east=false,north=false,south=false,waterlogged=false,west=false]","Block{r2afixture:frame}[east=false,north=false,south=false,waterlogged=false,west=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:jungle_quicksand,down,WATERLOGGABLE,"Block{r2afixture:frame}[east=false,north=false,south=false,waterlogged=false,west=false]","Block{r2afixture:frame}[east=false,north=false,south=false,waterlogged=false,west=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_mire,down,WATERLOGGABLE,"Block{r2afixture:frame}[east=false,north=false,south=false,waterlogged=false,west=false]","Block{r2afixture:frame}[east=false,north=false,south=false,waterlogged=false,west=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:stable_liquid_mire,down,WATERLOGGABLE,"Block{r2afixture:frame}[east=false,north=false,south=false,waterlogged=false,west=false]","Block{r2afixture:frame}[east=false,north=false,south=false,waterlogged=false,west=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinky_liquid,down,WATERLOGGABLE,"Block{r2afixture:frame}[east=false,north=false,south=false,waterlogged=false,west=false]","Block{r2afixture:frame}[east=false,north=false,south=false,waterlogged=false,west=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinking_slime,down,WATERLOGGABLE,"Block{r2afixture:frame}[east=false,north=false,south=false,waterlogged=false,west=false]","Block{r2afixture:frame}[east=false,north=false,south=false,waterlogged=false,west=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:mucus,down,WATERLOGGABLE,"Block{r2afixture:frame}[east=false,north=false,south=false,waterlogged=false,west=false]","Block{r2afixture:frame}[east=false,north=false,south=false,waterlogged=false,west=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:tar,down,WATERLOGGABLE,"Block{r2afixture:frame}[east=false,north=false,south=false,waterlogged=false,west=false]","Block{r2afixture:frame}[east=false,north=false,south=false,waterlogged=false,west=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:acid,down,WATERLOGGABLE,"Block{r2afixture:frame}[east=false,north=false,south=false,waterlogged=false,west=false]","Block{r2afixture:frame}[east=false,north=false,south=false,waterlogged=false,west=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:slurry,down,WATERLOGGABLE,"Block{r2afixture:frame}[east=false,north=false,south=false,waterlogged=false,west=false]","Block{r2afixture:frame}[east=false,north=false,south=false,waterlogged=false,west=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:honey,down,WATERLOGGABLE,"Block{r2afixture:frame}[east=false,north=false,south=false,waterlogged=false,west=false]","Block{r2afixture:frame}[east=false,north=false,south=false,waterlogged=false,west=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_chocolate,down,WATERLOGGABLE,"Block{r2afixture:frame}[east=false,north=false,south=false,waterlogged=false,west=false]","Block{r2afixture:frame}[east=false,north=false,south=false,waterlogged=false,west=false]",0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+minecraft:water,down,PROTECT,Block{r2afixture:assembly_part},Block{minecraft:water}[level=8],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:bog,down,PROTECT,Block{r2afixture:assembly_part},Block{r2afixture:assembly_part},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:dry_quicksand,down,PROTECT,Block{r2afixture:assembly_part},Block{r2afixture:assembly_part},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:jungle_quicksand,down,PROTECT,Block{r2afixture:assembly_part},Block{r2afixture:assembly_part},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_mire,down,PROTECT,Block{r2afixture:assembly_part},Block{r2afixture:assembly_part},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:stable_liquid_mire,down,PROTECT,Block{r2afixture:assembly_part},Block{r2afixture:assembly_part},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinky_liquid,down,PROTECT,Block{r2afixture:assembly_part},Block{r2afixture:assembly_part},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinking_slime,down,PROTECT,Block{r2afixture:assembly_part},Block{r2afixture:assembly_part},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:mucus,down,PROTECT,Block{r2afixture:assembly_part},Block{r2afixture:assembly_part},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:tar,down,PROTECT,Block{r2afixture:assembly_part},Block{r2afixture:assembly_part},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:acid,down,PROTECT,Block{r2afixture:assembly_part},Block{r2afixture:assembly_part},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:slurry,down,PROTECT,Block{r2afixture:assembly_part},Block{r2afixture:assembly_part},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:honey,down,PROTECT,Block{r2afixture:assembly_part},Block{r2afixture:assembly_part},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_chocolate,down,PROTECT,Block{r2afixture:assembly_part},Block{r2afixture:assembly_part},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+minecraft:water,down,PROTECT,Block{r2afixture:machine},Block{minecraft:water}[level=8],0,false,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:bog,down,PROTECT,Block{r2afixture:machine},Block{r2afixture:machine},0,true,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:dry_quicksand,down,PROTECT,Block{r2afixture:machine},Block{r2afixture:machine},0,true,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:jungle_quicksand,down,PROTECT,Block{r2afixture:machine},Block{r2afixture:machine},0,true,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_mire,down,PROTECT,Block{r2afixture:machine},Block{r2afixture:machine},0,true,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:stable_liquid_mire,down,PROTECT,Block{r2afixture:machine},Block{r2afixture:machine},0,true,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinky_liquid,down,PROTECT,Block{r2afixture:machine},Block{r2afixture:machine},0,true,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinking_slime,down,PROTECT,Block{r2afixture:machine},Block{r2afixture:machine},0,true,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:mucus,down,PROTECT,Block{r2afixture:machine},Block{r2afixture:machine},0,true,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:tar,down,PROTECT,Block{r2afixture:machine},Block{r2afixture:machine},0,true,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:acid,down,PROTECT,Block{r2afixture:machine},Block{r2afixture:machine},0,true,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:slurry,down,PROTECT,Block{r2afixture:machine},Block{r2afixture:machine},0,true,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:honey,down,PROTECT,Block{r2afixture:machine},Block{r2afixture:machine},0,true,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_chocolate,down,PROTECT,Block{r2afixture:machine},Block{r2afixture:machine},0,true,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+minecraft:water,down,PROTECT,Block{mfqm:quicksand}[filled=false],Block{minecraft:water}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:bog,down,PROTECT,Block{mfqm:quicksand}[filled=false],Block{mfqm:quicksand}[filled=false],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:dry_quicksand,down,PROTECT,Block{mfqm:quicksand}[filled=false],Block{mfqm:quicksand}[filled=false],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:jungle_quicksand,down,PROTECT,Block{mfqm:quicksand}[filled=false],Block{mfqm:quicksand}[filled=false],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_mire,down,PROTECT,Block{mfqm:quicksand}[filled=false],Block{mfqm:quicksand}[filled=false],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:stable_liquid_mire,down,PROTECT,Block{mfqm:quicksand}[filled=false],Block{mfqm:quicksand}[filled=false],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinky_liquid,down,PROTECT,Block{mfqm:quicksand}[filled=false],Block{mfqm:quicksand}[filled=false],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinking_slime,down,PROTECT,Block{mfqm:quicksand}[filled=false],Block{mfqm:quicksand}[filled=false],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:mucus,down,PROTECT,Block{mfqm:quicksand}[filled=false],Block{mfqm:quicksand}[filled=false],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:tar,down,PROTECT,Block{mfqm:quicksand}[filled=false],Block{mfqm:quicksand}[filled=false],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:acid,down,PROTECT,Block{mfqm:quicksand}[filled=false],Block{mfqm:quicksand}[filled=false],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:slurry,down,PROTECT,Block{mfqm:quicksand}[filled=false],Block{mfqm:quicksand}[filled=false],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:honey,down,PROTECT,Block{mfqm:quicksand}[filled=false],Block{mfqm:quicksand}[filled=false],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_chocolate,down,PROTECT,Block{mfqm:quicksand}[filled=false],Block{mfqm:quicksand}[filled=false],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+minecraft:water,down,PROTECT,Block{mfqm:mud}[depth=0],Block{minecraft:water}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:bog,down,PROTECT,Block{mfqm:mud}[depth=0],Block{mfqm:mud}[depth=0],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:dry_quicksand,down,PROTECT,Block{mfqm:mud}[depth=0],Block{mfqm:mud}[depth=0],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:jungle_quicksand,down,PROTECT,Block{mfqm:mud}[depth=0],Block{mfqm:mud}[depth=0],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_mire,down,PROTECT,Block{mfqm:mud}[depth=0],Block{mfqm:mud}[depth=0],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:stable_liquid_mire,down,PROTECT,Block{mfqm:mud}[depth=0],Block{mfqm:mud}[depth=0],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinky_liquid,down,PROTECT,Block{mfqm:mud}[depth=0],Block{mfqm:mud}[depth=0],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinking_slime,down,PROTECT,Block{mfqm:mud}[depth=0],Block{mfqm:mud}[depth=0],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:mucus,down,PROTECT,Block{mfqm:mud}[depth=0],Block{mfqm:mud}[depth=0],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:tar,down,PROTECT,Block{mfqm:mud}[depth=0],Block{mfqm:mud}[depth=0],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:acid,down,PROTECT,Block{mfqm:mud}[depth=0],Block{mfqm:mud}[depth=0],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:slurry,down,PROTECT,Block{mfqm:mud}[depth=0],Block{mfqm:mud}[depth=0],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:honey,down,PROTECT,Block{mfqm:mud}[depth=0],Block{mfqm:mud}[depth=0],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_chocolate,down,PROTECT,Block{mfqm:mud}[depth=0],Block{mfqm:mud}[depth=0],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+minecraft:water,down,CHANNEL,Block{r2afixture:channel}[powered=false],Block{r2afixture:channel}[powered=true],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:bog,down,CHANNEL,Block{r2afixture:channel}[powered=false],Block{r2afixture:channel}[powered=true],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:dry_quicksand,down,CHANNEL,Block{r2afixture:channel}[powered=false],Block{r2afixture:channel}[powered=true],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:jungle_quicksand,down,CHANNEL,Block{r2afixture:channel}[powered=false],Block{r2afixture:channel}[powered=true],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_mire,down,CHANNEL,Block{r2afixture:channel}[powered=false],Block{r2afixture:channel}[powered=true],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:stable_liquid_mire,down,CHANNEL,Block{r2afixture:channel}[powered=false],Block{r2afixture:channel}[powered=true],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinky_liquid,down,CHANNEL,Block{r2afixture:channel}[powered=false],Block{r2afixture:channel}[powered=true],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinking_slime,down,CHANNEL,Block{r2afixture:channel}[powered=false],Block{r2afixture:channel}[powered=true],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:mucus,down,CHANNEL,Block{r2afixture:channel}[powered=false],Block{r2afixture:channel}[powered=true],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:tar,down,CHANNEL,Block{r2afixture:channel}[powered=false],Block{r2afixture:channel}[powered=true],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:acid,down,CHANNEL,Block{r2afixture:channel}[powered=false],Block{r2afixture:channel}[powered=true],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:slurry,down,CHANNEL,Block{r2afixture:channel}[powered=false],Block{r2afixture:channel}[powered=true],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:honey,down,CHANNEL,Block{r2afixture:channel}[powered=false],Block{r2afixture:channel}[powered=true],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_chocolate,down,CHANNEL,Block{r2afixture:channel}[powered=false],Block{r2afixture:channel}[powered=true],0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+minecraft:water,down,VETO,Block{minecraft:torch},Block{minecraft:water}[level=8],1,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:bog,down,VETO,Block{minecraft:torch},Block{minecraft:torch},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:dry_quicksand,down,VETO,Block{minecraft:torch},Block{minecraft:torch},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:jungle_quicksand,down,VETO,Block{minecraft:torch},Block{minecraft:torch},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_mire,down,VETO,Block{minecraft:torch},Block{minecraft:torch},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:stable_liquid_mire,down,VETO,Block{minecraft:torch},Block{minecraft:torch},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinky_liquid,down,VETO,Block{minecraft:torch},Block{minecraft:torch},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:sinking_slime,down,VETO,Block{minecraft:torch},Block{minecraft:torch},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:mucus,down,VETO,Block{minecraft:torch},Block{minecraft:torch},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:tar,down,VETO,Block{minecraft:torch},Block{minecraft:torch},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:acid,down,VETO,Block{minecraft:torch},Block{minecraft:torch},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:slurry,down,VETO,Block{minecraft:torch},Block{minecraft:torch},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:honey,down,VETO,Block{minecraft:torch},Block{minecraft:torch},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log
+mfqm:liquid_chocolate,down,VETO,Block{minecraft:torch},Block{minecraft:torch},0,n/a,PASS,deliverables/r2a/logs/water-spread/build-gametests.log

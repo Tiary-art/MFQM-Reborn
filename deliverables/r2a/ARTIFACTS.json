@@ -1,16 +1,16 @@
 {
-  "source_commit": "dce732172f243dbf182aa479fb4f50fa6726c2a4",
-  "original_public_build": "e40b7e200c8daa36e0a28dfdb3fd824a8c558bab",
+  "source_commit": "060f54394c9ecb39635d41e19c4005fc96fc2c10",
+  "original_public_build": "060f54394c9ecb39635d41e19c4005fc96fc2c10",
   "mode": "PUBLIC_SOURCE_BUILD",
   "minecraft": "1.20.1",
   "forge": "47.2.0",
   "java": "17",
   "gradle": "8.1.1",
   "artifacts": {
-    "mfqm-reborn-r2a-public.jar": "ba2d834efe17e46504fbc36ace46747f22f85c20004f8fc1be0587c07d245cae",
+    "mfqm-reborn-r2a-public.jar": "9a7df8508e21e1b89baa40a7648e9b97166246ee99ad0a2a6965df8c4457b17e",
     "mfqm-r2a-test-field.zip": "dfd4fd972bea9521b75131b1af592d33998171613a6816e62711bf09250af468"
   },
-  "private_jar_sha256": "c40c6ee89889a76ecf9f4697cbf916aa19ca1fcc6fc4db09fc5c42a127868197",
+  "private_jar_sha256": "a3b26d361709da19118f54253945ae5aea69ec3099888027ccc1b3749af72c4f",
   "private_mode": "PRIVATE_ORIGINAL_ASSETS_BUILD",
   "same_class_payloads": 125,
   "registry_counts": {
@@ -25,7 +25,7 @@
   "public_original_png_ogg": 0,
   "fixture_packaged": false,
   "models": "all registered models, blockstate variants, parents and sprites resolved in both modes",
-  "build_log": "logs/public-after-private.log",
-  "private_log": "logs/private-gradle.log",
+  "build_log": "logs/water-spread/build-gametests.log",
+  "private_log": "logs/water-spread/private-gradle.log",
   "file_inventory": "JAR_FILES.csv"
 }

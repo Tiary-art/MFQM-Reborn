@@ -17,7 +17,7 @@ def verify(private,source):
     pub=dest/"mfqm-reborn-r2a-public.jar"
     field=dest/"mfqm-r2a-test-field.zip"
     old=json.loads((ROOT/"deliverables/r1_1/logs/r1-runtime.json").read_text(encoding="utf8"))
-    current=json.loads((dest/"logs/r1-runtime.json").read_text(encoding="utf8"))
+    current=json.loads((dest/"logs/water-spread/r1-runtime.json").read_text(encoding="utf8"))
     assert old["registries"]==current["registries"]
     def stacks(run):
         return [(r["id"],r["nbt"]) for r in run["creative"]]

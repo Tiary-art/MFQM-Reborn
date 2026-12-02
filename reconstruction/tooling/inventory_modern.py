@@ -10,7 +10,7 @@ def run(root,out):
   if not path.is_file()or any(x in path.relative_to(base).parts for x in ['build','run','.gradle','logs','docs']):continue
   if path.suffix not in['.java','.json','.toml','.properties','.gradle','.mcmeta','.png','.ogg']:continue
   rel=str(path.relative_to(root));kind='JAVA'if path.suffix=='.java'else'RESOURCE_CONFIG';text=path.read_text(encoding='utf-8')if path.suffix not in['.png','.ogg']else''
-  role='DEV_ONLY'if'/gametest/'in rel or'/test/'in rel or'/diagnostic/'in rel or'Probe'in rel else'MODERN_BRIDGE'if any(x in rel for x in ['/network/','/registry/','/client/OriginalTextureBindings'])else'UNKNOWN'
+  role='DEV_ONLY'if'/r2aFixture/'in rel or'/gametest/'in rel or'/test/'in rel or'/diagnostic/'in rel or'Probe'in rel else'MODERN_BRIDGE'if any(x in rel for x in ['/network/','/registry/','/client/OriginalTextureBindings'])else'UNKNOWN'
   rows.append(dict(modern_id=ident('modern-file',rel),path=rel,kind=kind,sha256=sha(path.read_bytes()),role=role,original_refs='N/A'if role in['DEV_ONLY','MODERN_BRIDGE']else'UNKNOWN',status='INVENTORIED_NOT_PARITY_VERIFIED'))
   for i,line in enumerate(text.splitlines(),1):
    if any(x in line for x in ['registerMessage','messageBuilder','BooleanProperty.create','IntegerProperty.create','define(','putInt(','putBoolean(','putFloat(','getOrCreateTag','getPersistentData','ResourceLocation','CHANNEL_NAME','.define','putString(','getString(','getInt(','PROTOCOL']):

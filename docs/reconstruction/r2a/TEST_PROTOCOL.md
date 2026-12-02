@@ -13,6 +13,10 @@ GameTest 的主模组是 mfqm，第二个模组是只存在于 r2aFixture source
 
 前期探针记录保留在 fixture-default-state-failed.log、fixture-client-race.log 等文件。前者向流体 tick 传了流体类型的默认状态，随后改成场内液块真实的非下落源状态，并增加输入状态断言。后者在服务器准备完游戏场景前使用了存档中残留的桶。最终结果只从最终运行日志取值。离线测试环境的 Yggdrasil 公钥连接和缺少 ALSA 声卡会记录警告，不是在线账户或声音验证。
 
+## 0.2.1 自然扩散对照
+
+在上述命令的游戏测试日志中检索 `SPREAD_COMPARE`。同一封闭槽位先运行原版水，再运行 13 种材料。每个方向、每个受测目标分别重置方块和掉落实体并实际调用源流体的 tick 100 次。横向、向下、取消事件、干湿状态和容器回调均单独记录。通过后在仓库根运行 `python reconstruction/tooling/r2a/audit.py` 可从已提交日志重建逐格 CSV。正式专服对照使用独立测试世界，将随附脚本的命令逐行输进控制台，WAIT 行表示等待秒数；每版单独启服。命令会改动测试世界指定坐标。[专服对照命令](../../../deliverables/r2a/logs/water-spread/dedicated-commands.txt)
+
 ## 扩展场景
 
 - FlowStress 用 2 个源和 1 格落差分别运行 10 与 100 轮，每轮直接 tick 四个位置；检查下层出现同族流体、总源数仍为 2、服务器待执行流体 tick 的增量有界。它不测长期 JVM 堆占用。

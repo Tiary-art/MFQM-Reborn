@@ -1,0 +1,49 @@
+forceload add 0 0 31 31
+WAIT 2
+gamerule doTileDrops true
+fill 3 139 3 5 141 6 minecraft:stone
+fill 4 140 4 4 140 5 minecraft:air
+setblock 4 141 5 minecraft:air
+setblock 4 140 5 minecraft:redstone_wire
+setblock 4 140 4 mfqm:bog
+fill 6 139 3 8 141 6 minecraft:stone
+fill 7 140 4 7 140 5 minecraft:air
+setblock 7 141 5 minecraft:air
+setblock 7 140 5 minecraft:torch
+setblock 7 140 4 mfqm:bog
+fill 9 139 3 11 141 6 minecraft:stone
+fill 10 140 4 10 140 5 minecraft:air
+setblock 10 141 5 minecraft:air
+setblock 10 140 5 minecraft:dirt_path
+setblock 10 140 4 mfqm:bog
+fill 12 139 3 14 141 6 minecraft:stone
+fill 13 140 4 13 140 5 minecraft:air
+setblock 13 141 5 minecraft:air
+setblock 13 140 5 minecraft:oak_stairs
+setblock 13 140 4 mfqm:bog
+fill 15 139 3 17 141 6 minecraft:stone
+fill 16 140 4 16 140 5 minecraft:air
+setblock 16 141 5 minecraft:air
+setblock 16 140 5 mfqm:quicksand
+setblock 16 140 4 mfqm:bog
+fill 18 139 3 20 141 6 minecraft:stone
+fill 19 140 4 19 140 5 minecraft:air
+setblock 19 141 5 minecraft:air
+setblock 19 140 5 minecraft:stone
+setblock 19 140 4 mfqm:bog
+WAIT 5
+execute if block 4 140 5 mfqm:bog[level=2] run say SCHEDULED_TEST x=4 state=mfqm:bog[level=2]
+execute if block 4 140 5 redstone_wire run say SCHEDULED_TEST x=4 state=redstone_wire
+execute if block 7 140 5 mfqm:bog[level=2] run say SCHEDULED_TEST x=7 state=mfqm:bog[level=2]
+execute if block 7 140 5 torch run say SCHEDULED_TEST x=7 state=torch
+execute if block 10 140 5 mfqm:bog[level=2] run say SCHEDULED_TEST x=10 state=mfqm:bog[level=2]
+execute if block 10 140 5 dirt_path run say SCHEDULED_TEST x=10 state=dirt_path
+execute if block 13 140 5 mfqm:bog[level=2] run say SCHEDULED_TEST x=13 state=mfqm:bog[level=2]
+execute if block 13 140 5 oak_stairs[waterlogged=false] run say SCHEDULED_TEST x=13 state=oak_stairs[waterlogged=false]
+execute if block 16 140 5 mfqm:bog[level=2] run say SCHEDULED_TEST x=16 state=mfqm:bog[level=2]
+execute if block 16 140 5 mfqm:quicksand run say SCHEDULED_TEST x=16 state=mfqm:quicksand
+execute if block 19 140 5 mfqm:bog[level=2] run say SCHEDULED_TEST x=19 state=mfqm:bog[level=2]
+execute if block 19 140 5 stone run say SCHEDULED_TEST x=19 state=stone
+data get entity @e[type=item,x=4,y=140,z=5,distance=..2,limit=1] Item
+save-all flush
+WAIT 1
