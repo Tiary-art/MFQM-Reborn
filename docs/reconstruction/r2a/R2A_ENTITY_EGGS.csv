@@ -1,0 +1,17 @@
+legacy_name,class,numeric_id,registration,egg,modern,spawn_test
+EntitySlimeHole,EntitySlimeHole,102,MFQM.analysis.txt:1033,no egg in this registration,No corresponding modern EntityType,NOT_RUN: MEC-09
+EntityTentacles,EntityTentacles,109,MFQM.analysis.txt:1073,no egg in this registration,No corresponding modern EntityType,NOT_RUN: MEC-09
+EntityMudTentacles,EntityMudTentacles,98,MFQM.analysis.txt:1076,no egg in this registration,No corresponding modern EntityType,NOT_RUN: MEC-09
+EntityLongStick,EntityLongStick,106,MFQM.analysis.txt:1227,no egg in this registration,No corresponding modern EntityType,NOT_RUN: MEC-09
+EntityRope,EntityRope,100,MFQM.analysis.txt:1380,no egg in this registration,No corresponding modern EntityType,NOT_RUN: MEC-09
+EntityHook,EntityHook,101,MFQM.analysis.txt:1381,no egg in this registration,No corresponding modern EntityType,NOT_RUN: MEC-09
+EntityRescue,EntityRescue,108,MFQM.analysis.txt:1382,no egg in this registration,No corresponding modern EntityType,NOT_RUN: MEC-09
+EntityLiqBall,EntityLiqBall,112,MFQM.analysis.txt:1383,no egg in this registration,No corresponding modern EntityType,NOT_RUN: MEC-09
+EntitySPotion,EntitySPotion,113,MFQM.analysis.txt:1384,no egg in this registration,No corresponding modern EntityType,NOT_RUN: MEC-09
+VoreSlime,EntityVoreSlime,103,MFQM.analysis.txt:1427,conditional: InitMobs,No corresponding modern EntityType,NOT_RUN: MEC-09
+MuddyBlob,EntityMuddyBlob,104,MFQM.analysis.txt:1435,conditional: InitMobs,No corresponding modern EntityType,NOT_RUN: MEC-09
+SandBlob,EntitySandBlob,99,MFQM.analysis.txt:1443,conditional: InitMobs,No corresponding modern EntityType,NOT_RUN: MEC-09
+TarSlime,EntityTarSlime,105,MFQM.analysis.txt:1451,conditional: InitMobs,No corresponding modern EntityType,NOT_RUN: MEC-09
+Bee,EntityBee,111,MFQM.analysis.txt:1459,registerEntityEgg:1460,No corresponding modern EntityType,NOT_RUN: MEC-09
+EntityBubble,EntityBubble,107,MFQM.analysis.txt:1462,no egg in this registration,No corresponding modern EntityType,NOT_RUN: MEC-09
+EntityTarTreads,EntityTarTreads,110,MFQM.analysis.txt:1463,no egg in this registration,No corresponding modern EntityType,NOT_RUN: MEC-09

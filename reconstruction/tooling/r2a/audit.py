@@ -63,6 +63,8 @@ def generate():
         audit.append([v,kind,owner,old,damage,str(vis["tab"])+"/"+str(vis["position"]) if vis else "not seen in default configuration",evidence,world,klass,status,"ID retained; special behavior partial","logs/final-gametests.log" if i in placed or i in solid else "MEC-08"])
     table(DOC/"R2A_PLACEABILITY_AUDIT.csv","item|category|original_owner|original_registry|damage|original_visible_tab_position|evidence|world_state|modern_class|result|compatibility|test",audit)
     table(DOC/"R2A_VARIANT_MAPPING.csv","item|old_registry|damage|world_block|observed_state|migration|normal_observed_single_roll|silk_observed|placement_context|test",maps)
+    steps=set(re.findall(r"R2A_STEP (\w+) cycles=100",(LOG/"extended-gametests.log").read_text()))
+    reloads=set(re.findall(r"R2A_STORED action=refill item=(\w+)",(LOG/"disk-read.log").read_text()))
     chains=[];matrix=[];safety=[]
     targets="minecraft:redstone_wire minecraft:repeater minecraft:comparator minecraft:rail minecraft:stone_button minecraft:stone_pressure_plate minecraft:red_carpet minecraft:torch minecraft:ladder minecraft:oak_sapling minecraft:water minecraft:lava minecraft:oak_slab[waterlogged=true] minecraft:stone r2afixture:wire r2afixture:assembly_part r2afixture:machine r2afixture:device[facing=west]".split()
     for b in blocks:
@@ -89,9 +91,11 @@ def generate():
             ("foreign liquid, water, lava, waterlogged, fixture machine","occupied destination denied through emptyContents","PASS"),
             ("Forge veto and subsequent allowed spread","target stays air when cancelled, fills after veto lifted","PASS"),
             ("out-of-height / unloaded target","deny without loading absent far chunk","PASS"),
-            ("multiple sources / queue and heap profiling","bounded queue/memory under sustained load","NOT_RUN"),
+            ("double source / step","two initial sources; falling flow; bounded short-range queue","PASS" if i in steps else "NOT_RUN"),
+            ("long duration heap profile","bounded memory under sustained load","NOT_RUN"),
+            ("post-reload bucket upgrade","restored neighbor upgraded to own source with survival bucket","PASS" if i in reloads else "NOT_RUN"),
             ("post-reload repeat all bucket clicks","same behavior across save restart for each family","NOT_RUN")]:
-            matrix.append([prefix,name,expected,test,"old per-family cross-fluid gameplay UNKNOWN","MODERN_INTENTIONAL_FIX",ev if test=="PASS" else ""])
+            matrix.append([prefix,name,expected,test,"old per-family cross-fluid gameplay UNKNOWN","MODERN_INTENTIONAL_FIX",("deliverables/r2a/logs/extended-gametests.log" if name.startswith("double source") else "deliverables/r2a/logs/disk-read.log" if name=="post-reload bucket upgrade" else ev) if test=="PASS" else ""])
     table(DOC/"R2A_FLUID_WRITE_AUDIT.csv","source|legacy_class_evidence|flowing|bucket|transport|entry|target_policy|authority_boundary|classification|evidence",chains)
     table(DOC/"R2A_FLUID_REPLACE_MATRIX.csv","family|scenario|expected|result|ORIGINAL_BEHAVIOR|modern_policy|evidence",matrix)
     table(DOC/"R2A_WORLD_SAFETY_RESULTS.csv","family|target|exposure|observed|preservation|result|evidence",safety)

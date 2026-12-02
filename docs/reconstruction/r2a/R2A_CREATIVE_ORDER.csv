@@ -1,0 +1,154 @@
+modern_index,id,nbt,legacy_tab_or_supplement,legacy_position,original_key
+0,mfqm:mud,,tabMFQM,1,MFQM:Mud#0
+1,mfqm:mud,"{BlockStateTag:{depth:""1""}}",tabMFQM,2,MFQM:Mud#1
+2,mfqm:mud,"{BlockStateTag:{depth:""2""}}",tabMFQM,3,MFQM:Mud#2
+3,mfqm:mud,"{BlockStateTag:{depth:""3""}}",tabMFQM,4,MFQM:Mud#3
+4,mfqm:bog,,tabMFQM,5,MFQM:Bog#0
+5,mfqm:soft_snow,,tabMFQM,6,MFQM:SoftSnow#0
+6,mfqm:soft_ash,,tabMFQM,7,MFQM:SoftSnow#1
+7,mfqm:dry_quicksand,,tabMFQM,8,MFQM:DryQuicksand#0
+8,mfqm:soft_quicksand,,tabMFQM,9,MFQM:SoftQuicksand#0
+9,mfqm:morass,,tabMFQM,10,MFQM:Morass#0
+10,mfqm:wet_peat,,tabMFQM,11,MFQM:WetPeat#0
+11,mfqm:h_peat,,tabMFQM,12,MFQM:HPeat#0
+12,mfqm:brown_clay,,tabMFQM,13,MFQM:BrownClay#0
+13,mfqm:mineral_clay,,tabMFQM,14,MFQM:BrownClay#4
+14,mfqm:wax,,tabMFQM,15,MFQM:Wax#0
+15,mfqm:quicksand,,tabMFQM,16,MFQM:Quicksand#0
+16,mfqm:jungle_quicksand,,tabMFQM,17,MFQM:JungleQuicksand#0
+17,mfqm:stable_liquid_mire,,tabMFQM,18,MFQM:LiquidMire1#0
+18,mfqm:sinking_slime,,tabMFQM,19,MFQM:SinkingSlime#0
+19,mfqm:mucus,,tabMFQM,20,MFQM:Mucus#0
+20,mfqm:mire,,tabMFQM,21,MFQM:Mire#0
+21,mfqm:moor,,tabMFQM,22,MFQM:Moor#0
+22,mfqm:hardened_clay,,tabMFQM,23,MFQM:HardenedClay#0
+23,mfqm:sinking_clay,,tabMFQM,24,MFQM:SinkingClay#0
+24,mfqm:tangle_root_moss,,tabMFQM,25,MFQM:TangleRootMoss#0
+25,mfqm:dense_webbing,,tabMFQM,26,MFQM:DenseWebbing#0
+26,mfqm:tar,,tabMFQM,27,MFQM:Tar#0
+27,mfqm:larvae,,tabMFQM,28,MFQM:Larvae#0
+28,mfqm:corrupted_sand,,tabMFQM,29,MFQM:CorruptedSand#0
+29,mfqm:swallowing_flesh,,tabMFQM,30,MFQM:SwallowingFlesh#0
+30,mfqm:acid,,tabMFQM,31,MFQM:Acid#0
+31,mfqm:slurry,,tabMFQM,32,MFQM:Slurry#0
+32,mfqm:gas,,tabMFQM,33,MFQM:Gas#0
+33,mfqm:soft_gravel,,tabMFQM,34,MFQM:SoftGravel#0
+34,mfqm:soft_gravel_1,,tabMFQM,35,MFQM:SoftGravel#1
+35,mfqm:honey,,tabMFQM,36,MFQM:Honey#0
+36,mfqm:solid_honey,,tabMFQM,37,MFQM:SolidHoney#0
+37,mfqm:honeycomb,,tabMFQM,38,MFQM:Honeycomb#0
+38,mfqm:honeycomb_empty,,tabMFQM,39,MFQM:Honeycomb#1
+39,mfqm:honeycomb_filled,,tabMFQM,40,MFQM:Honeycomb#2
+40,mfqm:liquid_chocolate,,tabMFQM,41,MFQM:LiquidChocolate#0
+41,mfqm:chocolate,,tabMFQM,42,MFQM:ChocolateBlock#0
+42,mfqm:sinking_rug,,tabMFQM,43,MFQM:SinkingRug#0
+43,mfqm:sinking_rug_orange,,tabMFQM,44,MFQM:SinkingRug#1
+44,mfqm:sinking_rug_magenta,,tabMFQM,45,MFQM:SinkingRug#2
+45,mfqm:sinking_rug_light_blue,,tabMFQM,46,MFQM:SinkingRug#3
+46,mfqm:sinking_rug_yellow,,tabMFQM,47,MFQM:SinkingRug#4
+47,mfqm:sinking_rug_lime,,tabMFQM,48,MFQM:SinkingRug#5
+48,mfqm:sinking_rug_pink,,tabMFQM,49,MFQM:SinkingRug#6
+49,mfqm:sinking_rug_gray,,tabMFQM,50,MFQM:SinkingRug#7
+50,mfqm:sinking_rug_light_gray,,tabMFQM,51,MFQM:SinkingRug#8
+51,mfqm:sinking_rug_cyan,,tabMFQM,52,MFQM:SinkingRug#9
+52,mfqm:sinking_rug_purple,,tabMFQM,53,MFQM:SinkingRug#10
+53,mfqm:sinking_rug_blue,,tabMFQM,54,MFQM:SinkingRug#11
+54,mfqm:sinking_rug_brown,,tabMFQM,55,MFQM:SinkingRug#12
+55,mfqm:sinking_rug_green,,tabMFQM,56,MFQM:SinkingRug#13
+56,mfqm:sinking_rug_red,,tabMFQM,57,MFQM:SinkingRug#14
+57,mfqm:sinking_rug_black,,tabMFQM,58,MFQM:SinkingRug#15
+58,mfqm:lure_block,,tabMFQM,59,MFQM:LureBlock#0
+59,mfqm:blossom,,tabMFQM,60,MFQM:BlossomBlock#0
+60,mfqm:blossom_1,,tabMFQM,61,MFQM:BlossomBlock#1
+61,mfqm:blossom_2,,tabMFQM,62,MFQM:BlossomBlock#2
+62,mfqm:blossom_3,,tabMFQM,63,MFQM:BlossomBlock#3
+63,mfqm:blossom_4,,tabMFQM,64,MFQM:BlossomBlock#4
+64,mfqm:blossom_5,,tabMFQM,65,MFQM:BlossomBlock#5
+65,mfqm:blossom_6,,tabMFQM,66,MFQM:BlossomBlock#6
+66,mfqm:blossom_7,,tabMFQM,67,MFQM:BlossomBlock#7
+67,mfqm:blossom_8,,tabMFQM,68,MFQM:BlossomBlock#8
+68,mfqm:blossom_9,,tabMFQM,69,MFQM:BlossomBlock#9
+69,mfqm:blossom_10,,tabMFQM,70,MFQM:BlossomBlock#10
+70,mfqm:blossom_11,,tabMFQM,71,MFQM:BlossomBlock#11
+71,mfqm:blossom_slab,,tabMFQM,72,MFQM:BlossomBlockSlab#0
+72,mfqm:blossom_slab_1,,tabMFQM,73,MFQM:BlossomBlockSlab#1
+73,mfqm:blossom_slab_2,,tabMFQM,74,MFQM:BlossomBlockSlab#2
+74,mfqm:blossom_slab_3,,tabMFQM,75,MFQM:BlossomBlockSlab#3
+75,mfqm:blossom_slab_4,,tabMFQM,76,MFQM:BlossomBlockSlab#4
+76,mfqm:blossom_slab_5,,tabMFQM,77,MFQM:BlossomBlockSlab#5
+77,mfqm:meat_wall,,tabMFQM,78,MFQM:MeatWall#0
+78,mfqm:meat_wall_1,,tabMFQM,79,MFQM:MeatWall#1
+79,mfqm:meat_wall_2,,tabMFQM,80,MFQM:MeatWall#2
+80,mfqm:meat_wall_3,,tabMFQM,81,MFQM:MeatWall#3
+81,mfqm:meat_wall_4,,tabMFQM,82,MFQM:MeatWall#4
+82,mfqm:meat_wall_5,,tabMFQM,83,MFQM:MeatWall#5
+83,mfqm:meat_wall_6,,tabMFQM,84,MFQM:MeatWall#6
+84,mfqm:meat_wall_7,,tabMFQM,85,MFQM:MeatWall#7
+85,mfqm:meat_wall_8,,tabMFQM,86,MFQM:MeatWall#8
+86,mfqm:meat_wall_9,,tabMFQM,87,MFQM:MeatWall#9
+87,mfqm:meat_wall_10,,tabMFQM,88,MFQM:MeatWall#10
+88,mfqm:wax_wood,,tabMFQM,89,MFQM:WaxWood#0
+89,mfqm:wax_wood_4,,tabMFQM,90,MFQM:WaxWood#4
+90,mfqm:tendrils,,tabMFQM,91,MFQM:Tendrils#0
+91,mfqm:leaves_pile,,tabMFQM,92,MFQM:LeavesPile#0
+92,mfqm:bog_bucket,,tabMFQM,93,MFQM:BucketOfLiquidBog#0
+93,mfqm:brown_clay_bucket,,tabMFQM,94,MFQM:Bucket of Clay#0
+94,mfqm:mineral_clay_bucket,,tabMFQM,95,MFQM:Bucket of Clay#1
+95,mfqm:jungle_quicksand_bucket,,tabMFQM,96,MFQM:BucketOfQuicksand#0
+96,mfqm:bucket_of_sand,,tabMFQM,97,MFQM:BucketOfSand#0
+97,mfqm:stable_liquid_mire_bucket,,tabMFQM,98,MFQM:BucketOfMire#0
+98,mfqm:sinking_slime_bucket,,tabMFQM,99,MFQM:BucketOfSlime#0
+99,mfqm:mucus_bucket,,tabMFQM,100,MFQM:BucketOfMucus#0
+100,mfqm:tar_bucket,,tabMFQM,101,MFQM:BucketOfTar#0
+101,mfqm:acid_bucket,,tabMFQM,102,MFQM:BucketOfAcid#0
+102,mfqm:liquid_chocolate_bucket,,tabMFQM,103,MFQM:BucketOfChocolate#0
+103,mfqm:bucket_of_chocolate_powder,,tabMFQM,104,MFQM:BucketOfChocolatePowder#0
+104,mfqm:honey_bucket,,tabMFQM,105,MFQM:BucketOfHoney#0
+105,mfqm:slurry_bucket,,tabMFQM,106,MFQM:BucketOfSlurry#0
+106,mfqm:fertilizer,,tabMFQM,107,MFQM:Fertilizer#0
+107,mfqm:long_stick,,tabMFQM,108,MFQM:LongStick#0
+108,mfqm:rope,,tabMFQM,109,MFQM:Rope#0
+109,mfqm:cable,,tabMFQM,110,MFQM:Cable#0
+110,mfqm:coil,,tabMFQM,111,MFQM:Coil#0
+111,mfqm:hook,,tabMFQM,112,MFQM:Hook#0
+112,mfqm:filter,,tabMFQM,113,MFQM:Filter#0
+113,mfqm:gas_mask,,tabMFQM,114,MFQM:GasMask#0
+114,mfqm:grappling_hook,,tabMFQM,115,MFQM:GrapplingHook#0
+115,mfqm:grappling_hook_broken,,tabMFQM,116,MFQM:GrapplingHookBroken#0
+116,mfqm:liq_gun_item,,tabMFQM,117,MFQM:LiqGunItem#0
+117,mfqm:wax_piece,,tabMFQM,118,MFQM:WaxPiece#0
+118,mfqm:life_jacket,,tabMFQM,119,MFQM:LifeJacket#0
+119,mfqm:peat_item,,tabMFQM,120,MFQM:PeatItem#0
+120,mfqm:larva_raw,,tabMFQM,121,MFQM:LarvaRaw#0
+121,mfqm:larva_cooked,,tabMFQM,122,MFQM:LarvaCooked#0
+122,mfqm:bottle_of_mire,,tabMFQM,123,MFQM:Potion#0
+123,mfqm:sinking_potion,,tabMFQM,124,MFQM:Potion#1
+124,mfqm:hot_chocolate,,tabMFQM,125,MFQM:Potion#2
+125,mfqm:throwable_sinking_potion,,tabMFQM,126,MFQM:SPotion#0
+126,mfqm:emptycomb,,tabMFQM,127,MFQM:Emptycomb#0
+127,mfqm:wading_boots,,tabMFQM,128,MFQM:wadingBoots#0
+128,mfqm:pre_wading_boots0,,tabMFQM,129,MFQM:preWadingBoots0#0
+129,mfqm:pre_wading_boots1,,tabMFQM,130,MFQM:preWadingBoots1#0
+130,mfqm:custom_lily_pad,,decorations,94,MFQM:CustomLilyPad#0
+131,mfqm:moor_grass,,decorations,95,MFQM:MoorGrass#0
+132,mfqm:cranberry,,food,29,MFQM:Cranberry#0
+133,mfqm:donut0,,food,30,MFQM:Donut0#0
+134,mfqm:donut1,,food,31,MFQM:Donut1#0
+135,mfqm:donut2,,food,32,MFQM:Donut2#0
+136,mfqm:donut3,,food,33,MFQM:Donut3#0
+137,mfqm:donut4,,food,34,MFQM:Donut4#0
+138,mfqm:honeycomb_item,,food,35,MFQM:HoneycombItem#0
+139,mfqm:liquid_mire,,R1.1 supplement,,
+140,mfqm:sinky_liquid,,R1.1 supplement,,
+141,mfqm:dry_quicksand_bucket,,R1.1 supplement,,
+142,mfqm:liquid_mire_bucket,,R1.1 supplement,,
+143,mfqm:sinky_liquid_bucket,,R1.1 supplement,,
+144,mfqm:rescuing,,R1.1 supplement,,
+145,mfqm:morass_1,,R1.1 supplement,,
+146,mfqm:morass_2,,R1.1 supplement,,
+147,mfqm:morass_3,,R1.1 supplement,,
+148,mfqm:morass_4,,R1.1 supplement,,
+149,mfqm:morass_5,,R1.1 supplement,,
+150,mfqm:morass_6,,R1.1 supplement,,
+151,mfqm:morass_7,,R1.1 supplement,,
+152,mfqm:morass_8,,R1.1 supplement,,

@@ -41,7 +41,10 @@ public final class DiskProbe {
             var result=BehaviorTests.pour(level,flow,new ItemStack(family.bucket().get()),false);
             if(!result.getObject().is(Items.BUCKET) || !level.getFluidState(flow).isSource()) return 0;
         } else {
-            if(!(stack.getItem() instanceof LegacyVariants.Sample item) || !level.getBlockState(pos).is(item.getBlock())) return 0;
+            if(!(stack.getItem() instanceof LegacyVariants.Sample)) return 0;
+            // Remap the vanilla method against its declaring class in an independently reobfuscated mod.
+            BlockItem item=(BlockItem)stack.getItem();
+            if(!level.getBlockState(pos).is(item.getBlock())) return 0;
             var player=FakePlayerFactory.getMinecraft(level);
             player.moveTo(pos.getX()+3,pos.getY()+1,pos.getZ()+3,0,0);
             if(action.equals("plant")) {
