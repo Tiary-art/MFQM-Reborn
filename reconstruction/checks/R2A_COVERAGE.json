@@ -7,7 +7,10 @@
   "remaining_nonblock_samples": 22,
   "fluid_denominator": 13,
   "cross_mod_fixture_families": 13,
-  "per_family_protected_states": 19,
+  "cases_per_direction": 26,
+  "directions": 2,
+  "water_control_observations": 52,
+  "observed_spread_cases": 728,
   "long_run_memory": "NOT_RUN",
   "windows": "NOT_RUN",
   "complete_original_mechanism_count": "UNKNOWN"

@@ -31,7 +31,7 @@ if not args.verify_only:
         command.append("--offline")
     with (out/"build.log").open("wb") as log:
         subprocess.run(command, cwd=ROOT/"forge-1.20.1",stdout=log,stderr=subprocess.STDOUT,check=True)
-    shutil.copyfile(ROOT/"forge-1.20.1/build/libs/mfqm-reborn-0.2.0-r2a.jar",jar)
+    shutil.copyfile(ROOT/"forge-1.20.1/build/libs/mfqm-reborn-0.2.1-r2a.jar",jar)
 manifest = json.loads((resources/".mfqm-import-manifest.json").read_text(encoding="utf-8"))
 with zipfile.ZipFile(jar) as archive:
     for path,digest in manifest["files"].items():

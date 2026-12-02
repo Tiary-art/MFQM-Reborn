@@ -28,6 +28,27 @@ public final class Fixture {
             b.add(BlockStateProperties.HORIZONTAL_FACING);
         }
     });
+    static final RegistryObject<Block> FRAME = BLOCKS.register("frame",()->new FenceBlock(BlockBehaviour.Properties.copy(Blocks.OAK_FENCE)));
+    static final RegistryObject<Block> CHANNEL = BLOCKS.register("channel",Channel::new);
+
+    static final class Channel extends Block implements LiquidBlockContainer {
+        Channel() {
+            super(fragile());
+            registerDefaultState(defaultBlockState().setValue(BlockStateProperties.POWERED,false));
+        }
+        @Override protected void createBlockStateDefinition(StateDefinition.Builder<Block,BlockState> builder) {
+            builder.add(BlockStateProperties.POWERED);
+        }
+        @Override public boolean canPlaceLiquid(net.minecraft.world.level.BlockGetter level, BlockPos pos, BlockState state,
+                                                net.minecraft.world.level.material.Fluid fluid) {
+            return !state.getValue(BlockStateProperties.POWERED);
+        }
+        @Override public boolean placeLiquid(net.minecraft.world.level.LevelAccessor level, BlockPos pos, BlockState state,
+                                             net.minecraft.world.level.material.FluidState fluid) {
+            return canPlaceLiquid(level,pos,state,fluid.getType()) && level.setBlock(pos,state.setValue(BlockStateProperties.POWERED,true),3);
+        }
+    }
+
     static final RegistryObject<Block> MACHINE = BLOCKS.register("machine",Machine::new);
     static final RegistryObject<BlockEntityType<Memory>> MEMORY = TYPES.register("memory",
             () -> BlockEntityType.Builder.of(Memory::new,MACHINE.get()).build(null));

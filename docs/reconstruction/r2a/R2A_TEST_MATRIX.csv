@@ -1,21 +1,22 @@
 id,status,scope,evidence
-T-REG,PASS,80 sample / 49 gameplay blocks / 153 creative stacks,logs/r1-runtime.json; logs/artifact-verification.log
+T-REG,PASS,registry identities and 153 ordered creative stacks,logs/water-spread/artifact-verification.log
 T-PLACE,PASS,55 distinct ItemStack.useOn with NBT state codec; wax wood four rotations,logs/final-gametests.log
 T-PLACE-DISK,PASS,55/55 actual planted states compared between server processes,logs/disk-plant.log; logs/disk-read.log
 T-BREAK,PARTIAL,"55 actual normal loot samples and silk assertions plus destroyBlock; tool gating, creative breaks and all optional dependencies unverified",logs/final-gametests.log
 T-DROP-SIZE,PASS,"paired public client screenshots and entity dimensions; inspect GROUND, GUI, FIXED, hands",drop-comparison/; logs/r11-drop.log; logs/r2a-drop.log
-T-FLUID-PROTECT,PASS,"13 × 19 targets × 100 direct source ticks, full machine NBT and drops checked",logs/final-gametests.log
-T-FLUID-REPLACE,PASS,13 survival upgrade / source repeat / pickup / creative refill / veto; three extra solid buckets,logs/final-gametests.log
+T-FLUID-PROTECT,PASS,"13 materials + vanilla water × 2 directions × 26 target/rule combinations; compare full state, drops and persistent machine NBT",logs/water-spread/build-gametests.log
+T-FLUID-REPLACE,PASS,13 survival upgrade / source repeat / pickup / creative refill / veto; three solid buckets,logs/water-spread/build-gametests.log
 T-FLUID-DISK,PASS,13/13 own spread upgraded after actual server restart,logs/disk-read.log
 T-FLUID-BOUNDARY,PARTIAL,13 outside height and unloaded checks; 13/13 stepped double-source exercise with queue sampling. Long-range heap/pack soak NOT_RUN,logs/final-gametests.log; logs/extended-gametests.log
-T-MODPACK,PASS,"13 × independent test-mod blocks, machine NBT, event veto; named commercial packs NOT_RUN",logs/final-gametests.log
+T-MODPACK,PASS,"independent fixture: washable wire, fence, tagged part, accepting container and persistent machine; named modpacks NOT_RUN",logs/water-spread/build-gametests.log
 T-SAVE,PASS,R1 → R1.1 → R2-A mud depth and custom inventory tags; 107 manifest locations checked after restart,logs/r11-baseline.log; logs/release-dedicated.log
-T-REGRESSION,PASS,46 JUnit; 48 required Forge GameTests including previous 44,logs/TEST-*.xml; logs/final-gametests.log; logs/extended-gametests.log
+T-REGRESSION,PASS,46 JUnit and 49 required Forge GameTests passed,logs/water-spread/build-gametests.log
 T-B1,PARTIAL,"existing motion tests covered; long player trajectory, auditory landing loop and subjective Y stability NOT_RUN",logs/TEST-art.tiary.mfqm.physics.MotionMathTest.xml
 T-CLIENT-SINGLE,PASS,"release public en, private en and zh; real client + integrated server sample/world agreement",logs/public-single.log; logs/private-single-en.log; logs/private-single-zh.log
-T-CLIENT-DEDICATED,PASS,two JVMs; release public client talks to dedicated Forge server via loopback; offline test account,logs/online.log; logs/dedicated-network.log
+T-CLIENT-DEDICATED,PASS,two JVMs; release public client talks to dedicated Forge server via loopback; offline test account,logs/water-spread/online.log; logs/water-spread/dedicated-network.log
 T-FIELD,PASS,"dedicated opt-in dimension, 107 stations, generated labels, clean refusal on foreign chest, then bounded cleanup",logs/field-preflight.log; logs/release-final.log
 T-CREATIVE,PASS,139 original runtime-visible identities in within-tab order + 14 supplementary stacks; tab merging intentional,R2A_CREATIVE_ORDER.csv; logs/artifact-verification.log
 T-REGISTRY-EGGS,PARTIAL,16 old entity registrations; five original egg paths; modern entity/egg behavior not implemented,R2A_ENTITY_EGGS.csv
 T-WINDOWS,NOT_RUN,no Windows official launcher test; local private build and audit passed on Linux,USER_TEST_GUIDE.zh-CN.md; logs/private-build.log
 T-ORIGINAL,PARTIAL,R1.1 bog destruction + misleading client success reproduced; individual 1.7.10 flow placement sessions NOT_RUN,logs/r11-baseline.log; logs/old-refill.log
+T-FLUID-SCHEDULE,PASS,"packaged 0.2.0 vs 0.2.1 scheduled bog flow, six outlets",logs/water-spread/final-dedicated.log

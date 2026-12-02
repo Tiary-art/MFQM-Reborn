@@ -1,17 +1,26 @@
 package art.tiary.mfqm.content;
 
+import art.tiary.mfqm.physics.SinkingBlock;
+import net.minecraft.core.registries.Registries;
+import net.minecraft.resources.ResourceLocation;
+import net.minecraft.tags.TagKey;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.world.level.*;
+import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
+import net.minecraft.world.level.block.LiquidBlockContainer;
 import net.minecraft.world.level.block.state.*;
 import net.minecraft.world.level.material.*;
 import net.minecraftforge.common.MinecraftForge;
 import net.minecraftforge.event.level.BlockEvent;
 import net.minecraftforge.fluids.ForgeFlowingFluid;
 
-/** Scope the replacement policy to MFQM fluids. No destruction, drop or liquid-container callback. */
+/** MFQM natural spread uses the vanilla transport rules with additional world-data protections. */
 public abstract class SafeMaterialFluid extends ForgeFlowingFluid {
+    private static final TagKey<Block> RESISTS_SPREAD =
+            TagKey.create(Registries.BLOCK, new ResourceLocation("mfqm", "resists_fluid_spread"));
+
     protected SafeMaterialFluid(Properties properties) { super(properties); }
 
     public static boolean emptyCell(BlockState state) {
@@ -43,14 +52,35 @@ public abstract class SafeMaterialFluid extends ForgeFlowingFluid {
         return available(level, pos, fluid.getType()) && level.setBlock(pos, state, 3);
     }
 
-    @Override protected void spreadTo(LevelAccessor level, BlockPos pos, BlockState old, Direction direction, FluidState fluid) {
-        write(level, pos.relative(direction.getOpposite()), pos, fluid);
+    private boolean canEnter(LevelAccessor level, BlockPos pos, BlockState target) {
+        if (level.isOutsideBuildHeight(pos) || !level.hasChunkAt(pos) || !level.getWorldBorder().isWithinBounds(pos))
+            return false;
+        if (target.is(RESISTS_SPREAD) || target.getBlock() instanceof SinkingBlock) return false;
+        var existing = target.getFluidState();
+        if (!existing.isEmpty() && (!isSame(existing.getType()) || existing.isSource())) return false;
+        // An accepting container owns the write. Ordinary block entities must never reach dropResources.
+        return target.getBlock() instanceof LiquidBlockContainer
+                || (!target.hasBlockEntity() && level.getBlockEntity(pos) == null);
     }
 
     @Override protected boolean canSpreadTo(BlockGetter reader, BlockPos from, BlockState source, Direction side,
                                            BlockPos pos, BlockState target, FluidState existing, Fluid fluid) {
-        return reader instanceof LevelAccessor level && available(level, pos, this)
+        return reader instanceof LevelAccessor level && canEnter(level, pos, target)
                 && super.canSpreadTo(reader, from, source, side, pos, target, existing, fluid);
+    }
+
+    @Override protected void spreadTo(LevelAccessor level, BlockPos pos, BlockState old, Direction direction, FluidState fluid) {
+        var from = pos.relative(direction.getOpposite());
+        if (level.isClientSide() || !canEnter(level, pos, old) || level.getBlockState(pos) != old) return;
+        if (!authorized(level, from, pos, fluid.createLegacyBlock())) return;
+        // Event listeners may change either cell before vanilla performs a drop or a container callback.
+        if (level.getBlockState(pos) != old || !isSame(level.getFluidState(from).getType())
+                || !canSpreadTo(level, from, level.getBlockState(from), direction, pos, old, old.getFluidState(), fluid.getType())) return;
+        super.spreadTo(level, pos, old, direction, fluid);
+    }
+
+    @Override protected void beforeDestroyingBlock(LevelAccessor level, BlockPos pos, BlockState old) {
+        if (!isSame(old.getFluidState().getType())) super.beforeDestroyingBlock(level, pos, old);
     }
 
     @Override public void tick(Level level, BlockPos pos, FluidState state) {

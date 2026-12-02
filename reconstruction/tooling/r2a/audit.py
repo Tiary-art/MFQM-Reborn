@@ -65,25 +65,33 @@ def generate():
     table(DOC/"R2A_VARIANT_MAPPING.csv","item|old_registry|damage|world_block|observed_state|migration|normal_observed_single_roll|silk_observed|placement_context|test",maps)
     steps=set(re.findall(r"R2A_STEP (\w+) cycles=100",(LOG/"extended-gametests.log").read_text()))
     reloads=set(re.findall(r"R2A_STORED action=refill item=(\w+)",(LOG/"disk-read.log").read_text()))
-    chains=[];matrix=[];safety=[]
-    targets="minecraft:redstone_wire minecraft:repeater minecraft:comparator minecraft:rail minecraft:stone_button minecraft:stone_pressure_plate minecraft:red_carpet minecraft:torch minecraft:ladder minecraft:oak_sapling minecraft:water minecraft:lava minecraft:oak_slab[waterlogged=true] minecraft:stone r2afixture:wire r2afixture:assembly_part r2afixture:machine r2afixture:device[facing=west]".split()
+    chains=[];matrix=[]
+    spread_log = "deliverables/r2a/logs/water-spread/build-gametests.log"
+    current = (ROOT/spread_log).read_text()
+    assert "All 49 required tests passed" in current
+    fluids = set(re.findall(r"R2A_FLUID (\w+)", current))
+    observed = re.findall(r"SPREAD_COMPARE fluid=(\S+) direction=(\S+) rule=(\S+) before=(\S+) "
+                          r"after=(\S+) drops=(\d+) machine_marker_preserved=(\S+)", current)
+    cases = {(rule, before) for _, _, rule, before, *_ in observed}
+    expected = {(family, direction, rule, before) for family in {"minecraft:water", *("mfqm:"+i for i in fluids)}
+                for direction in ("east", "down") for rule, before in cases}
+    assert len(fluids) == 13 and len(cases) == 26 and len(observed) == len(expected)
+    assert {row[:4] for row in observed} == expected
+    safety = [[*row, "PASS", spread_log] for row in observed]
     for b in blocks:
         if not b["fluid"]:continue
         i=b["id"];assert i in fluids
         prefix="mfqm:"+i
-        ev="deliverables/r2a/logs/final-gametests.log R2A_FLUID "+i
+        ev=spread_log+" R2A_FLUID "+i
         orig="research/task-001/evidence/"+b["evidence_file"]
         for entry,policy in [
             ("scheduled fluid tick / getNewLiquid","only current registered liquid block; own-state change or decay requires unmodified event result"),
-            ("spread / canSpreadTo / spreadTo / SafeMaterialFluid.write","air or same-family nonsource; recheck after event; no destroy or drops"),
+            ("natural spread / canSpreadTo / spreadTo","Forge FlowingFluid face + replacement + container rules; protect persistent data, sinking structures, tagged structures and occupied liquids; event recheck; vanilla drops and updates"),
             ("MaterialBucket.use / emptyContents","Fluid.ANY; player permissions on click and destination; server recheck"),
             ("MaterialFluidItem.placeBlock","creative block form routes to the same write policy"),
             ("LiquidBlock.pickupBlock","vanilla bucket pickup of own source; empty bucket hook / Forge player use"),
             ("MaterialLiquid.entityInside / FluidType","contact damage / transport parameters; neither writes target blocks")]:
             chains.append([prefix,orig,"mfqm:flowing_"+i,prefix+"_bucket","20 ticks / slope 2 / loss 2, modern",entry,policy,"server authoritative; defer edge 80 ticks","MODERN_SAFETY_DEVIATION",ev])
-        foreign="mfqm:"+("tar" if i=="bog" else "bog")
-        for t in targets+[foreign]:
-            safety.append([prefix,t,"100 direct FluidState.tick calls", "unchanged BlockState; no local ItemEntity","full before/after tag" if t=="r2afixture:machine" or t.startswith("minecraft:comparator") else "state equality","PASS",ev])
         for name,expected,test in [
             ("air / survival upgrade of spread flow","real spread, right click own flow -> source and empty bucket","PASS"),
             ("same source / survival","refuse; held full bucket retained","PASS"),
@@ -98,7 +106,7 @@ def generate():
             matrix.append([prefix,name,expected,test,"old per-family cross-fluid gameplay UNKNOWN","MODERN_INTENTIONAL_FIX",("deliverables/r2a/logs/extended-gametests.log" if name.startswith("double source") else "deliverables/r2a/logs/disk-read.log" if name=="post-reload bucket upgrade" else ev) if test=="PASS" else ""])
     table(DOC/"R2A_FLUID_WRITE_AUDIT.csv","source|legacy_class_evidence|flowing|bucket|transport|entry|target_policy|authority_boundary|classification|evidence",chains)
     table(DOC/"R2A_FLUID_REPLACE_MATRIX.csv","family|scenario|expected|result|ORIGINAL_BEHAVIOR|modern_policy|evidence",matrix)
-    table(DOC/"R2A_WORLD_SAFETY_RESULTS.csv","family|target|exposure|observed|preservation|result|evidence",safety)
+    table(DOC/"R2A_WORLD_SAFETY_RESULTS.csv","family|direction|rule|before|after|item_drop_count|block_entity_nbt_preserved|result|evidence",safety)
     rows=dictionaries(MAPPING/"CONTENT_PARITY_MATRIX.csv")
     for row in rows:
         if row["modern_registry_id"] in lookup:
@@ -113,6 +121,6 @@ def generate():
     sync(MAPPING/"RESTORATION_MATRIX.csv",rows)
     put(ROOT/"reconstruction/checks/R2A_COVERAGE.json",dict(sample_denominator=80,placeable_variants=55,original_world_families=10,
         observed_variant_useOn=len(placed),solid_bucket_tests=len(solid),remaining_nonblock_samples=22,
-        fluid_denominator=13,cross_mod_fixture_families=len(fluids),per_family_protected_states=19,
+        fluid_denominator=13,cross_mod_fixture_families=len(fluids),cases_per_direction=len(cases),directions=2,water_control_observations=len(cases)*2,observed_spread_cases=len(observed),
         long_run_memory="NOT_RUN",windows="NOT_RUN",complete_original_mechanism_count="UNKNOWN"))
 if __name__=="__main__":generate()

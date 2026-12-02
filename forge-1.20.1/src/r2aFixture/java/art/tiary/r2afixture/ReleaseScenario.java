@@ -62,7 +62,7 @@ public final class ReleaseScenario {
         }
         if(ticks==60) {
             // Remove the front glass only after flow has formed. The horizontal ray now crosses it.
-            level.setBlock(FLOW.south(),Fixture.WIRE.get().defaultBlockState(),2);
+            level.setBlock(FLOW.south(),Blocks.LIGHT.defaultBlockState(),2);
             player.getInventory().setItem(0,item("bog_bucket"));
             player.containerMenu.broadcastChanges();
             com.mojang.logging.LogUtils.getLogger().info("R2A_RELEASE BEFORE tick={} pos={} block={} fluid={} source={} occupiedByBE={} sample={}",ticks,FLOW,level.getBlockState(FLOW),level.getFluidState(FLOW),level.getFluidState(FLOW).isSource(),level.getBlockEntity(FLOW)!=null,level.getBlockState(SAMPLE));

@@ -17,7 +17,7 @@ def verify(private,source):
     pub=dest/"mfqm-reborn-r2a-public.jar"
     field=dest/"mfqm-r2a-test-field.zip"
     old=json.loads((ROOT/"deliverables/r1_1/logs/r1-runtime.json").read_text(encoding="utf8"))
-    current=json.loads((dest/"logs/r1-runtime.json").read_text(encoding="utf8"))
+    current=json.loads((dest/"logs/water-spread/r1-runtime.json").read_text(encoding="utf8"))
     assert old["registries"]==current["registries"]
     def stacks(run):
         return [(r["id"],r["nbt"]) for r in run["creative"]]
@@ -44,13 +44,13 @@ def verify(private,source):
                     w.writerow([path,digest(a.read(path)) if path in a.NameToInfo else "",digest(b.read(path)) if path in b.NameToInfo else ""])
     records={p.name:digest(p.read_bytes()) for p in (pub,field)}
     (dest/"SHA256SUMS").write_text("".join(f"{v}  {k}\n" for k,v in records.items()),encoding="utf8")
-    result=dict(source_commit=source,original_public_build="e40b7e200c8daa36e0a28dfdb3fd824a8c558bab",
+    result=dict(source_commit=source,original_public_build=source,
                 mode="PUBLIC_SOURCE_BUILD",minecraft="1.20.1",forge="47.2.0",java="17",gradle="8.1.1",
                 artifacts=records,private_jar_sha256=digest(private.read_bytes()),private_mode="PRIVATE_ORIGINAL_ASSETS_BUILD",
                 same_class_payloads=len(acls),registry_counts={k:len(v) for k,v in current["registries"].items()},
                 creative_stacks=153,creative_order_as_manifest=True,public_original_png_ogg=0,fixture_packaged=False,
                 models="all registered models, blockstate variants, parents and sprites resolved in both modes",
-                build_log="logs/public-after-private.log",private_log="logs/private-gradle.log",file_inventory="JAR_FILES.csv")
+                build_log="logs/water-spread/build-gametests.log",private_log="logs/water-spread/private-gradle.log",file_inventory="JAR_FILES.csv")
     put(dest/"ARTIFACTS.json",result)
     print(json.dumps(result,indent=2))
 if __name__=="__main__":

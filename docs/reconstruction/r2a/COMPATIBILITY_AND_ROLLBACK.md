@@ -6,7 +6,7 @@
 
 ## MODERN_SAFETY_DEVIATION
 
-13 个流体仅写入已加载、界内的原版空气或同族非源液块。非满碰撞体、replaceable 属性和流体标签均不足以授权写入。发出 Forge FluidPlaceBlockEvent 后再次核对目标；取消或替换建议状态均拒绝。桶另外检查玩家权限及 Forge 桶事件。衰减只允许改写确属自身的液块。普通水与岩浆仍走各自的 Minecraft 逻辑。独立模组直接写世界、管理员命令、模组的主动爆炸及其他流体反向入侵不在 MFQM 写入策略的控制范围。危险侵蚀开关未提供；若以后增加，需另行提供逐对象旧版证据和明确启用方式。
+0.2.1 的自然扩散交给 Forge 检查流体替换、方块面和容器接口。红石粉和火把通过原有掉落与邻居更新路径被冲走。已有异种液体、源、陷落型材料、持久数据方块及显式标记的可穿透结构受保护；允许接收的容器自行接管写入。保护事件取消或更换目标状态会拒绝扩散。桶和创造方块物品仍限空气与同族非源，原版水、岩浆及第三方流体继续调用自己的入口。[逐格对照](R2A_WORLD_SAFETY_RESULTS.csv)
 
 ## MODERN_INTENTIONAL_FIX
 
@@ -19,7 +19,7 @@
 | 入口 | R1.1 可观察行为 | R2-A 行为 | 复核 |
 |---|---|---|---|
 | 55 个普通 Item 样本 | 库存保留 ID，右键没有方块放置 | 映射到旧家族对应的世界状态；原基础方块仍拥有规范 BlockItem | R2A_VARIANT_MAPPING.csv |
-| 向薄线路扩散 | 液态沼泽替换红石粉并留掉落物 | MFQM 材料拒绝写入受保护格，没有应补发的掉落 | r11-baseline.log、final-gametests.log |
+| 向薄线路扩散 | 液态沼泽替换红石粉并留掉落物 | 0.2.1 自然扩散冲走普通红石粉，掉落一份；保护事件取消则保留 | water-spread/build-gametests.log |
 | 对已有本族流动态用桶 | 水平瞄准时收到成功显示，原目标仍 level=2 | 感知实际流态、复核目标和权限，成功时服务端写入 level=0 源 | old-refill.log、public-single.log |
 | 核心流沙下移 | 旧逻辑以 canBeReplaced 和无碰撞为条件 | 目标需为真正空气并通过保护事件；复制成功后才移除原格 | CoreSinkingBlock.randomTick；既有运动回归 |
 | 地面松软流沙 | 物品模型继承自未声明 ground 的自定义方块模型 | 单个物品声明原版方块 ground 变换；游戏中的掉落生成仍走原 loot table | drop-comparison 与 R2A_DROP_RENDER |

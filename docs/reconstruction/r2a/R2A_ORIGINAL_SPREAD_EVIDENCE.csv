@@ -1,0 +1,27 @@
+owner,method,original_method_id,evidence,decompiled_line,result
+MoreFunQuicksandMod/main/liquids/BlockAcid,canDisplace,method:a2d70980382a5e0cc503b950,research/task-001/evidence/BlockAcid.analysis.txt,263,Existing liquid refused; otherwise superclass displacement
+MoreFunQuicksandMod/main/liquids/BlockAcid,displaceIfPossible,method:b342a84f59528e51f97c8e20,research/task-001/evidence/BlockAcid.analysis.txt,270,Existing liquid refused; otherwise superclass displacement
+MoreFunQuicksandMod/main/liquids/BlockBog,canDisplace,method:68604388c76e79a4e70541dc,research/task-001/evidence/BlockBog.analysis.txt,473,Existing liquid refused; otherwise superclass displacement
+MoreFunQuicksandMod/main/liquids/BlockBog,displaceIfPossible,method:63c201804bc4e91cae423a30,research/task-001/evidence/BlockBog.analysis.txt,480,Existing liquid refused; otherwise superclass displacement
+MoreFunQuicksandMod/main/liquids/BlockHoney,canDisplace,method:fd5589d9e4b0c257609fca95,research/task-001/evidence/BlockHoney.analysis.txt,503,Existing liquid refused; otherwise superclass displacement
+MoreFunQuicksandMod/main/liquids/BlockHoney,displaceIfPossible,method:e27afca00469a449c8d0058f,research/task-001/evidence/BlockHoney.analysis.txt,510,Existing liquid refused; otherwise superclass displacement
+MoreFunQuicksandMod/main/liquids/BlockJungleQuicksand,canDisplace,method:45a4eea1590af388c7c90682,research/task-001/evidence/BlockJungleQuicksand.analysis.txt,482,Existing liquid refused; otherwise superclass displacement
+MoreFunQuicksandMod/main/liquids/BlockJungleQuicksand,displaceIfPossible,method:20645296f282ea5ba954d2fe,research/task-001/evidence/BlockJungleQuicksand.analysis.txt,489,Existing liquid refused; otherwise superclass displacement
+MoreFunQuicksandMod/main/liquids/BlockLiquidChocolate,canDisplace,method:195ea24ef6db64dfeb8bcafd,research/task-001/evidence/BlockLiquidChocolate.analysis.txt,433,Existing liquid refused; otherwise superclass displacement
+MoreFunQuicksandMod/main/liquids/BlockLiquidChocolate,displaceIfPossible,method:8f861a0ebd75d5f96b65c555,research/task-001/evidence/BlockLiquidChocolate.analysis.txt,440,Existing liquid refused; otherwise superclass displacement
+MoreFunQuicksandMod/main/liquids/BlockLiquidMire,canDisplace,method:4ab24f0106873f4adec1603b,research/task-001/evidence/BlockLiquidMire.analysis.txt,383,Existing liquid refused; otherwise superclass displacement
+MoreFunQuicksandMod/main/liquids/BlockLiquidMire,displaceIfPossible,method:bf977e5166b2ca46f4d82b05,research/task-001/evidence/BlockLiquidMire.analysis.txt,390,Existing liquid refused; otherwise superclass displacement
+MoreFunQuicksandMod/main/liquids/BlockMucus,canDisplace,method:0102d01edec2adc34e2c4714,research/task-001/evidence/BlockMucus.analysis.txt,498,Existing liquid refused; otherwise superclass displacement
+MoreFunQuicksandMod/main/liquids/BlockMucus,displaceIfPossible,method:f1f8f066cb7ea6d9eb3f3491,research/task-001/evidence/BlockMucus.analysis.txt,505,Existing liquid refused; otherwise superclass displacement
+MoreFunQuicksandMod/main/liquids/BlockSand,canDisplace,method:171cd20ee8f11d07c8b0ff36,research/task-001/evidence/BlockSand.analysis.txt,455,Existing liquid refused; otherwise superclass displacement
+MoreFunQuicksandMod/main/liquids/BlockSand,displaceIfPossible,method:d374690a9c26bcc24bf28443,research/task-001/evidence/BlockSand.analysis.txt,462,Existing liquid refused; otherwise superclass displacement
+MoreFunQuicksandMod/main/liquids/BlockSinkyLiquid,canDisplace,method:d67045c408527271c22d107a,research/task-001/evidence/BlockSinkyLiquid.analysis.txt,754,Existing liquid refused; otherwise superclass displacement
+MoreFunQuicksandMod/main/liquids/BlockSinkyLiquid,displaceIfPossible,method:a448b2ec733801d8c2a388fb,research/task-001/evidence/BlockSinkyLiquid.analysis.txt,761,Existing liquid refused; otherwise superclass displacement
+MoreFunQuicksandMod/main/liquids/BlockSlime,canDisplace,method:ad853b16d05e1925634632f1,research/task-001/evidence/BlockSlime.analysis.txt,478,Existing liquid refused; otherwise superclass displacement
+MoreFunQuicksandMod/main/liquids/BlockSlime,displaceIfPossible,method:538fb1a978e5b0ae56a5795d,research/task-001/evidence/BlockSlime.analysis.txt,485,Existing liquid refused; otherwise superclass displacement
+MoreFunQuicksandMod/main/liquids/BlockSlurry,canDisplace,method:c197cde23f3f4c6cd866dd0b,research/task-001/evidence/BlockSlurry.analysis.txt,619,Existing liquid refused; otherwise superclass displacement
+MoreFunQuicksandMod/main/liquids/BlockSlurry,displaceIfPossible,method:a89e474562fe7b3df110da87,research/task-001/evidence/BlockSlurry.analysis.txt,626,Existing liquid refused; otherwise superclass displacement
+MoreFunQuicksandMod/main/liquids/BlockStableLiquidMire,canDisplace,method:53055f69b24411859412ae74,research/task-001/evidence/BlockStableLiquidMire.analysis.txt,347,Existing liquid refused; otherwise superclass displacement
+MoreFunQuicksandMod/main/liquids/BlockStableLiquidMire,displaceIfPossible,method:32c590ae890f8b5934cbb1c2,research/task-001/evidence/BlockStableLiquidMire.analysis.txt,354,Existing liquid refused; otherwise superclass displacement
+MoreFunQuicksandMod/main/liquids/BlockTar,canDisplace,method:249ef5445138f6cdac293b0d,research/task-001/evidence/BlockTar.analysis.txt,586,Existing liquid refused; otherwise superclass displacement
+MoreFunQuicksandMod/main/liquids/BlockTar,displaceIfPossible,method:8e5da876925c7ae1a4df8c28,research/task-001/evidence/BlockTar.analysis.txt,593,Existing liquid refused; otherwise superclass displacement
