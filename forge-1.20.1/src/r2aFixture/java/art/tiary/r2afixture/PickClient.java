@@ -43,7 +43,8 @@ public final class PickClient {
             case 145 -> {pick(mc,E);mc.options.setCameraType(CameraType.THIRD_PERSON_BACK);}
             case 165 -> {zoom(mc,true);mc.options.setCameraType(CameraType.THIRD_PERSON_FRONT);}
             case 185 -> {zoom(mc,true);mc.options.setCameraType(CameraType.FIRST_PERSON);}
-            case 210 -> { require(sampled,"render probe");
+            case 204 -> mc.options.hideGui=true;
+            case 214 -> { mc.options.hideGui=false; require(sampled && hiddenSample,"render probe with and without HUD");
                 pick(mc,E);
                 for(var a:java.util.List.of(ServerboundPlayerActionPacket.Action.START_DESTROY_BLOCK,ServerboundPlayerActionPacket.Action.STOP_DESTROY_BLOCK))
                     mc.player.connection.send(new ServerboundPlayerActionPacket(a,E.south(3),Direction.NORTH,0));
@@ -59,21 +60,23 @@ public final class PickClient {
         if(ticks>240 && ticks<300 && !mc.level.getBlockState(E).isAir()) mc.gameMode.continueDestroyBlock(E,Direction.NORTH);
     }
 
-    private static boolean sampled;
-    @SubscribeEvent public static void frame(TickEvent.RenderTickEvent e) throws Exception {
-        if(!Boolean.getBoolean("r2afixture.pickScene") || sampled || ticks<198 || ticks>=209 || e.phase!=TickEvent.Phase.END) return;
+    private static boolean sampled, hiddenSample;
+    @SubscribeEvent(priority=net.minecraftforge.eventbus.api.EventPriority.LOWEST) public static void frame(TickEvent.RenderTickEvent e) throws Exception {
+        if(!Boolean.getBoolean("r2afixture.pickScene") || ticks<198 || ticks>=214 || e.phase!=TickEvent.Phase.END) return;
         var mc=Minecraft.getInstance();
+        boolean hidden=mc.options.hideGui;
+        if(hidden ? hiddenSample : sampled) return;
         try(var image=Screenshot.takeScreenshot(mc.getMainRenderTarget())) {
             int max=0, min=255;
             for(int x=image.getWidth()/4;x<image.getWidth()/3;x++) for(int y=image.getHeight()/4;y<image.getHeight()/3;y++){
                 int color=image.getPixelRGBA(x,y);
                 for(int offset=0;offset<24;offset+=8){int value=color>>offset&255;max=Math.max(max,value);min=Math.min(min,value);}
             }
-            com.mojang.logging.LogUtils.getLogger().info("P0_FRAME firstperson material=mud region_channel_range={}..{} scene={}",min,max,mc.options.getCameraType());
+            com.mojang.logging.LogUtils.getLogger().info("P0_FRAME firstperson material=mud region_channel_range={}..{} scene={} hiddenHud={}",min,max,mc.options.getCameraType(),hidden);
             require(max<=26 && max>min,"dark textured first person frame "+min+".."+max);
             String dest=System.getProperty("r2afixture.pickImage");
-            if(dest!=null) image.writeToFile(new File(dest));
-            sampled=true;
+            if(dest!=null && !hidden) image.writeToFile(new File(dest));
+            if(hidden) hiddenSample=true; else sampled=true;
         }
     }
 }

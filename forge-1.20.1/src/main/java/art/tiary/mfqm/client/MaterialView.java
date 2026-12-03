@@ -1,6 +1,9 @@
 package art.tiary.mfqm.client;
 
 import art.tiary.mfqm.MfqmReborn;
+import com.mojang.blaze3d.systems.RenderSystem;
+import net.minecraft.client.gui.GuiGraphics;
+import net.minecraftforge.event.TickEvent;
 import java.util.List;
 import java.util.Set;
 import net.minecraft.client.Minecraft;
@@ -69,10 +72,33 @@ public final class MaterialView {
     }
 
     @SubscribeEvent public static void render(RenderGuiEvent.Pre event) {
+        draw(Minecraft.getInstance(),event.getGuiGraphics(),event.getPartialTick());
+    }
+
+    // GameRenderer skips Gui.render with F1. The world overlay must still cover the view.
+    @SubscribeEvent public static void hiddenHud(TickEvent.RenderTickEvent event) {
         var mc=Minecraft.getInstance();
+        if(event.phase!=TickEvent.Phase.END || !mc.options.hideGui || mc.screen!=null || mc.getOverlay()!=null
+                || mc.level==null || mc.player==null || !mc.options.getCameraType().isFirstPerson()) return;
+        var pose=RenderSystem.getModelViewStack();
+        pose.pushPose();
+        try {
+            pose.setIdentity();
+            pose.translate(0,0,1000-net.minecraftforge.client.ForgeHooksClient.getGuiFarPlane());
+            RenderSystem.applyModelViewMatrix();
+            var gui=new GuiGraphics(mc,mc.renderBuffers().bufferSource());
+            draw(mc,gui,event.renderTickTime);
+            gui.flush();
+        } finally {
+            pose.popPose();
+            RenderSystem.applyModelViewMatrix();
+        }
+    }
+
+    private static void draw(Minecraft mc,GuiGraphics gui,float partialTick) {
         if(mc.level==null || mc.player==null || mc.getCameraEntity()!=mc.player || mc.player.isSleeping()
                 || !mc.options.getCameraType().isFirstPerson()) return;
-        var pos=covering(mc,mc.player.getEyePosition(event.getPartialTick()));
+        var pos=covering(mc,mc.player.getEyePosition(partialTick));
         if(pos==null) return;
         var state=mc.level.getBlockState(pos);
         TextureAtlasSprite sprite;
@@ -84,7 +110,6 @@ public final class MaterialView {
             sprite=mc.getTextureAtlas(net.minecraft.world.inventory.InventoryMenu.BLOCK_ATLAS).apply(ext.getStillTexture(fluid,mc.level,pos));
             tint=ext.getTintColor(fluid,mc.level,pos);
         }
-        var gui=event.getGuiGraphics();
         int w=gui.guiWidth(), h=gui.guiHeight();
         gui.fill(0,0,w,h,0xff000000);
         gui.blit(0,0,0,w,h,sprite,((tint>>16)&255)/2550f,((tint>>8)&255)/2550f,(tint&255)/2550f,1);
