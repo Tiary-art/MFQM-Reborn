@@ -1,0 +1,20 @@
+{
+  "source_commit": "ba48e8b6a327e2f170743d7bc4f3d5420eb1945e",
+  "minecraft": "1.20.1",
+  "forge": "47.2.0",
+  "version": "0.2.2-r2b1",
+  "public_jar": "mfqm-reborn-r2b1-public.jar",
+  "sha256": "2069f165f14d54dac6d04b8cd7c982a16d314e7daf319e0041b1ab63fd119994",
+  "private_sha256": "327d89658a68d4ccb29bfd7305494bfc53581e999897926c6731ecd1f2ad2b73",
+  "matching_classes": 129,
+  "registry_counts": {
+    "BLOCK": 50,
+    "CREATIVE_TAB": 1,
+    "FLUID": 26,
+    "FLUID_TYPE": 13,
+    "ITEM": 154
+  },
+  "saved_states_compared": 55,
+  "refills_after_restart": 13,
+  "original_png_ogg_in_public": 0
+}

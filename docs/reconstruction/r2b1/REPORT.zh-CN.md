@@ -37,6 +37,6 @@
 
 独立专服实测了升级存档：0.2.1 保存 13 族流动态，0.2.2 重启后 13/13 格均能借原满桶重新放置；55 个已放下的变体与先前专服记录逐项相同。另在 GameTest 中重跑全部 728 条水流对照、三种核心材料的既有运动与接触用例。运行时注册表和 153 个创造栈均与上一版一致。[存档写入](../../../deliverables/r2b1/logs/old-save-write.log) · [重启读取](../../../deliverables/r2b1/logs/migrated-save-read.log)
 
-私有材质版也已在隔离的客户端和专服完成深池测试。实帧采样区通道范围为 3–8，实际挖掘移除本格并保留远处草方块。私有截图只在本地保留。[私有版客户端记录](../../../deliverables/r2b1/logs/private-online.log) · [私有版服务端记录](../../../deliverables/r2b1/logs/private-dedicated.log)
+私有材质版也已在隔离的客户端和专服完成深池测试。实帧采样区通道范围为 3–8，实际挖掘移除本格并保留远处草方块。一次私有客户端启动在 Forge 的启动窗口初始化阶段退出；保留该次失败日志，重新开服并启动客户端后按同一场景复测。私有截图只在本地保留。[私有版客户端记录](../../../deliverables/r2b1/logs/private-online.log) · [私有版服务端记录](../../../deliverables/r2b1/logs/private-dedicated.log)
 
 公开包与本地私有版核对了 129 个相同的 class，有本地授权的用户可按复测说明重建私有版。公开 JAR 的 SHA-256 为 `2069f165f14d54dac6d04b8cd7c982a16d314e7daf319e0041b1ab63fd119994`。[产物核验](../../../deliverables/r2b1/ARTIFACTS.json) · [校验和](../../../deliverables/r2b1/SHA256SUMS) · [复测说明](TESTING.zh-CN.md)
