@@ -21,6 +21,7 @@ public final class LegacyPickProbe {
     }
     private int ticks;
     private boolean done;
+    private volatile boolean requestDig, digVerified;
     private static final Class<?>[] NONE={};
     @Mod.EventHandler public void init(FMLInitializationEvent event) { FMLCommonHandler.instance().bus().register(this); }
     private static Object field(Object o,String name)throws Exception {return o.getClass().getField(name).get(o);}
@@ -50,8 +51,15 @@ public final class LegacyPickProbe {
         } finally { GL11.glPopMatrix(); }
     }
     @SubscribeEvent public void client(TickEvent.ClientTickEvent e)throws Exception {
-        if(e.phase!=TickEvent.Phase.END || done) return;
+        if(e.phase!=TickEvent.Phase.END) return;
         Object client=mc("client.Minecraft").getMethod("func_71410_x").invoke(null);
+        if(done) {
+            if(digVerified) {
+                System.out.println("P0_ORACLE_COMPLETE");
+                call(client,"func_71400_g",NONE);
+            }
+            return;
+        }
         if(++ticks==40){
             Class settings=mc("world.WorldSettings"),mode=mc("world.WorldSettings$GameType"),type=mc("world.WorldType");
             Object config=settings.getConstructor(long.class,mode,boolean.class,boolean.class,type).newInstance(42L,Enum.valueOf(mode,"CREATIVE"),false,false,type.getField("field_77138_c").get(null));
@@ -102,7 +110,33 @@ public final class LegacyPickProbe {
             System.out.println("P0_OVERLAY mode="+mode+" rgba="+(pixel.get(0)&255)+","+(pixel.get(1)&255)+","+(pixel.get(2)&255)+","+(pixel.get(3)&255));
             GL11.glPopAttrib();
         }
-        System.out.println("P0_ORACLE_COMPLETE");
-        call(client,"func_71400_g",NONE);
+        requestDig=true;
+    }
+
+    @SubscribeEvent public void dig(TickEvent.WorldTickEvent event)throws Exception {
+        if(!requestDig || digVerified || !event.side.isServer() || event.phase!=TickEvent.Phase.END)return;
+        Object level=event.getClass().getField("world").get(event);
+        List players=(List)field(level,"field_73010_i");
+        if(players.isEmpty())return;
+        Object p=players.get(0), manager=field(p,"field_71134_c");
+        Object mud=at("MFQM:Mud"), grass=at("minecraft:grass");
+        Class[] set={int.class,int.class,int.class,mc("block.Block"),int.class,int.class};
+        Class[] xyz={int.class,int.class,int.class};
+        call(level,"func_147465_d",set,x,y,z,mud,1,2);
+        call(level,"func_147465_d",set,x,y,z+2,grass,0,2);
+        Class mode=mc("world.WorldSettings$GameType");
+        call(manager,"func_73076_a",new Class[]{mode},Enum.valueOf(mode,"SURVIVAL"));
+        call(p,"func_70080_a",new Class[]{double.class,double.class,double.class,float.class,float.class},x+.5,y+.5-(Float)call(p,"func_70047_e",NONE),z+.5,0f,0f);
+        p.getClass().getField("field_70122_E").setBoolean(p,true);
+        Object hit=call(level,"func_72933_a",new Class[]{mc("util.Vec3"),mc("util.Vec3")},vec(.5,.5,.5),vec(.5,.5,3.5));
+        int hz=(Integer)field(hit,"field_72309_d");
+        call(manager,"func_73074_a",new Class[]{int.class,int.class,int.class,int.class},x,y,hz,2);
+        for(int i=0;i<80;i++)call(manager,"func_73075_a",NONE);
+        call(manager,"func_73082_a",xyz,x,y,hz);
+        boolean removed=call(level,"func_147439_a",xyz,x,y,z)==at("minecraft:air");
+        boolean far=call(level,"func_147439_a",xyz,x,y,z+2)==grass;
+        System.out.println("P0_ORIGINAL_SURVIVAL selectedOffset="+(hz-z)+" nearRemoved="+removed+" farGrassPreserved="+far);
+        if(!removed || !far || hz!=z)throw new IllegalStateException("original survival target");
+        digVerified=true;
     }
 }
