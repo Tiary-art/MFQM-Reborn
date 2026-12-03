@@ -200,3 +200,12 @@ Caused by: java.net.ConnectException: Connection refused
 [15:04:26] [Server thread/INFO] [minecraft/MinecraftServer]: Stopping server
 [15:04:26] [Server thread/INFO] [minecraft/MinecraftServer]: Saving players
 [15:04:26] [Server thread/INFO] [minecraft/MinecraftServer]: Saving worlds
+[15:04:28] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[R11Test]'/minecraft:overworld
+[15:04:29] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[R11Test]'/minecraft:the_end
+[15:04:29] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[R11Test]'/minecraft:the_nether
+[15:04:29] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[R11Test]'/r2a:lab
+[15:04:29] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (R11Test): All chunks are saved
+[15:04:29] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[15:04:29] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[15:04:29] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (lab): All chunks are saved
+[15:04:29] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
