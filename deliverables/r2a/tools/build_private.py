@@ -1,4 +1,4 @@
-"""Build the R2-A private artifact from a local original JAR (Java 17, Python 3)."""
+"""Build the current private artifact from a local original JAR (Java 17, Python 3)."""
 import argparse
 import hashlib
 import json
@@ -15,7 +15,10 @@ parser.add_argument("--jar", type=Path, required=True)
 parser.add_argument("--offline", action="store_true")
 parser.add_argument("--verify-only", action="store_true")
 args = parser.parse_args()
-out = ROOT / "local-original-assets/r2a"
+properties = (ROOT/"forge-1.20.1/gradle.properties").read_text(encoding="utf-8").splitlines()
+version = next(line.split("=",1)[1] for line in properties if line.startswith("mod_version="))
+stage = version.rsplit("-",1)[-1]
+out = ROOT / "local-original-assets" / stage
 resources = out / "resources"
 out.mkdir(parents=True, exist_ok=True)
 importer = ROOT / "docs/phase9/tools/asset_pipeline.py"
@@ -23,7 +26,7 @@ cmd = [sys.executable, "-X", "utf8", str(importer), "--jar", str(args.jar), "--o
 if not args.verify_only:
     subprocess.run(cmd, check=True)
 subprocess.run(cmd + ["--verify"], check=True)
-jar = out / "mfqm-reborn-r2a-private.jar"
+jar = out / f"mfqm-reborn-{stage}-private.jar"
 if not args.verify_only:
     wrapper = ["cmd.exe","/d","/c","gradlew.bat"] if os.name == "nt" else ["./gradlew"]
     command = wrapper + ["clean","test","build","--console=plain",f"-PmfqmOriginalAssets={resources}"]
@@ -31,7 +34,7 @@ if not args.verify_only:
         command.append("--offline")
     with (out/"build.log").open("wb") as log:
         subprocess.run(command, cwd=ROOT/"forge-1.20.1",stdout=log,stderr=subprocess.STDOUT,check=True)
-    shutil.copyfile(ROOT/"forge-1.20.1/build/libs/mfqm-reborn-0.2.1-r2a.jar",jar)
+    shutil.copyfile(ROOT/f"forge-1.20.1/build/libs/mfqm-reborn-{version}.jar",jar)
 manifest = json.loads((resources/".mfqm-import-manifest.json").read_text(encoding="utf-8"))
 with zipfile.ZipFile(jar) as archive:
     for path,digest in manifest["files"].items():
@@ -58,7 +61,7 @@ if args.verify_only:
 else:
     revision = subprocess.run(["git","rev-parse","HEAD"],cwd=ROOT,capture_output=True,text=True).stdout.strip() if (ROOT/".git").exists() else None
 if not revision:
-    public_record=ROOT/"deliverables/r2a/ARTIFACTS.json"
+    public_record=ROOT/"deliverables"/stage/"ARTIFACTS.json"
     revision=json.loads(public_record.read_text(encoding="utf-8"))["source_commit"] if public_record.exists() else "unknown archive checkout"
 catalog=json.loads((ROOT/"forge-1.20.1/src/main/resources/data/mfqm/r1_content.json").read_text(encoding="utf-8"))
 originals=set()
