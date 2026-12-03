@@ -41,12 +41,15 @@ public final class FluidAndAirGameTests {
         h.assertTrue(d.air==6 && pig.getAirSupply()==6,"duplicate callback cannot consume twice");
         pig.discard();h.succeed();
     }
-    @GameTest(template="pool_test") public static void insideRaySkipsOnlyEnclosingCellAndStopsAtWall(GameTestHelper h) {
+    @GameTest(template="pool_test") public static void insideRayHitsEnclosingCellBeforeWall(GameTestHelper h) {
         h.setBlock(5,2,5,ModBlocks.QUICKSAND.get());h.setBlock(7,2,5,Blocks.STONE);
         var pig=h.spawnWithNoFreeWill(EntityType.PIG,new Vec3(5.5,2,5.5));
         Vec3 eye=pig.getEyePosition();
         var result=h.getLevel().clip(new ClipContext(eye,eye.add(5,0,0),ClipContext.Block.OUTLINE,ClipContext.Fluid.NONE,pig));
-        h.assertTrue(result.getBlockPos().equals(h.absolutePos(new BlockPos(7,2,5))),"solid wall remains the first valid target");
+        h.assertTrue(result.isInside() && result.getBlockPos().equals(h.absolutePos(new BlockPos(5,2,5))),"enclosing quicksand intercepts the ray");
+        h.setBlock(5,2,5,Blocks.AIR);
+        var clear=h.getLevel().clip(new ClipContext(eye,eye.add(5,0,0),ClipContext.Block.OUTLINE,ClipContext.Fluid.NONE,pig));
+        h.assertTrue(clear.getBlockPos().equals(h.absolutePos(new BlockPos(7,2,5))),"ordinary wall remains selectable after removal");
         pig.discard();h.succeed();
     }
     @GameTest(template="pool_test",timeoutTicks=50) public static void exemptEntityStillWashesCosmeticResidue(GameTestHelper h) {

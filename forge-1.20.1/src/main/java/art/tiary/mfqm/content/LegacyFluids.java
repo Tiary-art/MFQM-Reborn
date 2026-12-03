@@ -63,6 +63,22 @@ public final class LegacyFluids {
             super(ALL.get(s.id()).source(),p.noCollission().noOcclusion().replaceable().liquid()
                 .isSuffocating((a,b,c)->false).isViewBlocking((a,b,c)->false)); spec=s;
         }
+        @Override public net.minecraft.world.phys.shapes.VoxelShape getShape(BlockState state, BlockGetter level, BlockPos pos,
+                net.minecraft.world.phys.shapes.CollisionContext context) {
+            boolean selectable = switch (spec.id()) {
+                case "acid", "sinky_liquid" -> false;
+                case "liquid_mire", "stable_liquid_mire" -> true;
+                default -> state.getValue(LEVEL) == 0;
+            };
+            return selectable ? net.minecraft.world.phys.shapes.Shapes.block() : net.minecraft.world.phys.shapes.Shapes.empty();
+        }
+        @Override public net.minecraft.world.phys.shapes.VoxelShape getVisualShape(BlockState state, BlockGetter level, BlockPos pos,
+                net.minecraft.world.phys.shapes.CollisionContext context) {
+            return art.tiary.mfqm.physics.MaterialCameraShape.faces(getShape(state, level, pos, context));
+        }
+        @Override public float getDestroyProgress(BlockState state, net.minecraft.world.entity.player.Player player, BlockGetter level, BlockPos pos) {
+            return 0; // Collect with the bucket; an outline does not grant survival mining.
+        }
         @Override public MaterialProfile profile() { return spec.profile(); }
         @Override public double motionScale() { return spec.motionScale(); }
         @Override public double surfaceHeight(BlockState s,BlockGetter l,BlockPos p) { return s.getFluidState().getHeight(l,p); }

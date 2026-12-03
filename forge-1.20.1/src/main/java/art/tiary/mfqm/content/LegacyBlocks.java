@@ -39,6 +39,35 @@ public final class LegacyBlocks {
     public static class MaterialBlock extends SinkingBlock {
         private final LegacyCatalog.Spec spec;
         MaterialBlock(LegacyCatalog.Spec spec, BlockBehaviour.Properties p) { super(spec.profile(), p); this.spec = spec; }
+        @Override public VoxelShape getShape(BlockState state, BlockGetter level, BlockPos pos, CollisionContext context) {
+            // Modern states represent legacy metadata zero for these three families.
+            return switch (spec.id()) {
+                case "temp_meat", "temp_vore" -> Shapes.empty();
+                case "tangle_root_moss" -> Block.box(0, -12.8, 0, 16, 0, 16);
+                case "dense_webbing" -> level.getBlockState(pos.above()).is(this) ? Shapes.block() : Block.box(0, 0, 0, 16, 12.8, 16);
+                default -> Shapes.block();
+            };
+        }
+        @Override protected float airborneDestroyProgress() {
+            return switch (spec.id()) {
+                case "temp_meat", "temp_vore", "wet_peat" -> 0;
+                case "wax" -> 1; // Legacy metadata zero gives an immediate airborne break.
+                case "soft_snow", "brown_clay" -> .000075f;
+                case "morass" -> .00005f;
+                case "mire" -> .000035f;
+                case "sinking_clay" -> .00003f;
+                case "tangle_root_moss", "dense_webbing", "corrupted_sand" -> .000025f;
+                default -> .00004f;
+            };
+        }
+        @Override public float getDestroyProgress(BlockState state, net.minecraft.world.entity.player.Player player, BlockGetter level, BlockPos pos) {
+            if (spec.id().equals("temp_meat") || spec.id().equals("temp_vore")) return 0;
+            if (player.onGround() && player.getMainHandItem().is(net.minecraft.world.item.Items.SHEARS)) {
+                if (spec.id().equals("tangle_root_moss")) return .025f;
+                if (spec.id().equals("dense_webbing")) return .005f;
+            }
+            return super.getDestroyProgress(state, player, level, pos);
+        }
         @Override public double motionScale() { return spec.motionScale(); }
         @Override public void entityInside(BlockState state, Level level, BlockPos pos, Entity entity) {
             if (!level.isClientSide && spec.damage() > 0 && entity instanceof LivingEntity living && living.tickCount % 20 == 0)

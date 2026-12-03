@@ -37,12 +37,25 @@ public class SinkingBlock extends Block implements SinkingMedium {
 
     @Override
     public VoxelShape getShape(BlockState state, BlockGetter level, BlockPos pos, CollisionContext context) {
-        // Vanilla ray reach and subsequent solid occlusion remain unchanged. Only the enclosing
-        // cell is skipped when the ray starts inside its material (no through-wall targeting).
-        if (context instanceof net.minecraft.world.phys.shapes.EntityCollisionContext ec && ec.getEntity() != null) {
-            var eye=ec.getEntity().getEyePosition();
-            if (BlockPos.containing(eye).equals(pos) && eye.y < pos.getY()+surfaceHeight(state,level,pos)) return Shapes.empty();
-        }
         return Block.box(0, 0, 0, 16, surfaceHeight(state, level, pos) * 16, 16);
+    }
+
+    @Override
+    public VoxelShape getVisualShape(BlockState state, BlockGetter level, BlockPos pos, CollisionContext context) {
+        return art.tiary.mfqm.physics.MaterialCameraShape.faces(getShape(state, level, pos, context));
+    }
+
+    @Override
+    public float getDestroyProgress(BlockState state, net.minecraft.world.entity.player.Player player, BlockGetter level, BlockPos pos) {
+        if (player.onGround()) return super.getDestroyProgress(state, player, level, pos);
+        return airborneDestroyProgress();
+    }
+
+    protected float airborneDestroyProgress() {
+        return switch (profile) {
+            case MUD -> 0;
+            case QUICKSAND -> 0.00004f;
+            case SOFT_QUICKSAND -> 0.000045f;
+        };
     }
 }
