@@ -12,8 +12,13 @@ public final class SinkConfig {
         return new MotionMath.Policy(ENTRY_DEPTH.get(), TERMINAL.get(), DEPTH_GAIN.get(), QS_BASE.get(), MUD_BASE.get(), SOFT_BASE.get(), MOVING_EXTRA.get(), STRUGGLE_EXTRA.get(), ENTRY_DAMPING.get());
     }
     public static final ForgeConfigSpec.BooleanValue EXPERIMENTAL_STUCK, PHASE7_TEST_WORLD, PHASE7_DIAGNOSTICS, ORIGINAL_CONTACTS;
+    public static final ForgeConfigSpec.ConfigValue<String> COATING_MODE;
+    public static boolean pixelMud() { return SPEC.isLoaded() && COATING_MODE.get().equals("new-prototype"); }
+    public static boolean legacyCoating() { return !SPEC.isLoaded() || COATING_MODE.get().equals("legacy"); }
     static {
         var builder = new ForgeConfigSpec.Builder();
+        COATING_MODE = builder.comment("Player coating renderer: legacy, new-prototype, or off.")
+                .defineInList("coatingMode","legacy",java.util.Arrays.asList("legacy","new-prototype","off"));
         PLAYER_OXYGEN = builder.comment("Use the separate 300-tick oxygen reservoir for players.")
                 .define("playerOxygen", true);
         MOB_OXYGEN = builder.define("mobOxygen", true);
