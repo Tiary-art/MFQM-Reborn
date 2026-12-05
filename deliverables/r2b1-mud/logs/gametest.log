@@ -1,0 +1,283 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. See https://docs.gradle.org/8.1.1/userguide/gradle_daemon.html#sec:disabling_the_daemon.
+Daemon will be stopped at the end of the build 
+> Task :compileJava UP-TO-DATE
+> Task :processResources UP-TO-DATE
+> Task :classes UP-TO-DATE
+> Task :downloadMcpConfig
+> Task :extractSrg UP-TO-DATE
+> Task :createSrgToMcp
+> Task :downloadMCMeta
+Downloading: https://resources.download.minecraft.net/d0/d0071472e58f4a8048ec8fe92929b67da9a1f387 Asset: minecraft/lang/ar_sa.json
+Downloading: https://resources.download.minecraft.net/69/69444deb24707afd52144754d0b079ef53ea1459 Asset: minecraft/lang/be_by.json
+Downloading: https://resources.download.minecraft.net/25/257303506aed9d4d0f60cd35d6b0a54b312b1360 Asset: minecraft/lang/cbk_zam.json
+Downloading: https://resources.download.minecraft.net/4e/4e2420e12561c915848d540572735d59705d9785 Asset: minecraft/lang/de_ch.json
+Downloading: https://resources.download.minecraft.net/fd/fdf4d06eb20baf1ecdb32991582b3339ef71b796 Asset: minecraft/lang/en_ca.json
+Downloading: https://resources.download.minecraft.net/d2/d2bcd0ca1671e36379a9157dcc11fcce8af352a0 Asset: minecraft/lang/es_ar.json
+Downloading: https://resources.download.minecraft.net/64/64cf398ac301d89ea1d338ecd98dc548f4aeaa8e Asset: minecraft/lang/es_cl.json
+Downloading: https://resources.download.minecraft.net/77/775c4725ce547d8cdf2d91053a9864d845181633 Asset: minecraft/lang/es_ec.json
+Downloading: https://resources.download.minecraft.net/f6/f6bd58a73f4c0c8ce9878eb378025d07b2e1410a Asset: minecraft/lang/es_es.json
+Downloading: https://resources.download.minecraft.net/6c/6c349a6ca6db732c04f82a3ceddf9e270e1adfe1 Asset: minecraft/lang/es_mx.json
+Downloading: https://resources.download.minecraft.net/33/33c8447e560a664acd163b0be873dbd5b34eb051 Asset: minecraft/lang/es_uy.json
+Downloading: https://resources.download.minecraft.net/6a/6a39dd420c1008e50af7fdf467b730cf21d94a02 Asset: minecraft/lang/es_ve.json
+Downloading: https://resources.download.minecraft.net/72/724831a787460f0cd116cb6f28faeb9b41001cd9 Asset: minecraft/lang/esan.json
+Downloading: https://resources.download.minecraft.net/9d/9d1146e4d7b69a824aaeef904ff1871bf4f28fa8 Asset: minecraft/lang/fr_ch.json
+Downloading: https://resources.download.minecraft.net/5f/5f4bb3208b6ee09dad36b005565a8ec00bf5b3b0 Asset: minecraft/lang/hr_hr.json
+Downloading: https://resources.download.minecraft.net/ba/ba558c12f1e81c1991af45062555cc87c5274350 Asset: minecraft/lang/hu_hu.json
+Downloading: https://resources.download.minecraft.net/31/317755e3f774c2841c88240d30455c8531615d45 Asset: minecraft/lang/hy_am.json
+Downloading: https://resources.download.minecraft.net/97/975f9611d5622781d6e0c5d759382ed4e22437be Asset: minecraft/lang/ja_jp.json
+Downloading: https://resources.download.minecraft.net/80/80c29215a55bf5053e8b39234ec7cdfacae0d20e Asset: minecraft/lang/lo_la.json
+Downloading: https://resources.download.minecraft.net/6e/6eda0d022eec08be9529a688a1cc3821c557e453 Asset: minecraft/lang/pt_br.json
+Downloading: https://resources.download.minecraft.net/22/228215e35b3f775111c8e587846291663cd4f933 Asset: minecraft/lang/pt_pt.json
+Downloading: https://resources.download.minecraft.net/6a/6a476c25b2dcd8c316a77b654489e5656546c2ef Asset: minecraft/lang/qcb_es.json
+Downloading: https://resources.download.minecraft.net/21/213c7deda456737bdf2d952ca4f9eb61d4ead45c Asset: minecraft/lang/ro_ro.json
+Downloading: https://resources.download.minecraft.net/6b/6bcc534cdc58ae2a372154bc29c12c7d902a1dbf Asset: minecraft/lang/se_no.json
+Downloading: https://resources.download.minecraft.net/dc/dc9f0231bff17f1def884d0f55226d4df6d431a3 Asset: minecraft/lang/szl.json
+Downloading: https://resources.download.minecraft.net/bb/bb36589325f1ee1cc6541d10a29ffef6ace69cce Asset: minecraft/lang/tl_ph.json
+Downloading: https://resources.download.minecraft.net/f0/f0a6cb46354574c830d6542b80ba50b62ab625ba Asset: minecraft/lang/tr_tr.json
+
+> Task :downloadAssets
+Downloading: https://piston-meta.mojang.com/v1/packages/843dbe158d533621543176abd7994ac81079f97c/5.json
+
+> Task :extractNatives
+> Task :makeSrcDirs
+> Task :prepareRuns
+> Task :prepareRunGameTestServer
+> Task :compileR2aFixtureJava UP-TO-DATE
+> Task :processR2aFixtureResources UP-TO-DATE
+> Task :r2aFixtureClasses UP-TO-DATE
+> Task :prepareRunGameTestServerCompile UP-TO-DATE
+
+> Task :runGameTestServer
+2026-12-04 12:34:00,659 main WARN Advanced terminal features are not available in this environment
+[12:34:01] [main/INFO] [cp.mo.mo.Launcher/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgegametestserveruserdev, --gameDir, ., --fml.forgeVersion, 47.2.0, --fml.mcVersion, 1.20.1, --fml.forgeGroup, net.minecraftforge, --fml.mcpVersion, 20230612.114412]
+[12:34:01] [main/INFO] [cp.mo.mo.Launcher/MODLAUNCHER]: ModLauncher 10.0.9+10.0.9+main.dcd20f30 starting: java version 17.0.21.1 by Eclipse Adoptium; OS Linux arch amd64 version 6.18.64
+[12:34:02] [main/INFO] [ne.mi.fm.lo.ImmediateWindowHandler/]: ImmediateWindowProvider not loading because launch target is forgegametestserveruserdev
+[12:34:02] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.5 Source=union:/workspace/tools/gradle/caches/modules-2/files-2.1/org.spongepowered/mixin/0.8.5/9d1c0c3a304ae6697ecd477218fa61b850bf57fc/mixin-0.8.5.jar%23116!/ Service=ModLauncher Env=SERVER
+[12:34:05] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file /workspace/tools/gradle/caches/modules-2/files-2.1/net.minecraftforge/javafmllanguage/1.20.1-47.2.0/7f9181f85acc66547685a72020713fc8cbde98/javafmllanguage-1.20.1-47.2.0.jar is missing mods.toml file
+[12:34:05] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file /workspace/tools/gradle/caches/modules-2/files-2.1/net.minecraftforge/lowcodelanguage/1.20.1-47.2.0/7872f5205685fdd26fae39b1be79b0e60ca5b7bd/lowcodelanguage-1.20.1-47.2.0.jar is missing mods.toml file
+[12:34:05] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file /workspace/tools/gradle/caches/modules-2/files-2.1/net.minecraftforge/mclanguage/1.20.1-47.2.0/d501d161cabed08b3c139a2c6217b02a39f3c3e9/mclanguage-1.20.1-47.2.0.jar is missing mods.toml file
+[12:34:05] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file /workspace/tools/gradle/caches/modules-2/files-2.1/net.minecraftforge/fmlcore/1.20.1-47.2.0/ffd3c6debac0a388c9e33ac43c9f5eafb91cb466/fmlcore-1.20.1-47.2.0.jar is missing mods.toml file
+[12:34:05] [main/INFO] [ne.mi.fm.lo.mo.JarInJarDependencyLocator/]: No dependencies to load found. Skipping!
+[12:34:16] [main/INFO] [cp.mo.mo.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgegametestserveruserdev' with arguments [--gameDir, .]
+[12:34:51] [modloading-worker-0/INFO] [ne.mi.co.ForgeMod/FORGEMOD]: Forge mod loading, version 47.2.0, for MC 1.20.1 with MCP 20230612.114412
+[12:34:51] [modloading-worker-0/INFO] [ne.mi.co.MinecraftForge/FORGE]: MinecraftForge v47.2.0 Initialized
+[12:34:54] [modloading-worker-0/INFO] [ar.ti.mf.MfqmReborn/]: MFQM Task 003 initialized; three server-authoritative core materials, static-evidence approximation
+[12:34:55] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [forge] Starting version check at https://files.minecraftforge.net/net/minecraftforge/forge/promotions_slim.json
+[12:35:00] [Forge Version Check/WARN] [ne.mi.fm.VersionChecker/]: Failed to process update information
+java.net.ConnectException: null
+	at jdk.internal.net.http.HttpClientImpl.send(HttpClientImpl.java:900) ~[java.net.http:?] {}
+	at jdk.internal.net.http.HttpClientFacade.send(HttpClientFacade.java:133) ~[java.net.http:?] {}
+	at net.minecraftforge.fml.VersionChecker$1.openUrlString(VersionChecker.java:139) ~[fmlcore-1.20.1-47.2.0.jar%23185!/:?] {}
+	at net.minecraftforge.fml.VersionChecker$1.process(VersionChecker.java:177) ~[fmlcore-1.20.1-47.2.0.jar%23185!/:?] {}
+	at java.lang.Iterable.forEach(Iterable.java:75) ~[?:?] {}
+	at net.minecraftforge.fml.VersionChecker$1.run(VersionChecker.java:114) ~[fmlcore-1.20.1-47.2.0.jar%23185!/:?] {}
+Caused by: java.net.ConnectException
+	at jdk.internal.net.http.common.Utils.toConnectException(Utils.java:1107) ~[java.net.http:?] {}
+	at jdk.internal.net.http.PlainHttpConnection.connectAsync(PlainHttpConnection.java:203) ~[java.net.http:?] {}
+	at jdk.internal.net.http.PlainHttpConnection.checkRetryConnect(PlainHttpConnection.java:238) ~[java.net.http:?] {}
+	at jdk.internal.net.http.PlainHttpConnection.lambda$connectAsync$1(PlainHttpConnection.java:214) ~[java.net.http:?] {}
+	at java.util.concurrent.CompletableFuture.uniHandle(CompletableFuture.java:934) ~[?:?] {}
+	at java.util.concurrent.CompletableFuture$UniHandle.tryFire(CompletableFuture.java:911) ~[?:?] {}
+	at java.util.concurrent.CompletableFuture.postComplete(CompletableFuture.java:510) ~[?:?] {}
+	at java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1773) ~[?:?] {}
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136) ~[?:?] {}
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635) ~[?:?] {}
+	at java.lang.Thread.run(Thread.java:840) ~[?:?] {}
+Caused by: java.nio.channels.ClosedChannelException
+	at sun.nio.ch.SocketChannelImpl.ensureOpen(SocketChannelImpl.java:195) ~[?:?] {}
+	at sun.nio.ch.SocketChannelImpl.beginConnect(SocketChannelImpl.java:760) ~[?:?] {}
+	at sun.nio.ch.SocketChannelImpl.connect(SocketChannelImpl.java:848) ~[?:?] {}
+	at jdk.internal.net.http.PlainHttpConnection.lambda$connectAsync$0(PlainHttpConnection.java:187) ~[java.net.http:?] {}
+	at java.security.AccessController.doPrivileged(AccessController.java:569) ~[?:?] {}
+	at jdk.internal.net.http.PlainHttpConnection.connectAsync(PlainHttpConnection.java:189) ~[java.net.http:?] {}
+	at jdk.internal.net.http.PlainHttpConnection.checkRetryConnect(PlainHttpConnection.java:238) ~[java.net.http:?] {}
+	at jdk.internal.net.http.PlainHttpConnection.lambda$connectAsync$1(PlainHttpConnection.java:214) ~[java.net.http:?] {}
+	at java.util.concurrent.CompletableFuture.uniHandle(CompletableFuture.java:934) ~[?:?] {}
+	at java.util.concurrent.CompletableFuture$UniHandle.tryFire(CompletableFuture.java:911) ~[?:?] {}
+	at java.util.concurrent.CompletableFuture.postComplete(CompletableFuture.java:510) ~[?:?] {}
+	at java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1773) ~[?:?] {}
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136) ~[?:?] {}
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635) ~[?:?] {}
+	at java.lang.Thread.run(Thread.java:840) ~[?:?] {}
+[12:35:02] [main/INFO] [mojang/YggdrasilAuthenticationService]: Environment: authHost='https://authserver.mojang.com', accountsHost='https://api.mojang.com', sessionHost='https://sessionserver.mojang.com', servicesHost='https://api.minecraftservices.com', name='PROD'
+[12:35:03] [main/WARN] [ne.mi.co.ForgeHooks/WP]: The following mods have version differences that were not resolved:
+mfqm (version 0.2.2-r2b1 -> 0.2.3-r2b1-mud)
+Things may not work well.
+[12:35:05] [main/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'union:/workspace/tools/gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.20.1-47.2.0_mapped_official_1.20.1/forge-1.20.1-47.2.0_mapped_official_1.20.1.jar%23181!/assets/.mcassetsroot' uses unexpected schema
+[12:35:05] [main/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'union:/workspace/tools/gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.20.1-47.2.0_mapped_official_1.20.1/forge-1.20.1-47.2.0_mapped_official_1.20.1.jar%23181!/data/.mcassetsroot' uses unexpected schema
+[12:35:07] [Yggdrasil Key Fetcher/ERROR] [mojang/YggdrasilServicesKeyInfo]: Failed to request yggdrasil public key
+com.mojang.authlib.exceptions.AuthenticationUnavailableException: Cannot contact authentication server
+	at com.mojang.authlib.yggdrasil.YggdrasilAuthenticationService.makeRequest(YggdrasilAuthenticationService.java:119) ~[authlib-4.0.43.jar%23121!/:?] {}
+	at com.mojang.authlib.yggdrasil.YggdrasilAuthenticationService.makeRequest(YggdrasilAuthenticationService.java:91) ~[authlib-4.0.43.jar%23121!/:?] {}
+	at com.mojang.authlib.yggdrasil.YggdrasilServicesKeyInfo.fetch(YggdrasilServicesKeyInfo.java:94) ~[authlib-4.0.43.jar%23121!/:?] {}
+	at com.mojang.authlib.yggdrasil.YggdrasilServicesKeyInfo.lambda$get$1(YggdrasilServicesKeyInfo.java:81) ~[authlib-4.0.43.jar%23121!/:?] {}
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539) ~[?:?] {}
+	at java.util.concurrent.FutureTask.runAndReset(FutureTask.java:305) ~[?:?] {}
+	at java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:305) ~[?:?] {}
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136) ~[?:?] {}
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635) ~[?:?] {}
+	at java.lang.Thread.run(Thread.java:840) ~[?:?] {}
+Caused by: java.net.ConnectException: Connection refused
+	at sun.nio.ch.Net.pollConnect(Native Method) ~[?:?] {}
+	at sun.nio.ch.Net.pollConnectNow(Net.java:684) ~[?:?] {}
+	at sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:554) ~[?:?] {}
+	at sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:602) ~[?:?] {}
+	at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:351) ~[?:?] {}
+	at java.net.Socket.connect(Socket.java:633) ~[?:?] {}
+	at sun.security.ssl.SSLSocketImpl.connect(SSLSocketImpl.java:304) ~[?:?] {}
+	at sun.net.NetworkClient.doConnect(NetworkClient.java:178) ~[?:?] {}
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:541) ~[?:?] {}
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:646) ~[?:?] {}
+	at sun.net.www.protocol.https.HttpsClient.<init>(HttpsClient.java:267) ~[?:?] {}
+	at sun.net.www.protocol.https.HttpsClient.New(HttpsClient.java:381) ~[?:?] {}
+	at sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.getNewHttpClient(AbstractDelegateHttpsURLConnection.java:196) ~[?:?] {}
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1310) ~[?:?] {}
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1151) ~[?:?] {}
+	at sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:1080) ~[?:?] {}
+	at sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.connect(AbstractDelegateHttpsURLConnection.java:181) ~[?:?] {}
+	at sun.net.www.protocol.http.HttpURLConnection.getInputStream0(HttpURLConnection.java:1719) ~[?:?] {}
+	at sun.net.www.protocol.http.HttpURLConnection.getInputStream(HttpURLConnection.java:1644) ~[?:?] {}
+	at sun.net.www.protocol.https.HttpsURLConnectionImpl.getInputStream(HttpsURLConnectionImpl.java:224) ~[?:?] {}
+	at com.mojang.authlib.HttpAuthenticationService.performGetRequest(HttpAuthenticationService.java:140) ~[authlib-4.0.43.jar%23121!/:?] {}
+	at com.mojang.authlib.yggdrasil.YggdrasilAuthenticationService.makeRequest(YggdrasilAuthenticationService.java:96) ~[authlib-4.0.43.jar%23121!/:?] {}
+	... 9 more
+[12:35:12] [main/INFO] [minecraft/RecipeManager]: Loaded 7 recipes
+[12:35:13] [main/INFO] [minecraft/AdvancementList]: Loaded 1271 advancements
+[12:35:15] [main/INFO] [ne.mi.ga.ForgeGameTestHooks/]: Enabled Gametest Namespaces: [mfqm]
+[12:35:15] [Server thread/ERROR] [minecraft/MinecraftServer]: Encountered an unexpected exception
+java.lang.NullPointerException: null
+	at java.util.ImmutableCollections$ListN.indexOf(ImmutableCollections.java:716) ~[?:?] {}
+	at java.util.ImmutableCollections$AbstractImmutableList.contains(ImmutableCollections.java:329) ~[?:?] {}
+	at net.minecraftforge.common.ForgeConfigSpec$ValueSpec.test(ForgeConfigSpec.java:800) ~[forge-1.20.1-47.2.0_mapped_official_1.20.1.jar%23180%23188!/:?] {re:classloading}
+	at net.minecraftforge.common.ForgeConfigSpec.correct(ForgeConfigSpec.java:218) ~[forge-1.20.1-47.2.0_mapped_official_1.20.1.jar%23180%23188!/:?] {re:classloading}
+	at net.minecraftforge.common.ForgeConfigSpec.isCorrect(ForgeConfigSpec.java:142) ~[forge-1.20.1-47.2.0_mapped_official_1.20.1.jar%23180%23188!/:?] {re:classloading}
+	at net.minecraftforge.common.ForgeConfigSpec.setConfig(ForgeConfigSpec.java:79) ~[forge-1.20.1-47.2.0_mapped_official_1.20.1.jar%23180%23188!/:?] {re:classloading}
+	at net.minecraftforge.common.ForgeConfigSpec.acceptConfig(ForgeConfigSpec.java:97) ~[forge-1.20.1-47.2.0_mapped_official_1.20.1.jar%23180%23188!/:?] {re:classloading}
+	at net.minecraftforge.fml.config.ModConfig.setConfigData(ModConfig.java:73) ~[fmlcore-1.20.1-47.2.0.jar%23185!/:?] {}
+	at net.minecraftforge.fml.config.ConfigTracker.openConfig(ConfigTracker.java:61) ~[fmlcore-1.20.1-47.2.0.jar%23185!/:?] {}
+	at net.minecraftforge.fml.config.ConfigTracker.lambda$loadConfigs$1(ConfigTracker.java:50) ~[fmlcore-1.20.1-47.2.0.jar%23185!/:?] {}
+	at java.lang.Iterable.forEach(Iterable.java:75) ~[?:?] {}
+	at java.util.Collections$SynchronizedCollection.forEach(Collections.java:2132) ~[?:?] {}
+	at net.minecraftforge.fml.config.ConfigTracker.loadConfigs(ConfigTracker.java:50) ~[fmlcore-1.20.1-47.2.0.jar%23185!/:?] {}
+	at net.minecraftforge.server.ServerLifecycleHooks.handleServerAboutToStart(ServerLifecycleHooks.java:96) ~[forge-1.20.1-47.2.0_mapped_official_1.20.1.jar%23180%23188!/:?] {re:classloading}
+	at net.minecraft.gametest.framework.GameTestServer.initServer(GameTestServer.java:108) ~[forge-1.20.1-47.2.0_mapped_official_1.20.1.jar%23181!/:?] {re:classloading,pl:accesstransformer:B}
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:634) ~[forge-1.20.1-47.2.0_mapped_official_1.20.1.jar%23181!/:?] {re:classloading,pl:accesstransformer:B}
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:251) ~[forge-1.20.1-47.2.0_mapped_official_1.20.1.jar%23181!/:?] {re:classloading,pl:accesstransformer:B}
+	at java.lang.Thread.run(Thread.java:840) ~[?:?] {}
+[12:35:15] [Server thread/FATAL] [ne.mi.co.ForgeMod/]: Preparing crash report with UUID 38bf4315-b605-4419-9276-0912288a18ff
+[12:35:15] [Server thread/ERROR] [minecraft/MinecraftServer]: This crash report has been saved to: /workspace/r2a/forge-1.20.1/run/gameTestServer/./crash-reports/crash-2026-12-04_12.35.15-server.txt
+[12:35:15] [Server thread/FATAL] [ne.mi.co.ForgeMod/]: Preparing crash report with UUID ca59c503-51b3-46f6-8803-4e6622a693ef
+[12:35:15] [Server thread/ERROR] [minecraft/GameTestServer]: Game test server crashed
+---- Minecraft Crash Report ----
+// I let you down. Sorry :(
+
+Time: 2026-12-04 12:35:15
+Description: Exception in server tick loop
+
+java.lang.NullPointerException: Exception in server tick loop
+	at java.util.ImmutableCollections$ListN.indexOf(ImmutableCollections.java:716) ~[?:?] {}
+	at java.util.ImmutableCollections$AbstractImmutableList.contains(ImmutableCollections.java:329) ~[?:?] {}
+	at net.minecraftforge.common.ForgeConfigSpec$ValueSpec.test(ForgeConfigSpec.java:800) ~[forge-1.20.1-47.2.0_mapped_official_1.20.1.jar%23180%23188!/:?] {re:classloading}
+	at net.minecraftforge.common.ForgeConfigSpec.correct(ForgeConfigSpec.java:218) ~[forge-1.20.1-47.2.0_mapped_official_1.20.1.jar%23180%23188!/:?] {re:classloading}
+	at net.minecraftforge.common.ForgeConfigSpec.isCorrect(ForgeConfigSpec.java:142) ~[forge-1.20.1-47.2.0_mapped_official_1.20.1.jar%23180%23188!/:?] {re:classloading}
+	at net.minecraftforge.common.ForgeConfigSpec.setConfig(ForgeConfigSpec.java:79) ~[forge-1.20.1-47.2.0_mapped_official_1.20.1.jar%23180%23188!/:?] {re:classloading}
+	at net.minecraftforge.common.ForgeConfigSpec.acceptConfig(ForgeConfigSpec.java:97) ~[forge-1.20.1-47.2.0_mapped_official_1.20.1.jar%23180%23188!/:?] {re:classloading}
+	at net.minecraftforge.fml.config.ModConfig.setConfigData(ModConfig.java:73) ~[fmlcore-1.20.1-47.2.0.jar%23185!/:?] {}
+	at net.minecraftforge.fml.config.ConfigTracker.openConfig(ConfigTracker.java:61) ~[fmlcore-1.20.1-47.2.0.jar%23185!/:?] {}
+	at net.minecraftforge.fml.config.ConfigTracker.lambda$loadConfigs$1(ConfigTracker.java:50) ~[fmlcore-1.20.1-47.2.0.jar%23185!/:?] {}
+	at java.lang.Iterable.forEach(Iterable.java:75) ~[?:?] {}
+	at java.util.Collections$SynchronizedCollection.forEach(Collections.java:2132) ~[?:?] {}
+	at net.minecraftforge.fml.config.ConfigTracker.loadConfigs(ConfigTracker.java:50) ~[fmlcore-1.20.1-47.2.0.jar%23185!/:?] {}
+	at net.minecraftforge.server.ServerLifecycleHooks.handleServerAboutToStart(ServerLifecycleHooks.java:96) ~[forge-1.20.1-47.2.0_mapped_official_1.20.1.jar%23180%23188!/:?] {re:classloading}
+	at net.minecraft.gametest.framework.GameTestServer.initServer(GameTestServer.java:108) ~[forge-1.20.1-47.2.0_mapped_official_1.20.1.jar%23181!/:?] {re:classloading,pl:accesstransformer:B}
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:634) ~[forge-1.20.1-47.2.0_mapped_official_1.20.1.jar%23181!/:?] {re:classloading,pl:accesstransformer:B}
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:251) ~[forge-1.20.1-47.2.0_mapped_official_1.20.1.jar%23181!/:?] {re:classloading,pl:accesstransformer:B}
+	at java.lang.Thread.run(Thread.java:840) ~[?:?] {}
+
+
+A detailed walkthrough of the error, its code path and all known details is as follows:
+---------------------------------------------------------------------------------------
+
+-- System Details --
+Details:
+	Minecraft Version: 1.20.1
+	Minecraft Version ID: 1.20.1
+	Operating System: Linux (amd64) version 6.18.64
+	Java Version: 17.0.21.1, Eclipse Adoptium
+	Java VM Version: OpenJDK 64-Bit Server VM (mixed mode, sharing), Eclipse Adoptium
+	Memory: 109327344 bytes (104 MiB) / 607125504 bytes (579 MiB) up to 1073741824 bytes (1024 MiB)
+	CPUs: 2
+	Processor Vendor: AuthenticAMD
+	Processor Name: AMD EPYC 9V74 80-Core Processor
+	Identifier: AuthenticAMD Family 25 Model 17 Stepping 1
+	Microarchitecture: Zen 3
+	Frequency (GHz): -0.00
+	Number of physical packages: 1
+	Number of physical CPUs: 3
+	Number of logical CPUs: 3
+	Graphics card #0 name: unknown
+	Graphics card #0 vendor: unknown
+	Graphics card #0 VRAM (MB): 0.00
+	Graphics card #0 deviceId: unknown
+	Graphics card #0 versionInfo: unknown
+	Virtual memory max (MB): 4984.11
+	Virtual memory used (MB): 6730.86
+	Swap memory total (MB): 0.00
+	Swap memory used (MB): 0.00
+	JVM Flags: 2 total; -XX:ActiveProcessorCount=2 -Xmx1G
+	Server Running: true
+	Player Count: 0 / 1; []
+	Data Packs: vanilla, mod:forge, mod:mfqm, mod:r2afixture
+	Enabled Feature Flags: minecraft:vanilla
+	World Generation: Stable
+	Type: Game test server
+	ModLauncher: 10.0.9+10.0.9+main.dcd20f30
+	ModLauncher launch target: forgegametestserveruserdev
+	ModLauncher naming: mcp
+	ModLauncher services: 
+		mixin-0.8.5.jar mixin PLUGINSERVICE 
+		eventbus-6.0.5.jar eventbus PLUGINSERVICE 
+		fmlloader-1.20.1-47.2.0.jar slf4jfixer PLUGINSERVICE 
+		fmlloader-1.20.1-47.2.0.jar object_holder_definalize PLUGINSERVICE 
+		fmlloader-1.20.1-47.2.0.jar runtime_enum_extender PLUGINSERVICE 
+		fmlloader-1.20.1-47.2.0.jar capability_token_subclass PLUGINSERVICE 
+		accesstransformers-8.0.4.jar accesstransformer PLUGINSERVICE 
+		fmlloader-1.20.1-47.2.0.jar runtimedistcleaner PLUGINSERVICE 
+		modlauncher-10.0.9.jar mixin TRANSFORMATIONSERVICE 
+		modlauncher-10.0.9.jar fml TRANSFORMATIONSERVICE 
+	FML Language Providers: 
+		minecraft@1.0
+		lowcodefml@null
+		javafml@null
+	Mod List: 
+		forge-1.20.1-47.2.0_mapped_official_1.20.1.jar    |Minecraft                     |minecraft                     |1.20.1              |DONE      |Manifest: a1:d4:5e:04:4f:d3:d6:e0:7b:37:97:cf:77:b0:de:ad:4a:47:ce:8c:96:49:5f:0a:cf:8c:ae:b2:6d:4b:8a:3f
+		                                                  |Forge                         |forge                         |47.2.0              |DONE      |Manifest: NOSIGNATURE
+		main                                              |More Fun Quicksand Reborn     |mfqm                          |0.2.3-r2b1-mud      |DONE      |Manifest: NOSIGNATURE
+		r2aFixture                                        |R2-A Compatibility Fixture    |r2afixture                    |1                   |DONE      |Manifest: NOSIGNATURE
+	Crash Report UUID: ca59c503-51b3-46f6-8803-4e6622a693ef
+	FML: 47.2
+	Forge: net.minecraftforge:47.2.0
+
+> Task :runGameTestServer FAILED
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':runGameTestServer'.
+> Process 'command '/workspace/tools/jdk-17.0.21.1+2/bin/java'' finished with non-zero exit value 1
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+
+* Get more help at https://help.gradle.org
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+See https://docs.gradle.org/8.1.1/userguide/command_line_interface.html#sec:command_line_warnings
+
+BUILD FAILED in 2m 10s
+12 actionable tasks: 7 executed, 5 up-to-date

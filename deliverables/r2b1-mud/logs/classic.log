@@ -1,0 +1,1060 @@
+2026-12-04 12:33:12,153 main WARN Advanced terminal features are not available in this environment
+[12:33:12] [main/INFO] [cp.mo.mo.Launcher/MODLAUNCHER]: ModLauncher running: args [--username, R2Audit, --version, 1.20.1, --gameDir, /workspace/mud-classic, --assetsDir, /workspace/tools/production/assets, --assetIndex, 5, --uuid, df297916d3823c9a95fa6413cbc6999d, --accessToken, ❄❄❄❄❄❄❄❄, --userType, legacy, --versionType, release, --launchTarget, forgeclient, --fml.forgeVersion, 47.2.0, --fml.mcVersion, 1.20.1, --fml.forgeGroup, net.minecraftforge, --fml.mcpVersion, 20230612.114412, --quickPlaySingleplayer, R11Test]
+[12:33:12] [main/INFO] [cp.mo.mo.Launcher/MODLAUNCHER]: ModLauncher 10.0.9+10.0.9+main.dcd20f30 starting: java version 17.0.21.1 by Eclipse Adoptium; OS Linux arch amd64 version 6.18.64
+[12:33:12] [main/INFO] [ne.mi.fm.lo.ImmediateWindowHandler/]: ImmediateWindowProvider not loading because splash screen is disabled
+[12:33:12] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.5 Source=union:/workspace/tools/production/libraries/org/spongepowered/mixin/0.8.5/mixin-0.8.5.jar%23140!/ Service=ModLauncher Env=CLIENT
+[12:33:13] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file /workspace/tools/production/libraries/net/minecraftforge/fmlcore/1.20.1-47.2.0/fmlcore-1.20.1-47.2.0.jar is missing mods.toml file
+[12:33:13] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file /workspace/tools/production/libraries/net/minecraftforge/javafmllanguage/1.20.1-47.2.0/javafmllanguage-1.20.1-47.2.0.jar is missing mods.toml file
+[12:33:13] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file /workspace/tools/production/libraries/net/minecraftforge/lowcodelanguage/1.20.1-47.2.0/lowcodelanguage-1.20.1-47.2.0.jar is missing mods.toml file
+[12:33:13] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file /workspace/tools/production/libraries/net/minecraftforge/mclanguage/1.20.1-47.2.0/mclanguage-1.20.1-47.2.0.jar is missing mods.toml file
+[12:33:14] [main/INFO] [ne.mi.fm.lo.mo.JarInJarDependencyLocator/]: No dependencies to load found. Skipping!
+[12:33:17] [main/INFO] [mixin/]: Compatibility level set to JAVA_17
+[12:33:17] [main/INFO] [cp.mo.mo.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgeclient' with arguments [--version, 1.20.1, --gameDir, /workspace/mud-classic, --assetsDir, /workspace/tools/production/assets, --uuid, df297916d3823c9a95fa6413cbc6999d, --username, R2Audit, --assetIndex, 5, --accessToken, ❄❄❄❄❄❄❄❄, --userType, legacy, --versionType, release, --quickPlaySingleplayer, R11Test]
+[12:33:30] [Datafixer Bootstrap/INFO] [mojang/DataFixerBuilder]: 188 Datafixer optimizations took 612 milliseconds
+[12:33:35] [Render thread/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'union:/workspace/tools/production/libraries/net/minecraft/client/1.20.1-20230612.114412/client-1.20.1-20230612.114412-srg.jar%23150!/assets/.mcassetsroot' uses unexpected schema
+[12:33:35] [Render thread/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'union:/workspace/tools/production/libraries/net/minecraft/client/1.20.1-20230612.114412/client-1.20.1-20230612.114412-srg.jar%23150!/data/.mcassetsroot' uses unexpected schema
+[12:33:35] [Render thread/INFO] [mojang/YggdrasilAuthenticationService]: Environment: authHost='https://authserver.mojang.com', accountsHost='https://api.mojang.com', sessionHost='https://sessionserver.mojang.com', servicesHost='https://api.minecraftservices.com', name='PROD'
+[12:33:35] [Render thread/INFO] [minecraft/Minecraft]: Setting user: R2Audit
+[12:33:36] [Render thread/INFO] [minecraft/Minecraft]: Backend library: LWJGL version 3.3.1 build 7
+Failed to create /home/agent/.cache/mesa_shader_cache for shader cache (Read-only file system)---disabling.
+Failed to create /home/agent/.cache/mesa_shader_cache_db for shader cache (Read-only file system)---disabling.
+[12:33:37] [modloading-worker-0/INFO] [ne.mi.co.ForgeMod/FORGEMOD]: Forge mod loading, version 47.2.0, for MC 1.20.1 with MCP 20230612.114412
+[12:33:37] [modloading-worker-0/INFO] [ne.mi.co.MinecraftForge/FORGE]: MinecraftForge v47.2.0 Initialized
+[12:33:41] [Yggdrasil Key Fetcher/ERROR] [mojang/YggdrasilServicesKeyInfo]: Failed to request yggdrasil public key
+com.mojang.authlib.exceptions.AuthenticationUnavailableException: Cannot contact authentication server
+	at com.mojang.authlib.yggdrasil.YggdrasilAuthenticationService.makeRequest(YggdrasilAuthenticationService.java:119) ~[authlib-4.0.43.jar%2378!/:?] {}
+	at com.mojang.authlib.yggdrasil.YggdrasilAuthenticationService.makeRequest(YggdrasilAuthenticationService.java:91) ~[authlib-4.0.43.jar%2378!/:?] {}
+	at com.mojang.authlib.yggdrasil.YggdrasilServicesKeyInfo.fetch(YggdrasilServicesKeyInfo.java:94) ~[authlib-4.0.43.jar%2378!/:?] {}
+	at com.mojang.authlib.yggdrasil.YggdrasilServicesKeyInfo.lambda$get$1(YggdrasilServicesKeyInfo.java:81) ~[authlib-4.0.43.jar%2378!/:?] {}
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539) ~[?:?] {}
+	at java.util.concurrent.FutureTask.runAndReset(FutureTask.java:305) ~[?:?] {}
+	at java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:305) ~[?:?] {}
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136) ~[?:?] {}
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635) ~[?:?] {}
+	at java.lang.Thread.run(Thread.java:840) ~[?:?] {}
+Caused by: java.net.ConnectException: Connection refused
+	at sun.nio.ch.Net.pollConnect(Native Method) ~[?:?] {}
+	at sun.nio.ch.Net.pollConnectNow(Net.java:684) ~[?:?] {}
+	at sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:554) ~[?:?] {}
+	at sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:602) ~[?:?] {}
+	at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:351) ~[?:?] {}
+	at java.net.Socket.connect(Socket.java:633) ~[?:?] {}
+	at sun.security.ssl.SSLSocketImpl.connect(SSLSocketImpl.java:304) ~[?:?] {}
+	at sun.net.NetworkClient.doConnect(NetworkClient.java:178) ~[?:?] {}
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:541) ~[?:?] {}
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:646) ~[?:?] {}
+	at sun.net.www.protocol.https.HttpsClient.<init>(HttpsClient.java:267) ~[?:?] {}
+	at sun.net.www.protocol.https.HttpsClient.New(HttpsClient.java:381) ~[?:?] {}
+	at sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.getNewHttpClient(AbstractDelegateHttpsURLConnection.java:196) ~[?:?] {}
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1310) ~[?:?] {}
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1151) ~[?:?] {}
+	at sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:1080) ~[?:?] {}
+	at sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.connect(AbstractDelegateHttpsURLConnection.java:181) ~[?:?] {}
+	at sun.net.www.protocol.http.HttpURLConnection.getInputStream0(HttpURLConnection.java:1719) ~[?:?] {}
+	at sun.net.www.protocol.http.HttpURLConnection.getInputStream(HttpURLConnection.java:1644) ~[?:?] {}
+	at sun.net.www.protocol.https.HttpsURLConnectionImpl.getInputStream(HttpsURLConnectionImpl.java:224) ~[?:?] {}
+	at com.mojang.authlib.HttpAuthenticationService.performGetRequest(HttpAuthenticationService.java:140) ~[authlib-4.0.43.jar%2378!/:?] {}
+	at com.mojang.authlib.yggdrasil.YggdrasilAuthenticationService.makeRequest(YggdrasilAuthenticationService.java:96) ~[authlib-4.0.43.jar%2378!/:?] {}
+	... 9 more
+[ALSOFT] (EE) Failed to set real-time priority for thread: Operation not permitted (1)
+Failed to create secure directory (/home/agent/.config/pulse): Read-only file system
+[12:33:44] [Render thread/INFO] [minecraft/ReloadableResourceManager]: Reloading ResourceManager: vanilla, mod_resources
+[12:33:44] [Worker-Main-1/INFO] [ar.ti.mf.MfqmReborn/]: MFQM Task 003 initialized; three server-authoritative core materials, static-evidence approximation
+[12:33:44] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [forge] Starting version check at https://files.minecraftforge.net/net/minecraftforge/forge/promotions_slim.json
+[12:33:46] [Worker-Main-1/INFO] [minecraft/UnihexProvider]: Found unifont_all_no_pua-15.0.06.hex, loading
+[12:33:50] [Forge Version Check/WARN] [ne.mi.fm.VersionChecker/]: Failed to process update information
+java.net.ConnectException: null
+	at jdk.internal.net.http.HttpClientImpl.send(HttpClientImpl.java:900) ~[java.net.http:?] {}
+	at jdk.internal.net.http.HttpClientFacade.send(HttpClientFacade.java:133) ~[java.net.http:?] {}
+	at net.minecraftforge.fml.VersionChecker$1.openUrlString(VersionChecker.java:139) ~[fmlcore-1.20.1-47.2.0.jar%23151!/:?] {}
+	at net.minecraftforge.fml.VersionChecker$1.process(VersionChecker.java:177) ~[fmlcore-1.20.1-47.2.0.jar%23151!/:?] {}
+	at java.lang.Iterable.forEach(Iterable.java:75) ~[?:?] {}
+	at net.minecraftforge.fml.VersionChecker$1.run(VersionChecker.java:114) ~[fmlcore-1.20.1-47.2.0.jar%23151!/:?] {}
+Caused by: java.net.ConnectException
+	at jdk.internal.net.http.common.Utils.toConnectException(Utils.java:1107) ~[java.net.http:?] {}
+	at jdk.internal.net.http.PlainHttpConnection.connectAsync(PlainHttpConnection.java:203) ~[java.net.http:?] {}
+	at jdk.internal.net.http.PlainHttpConnection.checkRetryConnect(PlainHttpConnection.java:238) ~[java.net.http:?] {}
+	at jdk.internal.net.http.PlainHttpConnection.lambda$connectAsync$1(PlainHttpConnection.java:214) ~[java.net.http:?] {}
+	at java.util.concurrent.CompletableFuture.uniHandle(CompletableFuture.java:934) ~[?:?] {}
+	at java.util.concurrent.CompletableFuture$UniHandle.tryFire(CompletableFuture.java:911) ~[?:?] {}
+	at java.util.concurrent.CompletableFuture.postComplete(CompletableFuture.java:510) ~[?:?] {}
+	at java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1773) ~[?:?] {}
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136) ~[?:?] {}
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635) ~[?:?] {}
+	at java.lang.Thread.run(Thread.java:840) ~[?:?] {}
+Caused by: java.nio.channels.ClosedChannelException
+	at sun.nio.ch.SocketChannelImpl.ensureOpen(SocketChannelImpl.java:195) ~[?:?] {}
+	at sun.nio.ch.SocketChannelImpl.beginConnect(SocketChannelImpl.java:760) ~[?:?] {}
+	at sun.nio.ch.SocketChannelImpl.connect(SocketChannelImpl.java:848) ~[?:?] {}
+	at jdk.internal.net.http.PlainHttpConnection.lambda$connectAsync$0(PlainHttpConnection.java:187) ~[java.net.http:?] {}
+	at java.security.AccessController.doPrivileged(AccessController.java:569) ~[?:?] {}
+	at jdk.internal.net.http.PlainHttpConnection.connectAsync(PlainHttpConnection.java:189) ~[java.net.http:?] {}
+	at jdk.internal.net.http.PlainHttpConnection.checkRetryConnect(PlainHttpConnection.java:238) ~[java.net.http:?] {}
+	at jdk.internal.net.http.PlainHttpConnection.lambda$connectAsync$1(PlainHttpConnection.java:214) ~[java.net.http:?] {}
+	at java.util.concurrent.CompletableFuture.uniHandle(CompletableFuture.java:934) ~[?:?] {}
+	at java.util.concurrent.CompletableFuture$UniHandle.tryFire(CompletableFuture.java:911) ~[?:?] {}
+	at java.util.concurrent.CompletableFuture.postComplete(CompletableFuture.java:510) ~[?:?] {}
+	at java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1773) ~[?:?] {}
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136) ~[?:?] {}
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635) ~[?:?] {}
+	at java.lang.Thread.run(Thread.java:840) ~[?:?] {}
+[12:34:03] [Worker-Main-1/INFO] [ar.ti.mf.MfqmReborn/]: MFQM client boundary initialized; using vanilla block models/textures
+[12:34:11] [Render thread/WARN] [minecraft/SoundEngine]: Missing sound for event: minecraft:item.goat_horn.play
+[12:34:11] [Render thread/WARN] [minecraft/SoundEngine]: Missing sound for event: minecraft:entity.goat.screaming.horn_break
+ALSA lib confmisc.c:855:(parse_card) cannot find card '0'
+ALSA lib conf.c:5205:(_snd_config_evaluate) function snd_func_card_inum returned error: No such file or directory
+ALSA lib confmisc.c:422:(snd_func_concat) error evaluating strings
+ALSA lib conf.c:5205:(_snd_config_evaluate) function snd_func_concat returned error: No such file or directory
+ALSA lib confmisc.c:1342:(snd_func_refer) error evaluating name
+ALSA lib conf.c:5205:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+ALSA lib conf.c:5728:(snd_config_expand) Evaluate error: No such file or directory
+ALSA lib pcm.c:2722:(snd_pcm_open_noupdate) Unknown PCM default
+ALSA lib confmisc.c:855:(parse_card) cannot find card '0'
+ALSA lib conf.c:5205:(_snd_config_evaluate) function snd_func_card_inum returned error: No such file or directory
+ALSA lib confmisc.c:422:(snd_func_concat) error evaluating strings
+ALSA lib conf.c:5205:(_snd_config_evaluate) function snd_func_concat returned error: No such file or directory
+ALSA lib confmisc.c:1342:(snd_func_refer) error evaluating name
+ALSA lib conf.c:5205:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+ALSA lib conf.c:5728:(snd_config_expand) Evaluate error: No such file or directory
+ALSA lib pcm.c:2722:(snd_pcm_open_noupdate) Unknown PCM default
+[12:34:11] [Render thread/ERROR] [minecraft/SoundEngine]: Error starting SoundSystem. Turning off sounds & music
+java.lang.IllegalStateException: Failed to open OpenAL device
+	at com.mojang.blaze3d.audio.Library.m_193472_(Library.java:283) ~[client-1.20.1-20230612.114412-srg.jar%23150!/:?] {re:classloading}
+	at com.mojang.blaze3d.audio.Library.m_231084_(Library.java:153) ~[client-1.20.1-20230612.114412-srg.jar%23150!/:?] {re:classloading}
+	at net.minecraft.client.sounds.SoundEngine.m_120323_(SoundEngine.java:104) ~[client-1.20.1-20230612.114412-srg.jar%23150!/:?] {re:classloading,pl:accesstransformer:B,pl:runtimedistcleaner:A}
+	at net.minecraft.client.sounds.SoundEngine.m_120239_(SoundEngine.java:96) ~[client-1.20.1-20230612.114412-srg.jar%23150!/:?] {re:classloading,pl:accesstransformer:B,pl:runtimedistcleaner:A}
+	at net.minecraft.client.sounds.SoundManager.m_5787_(SoundManager.java:125) ~[client-1.20.1-20230612.114412-srg.jar%23150!/:?] {re:classloading}
+	at net.minecraft.client.sounds.SoundManager.m_5787_(SoundManager.java:40) ~[client-1.20.1-20230612.114412-srg.jar%23150!/:?] {re:classloading}
+	at net.minecraft.server.packs.resources.SimplePreparableReloadListener.m_10789_(SimplePreparableReloadListener.java:13) ~[client-1.20.1-20230612.114412-srg.jar%23150!/:?] {re:classloading}
+	at java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:718) ~[?:?] {}
+	at java.util.concurrent.CompletableFuture$Completion.run(CompletableFuture.java:482) ~[?:?] {}
+	at net.minecraft.server.packs.resources.SimpleReloadInstance.m_143940_(SimpleReloadInstance.java:69) ~[client-1.20.1-20230612.114412-srg.jar%23150!/:?] {re:classloading}
+	at net.minecraft.util.thread.BlockableEventLoop.m_6367_(BlockableEventLoop.java:156) ~[client-1.20.1-20230612.114412-srg.jar%23150!/:?] {re:classloading,pl:accesstransformer:B}
+	at net.minecraft.util.thread.ReentrantBlockableEventLoop.m_6367_(ReentrantBlockableEventLoop.java:23) ~[client-1.20.1-20230612.114412-srg.jar%23150!/:?] {re:classloading}
+	at net.minecraft.util.thread.BlockableEventLoop.m_7245_(BlockableEventLoop.java:130) ~[client-1.20.1-20230612.114412-srg.jar%23150!/:?] {re:classloading,pl:accesstransformer:B}
+	at net.minecraft.util.thread.BlockableEventLoop.m_18699_(BlockableEventLoop.java:115) ~[client-1.20.1-20230612.114412-srg.jar%23150!/:?] {re:classloading,pl:accesstransformer:B}
+	at net.minecraft.client.Minecraft.m_91383_(Minecraft.java:1106) ~[client-1.20.1-20230612.114412-srg.jar%23150!/:?] {re:classloading,pl:accesstransformer:B,pl:runtimedistcleaner:A}
+	at net.minecraft.client.Minecraft.m_91374_(Minecraft.java:718) ~[client-1.20.1-20230612.114412-srg.jar%23150!/:?] {re:classloading,pl:accesstransformer:B,pl:runtimedistcleaner:A}
+	at net.minecraft.client.main.Main.main(Main.java:218) ~[1.20.1.jar:?] {re:classloading,pl:runtimedistcleaner:A}
+	at jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:?] {}
+	at jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[?:?] {}
+	at jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[?:?] {}
+	at java.lang.reflect.Method.invoke(Method.java:569) ~[?:?] {}
+	at net.minecraftforge.fml.loading.targets.CommonLaunchHandler.runTarget(CommonLaunchHandler.java:111) ~[fmlloader-1.20.1-47.2.0.jar:?] {}
+	at net.minecraftforge.fml.loading.targets.CommonLaunchHandler.clientService(CommonLaunchHandler.java:99) ~[fmlloader-1.20.1-47.2.0.jar:?] {}
+	at net.minecraftforge.fml.loading.targets.CommonClientLaunchHandler.lambda$makeService$0(CommonClientLaunchHandler.java:25) ~[fmlloader-1.20.1-47.2.0.jar:?] {}
+	at cpw.mods.modlauncher.LaunchServiceHandlerDecorator.launch(LaunchServiceHandlerDecorator.java:30) ~[modlauncher-10.0.9.jar:?] {}
+	at cpw.mods.modlauncher.LaunchServiceHandler.launch(LaunchServiceHandler.java:53) ~[modlauncher-10.0.9.jar:?] {}
+	at cpw.mods.modlauncher.LaunchServiceHandler.launch(LaunchServiceHandler.java:71) ~[modlauncher-10.0.9.jar:?] {}
+	at cpw.mods.modlauncher.Launcher.run(Launcher.java:108) ~[modlauncher-10.0.9.jar:?] {}
+	at cpw.mods.modlauncher.Launcher.main(Launcher.java:78) ~[modlauncher-10.0.9.jar:?] {}
+	at cpw.mods.modlauncher.BootstrapLaunchConsumer.accept(BootstrapLaunchConsumer.java:26) ~[modlauncher-10.0.9.jar:?] {}
+	at cpw.mods.modlauncher.BootstrapLaunchConsumer.accept(BootstrapLaunchConsumer.java:23) ~[modlauncher-10.0.9.jar:?] {}
+	at cpw.mods.bootstraplauncher.BootstrapLauncher.main(BootstrapLauncher.java:141) ~[bootstraplauncher-1.1.2.jar:?] {}
+[12:34:13] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 1024x512x4 minecraft:textures/atlas/blocks.png-atlas
+[12:34:13] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 256x256x4 minecraft:textures/atlas/signs.png-atlas
+[12:34:13] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x512x4 minecraft:textures/atlas/banner_patterns.png-atlas
+[12:34:13] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x512x4 minecraft:textures/atlas/shield_patterns.png-atlas
+[12:34:13] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 1024x1024x4 minecraft:textures/atlas/armor_trims.png-atlas
+[12:34:13] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 256x256x4 minecraft:textures/atlas/chest.png-atlas
+[12:34:13] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 128x64x4 minecraft:textures/atlas/decorated_pot.png-atlas
+[12:34:13] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x256x4 minecraft:textures/atlas/shulker_boxes.png-atlas
+[12:34:13] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x256x4 minecraft:textures/atlas/beds.png-atlas
+[12:34:17] [Render thread/WARN] [minecraft/ShaderInstance]: Shader rendertype_entity_translucent_emissive could not find sampler named Sampler2 in the specified shader program.
+[12:34:18] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 256x256x0 minecraft:textures/atlas/particles.png-atlas
+[12:34:18] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 256x256x0 minecraft:textures/atlas/paintings.png-atlas
+[12:34:18] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 128x128x0 minecraft:textures/atlas/mob_effects.png-atlas
+[12:34:19] [Render thread/WARN] [ne.mi.co.ForgeHooks/WP]: The following mods have version differences that were not resolved:
+mfqm (version 0.2.0-r2a -> 0.2.3-r2b1-mud)
+Things may not work well.
+[12:34:20] [Render thread/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Object did not get ID it asked for. Name: r2afixture:frame Expected: 1056 Got: 1057
+[12:34:20] [Render thread/WARN] [ne.mi.re.ForgeRegistry/REGISTRIES]: Registry minecraft:block: Object did not get ID it asked for. Name: r2afixture:channel Expected: 1057 Got: 1058
+[12:34:30] [Render thread/INFO] [minecraft/RecipeManager]: Loaded 7 recipes
+[12:34:31] [Render thread/INFO] [minecraft/AdvancementList]: Loaded 1271 advancements
+[12:34:34] [Server thread/INFO] [minecraft/IntegratedServer]: Starting integrated minecraft server version 1.20.1
+[12:34:34] [Server thread/INFO] [minecraft/MinecraftServer]: Generating keypair
+[12:34:36] [Server thread/INFO] [minecraft/MinecraftServer]: Preparing start region for dimension minecraft:overworld
+[12:34:52] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[12:34:52] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[12:34:52] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[12:34:52] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[12:34:52] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[12:34:52] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[12:34:53] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[12:34:53] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[12:34:53] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[12:34:53] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[12:34:53] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[12:34:53] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[12:34:53] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[12:34:53] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[12:34:53] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[12:34:53] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[12:34:53] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[12:34:53] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[12:34:53] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[12:34:53] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[12:34:53] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[12:34:53] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[12:34:54] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[12:34:54] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[12:34:54] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[12:34:54] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[12:34:54] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[12:34:54] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[12:34:54] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[12:34:54] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[12:34:54] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[12:34:54] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[12:34:54] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[12:34:54] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[12:34:54] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[12:34:54] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[12:34:54] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[12:34:54] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[12:34:55] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[12:34:55] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[12:34:56] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[12:34:56] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[12:34:57] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[12:34:57] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[12:34:58] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[12:34:58] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[12:35:07] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Time elapsed: 30999 ms
+[12:35:07] [Server thread/INFO] [ne.mi.se.pe.PermissionAPI/]: Successfully initialized permission handler forge:default_handler
+[12:35:08] [Server thread/INFO] [minecraft/IntegratedServer]: Changing view distance to 4, from 10
+[12:35:08] [Server thread/INFO] [minecraft/IntegratedServer]: Changing simulation distance to 5, from 0
+[12:35:08] [Render thread/WARN] [io.ne.ut.in.SystemPropertyUtil/]: Unable to parse the boolean system property 'java.net.preferIPv6Addresses':system - using the default value: false
+[12:35:10] [Netty Local Client IO #0/INFO] [ne.mi.ne.NetworkHooks/]: Connected to a modded server.
+[12:35:10] [Server thread/INFO] [minecraft/PlayerList]: R2Audit[local:E:f128475e] logged in with entity id 14 at (8.5, 92.74, 11.2)
+[12:35:11] [Server thread/INFO] [minecraft/MinecraftServer]: R2Audit joined the game
+[12:35:12] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 2027ms or 40 ticks behind
+[12:35:12] [Render thread/WARN] [minecraft/ClientPacketListener]: Ignoring chat session from R2Audit due to missing Services public key
+[12:35:13] [Render thread/INFO] [minecraft/AdvancementList]: Loaded 2 advancements
+[12:35:20] [Worker-Main-1/WARN] [mojang/YggdrasilMinecraftSessionService]: Couldn't look up profile properties for com.mojang.authlib.GameProfile@6228967b[id=df297916-d382-3c9a-95fa-6413cbc6999d,name=R2Audit,properties={},legacy=false]
+com.mojang.authlib.exceptions.AuthenticationUnavailableException: Cannot contact authentication server
+	at com.mojang.authlib.yggdrasil.YggdrasilAuthenticationService.makeRequest(YggdrasilAuthenticationService.java:119) ~[authlib-4.0.43.jar%2378!/:?] {}
+	at com.mojang.authlib.yggdrasil.YggdrasilAuthenticationService.makeRequest(YggdrasilAuthenticationService.java:91) ~[authlib-4.0.43.jar%2378!/:?] {}
+	at com.mojang.authlib.yggdrasil.YggdrasilMinecraftSessionService.fillGameProfile(YggdrasilMinecraftSessionService.java:175) ~[authlib-4.0.43.jar%2378!/:?] {}
+	at com.mojang.authlib.yggdrasil.YggdrasilMinecraftSessionService$1.load(YggdrasilMinecraftSessionService.java:51) ~[authlib-4.0.43.jar%2378!/:?] {}
+	at com.mojang.authlib.yggdrasil.YggdrasilMinecraftSessionService$1.load(YggdrasilMinecraftSessionService.java:48) ~[authlib-4.0.43.jar%2378!/:?] {}
+	at com.google.common.cache.LocalCache$LoadingValueReference.loadFuture(LocalCache.java:3533) ~[guava-31.1-jre.jar%2376!/:?] {}
+	at com.google.common.cache.LocalCache$Segment.loadSync(LocalCache.java:2282) ~[guava-31.1-jre.jar%2376!/:?] {}
+	at com.google.common.cache.LocalCache$Segment.lockedGetOrLoad(LocalCache.java:2159) ~[guava-31.1-jre.jar%2376!/:?] {}
+	at com.google.common.cache.LocalCache$Segment.get(LocalCache.java:2049) ~[guava-31.1-jre.jar%2376!/:?] {}
+	at com.google.common.cache.LocalCache.get(LocalCache.java:3966) ~[guava-31.1-jre.jar%2376!/:?] {}
+	at com.google.common.cache.LocalCache.getOrLoad(LocalCache.java:3989) ~[guava-31.1-jre.jar%2376!/:?] {}
+	at com.google.common.cache.LocalCache$LocalLoadingCache.get(LocalCache.java:4950) ~[guava-31.1-jre.jar%2376!/:?] {}
+	at com.google.common.cache.LocalCache$LocalLoadingCache.getUnchecked(LocalCache.java:4956) ~[guava-31.1-jre.jar%2376!/:?] {}
+	at com.mojang.authlib.yggdrasil.YggdrasilMinecraftSessionService.fillProfileProperties(YggdrasilMinecraftSessionService.java:149) ~[authlib-4.0.43.jar%2378!/:?] {}
+	at net.minecraft.client.Minecraft.m_91095_(Minecraft.java:2438) ~[client-1.20.1-20230612.114412-srg.jar%23150!/:?] {re:classloading,pl:accesstransformer:B,pl:runtimedistcleaner:A}
+	at net.minecraft.client.resources.SkinManager.m_118821_(SkinManager.java:107) ~[client-1.20.1-20230612.114412-srg.jar%23150!/:?] {re:classloading}
+	at java.util.concurrent.ForkJoinTask$RunnableExecuteAction.exec(ForkJoinTask.java:1395) ~[?:?] {}
+	at java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:373) ~[?:?] {}
+	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1182) ~[?:?] {}
+	at java.util.concurrent.ForkJoinPool.scan(ForkJoinPool.java:1655) ~[?:?] {}
+	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1622) ~[?:?] {}
+	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:165) ~[?:?] {}
+Caused by: java.net.ConnectException: Connection refused
+	at sun.nio.ch.Net.pollConnect(Native Method) ~[?:?] {}
+	at sun.nio.ch.Net.pollConnectNow(Net.java:684) ~[?:?] {}
+	at sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:554) ~[?:?] {}
+	at sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:602) ~[?:?] {}
+	at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:351) ~[?:?] {}
+	at java.net.Socket.connect(Socket.java:633) ~[?:?] {}
+	at sun.security.ssl.SSLSocketImpl.connect(SSLSocketImpl.java:304) ~[?:?] {}
+	at sun.net.NetworkClient.doConnect(NetworkClient.java:178) ~[?:?] {}
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:541) ~[?:?] {}
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:646) ~[?:?] {}
+	at sun.net.www.protocol.https.HttpsClient.<init>(HttpsClient.java:267) ~[?:?] {}
+	at sun.net.www.protocol.https.HttpsClient.New(HttpsClient.java:381) ~[?:?] {}
+	at sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.getNewHttpClient(AbstractDelegateHttpsURLConnection.java:196) ~[?:?] {}
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1310) ~[?:?] {}
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1151) ~[?:?] {}
+	at sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:1080) ~[?:?] {}
+	at sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.connect(AbstractDelegateHttpsURLConnection.java:181) ~[?:?] {}
+	at sun.net.www.protocol.http.HttpURLConnection.getInputStream0(HttpURLConnection.java:1719) ~[?:?] {}
+	at sun.net.www.protocol.http.HttpURLConnection.getInputStream(HttpURLConnection.java:1644) ~[?:?] {}
+	at sun.net.www.protocol.https.HttpsURLConnectionImpl.getInputStream(HttpsURLConnectionImpl.java:224) ~[?:?] {}
+	at com.mojang.authlib.HttpAuthenticationService.performGetRequest(HttpAuthenticationService.java:140) ~[authlib-4.0.43.jar%2378!/:?] {}
+	at com.mojang.authlib.yggdrasil.YggdrasilAuthenticationService.makeRequest(YggdrasilAuthenticationService.java:96) ~[authlib-4.0.43.jar%2378!/:?] {}
+	... 21 more
+[12:35:22] [Server thread/INFO] [ar.ti.r2.PixelScene/]: PIXEL_SCENE clean
+[12:35:24] [Render thread/INFO] [ar.ti.r2.PixelFilm/]: PIXEL_RESULT clean model=default dirty=0 hash=1742602241 alphaErrors=0 cleanErrors=0 broad=18 surface=0 nanos=0 uploads=0 allocated=0 released=0 legacyDraws=0
+[12:35:25] [Server thread/INFO] [ar.ti.r2.PixelScene/]: PIXEL_SCENE right
+[12:35:25] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=168 part=2 face=0 uv=2093 xyz=(19.98297425866127, 151.45765546798705, 20.72620379924774) pos=BlockPos{x=19, y=151, z=20} kind=1
+[12:35:25] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=168 part=2 face=0 uv=1068 xyz=(19.956539658308028, 151.4439989709854, 20.775877445936203) pos=BlockPos{x=19, y=151, z=20} kind=1
+[12:35:25] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=168 part=2 face=2 uv=1321 xyz=(19.983485696315764, 151.41779808044433, 20.837010622024536) pos=BlockPos{x=19, y=151, z=20} kind=1
+[12:35:25] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=168 part=2 face=2 uv=1320 xyz=(19.938637731075286, 151.41497448921203, 20.799408555030823) pos=BlockPos{x=19, y=151, z=20} kind=1
+[12:35:25] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=168 part=2 face=2 uv=1385 xyz=(19.985343990325926, 151.3592743062973, 20.83918884396553) pos=BlockPos{x=19, y=151, z=20} kind=1
+[12:35:25] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=168 part=2 face=2 uv=1384 xyz=(19.940495995283126, 151.356450715065, 20.80158680677414) pos=BlockPos{x=19, y=151, z=20} kind=1
+[12:35:25] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=168 part=2 face=2 uv=1449 xyz=(19.987202224731444, 151.30075065135955, 20.841367095708847) pos=BlockPos{x=19, y=151, z=20} kind=1
+[12:35:25] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=168 part=2 face=2 uv=1448 xyz=(19.942354289293288, 151.29792706012725, 20.803765058517456) pos=BlockPos{x=19, y=151, z=20} kind=1
+[12:35:25] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=168 part=2 face=2 uv=1513 xyz=(19.989060518741606, 151.24222687721252, 20.84354531764984) pos=BlockPos{x=19, y=151, z=20} kind=1
+[12:35:25] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=168 part=2 face=2 uv=1512 xyz=(19.944212553501128, 151.23940328598022, 20.80594328045845) pos=BlockPos{x=19, y=151, z=20} kind=1
+[12:35:25] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=168 part=2 face=2 uv=1577 xyz=(19.990918782949446, 151.18370310306548, 20.845723569393158) pos=BlockPos{x=19, y=151, z=20} kind=1
+[12:35:25] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=168 part=2 face=2 uv=1576 xyz=(19.946070817708968, 151.18087951183318, 20.808121532201767) pos=BlockPos{x=19, y=151, z=20} kind=1
+[12:35:25] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=168 part=2 face=2 uv=1641 xyz=(19.992777047157286, 151.12517932891845, 20.847901821136475) pos=BlockPos{x=19, y=151, z=20} kind=1
+[12:35:25] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=168 part=2 face=2 uv=1640 xyz=(19.947929081916808, 151.12235573768615, 20.81029975414276) pos=BlockPos{x=19, y=151, z=20} kind=1
+[12:35:25] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=168 part=2 face=2 uv=2729 xyz=(19.982455489635466, 151.06537858486175, 20.85899630188942) pos=BlockPos{x=19, y=151, z=20} kind=1
+[12:35:25] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=168 part=2 face=2 uv=2728 xyz=(19.932001528739928, 151.0622020149231, 20.816694021224976) pos=BlockPos{x=19, y=151, z=20} kind=1
+[12:35:25] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=168 part=2 face=2 uv=2793 xyz=(19.984391210079192, 151.0044163250923, 20.861265301704407) pos=BlockPos{x=19, y=151, z=20} kind=1
+[12:35:25] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=168 part=2 face=2 uv=2792 xyz=(19.93393718957901, 151.00123975515365, 20.81896299123764) pos=BlockPos{x=19, y=151, z=20} kind=1
+[12:35:25] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=168 part=2 face=5 uv=1335 xyz=(19.935044763088225, 151.4133252286911, 20.758165568113327) pos=BlockPos{x=19, y=151, z=20} kind=1
+[12:35:25] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=168 part=2 face=5 uv=1334 xyz=(19.972706851959227, 151.4128505373001, 20.713281601667404) pos=BlockPos{x=19, y=151, z=20} kind=1
+[12:35:25] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=168 part=2 face=5 uv=1399 xyz=(19.936903027296065, 151.35480145454406, 20.76034379005432) pos=BlockPos{x=19, y=151, z=20} kind=1
+[12:35:25] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=168 part=2 face=5 uv=1398 xyz=(19.974565116167067, 151.35432676315307, 20.71545985341072) pos=BlockPos{x=19, y=151, z=20} kind=1
+[12:35:25] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=168 part=2 face=5 uv=1463 xyz=(19.938761321306227, 151.29627779960632, 20.762522041797638) pos=BlockPos{x=19, y=151, z=20} kind=1
+[12:35:25] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=168 part=2 face=5 uv=1462 xyz=(19.97642341017723, 151.29580310821532, 20.717638105154037) pos=BlockPos{x=19, y=151, z=20} kind=1
+[12:35:25] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=168 part=2 face=5 uv=1527 xyz=(19.940619585514067, 151.23775402545928, 20.764700293540955) pos=BlockPos{x=19, y=151, z=20} kind=1
+[12:35:25] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=168 part=2 face=5 uv=1526 xyz=(19.97828167438507, 151.2372793340683, 20.71981632709503) pos=BlockPos{x=19, y=151, z=20} kind=1
+[12:35:25] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=168 part=2 face=5 uv=1591 xyz=(19.942477849721907, 151.17923025131225, 20.76687854528427) pos=BlockPos{x=19, y=151, z=20} kind=1
+[12:35:25] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=168 part=2 face=5 uv=1590 xyz=(19.98013993859291, 151.17875555992126, 20.72199457883835) pos=BlockPos{x=19, y=151, z=20} kind=1
+[12:35:25] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=168 part=2 face=5 uv=1655 xyz=(19.944336113929747, 151.1207064771652, 20.769056767225266) pos=BlockPos{x=19, y=151, z=20} kind=1
+[12:35:25] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=168 part=2 face=5 uv=1654 xyz=(19.98199820280075, 151.12023178577422, 20.724172830581665) pos=BlockPos{x=19, y=151, z=20} kind=1
+[12:35:25] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=168 part=2 face=5 uv=2743 xyz=(19.927959439754485, 151.0603467607498, 20.770295649766922) pos=BlockPos{x=19, y=151, z=20} kind=1
+[12:35:25] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=168 part=2 face=5 uv=2742 xyz=(19.970329312086104, 151.05981270313262, 20.71980118751526) pos=BlockPos{x=19, y=151, z=20} kind=1
+[12:35:26] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=179 part=2 face=5 uv=2807 xyz=(19.925240156650542, 151.0013608121872, 20.767005622386932) pos=BlockPos{x=19, y=151, z=20} kind=1
+[12:35:26] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=179 part=2 face=5 uv=2806 xyz=(19.967610982656478, 151.00107679605483, 20.716509997844696) pos=BlockPos{x=19, y=151, z=20} kind=1
+[12:35:26] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=187 part=2 face=5 uv=2741 xyz=(19.998458174467086, 151.06625036239623, 20.665626004338264) pos=BlockPos{x=19, y=151, z=20} kind=1
+[12:35:26] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=187 part=2 face=5 uv=2805 xyz=(19.997129229307173, 151.00524703502654, 20.667081892490387) pos=BlockPos{x=19, y=151, z=20} kind=1
+[12:35:27] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=199 part=2 face=2 uv=2794 xyz=(19.99944489955902, 151.01934103012084, 20.903667986392975) pos=BlockPos{x=19, y=151, z=20} kind=1
+[12:35:27] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=199 part=2 face=5 uv=1653 xyz=(19.99742525577545, 151.13210753440856, 20.679186403751373) pos=BlockPos{x=19, y=151, z=20} kind=1
+[12:35:27] [Render thread/INFO] [ar.ti.r2.PixelFilm/]: PIXEL_RESULT right model=default dirty=38 hash=2086311284 alphaErrors=0 cleanErrors=0 broad=32 surface=14688 nanos=50286378 uploads=4 allocated=1 released=0 legacyDraws=0
+[12:35:27] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=207 part=2 face=2 uv=2730 xyz=(19.998353300094603, 151.08395639896392, 20.90266865491867) pos=BlockPos{x=19, y=151, z=20} kind=1
+[12:35:27] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=207 part=2 face=5 uv=1589 xyz=(19.998906639814376, 151.19294742584228, 20.677615523338318) pos=BlockPos{x=19, y=151, z=20} kind=1
+[12:35:27] [Server thread/INFO] [ar.ti.r2.PixelScene/]: PIXEL_SCENE lift
+[12:35:29] [Render thread/INFO] [ar.ti.r2.PixelFilm/]: PIXEL_RESULT lift model=default dirty=40 hash=413366040 alphaErrors=0 cleanErrors=0 broad=41 surface=19584 nanos=57762825 uploads=5 allocated=1 released=0 legacyDraws=0
+[12:35:29] [Server thread/INFO] [ar.ti.r2.PixelScene/]: PIXEL_SCENE ankle
+[12:35:30] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=259 part=4 face=1 uv=1227 xyz=(20.236976688206195, 150.87050922174706, 20.556745689362288) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:30] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=259 part=4 face=1 uv=1226 xyz=(20.189100695252417, 150.87080218561925, 20.52296655252576) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:30] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=259 part=4 face=1 uv=1225 xyz=(20.14122469484806, 150.87109514943324, 20.489187420345843) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:30] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=259 part=4 face=1 uv=1224 xyz=(20.093348709344863, 150.87138811324724, 20.455408286303282) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:30] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=259 part=4 face=1 uv=1163 xyz=(20.270756227374076, 150.87050773163094, 20.508869092911482) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:30] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=259 part=4 face=1 uv=1162 xyz=(20.2228802344203, 150.87080069550314, 20.4750899579376) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:30] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=259 part=4 face=1 uv=1161 xyz=(20.17500424146652, 150.87109365931713, 20.441310822963715) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:30] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=259 part=4 face=1 uv=1160 xyz=(20.127128241062163, 150.87138662313112, 20.407531693577766) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:30] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=259 part=4 face=1 uv=1099 xyz=(20.304535773992537, 150.87050630111946, 20.460992492735386) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:30] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=259 part=4 face=1 uv=1098 xyz=(20.25665978103876, 150.87079926499166, 20.427213355898857) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:30] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=259 part=4 face=1 uv=1097 xyz=(20.208783780634402, 150.87109222880565, 20.39343422651291) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:30] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=259 part=4 face=1 uv=1096 xyz=(20.160907787680625, 150.87138519261964, 20.3596550822258) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:30] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=259 part=4 face=1 uv=1035 xyz=(20.33831532806158, 150.87050481100334, 20.41311590373516) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:30] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=259 part=4 face=1 uv=1034 xyz=(20.290439333245157, 150.87079777487554, 20.379336766898632) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:30] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=259 part=4 face=1 uv=1033 xyz=(20.242563334703444, 150.87109073868953, 20.345557630062103) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:30] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=259 part=4 face=1 uv=1032 xyz=(20.194687341749667, 150.87138370250352, 20.311778500676155) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:30] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=259 part=4 face=2 uv=1923 xyz=(20.06977101922035, 150.95942414820195, 20.43877026811242) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:30] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=259 part=4 face=2 uv=1922 xyz=(20.103550580739974, 150.95942265808583, 20.390893667936325) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:30] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=259 part=4 face=2 uv=1921 xyz=(20.137330112457274, 150.95942122757435, 20.34301707148552) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:30] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=259 part=4 face=2 uv=1920 xyz=(20.171109673976897, 150.95941973745823, 20.295140475034714) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:30] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=259 part=4 face=2 uv=1987 xyz=(20.069530812501906, 150.90083111345768, 20.438602570444345) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:30] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=259 part=4 face=2 uv=1986 xyz=(20.103310344219206, 150.90082962334156, 20.39072597026825) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:30] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=259 part=4 face=2 uv=1985 xyz=(20.13708990573883, 150.9008281928301, 20.342849373817444) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:30] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=259 part=4 face=2 uv=1984 xyz=(20.17086945235729, 150.90082670271397, 20.294972777366638) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:30] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=259 part=4 face=3 uv=1927 xyz=(20.22044723242521, 150.9583994922042, 20.580935537815094) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:30] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=259 part=4 face=3 uv=1926 xyz=(20.172571239471434, 150.95869245648385, 20.547156400978565) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:30] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=259 part=4 face=3 uv=1925 xyz=(20.124695239067076, 150.95898541331292, 20.51337726600468) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:30] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=259 part=4 face=3 uv=1924 xyz=(20.07681923866272, 150.95927837759257, 20.479598131030798) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:30] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=259 part=4 face=3 uv=1991 xyz=(20.220207010805606, 150.89980645373464, 20.58076784014702) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:30] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=259 part=4 face=3 uv=1990 xyz=(20.17233101785183, 150.9000994180143, 20.54698870331049) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:30] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=259 part=4 face=3 uv=1989 xyz=(20.12445501744747, 150.90039238229394, 20.513209568336606) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:30] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=259 part=4 face=3 uv=1988 xyz=(20.076579031944274, 150.9006853465736, 20.479430433362722) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:30] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=259 part=4 face=4 uv=1931 xyz=(20.362613664418458, 150.95824788033963, 20.43025701493025) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:30] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=259 part=4 face=4 uv=1930 xyz=(20.328834106624125, 150.95824937045575, 20.478133603930473) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:30] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=259 part=4 face=4 uv=1929 xyz=(20.295054560005664, 150.95825080096722, 20.52601020410657) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:30] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=259 part=4 face=4 uv=1928 xyz=(20.261275013387202, 150.95825229108334, 20.573886796832085) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:30] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=259 part=4 face=4 uv=1995 xyz=(20.36237343907356, 150.89965484559536, 20.430089317262173) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:30] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=259 part=4 face=4 uv=1994 xyz=(20.32859388500452, 150.89965633571148, 20.477965906262398) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:30] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=259 part=4 face=4 uv=1993 xyz=(20.294814338386058, 150.89965776622296, 20.525842506438494) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:30] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=259 part=4 face=4 uv=1992 xyz=(20.261034791767596, 150.89965925633908, 20.57371909916401) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:30] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=259 part=4 face=5 uv=1935 xyz=(20.211937454938887, 150.95927253633738, 20.288091748952866) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:30] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=259 part=4 face=5 uv=1934 xyz=(20.259813447892665, 150.95897957205773, 20.321870878338814) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:30] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=259 part=4 face=5 uv=1933 xyz=(20.307689442709087, 150.95868661522866, 20.355650022625923) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:30] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=259 part=4 face=5 uv=1932 xyz=(20.35556543752551, 150.958393650949, 20.38942915201187) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:30] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=259 part=4 face=5 uv=1999 xyz=(20.2116972258687, 150.9006795053184, 20.28792405128479) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:30] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=259 part=4 face=5 uv=1998 xyz=(20.25957322254777, 150.90038654103876, 20.321703180670738) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:30] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=259 part=4 face=5 uv=1997 xyz=(20.307449219226836, 150.9000935767591, 20.355482324957848) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:30] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=259 part=4 face=5 uv=1996 xyz=(20.355325212180613, 150.89980061247945, 20.389261454343796) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:30] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=259 part=5 face=1 uv=3291 xyz=(20.426536416113375, 150.87138811324724, 20.688003927469254) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:30] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=259 part=5 face=1 uv=3290 xyz=(20.378325027823447, 150.87109514943324, 20.654705241322517) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:30] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=259 part=5 face=1 uv=3289 xyz=(20.330113633945583, 150.87080218561925, 20.6214065477252) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:30] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=259 part=5 face=1 uv=3288 xyz=(20.28190224379301, 150.87050922174706, 20.588107854127884) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:30] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=259 part=5 face=1 uv=3227 xyz=(20.459835526943206, 150.87138662313112, 20.639791935682297) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:30] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=259 part=5 face=1 uv=3226 xyz=(20.411624138653277, 150.87109365931713, 20.60649324953556) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:30] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=259 part=5 face=1 uv=3225 xyz=(20.363412742912768, 150.87080069550314, 20.573194563388824) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:30] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=259 part=5 face=1 uv=3224 xyz=(20.31520135462284, 150.87050773163094, 20.539895869791508) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:30] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=259 part=5 face=1 uv=3163 xyz=(20.493134630322455, 150.87138519261964, 20.59157994389534) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:30] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=259 part=5 face=1 uv=3162 xyz=(20.444923234581946, 150.87109222880565, 20.558281257748604) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:30] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=259 part=5 face=1 uv=3161 xyz=(20.396711846292018, 150.87079926499166, 20.524982566013932) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:30] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=259 part=5 face=1 uv=3160 xyz=(20.34850045800209, 150.87050630111946, 20.49168387427926) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:30] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=259 part=5 face=1 uv=3099 xyz=(20.526433733701705, 150.87138370250352, 20.543367955833673) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:30] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=259 part=5 face=1 uv=3098 xyz=(20.478222352862357, 150.87109073868953, 20.510069265030324) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:30] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=259 part=5 face=1 uv=3097 xyz=(20.430010957121848, 150.87079777487554, 20.47677057608962) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:30] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=259 part=5 face=1 uv=3096 xyz=(20.38179956883192, 150.87050481100334, 20.443471882492304) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:30] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=259 part=5 face=2 uv=3987 xyz=(20.257436209768056, 150.95825229108334, 20.571206964552402) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:30] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=259 part=5 face=2 uv=3986 xyz=(20.290735324323176, 150.95825080096722, 20.522994980216026) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:30] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=259 part=5 face=2 uv=3985 xyz=(20.324034427702426, 150.95824937045575, 20.47478298470378) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:30] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=259 part=5 face=2 uv=3984 xyz=(20.357333545982836, 150.95824788033963, 20.426570996642113) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:30] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=259 part=5 face=2 uv=4051 xyz=(20.257676435112952, 150.89965925633908, 20.571374662220478) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:30] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=259 part=5 face=2 uv=4050 xyz=(20.290975545942782, 150.89965776622296, 20.523162677884102) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:30] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=259 part=5 face=2 uv=4049 xyz=(20.32427464932203, 150.89965633571148, 20.474950682371855) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:30] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=259 part=5 face=2 uv=4048 xyz=(20.357573767602442, 150.89965484559536, 20.42673869431019) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:30] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=259 part=5 face=3 uv=3991 xyz=(20.40952652454376, 150.95927837759257, 20.71185837686062) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:30] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=259 part=5 face=3 uv=3990 xyz=(20.361315136253832, 150.95898541331292, 20.678559690713882) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:30] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=259 part=5 face=3 uv=3989 xyz=(20.31310374610126, 150.95869245648385, 20.645260989665985) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:30] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=259 part=5 face=3 uv=3988 xyz=(20.264892355948685, 150.9583994922042, 20.61196230351925) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:30] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=259 part=5 face=3 uv=4055 xyz=(20.409766753613948, 150.9006853465736, 20.712026074528694) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:30] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=259 part=5 face=3 uv=4054 xyz=(20.36155536159873, 150.90039238229394, 20.678727388381958) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:30] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=259 part=5 face=3 uv=4053 xyz=(20.31334396958351, 150.9000994180143, 20.64542868733406) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:30] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=259 part=5 face=3 uv=4052 xyz=(20.26513258129358, 150.89980645373464, 20.612130001187325) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:30] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=259 part=5 face=4 uv=3995 xyz=(20.550179121494292, 150.95941973745823, 20.559765752404928) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:30] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=259 part=5 face=4 uv=3994 xyz=(20.51688000321388, 150.95942122757435, 20.607977747917175) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:30] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=259 part=5 face=4 uv=3993 xyz=(20.48358088493347, 150.95942265808583, 20.656189739704132) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:30] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=259 part=5 face=4 uv=3992 xyz=(20.45028178155422, 150.95942414820195, 20.70440173149109) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:30] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=259 part=5 face=4 uv=4059 xyz=(20.550419328212737, 150.90082670271397, 20.559933450073004) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:30] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=259 part=5 face=4 uv=4058 xyz=(20.517120209932326, 150.9008281928301, 20.60814544558525) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:30] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=259 part=5 face=4 uv=4057 xyz=(20.483821121454238, 150.90082962334156, 20.656357437372208) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:30] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=259 part=5 face=4 uv=4056 xyz=(20.450522003173827, 150.90083111345768, 20.704569429159164) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:30] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=259 part=5 face=5 uv=3999 xyz=(20.398088788092135, 150.958393650949, 20.419114336371422) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:30] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=259 part=5 face=5 uv=3998 xyz=(20.446300176382064, 150.95868661522866, 20.45241302996874) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:30] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=259 part=5 face=5 uv=3997 xyz=(20.494511572122573, 150.95897957205773, 20.48571172170341) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:30] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=259 part=5 face=5 uv=3996 xyz=(20.54272296786308, 150.95927253633738, 20.51901041343808) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:30] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=259 part=5 face=5 uv=4063 xyz=(20.39832900971174, 150.89980061247945, 20.419282034039497) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:30] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=259 part=5 face=5 uv=4062 xyz=(20.44654039800167, 150.9000935767591, 20.452580727636814) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:30] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=259 part=5 face=5 uv=4061 xyz=(20.49475179374218, 150.90038654103876, 20.485879419371486) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:30] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=259 part=5 face=5 uv=4060 xyz=(20.542963174581526, 150.9006795053184, 20.519178111106157) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:31] [Render thread/INFO] [ar.ti.r2.PixelFilm/]: PIXEL_RESULT ankle model=default dirty=136 hash=-141869176 alphaErrors=0 cleanErrors=0 broad=50 surface=26112 nanos=86874264 uploads=6 allocated=1 released=0 legacyDraws=0
+[12:35:32] [Server thread/INFO] [ar.ti.r2.PixelScene/]: PIXEL_SCENE knee
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=4 face=2 uv=1539 xyz=(20.07121237874031, 150.99098216295243, 20.439776457846165) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=4 face=2 uv=1538 xyz=(20.10499191045761, 150.99098067283632, 20.39189986139536) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=4 face=2 uv=1537 xyz=(20.138771471977233, 150.99097924232484, 20.344023257493973) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=4 face=2 uv=1536 xyz=(20.172551018595694, 150.99097775220872, 20.296146661043167) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=4 face=2 uv=2627 xyz=(20.052674469947814, 150.93368332386018, 20.440144330263138) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=4 face=2 uv=2626 xyz=(20.09067646920681, 150.93368171453477, 20.38628315925598) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=4 face=2 uv=2625 xyz=(20.128678468465804, 150.93368004560472, 20.332421988248825) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=4 face=2 uv=2624 xyz=(20.1666804677248, 150.9336784362793, 20.27856081724167) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=4 face=2 uv=2691 xyz=(20.052424249649047, 150.87264894247056, 20.439969643950462) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=4 face=2 uv=2690 xyz=(20.09042623400688, 150.87264733314515, 20.386108472943306) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=4 face=2 uv=2689 xyz=(20.128428248167037, 150.8726456642151, 20.33224730193615) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=4 face=2 uv=2688 xyz=(20.16643023252487, 150.8726440548897, 20.278386116027832) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=4 face=2 uv=2755 xyz=(20.052173999547957, 150.81161456108094, 20.439794957637787) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=4 face=2 uv=2754 xyz=(20.090176013708113, 150.81161295175554, 20.38593378663063) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=4 face=2 uv=2753 xyz=(20.128177998065947, 150.81161128282548, 20.332072615623474) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=4 face=2 uv=2752 xyz=(20.166179997324942, 150.81160967350007, 20.278211444616318) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=4 face=2 uv=1795 xyz=(20.070251462459563, 150.7566101282835, 20.439105663448572) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=4 face=2 uv=1794 xyz=(20.104031023979186, 150.7566086381674, 20.391229063272476) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=4 face=2 uv=1793 xyz=(20.137810570597647, 150.75660720765592, 20.34335246682167) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=4 face=2 uv=1792 xyz=(20.17159011721611, 150.7566057175398, 20.295475870370865) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=4 face=2 uv=1859 xyz=(20.070011255741118, 150.69801712334157, 20.438937965780497) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=4 face=2 uv=1858 xyz=(20.10379080235958, 150.69801563322545, 20.3910613656044) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=4 face=2 uv=1857 xyz=(20.13757034897804, 150.69801420271398, 20.343184769153595) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=4 face=2 uv=1856 xyz=(20.171349895596503, 150.69801271259786, 20.29530817270279) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=4 face=3 uv=1543 xyz=(20.22188857704401, 150.98995752930642, 20.581941723823547) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=4 face=3 uv=1542 xyz=(20.17401258409023, 150.9902504861355, 20.54816258698702) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=4 face=3 uv=1541 xyz=(20.126136583685874, 150.99054344296457, 20.514383455738425) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=4 face=3 uv=1540 xyz=(20.078260598182677, 150.99083639979364, 20.48060432076454) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=4 face=3 uv=2631 xyz=(20.222185221910475, 150.93253059983255, 20.600080251693726) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=4 face=3 uv=2630 xyz=(20.168324721455573, 150.93286018371583, 20.56207872927189) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=4 face=3 uv=2629 xyz=(20.11446423590183, 150.93318979740144, 20.524077201262116) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=4 face=3 uv=2628 xyz=(20.06060373544693, 150.93351938128473, 20.486075676977634) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=4 face=3 uv=2695 xyz=(20.221934986710547, 150.87149621844293, 20.59990556538105) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=4 face=3 uv=2694 xyz=(20.168074486255644, 150.8718258023262, 20.561904042959213) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=4 face=3 uv=2693 xyz=(20.114214000701903, 150.87215541601182, 20.52390251867473) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=4 face=3 uv=2692 xyz=(20.060353500247, 150.8724849998951, 20.48590099439025) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=4 face=3 uv=2759 xyz=(20.22168475151062, 150.8104618370533, 20.599730879068375) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=4 face=3 uv=2758 xyz=(20.167824251055716, 150.8107914209366, 20.561729356646538) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=4 face=3 uv=2757 xyz=(20.113963765501975, 150.8111210346222, 20.523727832362056) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=4 face=3 uv=2756 xyz=(20.060103265047072, 150.8114506185055, 20.485726308077574) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=4 face=3 uv=1799 xyz=(20.220927675664424, 150.75558546483518, 20.581270933151245) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=4 face=3 uv=1798 xyz=(20.173051682710646, 150.7558784365654, 20.547491796314716) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=4 face=3 uv=1797 xyz=(20.12517568230629, 150.75617139339448, 20.513712661340833) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=4 face=3 uv=1796 xyz=(20.07729968190193, 150.7564643651247, 20.47993352636695) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=4 face=3 uv=1863 xyz=(20.220687454044818, 150.69699245989324, 20.58110323548317) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=4 face=3 uv=1862 xyz=(20.17281146109104, 150.69728543162347, 20.54732409864664) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=4 face=3 uv=1861 xyz=(20.124935460686682, 150.69757838845254, 20.513544963672757) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=4 face=3 uv=1860 xyz=(20.077059475183486, 150.69787136018277, 20.479765828698874) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=4 face=4 uv=1547 xyz=(20.364055005311965, 150.98980592489244, 20.4312632009387) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=4 face=4 uv=1546 xyz=(20.330275451242922, 150.98980741500856, 20.479139797389507) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=4 face=4 uv=1545 xyz=(20.29649590462446, 150.98980884552003, 20.527016393840313) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=4 face=4 uv=1544 xyz=(20.262716358006, 150.98981033563615, 20.57489299029112) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=4 face=4 uv=2635 xyz=(20.38212245464325, 150.93236010074617, 20.430566914379597) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=4 face=4 uv=2634 xyz=(20.344120455384253, 150.93236171007158, 20.484428092837334) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=4 face=4 uv=2633 xyz=(20.306118456125258, 150.93236337900163, 20.5382892601192) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=4 face=4 uv=2632 xyz=(20.268116464316844, 150.93236498832704, 20.592150434851646) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=4 face=4 uv=2699 xyz=(20.38187221944332, 150.87132571935655, 20.43039222806692) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=4 face=4 uv=2698 xyz=(20.343870227634905, 150.87132732868196, 20.484253406524658) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=4 face=4 uv=2697 xyz=(20.30586822837591, 150.871328997612, 20.538114577531815) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=4 face=4 uv=2696 xyz=(20.267866229116915, 150.87133060693742, 20.59197574853897) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=4 face=4 uv=2763 xyz=(20.38162198424339, 150.81029133796693, 20.430217541754246) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=4 face=4 uv=2762 xyz=(20.343619992434977, 150.81029294729234, 20.484078720211983) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=4 face=4 uv=2761 xyz=(20.305617993175982, 150.8102946162224, 20.53793989121914) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=4 face=4 uv=2760 xyz=(20.267615993916987, 150.8102962255478, 20.591801062226295) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=4 face=4 uv=1803 xyz=(20.36309411138296, 150.7554338604212, 20.4305924102664) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=4 face=4 uv=1802 xyz=(20.329314557313918, 150.7554353505373, 20.478469006717205) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=4 face=4 uv=1801 xyz=(20.295535010695456, 150.7554367810488, 20.52634559944272) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=4 face=4 uv=1800 xyz=(20.261755456626414, 150.7554382711649, 20.574222199618816) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=4 face=4 uv=1867 xyz=(20.362853886038064, 150.69684085547925, 20.430424712598324) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=4 face=4 uv=1866 xyz=(20.32907433569431, 150.69684234559537, 20.47830130904913) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=4 face=4 uv=1865 xyz=(20.29529478907585, 150.69684377610685, 20.526177901774645) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=4 face=4 uv=1864 xyz=(20.261515235006808, 150.69684526622297, 20.57405449450016) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=4 face=5 uv=1551 xyz=(20.213378792107104, 150.99083055853845, 20.28909793496132) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=4 face=5 uv=1550 xyz=(20.26125478506088, 150.99053760170938, 20.322877064347267) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=4 face=5 uv=1549 xyz=(20.309130783602594, 150.9902446448803, 20.356656208634377) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=4 face=5 uv=1548 xyz=(20.357006778419017, 150.98995168805124, 20.390435338020325) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=4 face=5 uv=2639 xyz=(20.212611710131167, 150.9335128247738, 20.27063098549843) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=4 face=5 uv=2638 xyz=(20.26647220686078, 150.93318324089051, 20.308632507920265) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=4 face=5 uv=2637 xyz=(20.320332703590392, 150.9328536272049, 20.346634045243263) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=4 face=5 uv=2636 xyz=(20.374193196594714, 150.93252404332162, 20.3846355676651) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=4 face=5 uv=2703 xyz=(20.21236148238182, 150.87247844338418, 20.270456299185753) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=4 face=5 uv=2702 xyz=(20.26622197538614, 150.8721488595009, 20.30845782160759) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=4 face=5 uv=2701 xyz=(20.320082472115754, 150.8718192458153, 20.346459358930588) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=4 face=5 uv=2700 xyz=(20.373942968845366, 150.871489661932, 20.384460881352425) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=4 face=5 uv=2767 xyz=(20.21211124718189, 150.81144406199456, 20.270281612873077) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=4 face=5 uv=2766 xyz=(20.265971740186213, 150.81111447811128, 20.308283135294914) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=4 face=5 uv=2765 xyz=(20.31983223877847, 150.81078486442567, 20.346284672617912) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=4 face=5 uv=2764 xyz=(20.373692733645438, 150.81045528054239, 20.38428619503975) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=4 face=5 uv=1807 xyz=(20.2124178981781, 150.75645852386953, 20.288427144289017) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=4 face=5 uv=1806 xyz=(20.260293891131877, 150.7561655521393, 20.322206273674965) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=4 face=5 uv=1805 xyz=(20.30816988967359, 150.75587259531022, 20.355985417962074) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=4 face=5 uv=1804 xyz=(20.356045884490012, 150.75557962358, 20.389764547348022) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=4 face=5 uv=1871 xyz=(20.212177676558493, 150.69786551892759, 20.28825944662094) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=4 face=5 uv=1870 xyz=(20.26005366951227, 150.69757254719735, 20.32203857600689) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=4 face=5 uv=1869 xyz=(20.307929666191338, 150.69727959036828, 20.355817720294) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=4 face=5 uv=1868 xyz=(20.355805662870406, 150.69698661863805, 20.389596849679947) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=5 face=2 uv=3603 xyz=(20.25599486887455, 150.98981033563615, 20.57020077854395) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=5 face=2 uv=3602 xyz=(20.28929397970438, 150.98980884552003, 20.521988786756992) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=5 face=2 uv=3601 xyz=(20.32259308308363, 150.98980741500856, 20.473776794970036) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=5 face=2 uv=3600 xyz=(20.35589220136404, 150.98980592489244, 20.42556480318308) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=5 face=2 uv=3651 xyz=(20.237933663129805, 150.93236498832704, 20.571080058813095) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=5 face=2 uv=3650 xyz=(20.275395152568816, 150.93236337900163, 20.51684156805277) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=5 face=2 uv=3649 xyz=(20.312856656908988, 150.93236171007158, 20.462603077292442) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=5 face=2 uv=3648 xyz=(20.350318138897418, 150.93236010074617, 20.408364586532116) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=5 face=2 uv=3715 xyz=(20.238183898329734, 150.87133060693742, 20.57125474512577) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=5 face=2 uv=3714 xyz=(20.275645380318164, 150.871328997612, 20.517016254365444) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=5 face=2 uv=3713 xyz=(20.313106884658335, 150.87132732868196, 20.462777763605118) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=5 face=2 uv=3712 xyz=(20.350568374097346, 150.87132571935655, 20.40853927284479) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=5 face=2 uv=3779 xyz=(20.23843412607908, 150.8102962255478, 20.571429431438446) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=5 face=2 uv=3778 xyz=(20.275895615518092, 150.8102946162224, 20.51719094067812) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=5 face=2 uv=3777 xyz=(20.313357119858264, 150.81029294729234, 20.462952446192503) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=5 face=2 uv=3776 xyz=(20.350818609297274, 150.81029133796693, 20.408713959157467) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=5 face=2 uv=3859 xyz=(20.256955762803553, 150.7554382711649, 20.57087156921625) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=5 face=2 uv=3858 xyz=(20.290254873633383, 150.7554367810488, 20.522659577429295) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=5 face=2 uv=3857 xyz=(20.323553977012633, 150.7554353505373, 20.474447589367628) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=5 face=2 uv=3856 xyz=(20.356853102743624, 150.7554338604212, 20.42623559385538) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=5 face=2 uv=3923 xyz=(20.25719598814845, 150.69684526622297, 20.571039266884327) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=5 face=2 uv=3922 xyz=(20.29049509525299, 150.69684377610685, 20.52282727509737) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=5 face=2 uv=3921 xyz=(20.32379419863224, 150.69684234559537, 20.474615287035704) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=5 face=2 uv=3920 xyz=(20.35709332436323, 150.69684085547925, 20.426403298974037) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=5 face=3 uv=3607 xyz=(20.408085187375544, 150.99083639979364, 20.710852190852165) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=5 face=3 uv=3606 xyz=(20.359873799085616, 150.99054344296457, 20.67755350470543) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=5 face=3 uv=3605 xyz=(20.311662405207752, 150.9902504861355, 20.64425480365753) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=5 face=3 uv=3604 xyz=(20.26345101505518, 150.98995752930642, 20.610956117510796) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=5 face=3 uv=3655 xyz=(20.409035270512103, 150.93351938128473, 20.729312896728516) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=5 face=3 uv=3654 xyz=(20.35479745030403, 150.93318979740144, 20.691851884126663) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=5 face=3 uv=3653 xyz=(20.300559633821248, 150.93286018371583, 20.65439084172249) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=5 face=3 uv=3652 xyz=(20.246321817338465, 150.93253059983255, 20.616929829120636) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=5 face=3 uv=3719 xyz=(20.40928549826145, 150.8724849998951, 20.72948758304119) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=5 face=3 uv=3718 xyz=(20.355047681778668, 150.87215541601182, 20.692026555538177) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=5 face=3 uv=3717 xyz=(20.300809865295886, 150.8718258023262, 20.654565542936325) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=5 face=3 uv=3716 xyz=(20.246572045087813, 150.87149621844293, 20.61710451543331) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=5 face=3 uv=3783 xyz=(20.40953573346138, 150.8114506185055, 20.729662269353867) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=5 face=3 uv=3782 xyz=(20.355297913253306, 150.8111210346222, 20.692201256752014) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=5 face=3 uv=3781 xyz=(20.30106009863317, 150.8107914209366, 20.65474021434784) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=5 face=3 uv=3780 xyz=(20.24682228028774, 150.8104618370533, 20.617279201745987) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=5 face=3 uv=3863 xyz=(20.40904608130455, 150.7564643651247, 20.711522981524467) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=5 face=3 uv=3862 xyz=(20.36083469301462, 150.75617139339448, 20.67822429537773) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=5 face=3 uv=3861 xyz=(20.312623299136757, 150.7558784365654, 20.644925594329834) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=5 face=3 uv=3860 xyz=(20.264411908984183, 150.75558546483518, 20.611626908183098) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=5 face=3 uv=3927 xyz=(20.409286302924155, 150.69787136018277, 20.711690679192543) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=5 face=3 uv=3926 xyz=(20.361074914634226, 150.69757838845254, 20.678391993045807) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=5 face=3 uv=3925 xyz=(20.312863522619008, 150.69728543162347, 20.64509329199791) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=5 face=3 uv=3924 xyz=(20.26465213060379, 150.69699245989324, 20.611794605851173) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=5 face=4 uv=3611 xyz=(20.548737761974333, 150.99097775220872, 20.558759562671185) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=5 face=4 uv=3610 xyz=(20.515438643693923, 150.99097924232484, 20.60697155445814) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=5 face=4 uv=3609 xyz=(20.482139555215834, 150.99098067283632, 20.65518355369568) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=5 face=4 uv=3608 xyz=(20.448840436935424, 150.99098216295243, 20.703395545482635) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=5 face=4 uv=3659 xyz=(20.567269412279128, 150.9336784362793, 20.55820869654417) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=5 face=4 uv=3658 xyz=(20.529807922840117, 150.93368004560472, 20.612447187304497) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=5 face=4 uv=3657 xyz=(20.492346418499945, 150.93368171453477, 20.666685670614243) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=5 face=4 uv=3656 xyz=(20.454884929060935, 150.93368332386018, 20.72092416882515) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=5 face=4 uv=3723 xyz=(20.567519632577895, 150.8726440548897, 20.558383382856846) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=5 face=4 uv=3722 xyz=(20.530058143138884, 150.8726456642151, 20.612621873617172) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=5 face=4 uv=3721 xyz=(20.492596653699874, 150.87264733314515, 20.66686037182808) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=5 face=4 uv=3720 xyz=(20.455135164260863, 150.87264894247056, 20.721098855137825) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=5 face=4 uv=3787 xyz=(20.567769882678984, 150.81160967350007, 20.55855806916952) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=5 face=4 uv=3786 xyz=(20.530308393239974, 150.81161128282548, 20.612796559929848) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=5 face=4 uv=3785 xyz=(20.49284687399864, 150.81161295175554, 20.667035043239594) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=5 face=4 uv=3784 xyz=(20.45538538455963, 150.81161456108094, 20.7212735414505) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=5 face=4 uv=3867 xyz=(20.54969867825508, 150.7566057175398, 20.559430357068777) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=5 face=4 uv=3866 xyz=(20.516399545073508, 150.75660720765592, 20.607642352581024) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=5 face=4 uv=3865 xyz=(20.48310044169426, 150.7566086381674, 20.65585434436798) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=5 face=4 uv=3864 xyz=(20.449801323413848, 150.7566101282835, 20.704066336154938) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=5 face=4 uv=3931 xyz=(20.549938884973525, 150.69801271259786, 20.559598054736853) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=5 face=4 uv=3930 xyz=(20.516639766693114, 150.69801420271398, 20.6078100502491) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=5 face=4 uv=3929 xyz=(20.483340663313864, 150.69801563322545, 20.656022042036057) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=5 face=4 uv=3928 xyz=(20.450041559934615, 150.69801712334157, 20.704234033823013) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=5 face=5 uv=3615 xyz=(20.396647443473338, 150.98995168805124, 20.41810815036297) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=5 face=5 uv=3614 xyz=(20.444858831763266, 150.9902446448803, 20.451406843960285) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=5 face=5 uv=3613 xyz=(20.493070227503775, 150.99053760170938, 20.484705531969666) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=5 face=5 uv=3612 xyz=(20.541281608343123, 150.99083055853845, 20.518004223704338) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=5 face=5 uv=3663 xyz=(20.39616778999567, 150.93252404332162, 20.39997585862875) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=5 face=5 uv=3662 xyz=(20.45040561020374, 150.9328536272049, 20.437436878681183) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=5 face=5 uv=3661 xyz=(20.504643422961234, 150.93318324089051, 20.474897909909487) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=5 face=5 uv=3660 xyz=(20.558881250619887, 150.9335128247738, 20.51235893368721) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=5 face=5 uv=3727 xyz=(20.396418025195597, 150.871489661932, 20.400150537490845) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=5 face=5 uv=3726 xyz=(20.45065584540367, 150.8718192458153, 20.43761156499386) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=5 face=5 uv=3725 xyz=(20.504893658161162, 150.8721488595009, 20.475072592496872) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=5 face=5 uv=3724 xyz=(20.559131470918654, 150.87247844338418, 20.512533616274595) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=5 face=5 uv=3791 xyz=(20.396668260395526, 150.81045528054239, 20.40032522380352) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=5 face=5 uv=3790 xyz=(20.4509060806036, 150.81078486442567, 20.437786251306534) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=5 face=5 uv=3789 xyz=(20.50514389336109, 150.81111447811128, 20.475247278809547) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=5 face=5 uv=3788 xyz=(20.559381721019744, 150.81144406199456, 20.51270830258727) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=5 face=5 uv=3871 xyz=(20.397608344852923, 150.75557962358, 20.41877894103527) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=5 face=5 uv=3870 xyz=(20.44581973314285, 150.75587259531022, 20.452077634632587) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=5 face=5 uv=3869 xyz=(20.49403112888336, 150.7561655521393, 20.48537632636726) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=5 face=5 uv=3868 xyz=(20.54224252462387, 150.75645852386953, 20.51867501810193) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=5 face=5 uv=3935 xyz=(20.39784856647253, 150.69698661863805, 20.418946638703346) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=5 face=5 uv=3934 xyz=(20.446059954762458, 150.69727959036828, 20.452245332300663) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=5 face=5 uv=3933 xyz=(20.494271350502967, 150.69757254719735, 20.485544024035335) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:32] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=305 part=5 face=5 uv=3932 xyz=(20.542482731342314, 150.69786551892759, 20.518842715770006) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:33] [Render thread/INFO] [ar.ti.r2.PixelFilm/]: PIXEL_RESULT knee model=default dirty=328 hash=384868972 alphaErrors=0 cleanErrors=0 broad=61 surface=44064 nanos=183967943 uploads=7 allocated=1 released=0 legacyDraws=0
+[12:35:34] [Server thread/INFO] [ar.ti.r2.PixelScene/]: PIXEL_SCENE waist
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=1 uv=1251 xyz=(20.42784753203392, 150.8040625810623, 20.68945649266243) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=1 uv=1250 xyz=(20.37980262696743, 150.8040625810623, 20.6559167355299) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=1 uv=1249 xyz=(20.33175772190094, 150.8040625810623, 20.62237697839737) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=1 uv=1248 xyz=(20.283712822422384, 150.8040625810623, 20.58883722871542) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=1 uv=1247 xyz=(20.23566791921854, 150.8040625810623, 20.55529747158289) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=1 uv=1246 xyz=(20.18762302160263, 150.8040625810623, 20.52175772190094) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=1 uv=1245 xyz=(20.13957811653614, 150.8040625810623, 20.48821796476841) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=1 uv=1244 xyz=(20.09153321146965, 150.8040625810623, 20.45467821508646) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=1 uv=1187 xyz=(20.46138728916645, 150.8040625810623, 20.64141158759594) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=1 uv=1186 xyz=(20.41334237664938, 150.8040625810623, 20.60787183791399) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=1 uv=1185 xyz=(20.36529747158289, 150.8040625810623, 20.57433208078146) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=1 uv=1184 xyz=(20.31725257396698, 150.8040625810623, 20.54079232737422) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=1 uv=1183 xyz=(20.26920767262578, 150.8040625810623, 20.50725257396698) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=1 uv=1182 xyz=(20.22116277128458, 150.8040625810623, 20.473712822422385) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=1 uv=1181 xyz=(20.17311787366867, 150.8040625810623, 20.4401730671525) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=1 uv=1180 xyz=(20.12507296860218, 150.8040625810623, 20.40663331747055) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=1 uv=1123 xyz=(20.49492703139782, 150.8040625810623, 20.59336668252945) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=1 uv=1122 xyz=(20.446882126331328, 150.8040625810623, 20.5598269328475) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=1 uv=1121 xyz=(20.39883722871542, 150.8040625810623, 20.526287177577615) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=1 uv=1120 xyz=(20.35079232737422, 150.8040625810623, 20.49274742603302) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=1 uv=1119 xyz=(20.30274742603302, 150.8040625810623, 20.45920767262578) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=1 uv=1118 xyz=(20.25470252841711, 150.8040625810623, 20.42566791921854) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=1 uv=1117 xyz=(20.20665762335062, 150.8040625810623, 20.39212816208601) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=1 uv=1116 xyz=(20.158612710833548, 150.8040625810623, 20.35858841240406) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=1 uv=1059 xyz=(20.52846678853035, 150.8040625810623, 20.54532178491354) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=1 uv=1058 xyz=(20.48042188346386, 150.8040625810623, 20.51178203523159) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=1 uv=1057 xyz=(20.432376978397368, 150.8040625810623, 20.47824227809906) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=1 uv=1056 xyz=(20.38433208078146, 150.8040625810623, 20.44470252841711) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=1 uv=1055 xyz=(20.336287177577614, 150.8040625810623, 20.41116277128458) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=1 uv=1054 xyz=(20.28824227809906, 150.8040625810623, 20.37762302160263) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=1 uv=1053 xyz=(20.24019737303257, 150.8040625810623, 20.3440832644701) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=1 uv=1052 xyz=(20.19215246796608, 150.8040625810623, 20.31054350733757) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=2 uv=1875 xyz=(20.067510766386984, 150.9505469560623, 20.437908336520195) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=2 uv=1874 xyz=(20.101050523519515, 150.9505469560623, 20.389863438904285) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=2 uv=1873 xyz=(20.134590265750884, 150.9505469560623, 20.341818541288376) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=2 uv=1872 xyz=(20.168130022883414, 150.9505469560623, 20.293773636221886) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=2 uv=1939 xyz=(20.067510766386984, 150.8919532060623, 20.437908336520195) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=2 uv=1938 xyz=(20.101050523519515, 150.8919532060623, 20.389863438904285) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=2 uv=1937 xyz=(20.134590265750884, 150.8919532060623, 20.341818541288376) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=2 uv=1936 xyz=(20.168130022883414, 150.8919532060623, 20.293773636221886) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=2 uv=2003 xyz=(20.067510766386984, 150.8333594560623, 20.437908336520195) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=2 uv=2002 xyz=(20.101050523519515, 150.8333594560623, 20.389863438904285) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=2 uv=2001 xyz=(20.134590265750884, 150.8333594560623, 20.341818541288376) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=2 uv=2000 xyz=(20.168130022883414, 150.8333594560623, 20.293773636221886) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=3 uv=1883 xyz=(20.411077653467654, 150.9505469560623, 20.713478937745094) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=3 uv=1882 xyz=(20.363032748401164, 150.9505469560623, 20.679939180612564) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=3 uv=1881 xyz=(20.314987843334674, 150.9505469560623, 20.646399438381195) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=3 uv=1880 xyz=(20.266942945718764, 150.9505469560623, 20.612859681248665) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=3 uv=1879 xyz=(20.218898040652274, 150.9505469560623, 20.579319924116135) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=3 uv=1878 xyz=(20.170853135585784, 150.9505469560623, 20.545780174434185) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=3 uv=1877 xyz=(20.122808245420455, 150.9505469560623, 20.512240417301655) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=3 uv=1876 xyz=(20.074763325452803, 150.9505469560623, 20.478700667619705) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=3 uv=1947 xyz=(20.411077653467654, 150.8919532060623, 20.713478937745094) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=3 uv=1946 xyz=(20.363032748401164, 150.8919532060623, 20.679939180612564) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=3 uv=1945 xyz=(20.314987843334674, 150.8919532060623, 20.646399438381195) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=3 uv=1944 xyz=(20.266942945718764, 150.8919532060623, 20.612859681248665) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=3 uv=1943 xyz=(20.218898040652274, 150.8919532060623, 20.579319924116135) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=3 uv=1942 xyz=(20.170853135585784, 150.8919532060623, 20.545780174434185) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=3 uv=1941 xyz=(20.122808245420455, 150.8919532060623, 20.512240417301655) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=3 uv=1940 xyz=(20.074763325452803, 150.8919532060623, 20.478700667619705) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=3 uv=2011 xyz=(20.411077653467654, 150.8333594560623, 20.713478937745094) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=3 uv=2010 xyz=(20.363032748401164, 150.8333594560623, 20.679939180612564) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=3 uv=2009 xyz=(20.314987843334674, 150.8333594560623, 20.646399438381195) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=3 uv=2008 xyz=(20.266942945718764, 150.8333594560623, 20.612859681248665) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=3 uv=2007 xyz=(20.218898040652274, 150.8333594560623, 20.579319924116135) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=3 uv=2006 xyz=(20.170853135585784, 150.8333594560623, 20.545780174434185) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=3 uv=2005 xyz=(20.122808245420455, 150.8333594560623, 20.512240417301655) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=3 uv=2004 xyz=(20.074763325452803, 150.8333594560623, 20.478700667619705) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=4 uv=1887 xyz=(20.552489233613013, 150.9505469560623, 20.562091663479805) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=4 uv=1886 xyz=(20.518949476480483, 150.9505469560623, 20.610136561095715) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=4 uv=1885 xyz=(20.485409734249114, 150.9505469560623, 20.658181458711624) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=4 uv=1884 xyz=(20.451869977116583, 150.9505469560623, 20.706226363778114) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=4 uv=1951 xyz=(20.552489233613013, 150.8919532060623, 20.562091663479805) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=4 uv=1950 xyz=(20.518949476480483, 150.8919532060623, 20.610136561095715) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=4 uv=1949 xyz=(20.485409734249114, 150.8919532060623, 20.658181458711624) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=4 uv=1948 xyz=(20.451869977116583, 150.8919532060623, 20.706226363778114) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=4 uv=2015 xyz=(20.552489233613013, 150.8333594560623, 20.562091663479805) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=4 uv=2014 xyz=(20.518949476480483, 150.8333594560623, 20.610136561095715) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=4 uv=2013 xyz=(20.485409734249114, 150.8333594560623, 20.658181458711624) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=4 uv=2012 xyz=(20.451869977116583, 150.8333594560623, 20.706226363778114) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=5 uv=1895 xyz=(20.208922346532344, 150.9505469560623, 20.286521062254906) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=5 uv=1894 xyz=(20.256967251598834, 150.9505469560623, 20.320060819387436) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=5 uv=1893 xyz=(20.305012156665324, 150.9505469560623, 20.353600561618805) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=5 uv=1892 xyz=(20.353057054281233, 150.9505469560623, 20.387140318751335) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=5 uv=1891 xyz=(20.401101959347724, 150.9505469560623, 20.420680075883865) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=5 uv=1890 xyz=(20.449146864414214, 150.9505469560623, 20.454219825565815) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=5 uv=1889 xyz=(20.497191754579543, 150.9505469560623, 20.487759582698345) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=5 uv=1888 xyz=(20.545236674547194, 150.9505469560623, 20.521299332380295) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=5 uv=1959 xyz=(20.208922346532344, 150.8919532060623, 20.286521062254906) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=5 uv=1958 xyz=(20.256967251598834, 150.8919532060623, 20.320060819387436) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=5 uv=1957 xyz=(20.305012156665324, 150.8919532060623, 20.353600561618805) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=5 uv=1956 xyz=(20.353057054281233, 150.8919532060623, 20.387140318751335) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=5 uv=1955 xyz=(20.401101959347724, 150.8919532060623, 20.420680075883865) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=5 uv=1954 xyz=(20.449146864414214, 150.8919532060623, 20.454219825565815) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=5 uv=1953 xyz=(20.497191754579543, 150.8919532060623, 20.487759582698345) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=5 uv=1952 xyz=(20.545236674547194, 150.8919532060623, 20.521299332380295) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=5 uv=2023 xyz=(20.208922346532344, 150.8333594560623, 20.286521062254906) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=5 uv=2022 xyz=(20.256967251598834, 150.8333594560623, 20.320060819387436) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=5 uv=2021 xyz=(20.305012156665324, 150.8333594560623, 20.353600561618805) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=5 uv=2020 xyz=(20.353057054281233, 150.8333594560623, 20.387140318751335) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=5 uv=2019 xyz=(20.401101959347724, 150.8333594560623, 20.420680075883865) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=5 uv=2018 xyz=(20.449146864414214, 150.8333594560623, 20.454219825565815) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=5 uv=2017 xyz=(20.497191754579543, 150.8333594560623, 20.487759582698345) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=1 face=5 uv=2016 xyz=(20.545236674547194, 150.8333594560623, 20.521299332380295) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=2 face=1 uv=1267 xyz=(19.98376661300659, 150.8082648873329, 20.41035470366478) pos=BlockPos{x=19, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=2 face=1 uv=1266 xyz=(19.935937163829802, 150.813807284832, 20.37696534395218) pos=BlockPos{x=19, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=2 face=1 uv=1265 xyz=(19.88810768485069, 150.81934968233108, 20.343575969338417) pos=BlockPos{x=19, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=2 face=1 uv=1264 xyz=(19.84027820587158, 150.8248921394348, 20.310186609625816) pos=BlockPos{x=19, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=2 face=1 uv=1203 xyz=(20.01707756280899, 150.80573371648788, 20.362217396497726) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=2 face=1 uv=1202 xyz=(19.9692481136322, 150.81127611398696, 20.328828036785126) pos=BlockPos{x=19, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=2 face=1 uv=1201 xyz=(19.92141863465309, 150.81681851148605, 20.295438662171364) pos=BlockPos{x=19, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=2 face=1 uv=1200 xyz=(19.87358915567398, 150.82236096858978, 20.262049302458763) pos=BlockPos{x=19, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=2 face=1 uv=1139 xyz=(20.050388512611388, 150.80320242643356, 20.314080089330673) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=2 face=1 uv=1138 xyz=(20.0025590634346, 150.80874482393264, 20.280690729618073) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=2 face=1 uv=1137 xyz=(19.95472958445549, 150.81428722143173, 20.247301369905472) pos=BlockPos{x=19, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=2 face=1 uv=1136 xyz=(19.906900105476378, 150.81982967853546, 20.21391201019287) pos=BlockPos{x=19, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=2 face=1 uv=1075 xyz=(20.083699477314948, 150.80067125558853, 20.26594276726246) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=2 face=1 uv=1074 xyz=(20.035870013237, 150.8062136530876, 20.232553392648697) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=2 face=1 uv=1073 xyz=(19.988040534257888, 150.8117560505867, 20.199164032936096) pos=BlockPos{x=19, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=2 face=1 uv=1072 xyz=(19.940211055278777, 150.81729850769042, 20.165774673223495) pos=BlockPos{x=19, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=2 face=2 uv=1899 xyz=(19.831352767944335, 150.97335354089736, 20.29620371758938) pos=BlockPos{x=19, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=2 face=2 uv=1898 xyz=(19.864663717746733, 150.97082237005233, 20.248066395521164) pos=BlockPos{x=19, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=2 face=2 uv=1897 xyz=(19.897974667549132, 150.968291079998, 20.19992908835411) pos=BlockPos{x=19, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=2 face=2 uv=1896 xyz=(19.93128561735153, 150.96575990915298, 20.151791781187057) pos=BlockPos{x=19, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=2 face=2 uv=1963 xyz=(19.82535701751709, 150.91507748365402, 20.295119002461433) pos=BlockPos{x=19, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=2 face=2 uv=1962 xyz=(19.858667967319487, 150.91254631280898, 20.24698168039322) pos=BlockPos{x=19, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=2 face=2 uv=1961 xyz=(19.891978917121886, 150.91001502275466, 20.198844373226166) pos=BlockPos{x=19, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=2 face=2 uv=1960 xyz=(19.925289866924285, 150.90748385190963, 20.150707066059113) pos=BlockPos{x=19, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=2 face=2 uv=2027 xyz=(19.819361326694487, 150.85680136680602, 20.29403428733349) pos=BlockPos{x=19, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=2 face=2 uv=2026 xyz=(19.852672276496886, 150.854270195961, 20.245896965265274) pos=BlockPos{x=19, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=2 face=2 uv=2025 xyz=(19.885983226299285, 150.85173890590667, 20.19775965809822) pos=BlockPos{x=19, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=2 face=2 uv=2024 xyz=(19.919294176101683, 150.84920773506164, 20.149622350931168) pos=BlockPos{x=19, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=2 face=3 uv=1903 xyz=(19.98210042476654, 150.9552206158638, 20.43713515996933) pos=BlockPos{x=19, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=2 face=3 uv=1902 xyz=(19.93427097558975, 150.96076301336288, 20.403745785355568) pos=BlockPos{x=19, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=2 face=3 uv=1901 xyz=(19.88644149661064, 150.96630541086196, 20.370356425642967) pos=BlockPos{x=19, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=2 face=3 uv=1900 xyz=(19.83861201763153, 150.9718478679657, 20.336967051029205) pos=BlockPos{x=19, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=2 face=3 uv=1967 xyz=(19.976104704141616, 150.89694455862045, 20.436050444841385) pos=BlockPos{x=19, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=2 face=3 uv=1966 xyz=(19.928275254964827, 150.90248695611953, 20.402661070227623) pos=BlockPos{x=19, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=2 face=3 uv=1965 xyz=(19.880445775985716, 150.90802935361862, 20.369271710515022) pos=BlockPos{x=19, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=2 face=3 uv=1964 xyz=(19.832616297006606, 150.91357181072235, 20.33588233590126) pos=BlockPos{x=19, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=2 face=3 uv=2031 xyz=(19.970108983516692, 150.83866844177246, 20.43496572971344) pos=BlockPos{x=19, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=2 face=3 uv=2030 xyz=(19.922279534339904, 150.84421083927154, 20.401576355099678) pos=BlockPos{x=19, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=2 face=3 uv=2029 xyz=(19.874450055360793, 150.84975323677062, 20.368186995387077) pos=BlockPos{x=19, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=2 face=3 uv=2028 xyz=(19.826620576381682, 150.85529569387435, 20.334797620773315) pos=BlockPos{x=19, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=2 face=4 uv=1907 xyz=(20.12260350346565, 150.943590259552, 20.285349249839783) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=2 face=4 uv=1906 xyz=(20.089292553663253, 150.94612143039703, 20.333486557006836) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=2 face=4 uv=1905 xyz=(20.055981603860854, 150.94865272045135, 20.38162387162447) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=2 face=4 uv=1904 xyz=(20.022670654058455, 150.95118389129638, 20.429761186242104) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=2 face=4 uv=1971 xyz=(20.116607782840727, 150.88531420230865, 20.284264534711838) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=2 face=4 uv=1970 xyz=(20.08329683303833, 150.88784537315368, 20.33240184187889) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=2 face=4 uv=1969 xyz=(20.04998588323593, 150.890376663208, 20.380539156496525) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=2 face=4 uv=1968 xyz=(20.01667493343353, 150.89290783405303, 20.42867647111416) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=2 face=4 uv=2035 xyz=(20.110612077116965, 150.82703808546066, 20.283179819583893) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=2 face=4 uv=2034 xyz=(20.077301112413405, 150.8295692563057, 20.331317126750946) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=2 face=4 uv=2033 xyz=(20.043990162611006, 150.83210054636, 20.37945444136858) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=2 face=4 uv=2032 xyz=(20.010679212808608, 150.83463171720504, 20.427591755986214) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=2 face=5 uv=1911 xyz=(19.971855816841124, 150.96172318458557, 20.144417822360992) pos=BlockPos{x=19, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=2 face=5 uv=1910 xyz=(20.019685295820235, 150.95618072748184, 20.177807182073593) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=2 face=5 uv=1909 xyz=(20.067514759898184, 150.95063832998275, 20.211196541786194) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=2 face=5 uv=1908 xyz=(20.115344238877295, 150.94509593248367, 20.244585931301117) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=2 face=5 uv=1975 xyz=(19.9658600962162, 150.90344712734222, 20.143333107233047) pos=BlockPos{x=19, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=2 face=5 uv=1974 xyz=(20.01368957519531, 150.8979046702385, 20.176722466945648) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=2 face=5 uv=1973 xyz=(20.06151903927326, 150.8923622727394, 20.21011182665825) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=2 face=5 uv=1972 xyz=(20.10934851825237, 150.88681987524032, 20.243501216173172) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=2 face=5 uv=2039 xyz=(19.959864375591277, 150.84517101049423, 20.142248392105103) pos=BlockPos{x=19, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=2 face=5 uv=2038 xyz=(20.007693854570388, 150.8396285533905, 20.175637751817703) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=2 face=5 uv=2037 xyz=(20.0555233335495, 150.8340861558914, 20.209027111530304) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=2 face=5 uv=2036 xyz=(20.10335281252861, 150.82854375839233, 20.242416501045227) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=3 face=1 uv=3307 xyz=(20.67978894472122, 150.81729850769042, 20.834225326776505) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=3 face=1 uv=3306 xyz=(20.63195946574211, 150.8117560505867, 20.800835967063904) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=3 face=1 uv=3305 xyz=(20.584129986763, 150.8062136530876, 20.767446607351303) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=3 face=1 uv=3304 xyz=(20.53630052268505, 150.80067125558853, 20.73405723273754) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=3 face=1 uv=3243 xyz=(20.71309989452362, 150.81982967853546, 20.78608798980713) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=3 face=1 uv=3242 xyz=(20.66527041554451, 150.81428722143173, 20.752698630094528) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=3 face=1 uv=3241 xyz=(20.617440936565398, 150.80874482393264, 20.719309270381927) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=3 face=1 uv=3240 xyz=(20.56961148738861, 150.80320242643356, 20.685919910669327) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=3 face=1 uv=3179 xyz=(20.746410844326018, 150.82236096858978, 20.737950697541237) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=3 face=1 uv=3178 xyz=(20.698581365346907, 150.81681851148605, 20.704561337828636) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=3 face=1 uv=3177 xyz=(20.650751886367797, 150.81127611398696, 20.671171963214874) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=3 face=1 uv=3176 xyz=(20.60292243719101, 150.80573371648788, 20.637782603502274) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=3 face=1 uv=3115 xyz=(20.779721794128417, 150.8248921394348, 20.689813390374184) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=3 face=1 uv=3114 xyz=(20.731892315149306, 150.81934968233108, 20.656424030661583) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=3 face=1 uv=3113 xyz=(20.684062836170195, 150.813807284832, 20.62303465604782) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=3 face=1 uv=3112 xyz=(20.636233386993407, 150.8082648873329, 20.58964529633522) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=3 face=2 uv=3939 xyz=(20.497396496534346, 150.943590259552, 20.714650750160217) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=3 face=2 uv=3938 xyz=(20.530707446336745, 150.94612143039703, 20.666513442993164) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=3 face=2 uv=3937 xyz=(20.564018396139144, 150.94865272045135, 20.61837612837553) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=3 face=2 uv=3936 xyz=(20.597329345941542, 150.95118389129638, 20.570238813757896) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=3 face=2 uv=4003 xyz=(20.50339221715927, 150.88531420230865, 20.715735465288162) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=3 face=2 uv=4002 xyz=(20.53670316696167, 150.88784537315368, 20.66759815812111) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=3 face=2 uv=4001 xyz=(20.570014116764067, 150.890376663208, 20.619460843503475) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=3 face=2 uv=4000 xyz=(20.603325066566466, 150.89290783405303, 20.57132352888584) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=3 face=2 uv=4067 xyz=(20.509387922883032, 150.82703808546066, 20.716820180416107) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=3 face=2 uv=4066 xyz=(20.542698887586592, 150.8295692563057, 20.668682873249054) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=3 face=2 uv=4065 xyz=(20.57600983738899, 150.83210054636, 20.62054555863142) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=3 face=2 uv=4064 xyz=(20.60932078719139, 150.83463171720504, 20.572408244013786) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=3 face=3 uv=3943 xyz=(20.648144183158873, 150.96172318458557, 20.855582177639008) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=3 face=3 uv=3942 xyz=(20.600314704179763, 150.95618072748184, 20.822192817926407) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=3 face=3 uv=3941 xyz=(20.552485240101813, 150.95063832998275, 20.788803458213806) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=3 face=3 uv=3940 xyz=(20.504655761122702, 150.94509593248367, 20.755414068698883) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=3 face=3 uv=4007 xyz=(20.654139903783797, 150.90344712734222, 20.856666892766953) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=3 face=3 uv=4006 xyz=(20.606310424804686, 150.8979046702385, 20.823277533054352) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=3 face=3 uv=4005 xyz=(20.558480960726737, 150.8923622727394, 20.78988817334175) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=3 face=3 uv=4004 xyz=(20.510651481747626, 150.88681987524032, 20.756498783826828) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=3 face=3 uv=4071 xyz=(20.66013562440872, 150.84517101049423, 20.857751607894897) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=3 face=3 uv=4070 xyz=(20.61230614542961, 150.8396285533905, 20.824362248182297) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=3 face=3 uv=4069 xyz=(20.5644766664505, 150.8340861558914, 20.790972888469696) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=3 face=3 uv=4068 xyz=(20.51664718747139, 150.82854375839233, 20.757583498954773) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=3 face=4 uv=3947 xyz=(20.788647232055663, 150.97335354089736, 20.70379628241062) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=3 face=4 uv=3946 xyz=(20.755336282253264, 150.97082237005233, 20.751933604478836) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=3 face=4 uv=3945 xyz=(20.722025332450865, 150.968291079998, 20.80007091164589) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=3 face=4 uv=3944 xyz=(20.688714382648467, 150.96575990915298, 20.848208218812943) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=3 face=4 uv=4011 xyz=(20.79464298248291, 150.91507748365402, 20.704880997538567) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=3 face=4 uv=4010 xyz=(20.76133203268051, 150.91254631280898, 20.75301831960678) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=3 face=4 uv=4009 xyz=(20.72802108287811, 150.91001502275466, 20.801155626773834) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=3 face=4 uv=4008 xyz=(20.694710133075713, 150.90748385190963, 20.849292933940887) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=3 face=4 uv=4075 xyz=(20.80063867330551, 150.85680136680602, 20.70596571266651) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=3 face=4 uv=4074 xyz=(20.76732772350311, 150.854270195961, 20.754103034734726) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=3 face=4 uv=4073 xyz=(20.734016773700713, 150.85173890590667, 20.80224034190178) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=3 face=4 uv=4072 xyz=(20.700705823898314, 150.84920773506164, 20.850377649068832) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=3 face=5 uv=3951 xyz=(20.637899575233458, 150.9552206158638, 20.56286484003067) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=3 face=5 uv=3950 xyz=(20.685729024410247, 150.96076301336288, 20.596254214644432) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=3 face=5 uv=3949 xyz=(20.733558503389357, 150.96630541086196, 20.629643574357033) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=3 face=5 uv=3948 xyz=(20.781387982368468, 150.9718478679657, 20.663032948970795) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=3 face=5 uv=4015 xyz=(20.643895295858382, 150.89694455862045, 20.563949555158615) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=3 face=5 uv=4014 xyz=(20.69172474503517, 150.90248695611953, 20.597338929772377) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=3 face=5 uv=4013 xyz=(20.73955422401428, 150.90802935361862, 20.630728289484978) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=3 face=5 uv=4012 xyz=(20.78738370299339, 150.91357181072235, 20.66411766409874) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=3 face=5 uv=4079 xyz=(20.649891016483306, 150.83866844177246, 20.56503427028656) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=3 face=5 uv=4078 xyz=(20.697720465660094, 150.84421083927154, 20.598423644900322) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=3 face=5 uv=4077 xyz=(20.745549944639205, 150.84975323677062, 20.631813004612923) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=3 face=5 uv=4076 xyz=(20.793379423618315, 150.85529569387435, 20.665202379226685) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=4 face=0 uv=1031 xyz=(20.341198009848593, 150.80362091064453, 20.415128275752068) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=4 face=0 uv=1030 xyz=(20.29332201503217, 150.8039138674736, 20.38134913891554) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=4 face=0 uv=1029 xyz=(20.245446016490458, 150.8042068839073, 20.34757000207901) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=4 face=0 uv=1028 xyz=(20.19757002353668, 150.80449984073638, 20.313790872693062) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=4 face=0 uv=1095 xyz=(20.30741845577955, 150.80362240076064, 20.463004872202873) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=4 face=0 uv=1094 xyz=(20.259542462825774, 150.80391535758972, 20.429225735366344) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=4 face=0 uv=1093 xyz=(20.211666462421416, 150.80420837402343, 20.395446605980396) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=4 face=0 uv=1092 xyz=(20.163790462017058, 150.8045013308525, 20.361667469143867) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=4 face=0 uv=1159 xyz=(20.27363890916109, 150.80362383127212, 20.51088146865368) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=4 face=0 uv=1158 xyz=(20.225762916207312, 150.8039167881012, 20.477102333679795) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=4 face=0 uv=1157 xyz=(20.177886915802954, 150.8042098045349, 20.443323202431202) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=4 face=0 uv=1156 xyz=(20.130010930299758, 150.80450276136398, 20.409544065594673) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=4 face=0 uv=1223 xyz=(20.239859362542628, 150.80362532138824, 20.558758065104485) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=4 face=0 uv=1222 xyz=(20.19198336958885, 150.8039182782173, 20.5249789301306) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=4 face=0 uv=1221 xyz=(20.144107369184493, 150.80421129465103, 20.491199797019362) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=4 face=0 uv=1220 xyz=(20.096231368780135, 150.8045042514801, 20.45742066204548) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=4 face=2 uv=1283 xyz=(20.072173265218733, 150.77535418272018, 20.440447248518467) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=4 face=2 uv=1282 xyz=(20.105952811837195, 150.77535269260406, 20.39257065206766) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=4 face=2 uv=1281 xyz=(20.139732358455657, 150.77535126209258, 20.344694048166275) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=4 face=2 uv=1280 xyz=(20.17351191997528, 150.77534977197647, 20.29681745171547) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=4 face=2 uv=1347 xyz=(20.071933028697966, 150.71676120758056, 20.44027955085039) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=4 face=2 uv=1346 xyz=(20.10571259021759, 150.71675971746444, 20.392402954399586) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=4 face=2 uv=1345 xyz=(20.13949213683605, 150.71675828695297, 20.3445263504982) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=4 face=2 uv=1344 xyz=(20.173271683454512, 150.71675679683685, 20.296649754047394) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=4 face=2 uv=1411 xyz=(20.07169282197952, 150.6581681728363, 20.440111853182316) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=4 face=2 uv=1410 xyz=(20.105472353696822, 150.65816668272018, 20.39223525673151) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=4 face=2 uv=1409 xyz=(20.139251915216445, 150.6581652522087, 20.344358652830124) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=4 face=2 uv=1408 xyz=(20.173031461834906, 150.65816376209258, 20.29648205637932) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=4 face=2 uv=1475 xyz=(20.071452585458754, 150.59957516789436, 20.43994415551424) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=4 face=2 uv=1474 xyz=(20.105232146978377, 150.59957367777824, 20.392067559063435) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=4 face=2 uv=1473 xyz=(20.139011678695677, 150.59957224726676, 20.34419095516205) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=4 face=2 uv=1472 xyz=(20.1727912402153, 150.59957075715064, 20.296314358711243) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=4 face=3 uv=1287 xyz=(20.222849463522433, 150.77432951927184, 20.58261251449585) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=4 face=3 uv=1286 xyz=(20.174973470568656, 150.77462247610092, 20.54883337765932) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=4 face=3 uv=1285 xyz=(20.127097470164298, 150.77491549253463, 20.515054246410728) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=4 face=3 uv=1284 xyz=(20.0792214846611, 150.7752084493637, 20.481275111436844) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=4 face=3 uv=1351 xyz=(20.222609241902827, 150.71573654413223, 20.582444816827774) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=4 face=3 uv=1350 xyz=(20.17473324894905, 150.7160295009613, 20.548665679991245) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=4 face=3 uv=1349 xyz=(20.12685724854469, 150.716322517395, 20.514886548742652) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=4 face=3 uv=1348 xyz=(20.078981248140334, 150.71661547422408, 20.48110741376877) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=4 face=3 uv=1415 xyz=(20.22236902028322, 150.65714350938796, 20.5822771191597) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=4 face=3 uv=1414 xyz=(20.174493027329444, 150.65743646621704, 20.54849798232317) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=4 face=3 uv=1413 xyz=(20.126617026925086, 150.65772948265075, 20.514718851074576) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=4 face=3 uv=1412 xyz=(20.07874104142189, 150.65802243947982, 20.480939716100693) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=4 face=3 uv=1479 xyz=(20.222128798663615, 150.59855053424835, 20.582109421491623) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=4 face=3 uv=1478 xyz=(20.174252805709838, 150.59884349107742, 20.548330284655094) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=4 face=3 uv=1477 xyz=(20.12637680530548, 150.5991364479065, 20.5145511534065) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=4 face=3 uv=1476 xyz=(20.07850080490112, 150.59942940473556, 20.480772018432617) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=4 face=4 uv=1291 xyz=(20.36501589924097, 150.77417794466018, 20.431933991611004) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=4 face=4 uv=1290 xyz=(20.331236345171927, 150.7741794347763, 20.47981058806181) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=4 face=4 uv=1289 xyz=(20.297456798553466, 150.77418086528778, 20.527687184512615) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=4 face=4 uv=1288 xyz=(20.263677244484423, 150.7741823554039, 20.57556378096342) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=4 face=4 uv=1355 xyz=(20.364775673896073, 150.71558496952056, 20.43176629394293) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=4 face=4 uv=1354 xyz=(20.33099612355232, 150.71558645963668, 20.479642890393734) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=4 face=4 uv=1353 xyz=(20.29721657693386, 150.71558789014816, 20.52751948684454) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=4 face=4 uv=1352 xyz=(20.263437022864817, 150.71558938026428, 20.575396083295345) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=4 face=4 uv=1419 xyz=(20.364535452276467, 150.6569919347763, 20.431598596274853) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=4 face=4 uv=1418 xyz=(20.330755894482134, 150.65699342489242, 20.47947519272566) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=4 face=4 uv=1417 xyz=(20.296976347863673, 150.6569948554039, 20.527351789176464) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=4 face=4 uv=1416 xyz=(20.26319680124521, 150.65699634552, 20.57522838562727) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=4 face=4 uv=1483 xyz=(20.36429522693157, 150.59839892983436, 20.431430898606777) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=4 face=4 uv=1482 xyz=(20.33051567286253, 150.59840041995048, 20.479307495057583) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=4 face=4 uv=1481 xyz=(20.296736126244067, 150.59840185046195, 20.52718409150839) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=4 face=4 uv=1480 xyz=(20.262956579625605, 150.59840334057807, 20.575060687959194) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=4 face=5 uv=1295 xyz=(20.21433968603611, 150.77520260810851, 20.28976872563362) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=4 face=5 uv=1294 xyz=(20.262215678989886, 150.77490965127944, 20.32354785501957) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=4 face=5 uv=1293 xyz=(20.3100916775316, 150.77461663484573, 20.35732699930668) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=4 face=5 uv=1292 xyz=(20.35796767234802, 150.77432367801666, 20.391106128692627) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=4 face=5 uv=1359 xyz=(20.214099464416503, 150.7166096329689, 20.289601027965546) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=4 face=5 uv=1358 xyz=(20.26197545737028, 150.71631667613983, 20.323380157351494) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=4 face=5 uv=1357 xyz=(20.309851454049348, 150.7160236597061, 20.357159301638603) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=4 face=5 uv=1356 xyz=(20.357727450728415, 150.71573070287704, 20.39093843102455) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=4 face=5 uv=1423 xyz=(20.213859242796897, 150.65801659822463, 20.28943333029747) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=4 face=5 uv=1422 xyz=(20.261735235750674, 150.65772364139556, 20.32321245968342) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=4 face=5 uv=1421 xyz=(20.309611230567096, 150.65743062496185, 20.356991603970528) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=4 face=5 uv=1420 xyz=(20.35748722538352, 150.65713766813278, 20.390770733356476) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=4 face=5 uv=1487 xyz=(20.21361901372671, 150.59942356348037, 20.289265632629395) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=4 face=5 uv=1486 xyz=(20.261495010405778, 150.5991306066513, 20.323044762015343) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=4 face=5 uv=1485 xyz=(20.309371007084845, 150.59883764982223, 20.356823906302452) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=4 face=5 uv=1484 xyz=(20.357247000038623, 150.59854469299316, 20.3906030356884) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=5 face=0 uv=3095 xyz=(20.523551074266432, 150.80449984073638, 20.541355580091476) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=5 face=0 uv=3094 xyz=(20.475339678525923, 150.8042068839073, 20.508056888356805) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=5 face=0 uv=3093 xyz=(20.427128282785414, 150.8039138674736, 20.47475819848478) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=5 face=0 uv=3092 xyz=(20.378916894495486, 150.80362091064453, 20.441459506750107) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=5 face=0 uv=3159 xyz=(20.49025195598602, 150.8045013308525, 20.589567571878433) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=5 face=0 uv=3158 xyz=(20.442040560245513, 150.80420837402343, 20.556268878281116) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=5 face=0 uv=3157 xyz=(20.393829164505004, 150.80391535758972, 20.522970190271735) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=5 face=0 uv=3156 xyz=(20.345617776215075, 150.80362240076064, 20.489671498537064) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=5 face=0 uv=3223 xyz=(20.45695283770561, 150.80450276136398, 20.63777956366539) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=5 face=0 uv=3222 xyz=(20.408741456866263, 150.8042098045349, 20.604480870068073) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=5 face=0 uv=3221 xyz=(20.360530061125754, 150.8039167881012, 20.571182183921337) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=5 face=0 uv=3220 xyz=(20.312318672835826, 150.80362383127212, 20.53788349032402) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=5 face=0 uv=3287 xyz=(20.42365373432636, 150.8045042514801, 20.685991555452347) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=5 face=0 uv=3286 xyz=(20.375442346036433, 150.80421129465103, 20.65269286930561) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=5 face=0 uv=3285 xyz=(20.32723095215857, 150.8039182782173, 20.619394175708294) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=5 face=0 uv=3284 xyz=(20.279019562005995, 150.80362532138824, 20.586095482110977) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=5 face=2 uv=3347 xyz=(20.255033974945544, 150.7741823554039, 20.569529987871647) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=5 face=2 uv=3346 xyz=(20.288333085775374, 150.77418086528778, 20.52131799608469) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=5 face=2 uv=3345 xyz=(20.321632189154624, 150.7741794347763, 20.473106004297733) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=5 face=2 uv=3344 xyz=(20.354931314885615, 150.77417794466018, 20.424894012510777) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=5 face=2 uv=3411 xyz=(20.25527420029044, 150.71558938026428, 20.569697685539722) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=5 face=2 uv=3410 xyz=(20.28857330739498, 150.71558789014816, 20.521485693752766) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=5 face=2 uv=3409 xyz=(20.32187241077423, 150.71558645963668, 20.47327370196581) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=5 face=2 uv=3408 xyz=(20.35517153650522, 150.71558496952056, 20.425061710178852) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=5 face=2 uv=3475 xyz=(20.255514421910046, 150.65699634552, 20.569865383207798) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=5 face=2 uv=3474 xyz=(20.288813536465167, 150.6569948554039, 20.52165339142084) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=5 face=2 uv=3473 xyz=(20.322112639844416, 150.65699342489242, 20.473441399633884) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=5 face=2 uv=3472 xyz=(20.355411758124827, 150.6569919347763, 20.425229407846928) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=5 face=2 uv=3539 xyz=(20.255754647254943, 150.59840334057807, 20.570033080875874) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=5 face=2 uv=3538 xyz=(20.289053758084773, 150.59840185046195, 20.521821089088917) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=5 face=2 uv=3537 xyz=(20.322352861464022, 150.59840041995048, 20.47360909730196) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=5 face=2 uv=3536 xyz=(20.355651979744433, 150.59839892983436, 20.425397105515003) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=5 face=3 uv=3351 xyz=(20.40712429344654, 150.7752084493637, 20.710181400179863) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=5 face=3 uv=3350 xyz=(20.35891290515661, 150.77491549253463, 20.676882714033127) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=5 face=3 uv=3349 xyz=(20.310701511278747, 150.77462247610092, 20.64358401298523) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=5 face=3 uv=3348 xyz=(20.262490121126174, 150.77432951927184, 20.610285326838493) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=5 face=3 uv=3415 xyz=(20.407364515066146, 150.71661547422408, 20.71034909784794) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=5 face=3 uv=3414 xyz=(20.359153126776217, 150.716322517395, 20.677050411701202) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=5 face=3 uv=3413 xyz=(20.310941734761, 150.7160295009613, 20.643751710653305) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=5 face=3 uv=3412 xyz=(20.26273034274578, 150.71573654413223, 20.61045302450657) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=5 face=3 uv=3479 xyz=(20.40760473668575, 150.65802243947982, 20.710516795516014) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=5 face=3 uv=3478 xyz=(20.359393348395823, 150.65772948265075, 20.677218109369278) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=5 face=3 uv=3477 xyz=(20.31118195824325, 150.65743646621704, 20.64391940832138) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=5 face=3 uv=3476 xyz=(20.262970568090676, 150.65714350938796, 20.610620722174644) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=5 face=3 uv=3543 xyz=(20.407844965755938, 150.59942940473556, 20.71068449318409) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=5 face=3 uv=3542 xyz=(20.35963357374072, 150.5991364479065, 20.677385807037354) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=5 face=3 uv=3541 xyz=(20.3114221817255, 150.59884349107742, 20.644087105989456) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=5 face=3 uv=3540 xyz=(20.263210793435572, 150.59855053424835, 20.61078841984272) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=5 face=4 uv=3355 xyz=(20.54777687549591, 150.77534977197647, 20.558088771998882) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=5 face=4 uv=3354 xyz=(20.5144777572155, 150.77535126209258, 20.60630076378584) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=5 face=4 uv=3353 xyz=(20.48117865383625, 150.77535269260406, 20.654512763023376) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=5 face=4 uv=3352 xyz=(20.447879550457, 150.77535418272018, 20.702724754810333) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=5 face=4 uv=3419 xyz=(20.548017112016677, 150.71675679683685, 20.558256469666958) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=5 face=4 uv=3418 xyz=(20.514717978835105, 150.71675828695297, 20.606468461453915) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=5 face=4 uv=3417 xyz=(20.481418875455855, 150.71675971746444, 20.654680460691452) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=5 face=4 uv=3416 xyz=(20.448119772076605, 150.71676120758056, 20.70289245247841) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=5 face=4 uv=3483 xyz=(20.54825731873512, 150.65816376209258, 20.558424167335033) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=5 face=4 uv=3482 xyz=(20.51495820045471, 150.6581652522087, 20.60663615912199) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=5 face=4 uv=3481 xyz=(20.481659111976622, 150.65816668272018, 20.654848158359528) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=5 face=4 uv=3480 xyz=(20.44835999369621, 150.6581681728363, 20.703060150146484) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=5 face=4 uv=3547 xyz=(20.54849755525589, 150.59957075715064, 20.55859186500311) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=5 face=4 uv=3546 xyz=(20.515198436975478, 150.59957224726676, 20.606803856790066) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=5 face=4 uv=3545 xyz=(20.481899318695067, 150.59957367777824, 20.655015856027603) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=5 face=4 uv=3544 xyz=(20.448600215315818, 150.59957516789436, 20.70322784781456) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=5 face=5 uv=3359 xyz=(20.395686556994914, 150.77432367801666, 20.417437359690666) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=5 face=5 uv=3358 xyz=(20.443897945284842, 150.77461663484573, 20.450736053287983) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=5 face=5 uv=3357 xyz=(20.49210934102535, 150.77490965127944, 20.484034741297364) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=5 face=5 uv=3356 xyz=(20.5403207218647, 150.77520260810851, 20.517333433032036) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=5 face=5 uv=3423 xyz=(20.39592677861452, 150.71573070287704, 20.41760505735874) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=5 face=5 uv=3422 xyz=(20.444138166904448, 150.7160236597061, 20.45090375095606) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=5 face=5 uv=3421 xyz=(20.492349562644957, 150.71631667613983, 20.48420243896544) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=5 face=5 uv=3420 xyz=(20.540560958385466, 150.7166096329689, 20.51750113070011) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=5 face=5 uv=3487 xyz=(20.396167000234126, 150.65713766813278, 20.417772755026817) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=5 face=5 uv=3486 xyz=(20.444378388524054, 150.65743062496185, 20.451071448624134) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=5 face=5 uv=3485 xyz=(20.492589784264563, 150.65772364139556, 20.484370136633515) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=5 face=5 uv=3484 xyz=(20.54080116510391, 150.65801659822463, 20.517668828368187) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=5 face=5 uv=3551 xyz=(20.396407221853732, 150.59854469299316, 20.417940452694893) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=5 face=5 uv=3550 xyz=(20.44461861014366, 150.59883764982223, 20.45123914629221) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=5 face=5 uv=3549 xyz=(20.49283000588417, 150.5991306066513, 20.48453783430159) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:34] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=343 part=5 face=5 uv=3548 xyz=(20.54104140162468, 150.59942356348037, 20.517836526036263) pos=BlockPos{x=20, y=150, z=20} kind=1
+[12:35:36] [Render thread/INFO] [ar.ti.r2.PixelFilm/]: PIXEL_RESULT waist model=default dirty=720 hash=234974307 alphaErrors=0 cleanErrors=0 broad=73 surface=63648 nanos=312139748 uploads=8 allocated=1 released=0 legacyDraws=0
+[12:35:36] [Server thread/INFO] [ar.ti.r2.PixelScene/]: PIXEL_SCENE out
+[12:35:37] [Server thread/INFO] [ar.ti.r2.PixelScene/]: PIXEL_SCENE wash
+[12:35:37] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=411 part=2 face=2 uv=1321 xyz=(19.94784772157669, 151.43412748813628, 20.214941769838333) pos=BlockPos{x=19, y=151, z=20} kind=2
+[12:35:37] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=411 part=2 face=2 uv=1320 xyz=(19.981508610248564, 151.43601564407348, 20.16701889038086) pos=BlockPos{x=19, y=151, z=20} kind=2
+[12:35:37] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=411 part=2 face=2 uv=1385 xyz=(19.944646892547606, 151.3757981443405, 20.210395336151123) pos=BlockPos{x=19, y=151, z=20} kind=2
+[12:35:37] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=411 part=2 face=2 uv=1384 xyz=(19.978307840824126, 151.3776863002777, 20.16247245669365) pos=BlockPos{x=19, y=151, z=20} kind=2
+[12:35:37] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=411 part=2 face=2 uv=1449 xyz=(19.941446123123168, 151.31746880054473, 20.20584887266159) pos=BlockPos{x=19, y=151, z=20} kind=2
+[12:35:37] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=411 part=2 face=2 uv=1448 xyz=(19.975107011795043, 151.31935695648193, 20.157925993204117) pos=BlockPos{x=19, y=151, z=20} kind=2
+[12:35:37] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=411 part=2 face=2 uv=1513 xyz=(19.938245294094084, 151.25913945674895, 20.201302409172058) pos=BlockPos{x=19, y=151, z=20} kind=2
+[12:35:37] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=411 part=2 face=2 uv=1512 xyz=(19.971906242370604, 151.26102761268615, 20.153379529714584) pos=BlockPos{x=19, y=151, z=20} kind=2
+[12:35:37] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=411 part=2 face=2 uv=1577 xyz=(19.935044494867324, 151.20081011295318, 20.196755945682526) pos=BlockPos{x=19, y=151, z=20} kind=2
+[12:35:37] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=411 part=2 face=2 uv=1576 xyz=(19.96870541334152, 151.20269826889037, 20.148833096027374) pos=BlockPos{x=19, y=151, z=20} kind=2
+[12:35:37] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=411 part=2 face=2 uv=1641 xyz=(19.931843695640563, 151.1424807691574, 20.192209511995316) pos=BlockPos{x=19, y=151, z=20} kind=2
+[12:35:37] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=411 part=2 face=2 uv=1640 xyz=(19.96550461411476, 151.1443689250946, 20.144286632537842) pos=BlockPos{x=19, y=151, z=20} kind=2
+[12:35:37] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=411 part=2 face=2 uv=2730 xyz=(19.880848166942595, 151.0822372817993, 20.230134934186935) pos=BlockPos{x=19, y=151, z=20} kind=2
+[12:35:37] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=411 part=2 face=2 uv=2729 xyz=(19.9187167263031, 151.0843615913391, 20.176221668720245) pos=BlockPos{x=19, y=151, z=20} kind=2
+[12:35:37] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=411 part=2 face=2 uv=2728 xyz=(19.956585285663603, 151.0864857816696, 20.122308433055878) pos=BlockPos{x=19, y=151, z=20} kind=2
+[12:35:37] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=411 part=2 face=2 uv=2794 xyz=(19.87751400232315, 151.02147755861282, 20.225399047136307) pos=BlockPos{x=19, y=151, z=20} kind=2
+[12:35:37] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=411 part=2 face=2 uv=2793 xyz=(19.915382561683654, 151.0236018681526, 20.171485781669617) pos=BlockPos{x=19, y=151, z=20} kind=2
+[12:35:37] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=411 part=2 face=2 uv=2792 xyz=(19.953251121044158, 151.02572605848312, 20.11757254600525) pos=BlockPos{x=19, y=151, z=20} kind=2
+[12:35:37] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=411 part=2 face=5 uv=2807 xyz=(19.99910276889801, 151.02384648561477, 20.109406739473343) pos=BlockPos{x=19, y=151, z=20} kind=2
+[12:35:37] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=415 part=2 face=5 uv=2743 xyz=(19.99929874897003, 151.08462718963622, 20.115112364292145) pos=BlockPos{x=19, y=151, z=20} kind=2
+[12:35:38] [Render thread/INFO] [ar.ti.r2.PixelFilm/]: PIXEL_RESULT wash model=default dirty=700 hash=-889521126 alphaErrors=0 cleanErrors=0 broad=84 surface=73440 nanos=384219769 uploads=10 allocated=1 released=0 legacyDraws=0
+[12:35:38] [Server thread/INFO] [ar.ti.r2.PixelScene/]: PIXEL_SCENE out
+[12:35:40] [Render thread/INFO] [ar.ti.r2.PixelFilm/]: PIXEL_RESULT out model=default dirty=700 hash=-889521126 alphaErrors=0 cleanErrors=0 broad=93 surface=76704 nanos=385234614 uploads=10 allocated=1 released=0 legacyDraws=0
+[12:35:40] [Render thread/INFO] [minecraft/ReloadableResourceManager]: Reloading ResourceManager: vanilla, mod_resources
+[12:35:40] [Worker-Main-1/INFO] [minecraft/UnihexProvider]: Found unifont_all_no_pua-15.0.06.hex, loading
+[12:35:40] [Server thread/INFO] [minecraft/IntegratedServer]: Saving and pausing game...
+[12:35:40] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[R11Test]'/minecraft:overworld
+[12:35:40] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[R11Test]'/minecraft:the_nether
+[12:35:40] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[R11Test]'/minecraft:the_end
+[12:35:43] [Render thread/INFO] [ar.ti.r2.PixelFilm/]: PIXEL_RESULT reload model=default dirty=700 hash=-889521126 alphaErrors=0 cleanErrors=0 broad=94 surface=76704 nanos=385234614 uploads=10 allocated=1 released=0 legacyDraws=0
+[12:35:43] [Server thread/INFO] [ar.ti.r2.PixelScene/]: PIXEL_SERVER domain=classic count=700 hash=-889521126
+[12:35:44] [Render thread/INFO] [minecraft/Minecraft]: Stopping!
+[12:35:44] [Server thread/INFO] [minecraft/ServerGamePacketListenerImpl]: R2Audit lost connection: Disconnected
+[12:35:44] [Server thread/INFO] [minecraft/MinecraftServer]: R2Audit left the game
+[12:35:44] [Server thread/INFO] [minecraft/ServerGamePacketListenerImpl]: Stopping singleplayer server as player logged out
+[12:35:44] [Server thread/INFO] [minecraft/MinecraftServer]: Stopping server
+[12:35:44] [Server thread/INFO] [minecraft/MinecraftServer]: Saving players
+[12:35:44] [Server thread/INFO] [minecraft/MinecraftServer]: Saving worlds
+[12:35:51] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[R11Test]'/minecraft:overworld
+[12:35:51] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[R11Test]'/minecraft:the_nether
+[12:35:51] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[R11Test]'/minecraft:the_end
+[12:35:51] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (R11Test): All chunks are saved
+[12:35:51] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[12:35:51] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[12:35:51] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved

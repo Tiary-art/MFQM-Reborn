@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="art.tiary.mfqm.client.coating.PlayerSurfaceTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-12-05T01:57:08" hostname="0ed1576fb831" time="3.458">
+  <properties/>
+  <testcase name="allTwelveBakedPartsCoverPreciselyTheAllowedSkinNet()" classname="art.tiary.mfqm.client.coating.PlayerSurfaceTest" time="3.448"/>
+  <testcase name="aQuarterTurnUsesTheArmPivotAndKeepsItsTexelAddress()" classname="art.tiary.mfqm.client.coating.PlayerSurfaceTest" time="0.005"/>
+  <system-out><![CDATA[2026-12-05 01:57:10,966 Test worker WARN Advanced terminal features are not available in this environment
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
