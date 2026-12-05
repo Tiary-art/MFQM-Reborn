@@ -24,11 +24,12 @@ public final class PixelScene {
                 s ->
                     s.getPlayer() != null
                         && (s.hasPermission(2)
-                            || s.getPlayer().getGameProfile().getName().equals("R2Audit")));
+                            || s.getServer().isSingleplayerOwner(s.getPlayer().getGameProfile())));
     for (String stage :
         new String[] {
           "clean",
           "right",
+          "pose",
           "lift",
           "ankle",
           "knee",
@@ -103,7 +104,7 @@ public final class PixelScene {
                             2);
                     l.setBlock(
                         ARM,
-                        stage.equals("right")
+                        (stage.equals("right") || stage.equals("pose"))
                             ? ModBlocks.MUD.get().defaultBlockState()
                             : stage.equals("wash")
                                 ? Blocks.WATER.defaultBlockState()
@@ -129,7 +130,20 @@ public final class PixelScene {
                           case "waist" -> 150.1;
                           default -> 151.02;
                         };
-                    p.teleportTo(l, 20.26, y, 20.5, stage.equals("lift") ? 35 : 0, 0);
+                    p.teleportTo(
+                        l,
+                        stage.equals("pose") ? 20.03 : 20.26,
+                        y,
+                        20.5,
+                        stage.equals("lift") ? 35 : stage.equals("pose") ? 60 : 0,
+                        0);
+                    if (stage.equals("pose")) {
+                      p.setItemInHand(
+                          net.minecraft.world.InteractionHand.OFF_HAND,
+                          new net.minecraft.world.item.ItemStack(
+                              net.minecraft.world.item.Items.SHIELD));
+                      p.startUsingItem(net.minecraft.world.InteractionHand.OFF_HAND);
+                    }
                     var observer = l.getServer().getPlayerList().getPlayerByName("MudObserver");
                     if (observer != null) {
                       observer.setGameMode(GameType.SPECTATOR);

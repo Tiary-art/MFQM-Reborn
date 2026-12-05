@@ -55,7 +55,7 @@ public final class PixelFilm {
                     other.getSkinTextureLocation(),
                     PixelSkin.metrics());
           }
-      if (ticks > 900) mc.stop();
+      if (ticks > 3600) mc.stop();
       return;
     }
     if (Boolean.getBoolean("mfqm.pixel.oldExample")) {
@@ -82,6 +82,8 @@ public final class PixelFilm {
       }
       case 60 -> dump(mc, "clean");
       case 75 -> command(mc, "right");
+      case 99 ->
+          command(mc, "out"); // Wait for the last accepted contact before the reference export.
       case 110 -> dump(mc, "right");
       case 118 -> {
         command(mc, "lift");
@@ -97,8 +99,8 @@ public final class PixelFilm {
       case 285 -> dump(mc, "waist");
       case 300 -> command(mc, "out");
       case 318 -> command(mc, "wash");
-      case 330 -> dump(mc, "wash");
-      case 335 -> command(mc, "out");
+      case 330 -> command(mc, "out");
+      case 345 -> dump(mc, "wash");
       case 365 -> {
         dump(mc, "out");
         mc.options.setCameraType(CameraType.FIRST_PERSON);
@@ -113,10 +115,29 @@ public final class PixelFilm {
         dump(mc, "reload");
         mc.player.connection.sendCommand("pixel_scene record");
       }
-      case 450 -> {
-        if (!Boolean.getBoolean("mfqm.pixel.networkLifecycle")) mc.stop();
+      case 435 -> {
+        if (Boolean.getBoolean("mfqm.pixel.poseExperiment")) command(mc, "pose");
       }
-      case 465 -> mc.player.connection.sendCommand("pixel_scene dimension");
+      case 440, 445, 450 -> {
+        if (Boolean.getBoolean("mfqm.pixel.poseExperiment"))
+          mc.player.swing(InteractionHand.MAIN_HAND);
+        else if (ticks == 450 && !Boolean.getBoolean("mfqm.pixel.networkLifecycle")) mc.stop();
+      }
+      case 470 -> {
+        if (Boolean.getBoolean("mfqm.pixel.poseExperiment")) {
+          dump(mc, "pose");
+          mc.stop();
+        }
+      }
+        /* mixed-session lifecycle */
+      case 451 -> {
+        if (!Boolean.getBoolean("mfqm.pixel.networkLifecycle")
+            && !Boolean.getBoolean("mfqm.pixel.poseExperiment")) mc.stop();
+      }
+      case 465 -> {
+        if (Boolean.getBoolean("mfqm.pixel.networkLifecycle"))
+          mc.player.connection.sendCommand("pixel_scene dimension");
+      }
       case 515 -> {
         dump(mc, "dimension");
         mc.player.connection.sendCommand("pixel_scene back");
@@ -137,9 +158,8 @@ public final class PixelFilm {
   private static void dump(Minecraft mc, String label) {
     try {
       Files.createDirectories(dir());
-      mc.player
-          .getSkinTextureLocation(); // Resolve any accepted delta before comparing its frame
-                                     // texture.
+      mc.player.getSkinTextureLocation(); // Resolve any accepted delta before comparing its frame
+      // texture.
       var data = PixelSkin.mask(mc.player);
       var skin = PixelSkin.diagnosticImage(mc.player, true);
       var painted = PixelSkin.diagnosticImage(mc.player, false);
