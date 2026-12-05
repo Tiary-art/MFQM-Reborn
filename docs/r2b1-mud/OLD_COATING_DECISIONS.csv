@@ -1,0 +1,10 @@
+path,method,class,purpose,decision,risk
+forge-1.20.1/src/main/java/art/tiary/mfqm/client/CoatingLayer.java,layers/render,OLD_RENDER,1.008x translucent skin and armor,legacy only,duplicate shell
+forge-1.20.1/src/main/java/art/tiary/mfqm/client/CoatingHands.java,arm,OLD_RENDER,intercepts first-person arm and redraws it,legacy only,double arm
+forge-1.20.1/src/main/java/art/tiary/mfqm/client/MaterialView.java,render/hiddenHud,CAMERA_OVERLAY,eye occlusion,retain,near-eye texture
+forge-1.20.1/src/main/java/art/tiary/mfqm/state/SinkState.java,serialize/deserialize,STATE,old residue TTL/type,retain,prior saves
+forge-1.20.1/src/main/java/art/tiary/mfqm/physics/SinkEngine.java,tick,WASHING,residue accumulation and water TTL decay,retain for legacy,legacy timing
+forge-1.20.1/src/main/java/art/tiary/mfqm/network/SinkNetwork.java,register,SYNC,existing channel and residue message,retain,old protocol
+forge-1.20.1/src/main/java/art/tiary/mfqm/client/ClientSinkState.java,apply,SYNC,receives old visual state,retain,older peers
+forge-1.20.1/src/main/java/art/tiary/mfqm/physics/MudBlock.java,getCollisionShape,OTHER_DEPENDENCY,entity support geometry,retain,sinking
+forge-1.20.1/src/main/java/art/tiary/mfqm/physics/SinkingBlock.java,surfaceHeight,OTHER_DEPENDENCY,visible material extent,read only,contact height

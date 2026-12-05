@@ -1,0 +1,21 @@
+{
+  "source_commit": "0d9fffa59cdbd9c021f447702309db7b81f32139",
+  "fixture_source_commit": "4612c69d5d766d793a82afed42edbdbaded8d953",
+  "minecraft": "1.20.1",
+  "forge": "47.2.0",
+  "java": 17,
+  "files": {
+    "mfqm-reborn-r2b1-mud-prototype-public.jar": "3ccb1f95949d56aebdc55018fb834acd74159b561ee59b1467e7486ed5a6035e",
+    "mfqm-pixel-scene-test-only.jar": "7460b5de76aae6144e26accffc1ca212e6e57be7cdcab3d5f623f161cfb0cb1e"
+  },
+  "public_contains_original_media": false,
+  "private_matching_class_entries": 144,
+  "private_jar": "LOCAL_ONLY",
+  "install": "mfqm-reborn-r2b1-mud-prototype-public.jar",
+  "test_only": "mfqm-pixel-scene-test-only.jar",
+  "rebuild_commit": "4612c69d5d766d793a82afed42edbdbaded8d953",
+  "rebuild_sha256_verified": {
+    "mfqm-reborn-r2b1-mud-prototype-public.jar": true,
+    "mfqm-pixel-scene-test-only.jar": true
+  }
+}
