@@ -38,7 +38,16 @@ public final class LegacyBlocks {
     }
     public static class MaterialBlock extends SinkingBlock {
         private final LegacyCatalog.Spec spec;
-        MaterialBlock(LegacyCatalog.Spec spec, BlockBehaviour.Properties p) { super(spec.profile(), p); this.spec = spec; }
+        MaterialBlock(LegacyCatalog.Spec spec, BlockBehaviour.Properties p) { super(spec.profile(), p, lightAttenuation(spec.id())); this.spec = spec; }
+        private static int lightAttenuation(String id) {
+            // Original constructor opacity, capped at 15 for opaque bulk; see ROOT_CAUSE_LIGHT.md.
+            return switch (id) {
+                case "wax", "tangle_root_moss", "corrupted_sand", "temp_meat" -> 0;
+                case "dense_webbing" -> 3;
+                case "temp_vore" -> 4;
+                default -> 15;
+            };
+        }
         @Override public VoxelShape getShape(BlockState state, BlockGetter level, BlockPos pos, CollisionContext context) {
             // Modern states represent legacy metadata zero for these three families.
             return switch (spec.id()) {
