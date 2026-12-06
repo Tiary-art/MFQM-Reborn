@@ -1,0 +1,219 @@
+[
+  {
+    "slot": 0,
+    "id": "mfqm:mud",
+    "property": "depth",
+    "states": 4,
+    "evidence": "DIRECT_CONFIRMED"
+  },
+  {
+    "slot": 1,
+    "id": "mfqm:bog",
+    "property": "level",
+    "states": 16,
+    "evidence": "DIRECT_CONFIRMED"
+  },
+  {
+    "slot": 2,
+    "id": "mfqm:soft_snow",
+    "property": "variant",
+    "states": 2,
+    "evidence": "UNKNOWN"
+  },
+  {
+    "slot": 3,
+    "id": "mfqm:dry_quicksand",
+    "property": "level",
+    "states": 16,
+    "evidence": "UNKNOWN"
+  },
+  {
+    "slot": 4,
+    "id": "mfqm:soft_quicksand",
+    "property": "filled",
+    "states": 2,
+    "evidence": "DIRECT_CONFIRMED"
+  },
+  {
+    "slot": 5,
+    "id": "mfqm:morass",
+    "property": "variant",
+    "states": 9,
+    "evidence": "DIRECT_CONFIRMED"
+  },
+  {
+    "slot": 6,
+    "id": "mfqm:wet_peat",
+    "property": "",
+    "states": 1,
+    "evidence": "DIRECT_CONFIRMED"
+  },
+  {
+    "slot": 7,
+    "id": "mfqm:brown_clay",
+    "property": "variant",
+    "states": 2,
+    "evidence": "DIRECT_CONFIRMED"
+  },
+  {
+    "slot": 8,
+    "id": "mfqm:wax",
+    "property": "",
+    "states": 1,
+    "evidence": "DIRECT_CONFIRMED"
+  },
+  {
+    "slot": 9,
+    "id": "mfqm:quicksand",
+    "property": "filled",
+    "states": 2,
+    "evidence": "DIRECT_CONFIRMED"
+  },
+  {
+    "slot": 10,
+    "id": "mfqm:jungle_quicksand",
+    "property": "level",
+    "states": 16,
+    "evidence": "DIRECT_CONFIRMED"
+  },
+  {
+    "slot": 11,
+    "id": "mfqm:liquid_mire",
+    "property": "level",
+    "states": 16,
+    "evidence": "DIRECT_CONFIRMED"
+  },
+  {
+    "slot": 12,
+    "id": "mfqm:stable_liquid_mire",
+    "property": "level",
+    "states": 16,
+    "evidence": "DIRECT_CONFIRMED"
+  },
+  {
+    "slot": 13,
+    "id": "mfqm:sinky_liquid",
+    "property": "level",
+    "states": 16,
+    "evidence": "DIRECT_CONFIRMED"
+  },
+  {
+    "slot": 14,
+    "id": "mfqm:sinking_slime",
+    "property": "level",
+    "states": 16,
+    "evidence": "DIRECT_CONFIRMED"
+  },
+  {
+    "slot": 15,
+    "id": "mfqm:mucus",
+    "property": "level",
+    "states": 16,
+    "evidence": "DIRECT_CONFIRMED"
+  },
+  {
+    "slot": 16,
+    "id": "mfqm:mire",
+    "property": "",
+    "states": 1,
+    "evidence": "DIRECT_CONFIRMED"
+  },
+  {
+    "slot": 17,
+    "id": "mfqm:sinking_clay",
+    "property": "",
+    "states": 1,
+    "evidence": "DIRECT_CONFIRMED"
+  },
+  {
+    "slot": 18,
+    "id": "mfqm:tangle_root_moss",
+    "property": "",
+    "states": 1,
+    "evidence": "UNKNOWN"
+  },
+  {
+    "slot": 19,
+    "id": "mfqm:dense_webbing",
+    "property": "",
+    "states": 1,
+    "evidence": "DIRECT_CONFIRMED"
+  },
+  {
+    "slot": 20,
+    "id": "mfqm:tar",
+    "property": "level",
+    "states": 16,
+    "evidence": "DIRECT_CONFIRMED"
+  },
+  {
+    "slot": 21,
+    "id": "mfqm:corrupted_sand",
+    "property": "",
+    "states": 1,
+    "evidence": "UNKNOWN"
+  },
+  {
+    "slot": 22,
+    "id": "mfqm:swallowing_flesh",
+    "property": "",
+    "states": 1,
+    "evidence": "DIRECT_CONFIRMED"
+  },
+  {
+    "slot": 23,
+    "id": "mfqm:acid",
+    "property": "level",
+    "states": 16,
+    "evidence": "UNKNOWN"
+  },
+  {
+    "slot": 24,
+    "id": "mfqm:slurry",
+    "property": "level",
+    "states": 16,
+    "evidence": "DIRECT_CONFIRMED"
+  },
+  {
+    "slot": 25,
+    "id": "mfqm:soft_gravel",
+    "property": "variant",
+    "states": 2,
+    "evidence": "DIRECT_CONFIRMED"
+  },
+  {
+    "slot": 26,
+    "id": "mfqm:honey",
+    "property": "level",
+    "states": 16,
+    "evidence": "DIRECT_CONFIRMED"
+  },
+  {
+    "slot": 27,
+    "id": "mfqm:liquid_chocolate",
+    "property": "level",
+    "states": 16,
+    "evidence": "DIRECT_CONFIRMED"
+  },
+  {
+    "slot": 28,
+    "id": "mfqm:sinking_rug",
+    "property": "variant",
+    "states": 16,
+    "evidence": "UNKNOWN"
+  },
+  {
+    "slot": 29,
+    "id": "mfqm:temp_vore",
+    "property": "",
+    "states": 1,
+    "evidence": "DIRECT_CONFIRMED"
+  },
+  {
+    "slot": 30,
+    "id": "mfqm:temp_meat",
+    "property": "",
+    "states": 1,
+    "evidence": "DIRECT_CONFIRMED"
+  }
+]

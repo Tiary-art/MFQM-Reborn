@@ -66,6 +66,9 @@ public final class PixelFilm {
       }
     }
 
+    if(Boolean.getBoolean("mfqm.pixel.p1") && System.getProperty("mfqm.pixel.reopen")==null){
+      P1Film.tick(mc);return;
+    }
     if (System.getProperty("mfqm.pixel.reopen") != null) {
       if (ticks == 40) {
         mc.player.connection.sendCommand("pixel_scene record");
@@ -155,7 +158,7 @@ public final class PixelFilm {
     return Path.of(System.getProperty("mfqm.pixel.output"));
   }
 
-  private static void dump(Minecraft mc, String label) {
+  static void dump(Minecraft mc, String label) {
     try {
       Files.createDirectories(dir());
       mc.player.getSkinTextureLocation(); // Resolve any accepted delta before comparing its frame
@@ -202,13 +205,13 @@ public final class PixelFilm {
         || e.phase != TickEvent.Phase.END
         || System.getProperty("mfqm.pixel.reopen") != null
         || ticks < 50
-        || ticks % 4 != 0
+        || (Boolean.getBoolean("mfqm.pixel.p1") ? ticks-lastFrame<6 : ticks % 4 != 0)
         || ticks == lastFrame) return;
     lastFrame = ticks;
     var mc = Minecraft.getInstance();
     Files.createDirectories(dir().resolve("frames"));
     try (var image = Screenshot.takeScreenshot(mc.getMainRenderTarget())) {
-      image.writeToFile(dir().resolve(String.format("frames/%04d-%s.png", ticks, stage)).toFile());
+      image.writeToFile(dir().resolve(String.format("frames/%04d-%s.png", ticks, Boolean.getBoolean("mfqm.pixel.p1") ? P1Film.label : stage)).toFile());
     }
   }
 }
