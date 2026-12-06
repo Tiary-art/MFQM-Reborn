@@ -87,7 +87,8 @@ final class P1Film {
       return;
     }
     if (reload != null && !reload.isDone()) return;
-    if (age < 12) return;
+    // Leave more than 20 ticks between operator commands, including consecutive rinses.
+    if (age < 25) return;
     var mask = PixelSkin.mask(mc.player);
     long dirty = Arrays.stream(mask).filter(x -> x != 0).count();
     boolean ready =
