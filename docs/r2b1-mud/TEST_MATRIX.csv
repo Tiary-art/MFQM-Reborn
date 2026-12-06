@@ -1,0 +1,12 @@
+id,object,pose,world,expected_uv,actual_uv,false_positive,miss,screenshot,raw_log,status
+MUD-01,宽臂/细臂,站立,空气,空集,0 / 0,0,0,evidence/dry-vs-one-arm/clean.png,deliverables/r2b1-mud/logs/confirmed.log,PASS
+MUD-02,宽臂/细臂,右前臂单独接触,"(19,151,20) mfqm:mud",仅右前臂与右袖有效面,53 / 39；见两份 right.csv,0 个跨部位,单点临界未有外部逐帧真值,evidence/dry-vs-one-arm/contact-run2.png,deliverables/r2b1-mud/logs/confirmed.log,PASS
+MUD-03,宽臂/细臂,挥手、转身,移除手旁材料,上一步全套样本不变,53 / 39，各 UV 和样本相同,0,0,evidence/dirty-arm-raised/lift-swing.png,deliverables/r2b1-mud/logs/confirmed.log,PASS
+MUD-04,宽臂/细臂,踝、膝、腰,3×3 mud[depth=3],既有记录严格保留，新增与泥接触部位,149→341→696 / 135→327→672,未见全身误染,绝对几何漏标数未知,evidence/gradual-sink/waist.png,deliverables/r2b1-mud/logs/alex.log,PASS_SINGLEPLAYER
+MUD-05,细臂,转身、持盾、挥主手,横向入泥,新姿态允许臂与躯干部分接触,635→717；来自右臂53、躯干26、左臂3条命中,独立姿态像素真值未计,未知,evidence/uv-mapping/alex/rotated-pose.png,deliverables/r2b1-mud/logs/alex.log,PARTIAL
+MUD-06,宽臂/细臂,第三人称→第一人称→第三人称及 F1,离水、资源重载,逻辑及派生像素恢复,650 / 635，重载前后逐项相同,0,0,evidence/partial-washing/after.png,deliverables/r2b1-mud/logs/confirmed.log,PASS
+MUD-07,宽臂/细臂,仅右臂接水,用结构空位挡水,未接水区域完整保留,只去除46 / 37个右臂或袖子像素,0 个跨部位清除,水面临界真值未知,evidence/partial-washing/contact.png,deliverables/r2b1-mud/logs/confirmed.log,PASS
+MUD-08,宽臂/细臂,9阶段导出,空气、泥、水,无污染像素与初始底图相同，污染区匹配泥精灵且 A=255,两次×9阶段×4096像素独立比对,0,0,evidence/uv-mapping/hand/right-paint.png,deliverables/r2b1-mud/logs/confirmed.log,PASS
+MUD-09,新原型/旧模式,第一、第三人称,泥与空气,原型内旧渲染调用0,原型计数0，legacy 正对照实际发生绘制,0 次重复旧绘制,不适用,evidence/render-no-glass/legacy-lift.png,deliverables/r2b1-mud/logs/legacy.log,PASS
+MUD-10,同一UUID,保存、退出并重新启动,空气,恢复相同掩码及派生像素,650，掩码hash=-1050389173，重新分配1张,0,0,evidence/uv-mapping/hand/reopen-paint.png,deliverables/r2b1-mud/logs/confirmed-reopen.log,PASS_SINGLEPLAYER
+NET,两客户端,旁观、远离、返回、换维、复活,专服本地网络,本人和观察者的远端掩码相等，观察者自己保持干净,62→680→642，最后同hash=-968802510；旁观者自身0,0 个已比对快照差异,高负载中间两档无独立确认,evidence/remote-observer/0476-boot.png,deliverables/r2b1-mud/logs/viewer.log,PASS_SAMPLED

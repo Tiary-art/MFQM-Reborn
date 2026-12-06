@@ -17,7 +17,7 @@ parser.add_argument("--verify-only", action="store_true")
 args = parser.parse_args()
 properties = (ROOT/"forge-1.20.1/gradle.properties").read_text(encoding="utf-8").splitlines()
 version = next(line.split("=",1)[1] for line in properties if line.startswith("mod_version="))
-stage = version.rsplit("-",1)[-1]
+stage = version.split("-",1)[-1]
 out = ROOT / "local-original-assets" / stage
 resources = out / "resources"
 out.mkdir(parents=True, exist_ok=True)
@@ -26,7 +26,8 @@ cmd = [sys.executable, "-X", "utf8", str(importer), "--jar", str(args.jar), "--o
 if not args.verify_only:
     subprocess.run(cmd, check=True)
 subprocess.run(cmd + ["--verify"], check=True)
-jar = out / f"mfqm-reborn-{stage}-private.jar"
+suffix = "-prototype" if stage == "r2b1-mud" else ""
+jar = out / f"mfqm-reborn-{stage}{suffix}-private.jar"
 if not args.verify_only:
     wrapper = ["cmd.exe","/d","/c","gradlew.bat"] if os.name == "nt" else ["./gradlew"]
     command = wrapper + ["clean","test","build","--console=plain",f"-PmfqmOriginalAssets={resources}"]

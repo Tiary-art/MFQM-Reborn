@@ -28,11 +28,17 @@ public final class CoatingLayer extends RenderLayer<AbstractClientPlayer,PlayerM
         for(String skin:e.getSkins()) { PlayerRenderer r=e.getSkin(skin); if(r!=null) r.addLayer(new CoatingLayer(r,e.getEntityModels())); }
     }
     @Override public void render(PoseStack poses,MultiBufferSource buffers,int light,AbstractClientPlayer p,float swing,float amount,float partial,float age,float yaw,float pitch) {
+        if(art.tiary.mfqm.physics.SinkConfig.pixelMud()) {
+            art.tiary.mfqm.client.coating.PixelSkin.sample(p,getParentModel(),poses,partial);
+            return;
+        }
+        if(!art.tiary.mfqm.physics.SinkConfig.legacyCoating()) return;
         var d=SinkCapability.get(p);
         if(d==null || d.residueTicks<=0 || p.isInvisible()) return;
         String texture=d.residueType.equals("mud") ? "mud" : d.residueType.equals("soft_quicksand") ? "red_sand" : "sand";
         float alpha=Math.min(.65f,d.residueTicks/500f);
         poses.pushPose(); poses.scale(1.008f,1.008f,1.008f);
+        art.tiary.mfqm.client.coating.PixelSkin.legacyDraw();
         getParentModel().renderToBuffer(poses,buffers.getBuffer(RenderType.entityTranslucent(new ResourceLocation("minecraft","textures/block/"+texture+".png"))),light,OverlayTexture.NO_OVERLAY,1,1,1,alpha);
         poses.popPose();
         for(var slot:net.minecraft.world.entity.EquipmentSlot.values()) {

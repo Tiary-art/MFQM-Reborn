@@ -30,6 +30,7 @@ public final class MfqmReborn {
         art.tiary.mfqm.registry.ModTabs.TABS.register(bus);
         ModLoadingContext.get().registerConfig(ModConfig.Type.SERVER, SinkConfig.SPEC);
         SinkNetwork.register();
+        art.tiary.mfqm.coating.PixelPackets.register();
         bus.addListener(this::commonSetup);
         bus.addListener(this::creativeContents);
     }

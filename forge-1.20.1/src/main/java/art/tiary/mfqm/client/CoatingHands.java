@@ -18,7 +18,7 @@ import net.minecraftforge.fml.common.Mod;
 public final class CoatingHands {
     private static boolean drawingVanilla;
     @SubscribeEvent(priority=EventPriority.LOWEST) public static void arm(RenderArmEvent e) {
-        if(drawingVanilla || e.getPlayer().isInvisible()) return;
+        if(!art.tiary.mfqm.physics.SinkConfig.legacyCoating() || drawingVanilla || e.getPlayer().isInvisible()) return;
         var d=SinkCapability.get(e.getPlayer());if(d==null || d.residueTicks<=0) return;
         var renderer=(PlayerRenderer)Minecraft.getInstance().getEntityRenderDispatcher().getRenderer(e.getPlayer());
         e.setCanceled(true);
@@ -33,6 +33,7 @@ public final class CoatingHands {
         var consumer=e.getMultiBufferSource().getBuffer(RenderType.entityTranslucent(new ResourceLocation("minecraft","textures/block/"+texture+".png")));
         var poses=e.getPoseStack();poses.pushPose();poses.scale(1.008f,1.008f,1.008f);
         float alpha=Math.min(.65f,d.residueTicks/500f);
+        art.tiary.mfqm.client.coating.PixelSkin.legacyDraw();
         arm.render(poses,consumer,e.getPackedLight(),OverlayTexture.NO_OVERLAY,1,1,1,alpha);
         sleeve.render(poses,consumer,e.getPackedLight(),OverlayTexture.NO_OVERLAY,1,1,1,alpha);
         poses.popPose();

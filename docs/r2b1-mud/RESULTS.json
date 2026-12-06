@@ -1,0 +1,39 @@
+{
+  "overall": "PARTIAL",
+  "baseline_commit": "1f8d13765526030d82069c082ab22b064c696f16",
+  "backend": "A: derived per-player skin",
+  "backend_reason": "Uses the standard skin lookup on existing geometry, including vanilla hands. B was drawn in a separate client experiment.",
+  "old_renderer_disabled": "PASS_IN_NEW_MODE",
+  "tests": {
+    "MUD-01": "PASS",
+    "MUD-02": "PASS",
+    "MUD-03": "PASS",
+    "MUD-04": "PASS_SINGLEPLAYER",
+    "MUD-05": "PARTIAL",
+    "MUD-06": "PASS",
+    "MUD-07": "PASS",
+    "MUD-08": "PASS",
+    "MUD-09": "PASS",
+    "MUD-10": "PASS_SINGLEPLAYER",
+    "NET": "PASS_SAMPLED"
+  },
+  "client_runtime": "PACKAGED_FORGE_CLIENT_TESTED",
+  "dedicated_server": "PACKAGED_FORGE_SERVER_TESTED",
+  "two_client_sync": "MATCHED_SAMPLES_INCLUDING_RETRACK_DIMENSION_RESPAWN",
+  "skin_classic": "PASS_SAMPLED",
+  "skin_slim": "PASS_SAMPLED",
+  "washing": "PASS_LOCAL_TEXEL_CLEAR",
+  "resource_reload": "PASS_DIRTY_MASK_AND_RGBA",
+  "memory_texture_leak": "ONE_RELOAD_CYCLE_VERIFIED_LONG_RUN_NOT_RUN",
+  "windows_build": "NOT_RUN",
+  "compatibility_regression": "50_REQUIRED_GAMETEST_PASS_AND_PACKAGED_REGRESSIONS_SEE_REPORT",
+  "private_materials": "LOCAL_BUILD_AND_BYTES_VERIFIED_RENDER_SUITE_NOT_RUN",
+  "known_gaps": [
+    "No continuous swept path or independent subtexel oracle",
+    "Online intermediate ankle/knee stages under server load not reproduced independently",
+    "HD/hot skin changes, shader/armor combinations, swimming/crawling and long-run GPU tests not run",
+    "Windows execution not run"
+  ],
+  "raw_log_dir": "deliverables/r2b1-mud/logs/",
+  "artifacts": "../../deliverables/r2b1-mud/ARTIFACTS.json"
+}

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="art.tiary.mfqm.physics.SinkMathTest" tests="14" skipped="0" failures="0" errors="0" timestamp="2026-12-05T01:57:14" hostname="0ed1576fb831" time="0.42">
+  <properties/>
+  <testcase name="quicksandClearsHorizontalMomentumButSoftSandRetainsSurfaceMotion()" classname="art.tiary.mfqm.physics.SinkMathTest" time="0.007"/>
+  <testcase name="deterministicPropertySweepCannotProduceNonFiniteMotion()" classname="art.tiary.mfqm.physics.SinkMathTest" time="0.089"/>
+  <testcase name="[1] QUICKSAND" classname="art.tiary.mfqm.physics.SinkMathTest" time="0.095"/>
+  <testcase name="[2] MUD" classname="art.tiary.mfqm.physics.SinkMathTest" time="0.0"/>
+  <testcase name="[3] SOFT_QUICKSAND" classname="art.tiary.mfqm.physics.SinkMathTest" time="0.006"/>
+  <testcase name="[1] QUICKSAND" classname="art.tiary.mfqm.physics.SinkMathTest" time="0.011"/>
+  <testcase name="[2] MUD" classname="art.tiary.mfqm.physics.SinkMathTest" time="0.0"/>
+  <testcase name="[3] SOFT_QUICKSAND" classname="art.tiary.mfqm.physics.SinkMathTest" time="0.0"/>
+  <testcase name="[1] QUICKSAND" classname="art.tiary.mfqm.physics.SinkMathTest" time="0.001"/>
+  <testcase name="[2] MUD" classname="art.tiary.mfqm.physics.SinkMathTest" time="0.001"/>
+  <testcase name="[3] SOFT_QUICKSAND" classname="art.tiary.mfqm.physics.SinkMathTest" time="0.008"/>
+  <testcase name="mudDampsFastFallsMoreStronglyAndGroundedHorizontalMotionSeparately()" classname="art.tiary.mfqm.physics.SinkMathTest" time="0.0"/>
+  <testcase name="clientPositionBatchesCannotBypassServerMotionBudget()" classname="art.tiary.mfqm.physics.SinkMathTest" time="0.0"/>
+  <testcase name="deepSoftSandPullsTowardCellCenterOnlyWithinTheRecoveredAnnulus()" classname="art.tiary.mfqm.physics.SinkMathTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

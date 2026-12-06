@@ -1,0 +1,97 @@
+{
+  "checks": {
+    "clean_pixels": true,
+    "right_pixels": true,
+    "lift_pixels": true,
+    "ankle_pixels": true,
+    "knee_pixels": true,
+    "waist_pixels": true,
+    "wash_pixels": true,
+    "out_pixels": true,
+    "reload_pixels": true,
+    "clean": true,
+    "right_arm_only": true,
+    "right_lower_arm_only": true,
+    "lift_keeps_samples": true,
+    "ankle_to_knee_to_waist": true,
+    "partial_wash": true,
+    "only_right_arm_washed": true,
+    "out_reload": true
+  },
+  "stages": {
+    "clean": {
+      "dirty": 0,
+      "wrong_mask": 0,
+      "wrong_clean": 0,
+      "wrong_alpha": 0,
+      "wrong_material": 0,
+      "rgba_sha256": "a4040285f74165973a81228216ed739665ef5ef8dbad1a4b5b42091731f5a6d9"
+    },
+    "right": {
+      "dirty": 53,
+      "wrong_mask": 0,
+      "wrong_clean": 0,
+      "wrong_alpha": 0,
+      "wrong_material": 0,
+      "rgba_sha256": "3a3a2b94568b5519e571f17de3d68b6d88482d29162214753b448f592f99a0c6"
+    },
+    "lift": {
+      "dirty": 53,
+      "wrong_mask": 0,
+      "wrong_clean": 0,
+      "wrong_alpha": 0,
+      "wrong_material": 0,
+      "rgba_sha256": "3a3a2b94568b5519e571f17de3d68b6d88482d29162214753b448f592f99a0c6"
+    },
+    "ankle": {
+      "dirty": 149,
+      "wrong_mask": 0,
+      "wrong_clean": 0,
+      "wrong_alpha": 0,
+      "wrong_material": 0,
+      "rgba_sha256": "0d12f66073ecb1aa972d0be2d1c908be68bd0312ba2416ca4eab03666cad07af"
+    },
+    "knee": {
+      "dirty": 341,
+      "wrong_mask": 0,
+      "wrong_clean": 0,
+      "wrong_alpha": 0,
+      "wrong_material": 0,
+      "rgba_sha256": "1b44ef9059e8d869939a88723448765a73cd0f85a1a33c86ad5c19d0d2e76946"
+    },
+    "waist": {
+      "dirty": 696,
+      "wrong_mask": 0,
+      "wrong_clean": 0,
+      "wrong_alpha": 0,
+      "wrong_material": 0,
+      "rgba_sha256": "86e429a17593005ad129d95f2df7a3dbeb1c293fbfe0ead0b3a61e2311ad1ee8"
+    },
+    "wash": {
+      "dirty": 650,
+      "wrong_mask": 0,
+      "wrong_clean": 0,
+      "wrong_alpha": 0,
+      "wrong_material": 0,
+      "rgba_sha256": "98e23a2d397f55bb06c71ec85e1654181df2dddb4f5c28d666bb5aa4bede8544"
+    },
+    "out": {
+      "dirty": 650,
+      "wrong_mask": 0,
+      "wrong_clean": 0,
+      "wrong_alpha": 0,
+      "wrong_material": 0,
+      "rgba_sha256": "98e23a2d397f55bb06c71ec85e1654181df2dddb4f5c28d666bb5aa4bede8544"
+    },
+    "reload": {
+      "dirty": 650,
+      "wrong_mask": 0,
+      "wrong_clean": 0,
+      "wrong_alpha": 0,
+      "wrong_material": 0,
+      "rgba_sha256": "98e23a2d397f55bb06c71ec85e1654181df2dddb4f5c28d666bb5aa4bede8544"
+    }
+  },
+  "right_outside_arm": 0,
+  "right_outside_forearm": 0
+}

@@ -81,7 +81,7 @@ tasks.withType(AbstractArchiveTask).configureEach {
 }
 
 tasks.named('jar', Jar).configure {
-    manifest { attributes('Implementation-Title': 'More Fun Quicksand Reborn', 'Implementation-Version': mod_version) }
+    manifest { attributes('MixinConfigs': 'mfqm.pixel.mixins.json', 'Implementation-Title': 'More Fun Quicksand Reborn', 'Implementation-Version': mod_version) }
     finalizedBy 'reobfJar'
 }
 
