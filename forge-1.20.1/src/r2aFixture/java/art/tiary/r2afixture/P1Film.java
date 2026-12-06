@@ -33,6 +33,12 @@ final class P1Film {
       return;
     }
     add("clear_start", "rinse", 0, false);
+    if (Boolean.getBoolean("mfqm.pixel.bothHands")) {
+      add("right_mud", "right", 0, true);
+      add("both_hands", "left", spec("quicksand").slot() * 16, true);
+      add("hands_held", "out", 0, false);
+      return;
+    }
     for (var spec : CoatingPalette.entries()) {
       if (Boolean.getBoolean("mfqm.pixel.short")
           && !List.of("mud", "soft_quicksand", "mire", "bog", "quicksand", "wax")
