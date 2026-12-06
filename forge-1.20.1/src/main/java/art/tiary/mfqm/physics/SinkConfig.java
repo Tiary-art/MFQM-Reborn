@@ -15,8 +15,11 @@ public final class SinkConfig {
     public static final ForgeConfigSpec.ConfigValue<String> COATING_MODE;
     public static boolean pixelMud() { return SPEC.isLoaded() && COATING_MODE.get().equals("new-prototype"); }
     public static boolean legacyCoating() { return !SPEC.isLoaded() || COATING_MODE.get().equals("legacy"); }
+    public static final ForgeConfigSpec.BooleanValue UNCONFIRMED;
+    public static boolean includeUnconfirmed(){return !SPEC.isLoaded() || UNCONFIRMED.get();}
     static {
         var builder = new ForgeConfigSpec.Builder();
+        UNCONFIRMED = builder.comment("Enable unconfirmed sinking materials in new-prototype mode.").define("coatingIncludeUnconfirmed",true);
         COATING_MODE = builder.comment("Player coating renderer: legacy, new-prototype, or off.")
                 .defineInList("coatingMode","legacy",java.util.Arrays.asList("legacy","new-prototype","off"));
         PLAYER_OXYGEN = builder.comment("Use the separate 300-tick oxygen reservoir for players.")

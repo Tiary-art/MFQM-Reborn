@@ -2,7 +2,6 @@ package art.tiary.mfqm.client.coating;
 
 import art.tiary.mfqm.coating.*;
 import art.tiary.mfqm.physics.SinkConfig;
-import art.tiary.mfqm.registry.ModBlocks;
 import com.mojang.blaze3d.platform.NativeImage;
 import com.mojang.blaze3d.systems.RenderSystem;
 import com.mojang.blaze3d.vertex.PoseStack;
@@ -15,7 +14,6 @@ import net.minecraft.client.renderer.entity.player.PlayerRenderer;
 import net.minecraft.client.renderer.texture.*;
 import net.minecraft.core.*;
 import net.minecraft.resources.ResourceLocation;
-import net.minecraft.util.RandomSource;
 import net.minecraftforge.api.distmarker.Dist;
 import net.minecraftforge.client.event.*;
 import net.minecraftforge.event.entity.EntityLeaveLevelEvent;
@@ -153,41 +151,15 @@ public final class PixelSkin {
         }
         var pixels = im.texture.getPixels();
         pixels.copyFrom(im.base);
-        var state = ModBlocks.MUD.get().defaultBlockState();
-        var model = mc.getBlockRenderer().getBlockModel(state);
-        var faces = new TextureAtlasSprite[6];
-        var tints = new int[6];
-        for (var face : Direction.values()) {
-          var quads = model.getQuads(state, face, RandomSource.create(0));
-          var quad =
-              quads.isEmpty()
-                  ? model.getQuads(state, null, RandomSource.create(0)).stream()
-                      .filter(q -> q.getDirection() == face)
-                      .findFirst()
-                      .orElse(null)
-                  : quads.get(0);
-          faces[face.ordinal()] = quad == null ? model.getParticleIcon() : quad.getSprite();
-          tints[face.ordinal()] =
-              quad != null && quad.isTinted()
-                  ? mc.getBlockColors()
-                      .getColor(state, mc.level, p.blockPosition(), quad.getTintIndex())
-                  : 0xffffff;
+        var brushes = new HashMap<Integer, MaterialBrush>();
+        for (int i = 0; i < mask.length; i++) {
+          int value = mask[i];
+          if (value == 0 || im.base.getPixelRGBA(i % 64, i / 64) >>> 24 == 0) continue;
+          int sample = (value & 2047) - 1;
+          int key = (value >>> 11) * 6 + (sample >>> 8);
+          var brush = brushes.computeIfAbsent(key, unused -> MaterialBrush.resolve(value, p));
+          pixels.setPixelRGBA(i % 64, i / 64, brush.color(sample & 15, (sample >>> 4) & 15));
         }
-        for (int i = 0; i < mask.length; i++)
-          if (mask[i] != 0 && (im.base.getPixelRGBA(i % 64, i / 64) >>> 24) != 0) {
-            int v = mask[i] - 1, f = v >> 8;
-            var sprite = faces[f];
-            int color =
-                sprite.getPixelRGBA(
-                    0,
-                    (v & 15) * sprite.contents().width() / 16,
-                    ((v >> 4) & 15) * sprite.contents().height() / 16);
-            int tint = tints[f];
-            int r = (color & 255) * (tint >> 16 & 255) / 255,
-                g = (color >> 8 & 255) * (tint >> 8 & 255) / 255,
-                b = (color >> 16 & 255) * (tint & 255) / 255;
-            pixels.setPixelRGBA(i % 64, i / 64, 0xff000000 | b << 16 | g << 8 | r);
-          }
         im.texture.upload();
         if (TRACE) uploads++;
       }
@@ -212,8 +184,8 @@ public final class PixelSkin {
     var mask = masks.computeIfAbsent(k, x -> new int[MudContact.SIZE]);
     if (p.reset()) Arrays.fill(mask, 0);
     for (int change : p.values()) {
-      int index = change >>> 12, value = change & 4095;
-      if (MudContact.validUV(index, p.slim()) && value <= 6 * 256) mask[index] = value;
+      int index = change >>> 20, value = change & 0xfffff;
+      if (MudContact.validUV(index, p.slim()) && CoatingPalette.valid(value)) mask[index] = value;
     }
     var im = images.get(k);
     if (im != null) im.changed = true;
@@ -330,7 +302,7 @@ public final class PixelSkin {
         var v = origin.add(xyz.x, xyz.y, xyz.z);
         var pos = BlockPos.containing(v);
         var cell = cells.get(pos);
-        if (cell == null) continue;
+        if (cell == null || !cell.permits(player.getEyeY(), pos)) continue;
         int value = cell.at(v, pos);
         if (value < 0 || (value == 0) == (mask[q.uv()] == 0)) continue;
         hits.add(PixelPackets.Touch.make(q.uv(), pos, v));
