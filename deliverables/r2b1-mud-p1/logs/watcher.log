@@ -1,0 +1,317 @@
+2026-12-06 13:02:20,456 main WARN Advanced terminal features are not available in this environment
+[13:02:20] [main/INFO] [cp.mo.mo.Launcher/MODLAUNCHER]: ModLauncher running: args [--username, MudObserver, --version, 1.20.1, --gameDir, /workspace/p1-watcher, --assetsDir, /workspace/tools/production/assets, --assetIndex, 5, --uuid, 00000000000040008000000000000007, --accessToken, ❄❄❄❄❄❄❄❄, --userType, legacy, --versionType, release, --launchTarget, forgeclient, --fml.forgeVersion, 47.2.0, --fml.mcVersion, 1.20.1, --fml.forgeGroup, net.minecraftforge, --fml.mcpVersion, 20230612.114412, --quickPlayMultiplayer, 127.0.0.1:25596]
+[13:02:21] [main/INFO] [cp.mo.mo.Launcher/MODLAUNCHER]: ModLauncher 10.0.9+10.0.9+main.dcd20f30 starting: java version 17.0.21.1 by Eclipse Adoptium; OS Linux arch amd64 version 6.18.64
+[13:02:21] [main/INFO] [ne.mi.fm.lo.ImmediateWindowHandler/]: ImmediateWindowProvider not loading because splash screen is disabled
+[13:02:21] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.5 Source=union:/workspace/tools/production/libraries/org/spongepowered/mixin/0.8.5/mixin-0.8.5.jar%23140!/ Service=ModLauncher Env=CLIENT
+[13:02:22] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file /workspace/tools/production/libraries/net/minecraftforge/fmlcore/1.20.1-47.2.0/fmlcore-1.20.1-47.2.0.jar is missing mods.toml file
+[13:02:22] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file /workspace/tools/production/libraries/net/minecraftforge/javafmllanguage/1.20.1-47.2.0/javafmllanguage-1.20.1-47.2.0.jar is missing mods.toml file
+[13:02:22] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file /workspace/tools/production/libraries/net/minecraftforge/lowcodelanguage/1.20.1-47.2.0/lowcodelanguage-1.20.1-47.2.0.jar is missing mods.toml file
+[13:02:22] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file /workspace/tools/production/libraries/net/minecraftforge/mclanguage/1.20.1-47.2.0/mclanguage-1.20.1-47.2.0.jar is missing mods.toml file
+[13:02:22] [main/INFO] [ne.mi.fm.lo.mo.JarInJarDependencyLocator/]: No dependencies to load found. Skipping!
+[13:02:25] [main/INFO] [mixin/]: Compatibility level set to JAVA_17
+[13:02:25] [main/INFO] [cp.mo.mo.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgeclient' with arguments [--version, 1.20.1, --gameDir, /workspace/p1-watcher, --assetsDir, /workspace/tools/production/assets, --uuid, 00000000000040008000000000000007, --username, MudObserver, --assetIndex, 5, --accessToken, ❄❄❄❄❄❄❄❄, --userType, legacy, --versionType, release, --quickPlayMultiplayer, 127.0.0.1:25596]
+[13:02:37] [Datafixer Bootstrap/INFO] [mojang/DataFixerBuilder]: 188 Datafixer optimizations took 728 milliseconds
+[13:02:42] [Render thread/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'union:/workspace/tools/production/libraries/net/minecraft/client/1.20.1-20230612.114412/client-1.20.1-20230612.114412-srg.jar%23150!/assets/.mcassetsroot' uses unexpected schema
+[13:02:42] [Render thread/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'union:/workspace/tools/production/libraries/net/minecraft/client/1.20.1-20230612.114412/client-1.20.1-20230612.114412-srg.jar%23150!/data/.mcassetsroot' uses unexpected schema
+[13:02:42] [Render thread/INFO] [mojang/YggdrasilAuthenticationService]: Environment: authHost='https://authserver.mojang.com', accountsHost='https://api.mojang.com', sessionHost='https://sessionserver.mojang.com', servicesHost='https://api.minecraftservices.com', name='PROD'
+[13:02:42] [Render thread/INFO] [minecraft/Minecraft]: Setting user: MudObserver
+[13:02:43] [Render thread/INFO] [minecraft/Minecraft]: Backend library: LWJGL version 3.3.1 build 7
+Failed to create /home/agent/.cache/mesa_shader_cache for shader cache (Read-only file system)---disabling.
+Failed to create /home/agent/.cache/mesa_shader_cache_db for shader cache (Read-only file system)---disabling.
+[13:02:44] [modloading-worker-0/INFO] [ne.mi.co.ForgeMod/FORGEMOD]: Forge mod loading, version 47.2.0, for MC 1.20.1 with MCP 20230612.114412
+[13:02:44] [modloading-worker-0/INFO] [ne.mi.co.MinecraftForge/FORGE]: MinecraftForge v47.2.0 Initialized
+[ALSOFT] (EE) Failed to set real-time priority for thread: Operation not permitted (1)
+Failed to create secure directory (/home/agent/.config/pulse): Read-only file system
+[13:02:47] [Render thread/INFO] [minecraft/ReloadableResourceManager]: Reloading ResourceManager: vanilla, mod_resources
+[13:02:48] [Worker-Main-1/INFO] [ar.ti.mf.MfqmReborn/]: MFQM Task 003 initialized; three server-authoritative core materials, static-evidence approximation
+[13:02:48] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [forge] Starting version check at https://files.minecraftforge.net/net/minecraftforge/forge/promotions_slim.json
+[13:02:48] [Yggdrasil Key Fetcher/ERROR] [mojang/YggdrasilServicesKeyInfo]: Failed to request yggdrasil public key
+com.mojang.authlib.exceptions.AuthenticationUnavailableException: Cannot contact authentication server
+	at com.mojang.authlib.yggdrasil.YggdrasilAuthenticationService.makeRequest(YggdrasilAuthenticationService.java:119) ~[authlib-4.0.43.jar%2378!/:?] {}
+	at com.mojang.authlib.yggdrasil.YggdrasilAuthenticationService.makeRequest(YggdrasilAuthenticationService.java:91) ~[authlib-4.0.43.jar%2378!/:?] {}
+	at com.mojang.authlib.yggdrasil.YggdrasilServicesKeyInfo.fetch(YggdrasilServicesKeyInfo.java:94) ~[authlib-4.0.43.jar%2378!/:?] {}
+	at com.mojang.authlib.yggdrasil.YggdrasilServicesKeyInfo.lambda$get$1(YggdrasilServicesKeyInfo.java:81) ~[authlib-4.0.43.jar%2378!/:?] {}
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539) ~[?:?] {}
+	at java.util.concurrent.FutureTask.runAndReset(FutureTask.java:305) ~[?:?] {}
+	at java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:305) ~[?:?] {}
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136) ~[?:?] {}
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635) ~[?:?] {}
+	at java.lang.Thread.run(Thread.java:840) ~[?:?] {}
+Caused by: java.net.ConnectException: Connection refused
+	at sun.nio.ch.Net.pollConnect(Native Method) ~[?:?] {}
+	at sun.nio.ch.Net.pollConnectNow(Net.java:684) ~[?:?] {}
+	at sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:554) ~[?:?] {}
+	at sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:602) ~[?:?] {}
+	at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:351) ~[?:?] {}
+	at java.net.Socket.connect(Socket.java:633) ~[?:?] {}
+	at sun.security.ssl.SSLSocketImpl.connect(SSLSocketImpl.java:304) ~[?:?] {}
+	at sun.net.NetworkClient.doConnect(NetworkClient.java:178) ~[?:?] {}
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:541) ~[?:?] {}
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:646) ~[?:?] {}
+	at sun.net.www.protocol.https.HttpsClient.<init>(HttpsClient.java:267) ~[?:?] {}
+	at sun.net.www.protocol.https.HttpsClient.New(HttpsClient.java:381) ~[?:?] {}
+	at sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.getNewHttpClient(AbstractDelegateHttpsURLConnection.java:196) ~[?:?] {}
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1310) ~[?:?] {}
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1151) ~[?:?] {}
+	at sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:1080) ~[?:?] {}
+	at sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.connect(AbstractDelegateHttpsURLConnection.java:181) ~[?:?] {}
+	at sun.net.www.protocol.http.HttpURLConnection.getInputStream0(HttpURLConnection.java:1719) ~[?:?] {}
+	at sun.net.www.protocol.http.HttpURLConnection.getInputStream(HttpURLConnection.java:1644) ~[?:?] {}
+	at sun.net.www.protocol.https.HttpsURLConnectionImpl.getInputStream(HttpsURLConnectionImpl.java:224) ~[?:?] {}
+	at com.mojang.authlib.HttpAuthenticationService.performGetRequest(HttpAuthenticationService.java:140) ~[authlib-4.0.43.jar%2378!/:?] {}
+	at com.mojang.authlib.yggdrasil.YggdrasilAuthenticationService.makeRequest(YggdrasilAuthenticationService.java:96) ~[authlib-4.0.43.jar%2378!/:?] {}
+	... 9 more
+[13:02:48] [Worker-Main-1/INFO] [minecraft/UnihexProvider]: Found unifont_all_no_pua-15.0.06.hex, loading
+[13:02:53] [Forge Version Check/WARN] [ne.mi.fm.VersionChecker/]: Failed to process update information
+java.net.ConnectException: null
+	at jdk.internal.net.http.HttpClientImpl.send(HttpClientImpl.java:900) ~[java.net.http:?] {}
+	at jdk.internal.net.http.HttpClientFacade.send(HttpClientFacade.java:133) ~[java.net.http:?] {}
+	at net.minecraftforge.fml.VersionChecker$1.openUrlString(VersionChecker.java:139) ~[fmlcore-1.20.1-47.2.0.jar%23151!/:?] {}
+	at net.minecraftforge.fml.VersionChecker$1.process(VersionChecker.java:177) ~[fmlcore-1.20.1-47.2.0.jar%23151!/:?] {}
+	at java.lang.Iterable.forEach(Iterable.java:75) ~[?:?] {}
+	at net.minecraftforge.fml.VersionChecker$1.run(VersionChecker.java:114) ~[fmlcore-1.20.1-47.2.0.jar%23151!/:?] {}
+Caused by: java.net.ConnectException
+	at jdk.internal.net.http.common.Utils.toConnectException(Utils.java:1107) ~[java.net.http:?] {}
+	at jdk.internal.net.http.PlainHttpConnection.connectAsync(PlainHttpConnection.java:203) ~[java.net.http:?] {}
+	at jdk.internal.net.http.PlainHttpConnection.checkRetryConnect(PlainHttpConnection.java:238) ~[java.net.http:?] {}
+	at jdk.internal.net.http.PlainHttpConnection.lambda$connectAsync$1(PlainHttpConnection.java:214) ~[java.net.http:?] {}
+	at java.util.concurrent.CompletableFuture.uniHandle(CompletableFuture.java:934) ~[?:?] {}
+	at java.util.concurrent.CompletableFuture$UniHandle.tryFire(CompletableFuture.java:911) ~[?:?] {}
+	at java.util.concurrent.CompletableFuture.postComplete(CompletableFuture.java:510) ~[?:?] {}
+	at java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1773) ~[?:?] {}
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136) ~[?:?] {}
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635) ~[?:?] {}
+	at java.lang.Thread.run(Thread.java:840) ~[?:?] {}
+Caused by: java.nio.channels.ClosedChannelException
+	at sun.nio.ch.SocketChannelImpl.ensureOpen(SocketChannelImpl.java:195) ~[?:?] {}
+	at sun.nio.ch.SocketChannelImpl.beginConnect(SocketChannelImpl.java:760) ~[?:?] {}
+	at sun.nio.ch.SocketChannelImpl.connect(SocketChannelImpl.java:848) ~[?:?] {}
+	at jdk.internal.net.http.PlainHttpConnection.lambda$connectAsync$0(PlainHttpConnection.java:187) ~[java.net.http:?] {}
+	at java.security.AccessController.doPrivileged(AccessController.java:569) ~[?:?] {}
+	at jdk.internal.net.http.PlainHttpConnection.connectAsync(PlainHttpConnection.java:189) ~[java.net.http:?] {}
+	at jdk.internal.net.http.PlainHttpConnection.checkRetryConnect(PlainHttpConnection.java:238) ~[java.net.http:?] {}
+	at jdk.internal.net.http.PlainHttpConnection.lambda$connectAsync$1(PlainHttpConnection.java:214) ~[java.net.http:?] {}
+	at java.util.concurrent.CompletableFuture.uniHandle(CompletableFuture.java:934) ~[?:?] {}
+	at java.util.concurrent.CompletableFuture$UniHandle.tryFire(CompletableFuture.java:911) ~[?:?] {}
+	at java.util.concurrent.CompletableFuture.postComplete(CompletableFuture.java:510) ~[?:?] {}
+	at java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1773) ~[?:?] {}
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136) ~[?:?] {}
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635) ~[?:?] {}
+	at java.lang.Thread.run(Thread.java:840) ~[?:?] {}
+[13:02:56] [Worker-Main-1/INFO] [ar.ti.mf.MfqmReborn/]: MFQM client boundary initialized; using vanilla block models/textures
+[13:02:59] [Render thread/WARN] [minecraft/SoundEngine]: Missing sound for event: minecraft:item.goat_horn.play
+[13:02:59] [Render thread/WARN] [minecraft/SoundEngine]: Missing sound for event: minecraft:entity.goat.screaming.horn_break
+ALSA lib confmisc.c:855:(parse_card) cannot find card '0'
+ALSA lib conf.c:5205:(_snd_config_evaluate) function snd_func_card_inum returned error: No such file or directory
+ALSA lib confmisc.c:422:(snd_func_concat) error evaluating strings
+ALSA lib conf.c:5205:(_snd_config_evaluate) function snd_func_concat returned error: No such file or directory
+ALSA lib confmisc.c:1342:(snd_func_refer) error evaluating name
+ALSA lib conf.c:5205:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+ALSA lib conf.c:5728:(snd_config_expand) Evaluate error: No such file or directory
+ALSA lib pcm.c:2722:(snd_pcm_open_noupdate) Unknown PCM default
+ALSA lib confmisc.c:855:(parse_card) cannot find card '0'
+ALSA lib conf.c:5205:(_snd_config_evaluate) function snd_func_card_inum returned error: No such file or directory
+ALSA lib confmisc.c:422:(snd_func_concat) error evaluating strings
+ALSA lib conf.c:5205:(_snd_config_evaluate) function snd_func_concat returned error: No such file or directory
+ALSA lib confmisc.c:1342:(snd_func_refer) error evaluating name
+ALSA lib conf.c:5205:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+ALSA lib conf.c:5728:(snd_config_expand) Evaluate error: No such file or directory
+ALSA lib pcm.c:2722:(snd_pcm_open_noupdate) Unknown PCM default
+[13:02:59] [Render thread/ERROR] [minecraft/SoundEngine]: Error starting SoundSystem. Turning off sounds & music
+java.lang.IllegalStateException: Failed to open OpenAL device
+	at com.mojang.blaze3d.audio.Library.m_193472_(Library.java:283) ~[client-1.20.1-20230612.114412-srg.jar%23150!/:?] {re:classloading}
+	at com.mojang.blaze3d.audio.Library.m_231084_(Library.java:153) ~[client-1.20.1-20230612.114412-srg.jar%23150!/:?] {re:classloading}
+	at net.minecraft.client.sounds.SoundEngine.m_120323_(SoundEngine.java:104) ~[client-1.20.1-20230612.114412-srg.jar%23150!/:?] {re:classloading,pl:accesstransformer:B,pl:runtimedistcleaner:A}
+	at net.minecraft.client.sounds.SoundEngine.m_120239_(SoundEngine.java:96) ~[client-1.20.1-20230612.114412-srg.jar%23150!/:?] {re:classloading,pl:accesstransformer:B,pl:runtimedistcleaner:A}
+	at net.minecraft.client.sounds.SoundManager.m_5787_(SoundManager.java:125) ~[client-1.20.1-20230612.114412-srg.jar%23150!/:?] {re:classloading}
+	at net.minecraft.client.sounds.SoundManager.m_5787_(SoundManager.java:40) ~[client-1.20.1-20230612.114412-srg.jar%23150!/:?] {re:classloading}
+	at net.minecraft.server.packs.resources.SimplePreparableReloadListener.m_10789_(SimplePreparableReloadListener.java:13) ~[client-1.20.1-20230612.114412-srg.jar%23150!/:?] {re:classloading}
+	at java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:718) ~[?:?] {}
+	at java.util.concurrent.CompletableFuture$Completion.run(CompletableFuture.java:482) ~[?:?] {}
+	at net.minecraft.server.packs.resources.SimpleReloadInstance.m_143940_(SimpleReloadInstance.java:69) ~[client-1.20.1-20230612.114412-srg.jar%23150!/:?] {re:classloading}
+	at net.minecraft.util.thread.BlockableEventLoop.m_6367_(BlockableEventLoop.java:156) ~[client-1.20.1-20230612.114412-srg.jar%23150!/:?] {re:classloading,pl:accesstransformer:B}
+	at net.minecraft.util.thread.ReentrantBlockableEventLoop.m_6367_(ReentrantBlockableEventLoop.java:23) ~[client-1.20.1-20230612.114412-srg.jar%23150!/:?] {re:classloading}
+	at net.minecraft.util.thread.BlockableEventLoop.m_7245_(BlockableEventLoop.java:130) ~[client-1.20.1-20230612.114412-srg.jar%23150!/:?] {re:classloading,pl:accesstransformer:B}
+	at net.minecraft.util.thread.BlockableEventLoop.m_18699_(BlockableEventLoop.java:115) ~[client-1.20.1-20230612.114412-srg.jar%23150!/:?] {re:classloading,pl:accesstransformer:B}
+	at net.minecraft.client.Minecraft.m_91383_(Minecraft.java:1106) ~[client-1.20.1-20230612.114412-srg.jar%23150!/:?] {re:classloading,pl:accesstransformer:B,pl:runtimedistcleaner:A}
+	at net.minecraft.client.Minecraft.m_91374_(Minecraft.java:718) ~[client-1.20.1-20230612.114412-srg.jar%23150!/:?] {re:classloading,pl:accesstransformer:B,pl:runtimedistcleaner:A}
+	at net.minecraft.client.main.Main.main(Main.java:218) ~[1.20.1.jar:?] {re:classloading,pl:runtimedistcleaner:A}
+	at jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:?] {}
+	at jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[?:?] {}
+	at jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[?:?] {}
+	at java.lang.reflect.Method.invoke(Method.java:569) ~[?:?] {}
+	at net.minecraftforge.fml.loading.targets.CommonLaunchHandler.runTarget(CommonLaunchHandler.java:111) ~[fmlloader-1.20.1-47.2.0.jar:?] {}
+	at net.minecraftforge.fml.loading.targets.CommonLaunchHandler.clientService(CommonLaunchHandler.java:99) ~[fmlloader-1.20.1-47.2.0.jar:?] {}
+	at net.minecraftforge.fml.loading.targets.CommonClientLaunchHandler.lambda$makeService$0(CommonClientLaunchHandler.java:25) ~[fmlloader-1.20.1-47.2.0.jar:?] {}
+	at cpw.mods.modlauncher.LaunchServiceHandlerDecorator.launch(LaunchServiceHandlerDecorator.java:30) ~[modlauncher-10.0.9.jar:?] {}
+	at cpw.mods.modlauncher.LaunchServiceHandler.launch(LaunchServiceHandler.java:53) ~[modlauncher-10.0.9.jar:?] {}
+	at cpw.mods.modlauncher.LaunchServiceHandler.launch(LaunchServiceHandler.java:71) ~[modlauncher-10.0.9.jar:?] {}
+	at cpw.mods.modlauncher.Launcher.run(Launcher.java:108) ~[modlauncher-10.0.9.jar:?] {}
+	at cpw.mods.modlauncher.Launcher.main(Launcher.java:78) ~[modlauncher-10.0.9.jar:?] {}
+	at cpw.mods.modlauncher.BootstrapLaunchConsumer.accept(BootstrapLaunchConsumer.java:26) ~[modlauncher-10.0.9.jar:?] {}
+	at cpw.mods.modlauncher.BootstrapLaunchConsumer.accept(BootstrapLaunchConsumer.java:23) ~[modlauncher-10.0.9.jar:?] {}
+	at cpw.mods.bootstraplauncher.BootstrapLauncher.main(BootstrapLauncher.java:141) ~[bootstraplauncher-1.1.2.jar:?] {}
+[13:03:00] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 1024x512x4 minecraft:textures/atlas/blocks.png-atlas
+[13:03:00] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 256x256x4 minecraft:textures/atlas/signs.png-atlas
+[13:03:00] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x512x4 minecraft:textures/atlas/shield_patterns.png-atlas
+[13:03:00] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x512x4 minecraft:textures/atlas/banner_patterns.png-atlas
+[13:03:00] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 1024x1024x4 minecraft:textures/atlas/armor_trims.png-atlas
+[13:03:00] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 128x64x4 minecraft:textures/atlas/decorated_pot.png-atlas
+[13:03:00] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 256x256x4 minecraft:textures/atlas/chest.png-atlas
+[13:03:00] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x256x4 minecraft:textures/atlas/shulker_boxes.png-atlas
+[13:03:00] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x256x4 minecraft:textures/atlas/beds.png-atlas
+[13:03:01] [Render thread/WARN] [minecraft/ShaderInstance]: Shader rendertype_entity_translucent_emissive could not find sampler named Sampler2 in the specified shader program.
+[13:03:01] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 256x256x0 minecraft:textures/atlas/particles.png-atlas
+[13:03:01] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 256x256x0 minecraft:textures/atlas/paintings.png-atlas
+[13:03:01] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 128x128x0 minecraft:textures/atlas/mob_effects.png-atlas
+[13:03:02] [Render thread/INFO] [minecraft/ConnectScreen]: Connecting to 127.0.0.1, 25596
+[13:03:12] [Netty Epoll Client IO #0/INFO] [ne.mi.ne.NetworkHooks/]: Connected to a modded server.
+[13:03:16] [Render thread/WARN] [minecraft/ClientPacketListener]: Ignoring chat session from MudObserver due to missing Services public key
+[13:03:16] [Render thread/INFO] [minecraft/AdvancementList]: Loaded 2 advancements
+[13:03:17] [Worker-Main-1/WARN] [mojang/YggdrasilMinecraftSessionService]: Couldn't look up profile properties for com.mojang.authlib.GameProfile@3ef6e98d[id=97395911-05b0-335b-b0a1-5eb86b8bd50e,name=MudObserver,properties={},legacy=false]
+com.mojang.authlib.exceptions.AuthenticationUnavailableException: Cannot contact authentication server
+	at com.mojang.authlib.yggdrasil.YggdrasilAuthenticationService.makeRequest(YggdrasilAuthenticationService.java:119) ~[authlib-4.0.43.jar%2378!/:?] {}
+	at com.mojang.authlib.yggdrasil.YggdrasilAuthenticationService.makeRequest(YggdrasilAuthenticationService.java:91) ~[authlib-4.0.43.jar%2378!/:?] {}
+	at com.mojang.authlib.yggdrasil.YggdrasilMinecraftSessionService.fillGameProfile(YggdrasilMinecraftSessionService.java:175) ~[authlib-4.0.43.jar%2378!/:?] {}
+	at com.mojang.authlib.yggdrasil.YggdrasilMinecraftSessionService.fillProfileProperties(YggdrasilMinecraftSessionService.java:152) ~[authlib-4.0.43.jar%2378!/:?] {}
+	at net.minecraft.client.resources.SkinManager.m_118821_(SkinManager.java:110) ~[client-1.20.1-20230612.114412-srg.jar%23150!/:?] {re:classloading}
+	at java.util.concurrent.ForkJoinTask$RunnableExecuteAction.exec(ForkJoinTask.java:1395) ~[?:?] {}
+	at java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:373) ~[?:?] {}
+	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1182) ~[?:?] {}
+	at java.util.concurrent.ForkJoinPool.scan(ForkJoinPool.java:1655) ~[?:?] {}
+	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1622) ~[?:?] {}
+	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:165) ~[?:?] {}
+Caused by: java.net.ConnectException: Connection refused
+	at sun.nio.ch.Net.pollConnect(Native Method) ~[?:?] {}
+	at sun.nio.ch.Net.pollConnectNow(Net.java:684) ~[?:?] {}
+	at sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:554) ~[?:?] {}
+	at sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:602) ~[?:?] {}
+	at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:351) ~[?:?] {}
+	at java.net.Socket.connect(Socket.java:633) ~[?:?] {}
+	at sun.security.ssl.SSLSocketImpl.connect(SSLSocketImpl.java:304) ~[?:?] {}
+	at sun.net.NetworkClient.doConnect(NetworkClient.java:178) ~[?:?] {}
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:541) ~[?:?] {}
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:646) ~[?:?] {}
+	at sun.net.www.protocol.https.HttpsClient.<init>(HttpsClient.java:267) ~[?:?] {}
+	at sun.net.www.protocol.https.HttpsClient.New(HttpsClient.java:381) ~[?:?] {}
+	at sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.getNewHttpClient(AbstractDelegateHttpsURLConnection.java:196) ~[?:?] {}
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1310) ~[?:?] {}
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1151) ~[?:?] {}
+	at sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:1080) ~[?:?] {}
+	at sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.connect(AbstractDelegateHttpsURLConnection.java:181) ~[?:?] {}
+	at sun.net.www.protocol.http.HttpURLConnection.getInputStream0(HttpURLConnection.java:1719) ~[?:?] {}
+	at sun.net.www.protocol.http.HttpURLConnection.getInputStream(HttpURLConnection.java:1644) ~[?:?] {}
+	at sun.net.www.protocol.https.HttpsURLConnectionImpl.getInputStream(HttpsURLConnectionImpl.java:224) ~[?:?] {}
+	at com.mojang.authlib.HttpAuthenticationService.performGetRequest(HttpAuthenticationService.java:140) ~[authlib-4.0.43.jar%2378!/:?] {}
+	at com.mojang.authlib.yggdrasil.YggdrasilAuthenticationService.makeRequest(YggdrasilAuthenticationService.java:96) ~[authlib-4.0.43.jar%2378!/:?] {}
+	... 10 more
+[13:03:23] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] R2Audit joined the game
+[13:03:23] [Render thread/WARN] [minecraft/ClientPacketListener]: Ignoring chat session from R2Audit due to missing Services public key
+[13:03:24] [Render thread/INFO] [ar.ti.r2.PixelFilm/]: PIXEL_OBSERVER f1716f4d-1027-3b35-b6a9-0c216fc41bb0 dirty=0 hash=1742602241 self=0 skin=minecraft:textures/entity/player/slim/sunny.png broad=60 surface=0 nanos=0 uploads=0 allocated=0 released=0 legacyDraws=0
+[13:03:24] [Worker-Main-1/WARN] [mojang/YggdrasilMinecraftSessionService]: Couldn't look up profile properties for com.mojang.authlib.GameProfile@63a544f3[id=f1716f4d-1027-3b35-b6a9-0c216fc41bb0,name=R2Audit,properties={},legacy=false]
+com.mojang.authlib.exceptions.AuthenticationUnavailableException: Cannot contact authentication server
+	at com.mojang.authlib.yggdrasil.YggdrasilAuthenticationService.makeRequest(YggdrasilAuthenticationService.java:119) ~[authlib-4.0.43.jar%2378!/:?] {}
+	at com.mojang.authlib.yggdrasil.YggdrasilAuthenticationService.makeRequest(YggdrasilAuthenticationService.java:91) ~[authlib-4.0.43.jar%2378!/:?] {}
+	at com.mojang.authlib.yggdrasil.YggdrasilMinecraftSessionService.fillGameProfile(YggdrasilMinecraftSessionService.java:175) ~[authlib-4.0.43.jar%2378!/:?] {}
+	at com.mojang.authlib.yggdrasil.YggdrasilMinecraftSessionService.fillProfileProperties(YggdrasilMinecraftSessionService.java:152) ~[authlib-4.0.43.jar%2378!/:?] {}
+	at net.minecraft.client.resources.SkinManager.m_118821_(SkinManager.java:110) ~[client-1.20.1-20230612.114412-srg.jar%23150!/:?] {re:classloading}
+	at java.util.concurrent.ForkJoinTask$RunnableExecuteAction.exec(ForkJoinTask.java:1395) ~[?:?] {}
+	at java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:373) ~[?:?] {}
+	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1182) ~[?:?] {}
+	at java.util.concurrent.ForkJoinPool.scan(ForkJoinPool.java:1655) ~[?:?] {}
+	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1622) ~[?:?] {}
+	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:165) ~[?:?] {}
+Caused by: java.net.ConnectException: Connection refused
+	at sun.nio.ch.Net.pollConnect(Native Method) ~[?:?] {}
+	at sun.nio.ch.Net.pollConnectNow(Net.java:684) ~[?:?] {}
+	at sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:554) ~[?:?] {}
+	at sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:602) ~[?:?] {}
+	at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:351) ~[?:?] {}
+	at java.net.Socket.connect(Socket.java:633) ~[?:?] {}
+	at sun.security.ssl.SSLSocketImpl.connect(SSLSocketImpl.java:304) ~[?:?] {}
+	at sun.net.NetworkClient.doConnect(NetworkClient.java:178) ~[?:?] {}
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:541) ~[?:?] {}
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:646) ~[?:?] {}
+	at sun.net.www.protocol.https.HttpsClient.<init>(HttpsClient.java:267) ~[?:?] {}
+	at sun.net.www.protocol.https.HttpsClient.New(HttpsClient.java:381) ~[?:?] {}
+	at sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.getNewHttpClient(AbstractDelegateHttpsURLConnection.java:196) ~[?:?] {}
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1310) ~[?:?] {}
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1151) ~[?:?] {}
+	at sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:1080) ~[?:?] {}
+	at sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.connect(AbstractDelegateHttpsURLConnection.java:181) ~[?:?] {}
+	at sun.net.www.protocol.http.HttpURLConnection.getInputStream0(HttpURLConnection.java:1719) ~[?:?] {}
+	at sun.net.www.protocol.http.HttpURLConnection.getInputStream(HttpURLConnection.java:1644) ~[?:?] {}
+	at sun.net.www.protocol.https.HttpsURLConnectionImpl.getInputStream(HttpsURLConnectionImpl.java:224) ~[?:?] {}
+	at com.mojang.authlib.HttpAuthenticationService.performGetRequest(HttpAuthenticationService.java:140) ~[authlib-4.0.43.jar%2378!/:?] {}
+	at com.mojang.authlib.yggdrasil.YggdrasilAuthenticationService.makeRequest(YggdrasilAuthenticationService.java:96) ~[authlib-4.0.43.jar%2378!/:?] {}
+	... 10 more
+[13:03:24] [Render thread/INFO] [ar.ti.r2.PixelFilm/]: PIXEL_OBSERVER f1716f4d-1027-3b35-b6a9-0c216fc41bb0 dirty=0 hash=1742602241 self=0 skin=minecraft:textures/entity/player/slim/sunny.png broad=62 surface=0 nanos=0 uploads=0 allocated=0 released=0 legacyDraws=0
+[13:03:25] [Render thread/INFO] [ar.ti.r2.PixelFilm/]: PIXEL_OBSERVER f1716f4d-1027-3b35-b6a9-0c216fc41bb0 dirty=0 hash=1742602241 self=0 skin=minecraft:textures/entity/player/slim/sunny.png broad=70 surface=0 nanos=0 uploads=0 allocated=0 released=0 legacyDraws=0
+[13:03:26] [Render thread/INFO] [ar.ti.r2.PixelFilm/]: PIXEL_OBSERVER f1716f4d-1027-3b35-b6a9-0c216fc41bb0 dirty=0 hash=1742602241 self=0 skin=minecraft:textures/entity/player/slim/sunny.png broad=79 surface=0 nanos=0 uploads=0 allocated=0 released=0 legacyDraws=0
+[13:03:26] [Render thread/INFO] [ar.ti.r2.PixelFilm/]: PIXEL_OBSERVER f1716f4d-1027-3b35-b6a9-0c216fc41bb0 dirty=0 hash=1742602241 self=0 skin=minecraft:textures/entity/player/slim/sunny.png broad=90 surface=0 nanos=0 uploads=0 allocated=0 released=0 legacyDraws=0
+[13:03:27] [Render thread/INFO] [ar.ti.r2.PixelFilm/]: PIXEL_OBSERVER f1716f4d-1027-3b35-b6a9-0c216fc41bb0 dirty=0 hash=1742602241 self=0 skin=minecraft:textures/entity/player/slim/sunny.png broad=101 surface=0 nanos=0 uploads=0 allocated=0 released=0 legacyDraws=0
+[13:03:28] [Render thread/INFO] [ar.ti.r2.PixelFilm/]: PIXEL_OBSERVER f1716f4d-1027-3b35-b6a9-0c216fc41bb0 dirty=0 hash=1742602241 self=0 skin=minecraft:textures/entity/player/slim/sunny.png broad=108 surface=0 nanos=0 uploads=0 allocated=0 released=0 legacyDraws=0
+[13:03:29] [Render thread/INFO] [ar.ti.r2.PixelFilm/]: PIXEL_OBSERVER f1716f4d-1027-3b35-b6a9-0c216fc41bb0 dirty=0 hash=1742602241 self=0 skin=minecraft:textures/entity/player/slim/sunny.png broad=112 surface=0 nanos=0 uploads=0 allocated=0 released=0 legacyDraws=0
+[13:03:29] [Render thread/INFO] [ar.ti.r2.PixelFilm/]: PIXEL_OBSERVER f1716f4d-1027-3b35-b6a9-0c216fc41bb0 dirty=0 hash=1742602241 self=0 skin=minecraft:textures/entity/player/slim/sunny.png broad=112 surface=0 nanos=0 uploads=0 allocated=0 released=0 legacyDraws=0
+[13:03:30] [Render thread/INFO] [ar.ti.r2.PixelFilm/]: PIXEL_OBSERVER f1716f4d-1027-3b35-b6a9-0c216fc41bb0 dirty=0 hash=1742602241 self=0 skin=minecraft:textures/entity/player/slim/sunny.png broad=112 surface=0 nanos=0 uploads=0 allocated=0 released=0 legacyDraws=0
+[13:03:31] [Render thread/INFO] [ar.ti.r2.PixelFilm/]: PIXEL_OBSERVER f1716f4d-1027-3b35-b6a9-0c216fc41bb0 dirty=0 hash=1742602241 self=0 skin=minecraft:textures/entity/player/slim/sunny.png broad=112 surface=0 nanos=0 uploads=0 allocated=0 released=0 legacyDraws=0
+[13:03:32] [Render thread/INFO] [ar.ti.r2.PixelFilm/]: PIXEL_OBSERVER f1716f4d-1027-3b35-b6a9-0c216fc41bb0 dirty=0 hash=1742602241 self=0 skin=minecraft:textures/entity/player/slim/sunny.png broad=112 surface=0 nanos=0 uploads=0 allocated=0 released=0 legacyDraws=0
+[13:03:32] [Render thread/INFO] [ar.ti.r2.PixelFilm/]: PIXEL_OBSERVER f1716f4d-1027-3b35-b6a9-0c216fc41bb0 dirty=62 hash=2040612264 self=0 skin=mfqm:pixel_skin/f1716f4d-1027-3b35-b6a9-0c216fc41bb0/slim broad=112 surface=0 nanos=0 uploads=1 allocated=1 released=0 legacyDraws=0
+[13:03:33] [Render thread/INFO] [ar.ti.r2.PixelFilm/]: PIXEL_OBSERVER f1716f4d-1027-3b35-b6a9-0c216fc41bb0 dirty=0 hash=1742602241 self=0 skin=minecraft:textures/entity/player/slim/sunny.png broad=112 surface=0 nanos=0 uploads=1 allocated=1 released=0 legacyDraws=0
+[13:03:34] [Render thread/INFO] [ar.ti.r2.PixelFilm/]: PIXEL_OBSERVER f1716f4d-1027-3b35-b6a9-0c216fc41bb0 dirty=0 hash=1742602241 self=0 skin=minecraft:textures/entity/player/slim/sunny.png broad=112 surface=0 nanos=0 uploads=1 allocated=1 released=0 legacyDraws=0
+[13:03:35] [Render thread/INFO] [ar.ti.r2.PixelFilm/]: PIXEL_OBSERVER f1716f4d-1027-3b35-b6a9-0c216fc41bb0 dirty=45 hash=-1276186453 self=0 skin=mfqm:pixel_skin/f1716f4d-1027-3b35-b6a9-0c216fc41bb0/slim broad=112 surface=0 nanos=0 uploads=2 allocated=1 released=0 legacyDraws=0
+[13:03:35] [Render thread/INFO] [ar.ti.r2.PixelFilm/]: PIXEL_OBSERVER f1716f4d-1027-3b35-b6a9-0c216fc41bb0 dirty=48 hash=-2101655908 self=0 skin=mfqm:pixel_skin/f1716f4d-1027-3b35-b6a9-0c216fc41bb0/slim broad=112 surface=0 nanos=0 uploads=5 allocated=1 released=0 legacyDraws=0
+[13:03:36] [Render thread/INFO] [ar.ti.r2.PixelFilm/]: PIXEL_OBSERVER f1716f4d-1027-3b35-b6a9-0c216fc41bb0 dirty=0 hash=1742602241 self=0 skin=minecraft:textures/entity/player/slim/sunny.png broad=112 surface=0 nanos=0 uploads=5 allocated=1 released=0 legacyDraws=0
+[13:03:37] [Render thread/INFO] [ar.ti.r2.PixelFilm/]: PIXEL_OBSERVER f1716f4d-1027-3b35-b6a9-0c216fc41bb0 dirty=0 hash=1742602241 self=0 skin=minecraft:textures/entity/player/slim/sunny.png broad=112 surface=0 nanos=0 uploads=5 allocated=1 released=0 legacyDraws=0
+[13:03:38] [Render thread/INFO] [ar.ti.r2.PixelFilm/]: PIXEL_OBSERVER f1716f4d-1027-3b35-b6a9-0c216fc41bb0 dirty=44 hash=1113263689 self=0 skin=mfqm:pixel_skin/f1716f4d-1027-3b35-b6a9-0c216fc41bb0/slim broad=112 surface=0 nanos=0 uploads=6 allocated=1 released=0 legacyDraws=0
+[13:03:38] [Render thread/INFO] [ar.ti.r2.PixelFilm/]: PIXEL_OBSERVER f1716f4d-1027-3b35-b6a9-0c216fc41bb0 dirty=44 hash=1113263689 self=0 skin=mfqm:pixel_skin/f1716f4d-1027-3b35-b6a9-0c216fc41bb0/slim broad=112 surface=0 nanos=0 uploads=6 allocated=1 released=0 legacyDraws=0
+[13:03:39] [Render thread/INFO] [ar.ti.r2.PixelFilm/]: PIXEL_OBSERVER f1716f4d-1027-3b35-b6a9-0c216fc41bb0 dirty=0 hash=1742602241 self=0 skin=minecraft:textures/entity/player/slim/sunny.png broad=112 surface=0 nanos=0 uploads=6 allocated=1 released=0 legacyDraws=0
+[13:03:40] [Render thread/INFO] [ar.ti.r2.PixelFilm/]: PIXEL_OBSERVER f1716f4d-1027-3b35-b6a9-0c216fc41bb0 dirty=67 hash=969911932 self=0 skin=mfqm:pixel_skin/f1716f4d-1027-3b35-b6a9-0c216fc41bb0/slim broad=112 surface=0 nanos=0 uploads=7 allocated=1 released=0 legacyDraws=0
+[13:03:41] [Render thread/INFO] [ar.ti.r2.PixelFilm/]: PIXEL_OBSERVER f1716f4d-1027-3b35-b6a9-0c216fc41bb0 dirty=91 hash=1245081338 self=0 skin=mfqm:pixel_skin/f1716f4d-1027-3b35-b6a9-0c216fc41bb0/slim broad=112 surface=0 nanos=0 uploads=14 allocated=1 released=0 legacyDraws=0
+[13:03:41] [Render thread/INFO] [ar.ti.r2.PixelFilm/]: PIXEL_OBSERVER f1716f4d-1027-3b35-b6a9-0c216fc41bb0 dirty=0 hash=1742602241 self=0 skin=minecraft:textures/entity/player/slim/sunny.png broad=112 surface=0 nanos=0 uploads=16 allocated=1 released=0 legacyDraws=0
+[13:03:42] [Render thread/INFO] [ar.ti.r2.PixelFilm/]: PIXEL_OBSERVER f1716f4d-1027-3b35-b6a9-0c216fc41bb0 dirty=0 hash=1742602241 self=0 skin=minecraft:textures/entity/player/slim/sunny.png broad=112 surface=0 nanos=0 uploads=16 allocated=1 released=0 legacyDraws=0
+[13:03:43] [Render thread/INFO] [ar.ti.r2.PixelFilm/]: PIXEL_OBSERVER f1716f4d-1027-3b35-b6a9-0c216fc41bb0 dirty=62 hash=-1352195937 self=0 skin=mfqm:pixel_skin/f1716f4d-1027-3b35-b6a9-0c216fc41bb0/slim broad=112 surface=0 nanos=0 uploads=17 allocated=1 released=0 legacyDraws=0
+[13:03:44] [Render thread/INFO] [ar.ti.r2.PixelFilm/]: PIXEL_OBSERVER f1716f4d-1027-3b35-b6a9-0c216fc41bb0 dirty=66 hash=1077506589 self=0 skin=mfqm:pixel_skin/f1716f4d-1027-3b35-b6a9-0c216fc41bb0/slim broad=112 surface=0 nanos=0 uploads=18 allocated=1 released=0 legacyDraws=0
+[13:03:44] [Render thread/INFO] [ar.ti.r2.PixelFilm/]: PIXEL_OBSERVER f1716f4d-1027-3b35-b6a9-0c216fc41bb0 dirty=0 hash=1742602241 self=0 skin=minecraft:textures/entity/player/slim/sunny.png broad=112 surface=0 nanos=0 uploads=22 allocated=1 released=0 legacyDraws=0
+[13:03:45] [Render thread/INFO] [ar.ti.r2.PixelFilm/]: PIXEL_OBSERVER f1716f4d-1027-3b35-b6a9-0c216fc41bb0 dirty=0 hash=1742602241 self=0 skin=minecraft:textures/entity/player/slim/sunny.png broad=112 surface=0 nanos=0 uploads=22 allocated=1 released=0 legacyDraws=0
+[13:03:46] [Render thread/INFO] [ar.ti.r2.PixelFilm/]: PIXEL_OBSERVER f1716f4d-1027-3b35-b6a9-0c216fc41bb0 dirty=62 hash=1986698016 self=0 skin=mfqm:pixel_skin/f1716f4d-1027-3b35-b6a9-0c216fc41bb0/slim broad=112 surface=0 nanos=0 uploads=23 allocated=1 released=0 legacyDraws=0
+[13:03:47] [Render thread/INFO] [ar.ti.r2.PixelFilm/]: PIXEL_OBSERVER f1716f4d-1027-3b35-b6a9-0c216fc41bb0 dirty=62 hash=1986698016 self=0 skin=mfqm:pixel_skin/f1716f4d-1027-3b35-b6a9-0c216fc41bb0/slim broad=112 surface=0 nanos=0 uploads=23 allocated=1 released=0 legacyDraws=0
+[13:03:47] [Render thread/INFO] [ar.ti.r2.PixelFilm/]: PIXEL_OBSERVER f1716f4d-1027-3b35-b6a9-0c216fc41bb0 dirty=0 hash=1742602241 self=0 skin=minecraft:textures/entity/player/slim/sunny.png broad=112 surface=0 nanos=0 uploads=23 allocated=1 released=0 legacyDraws=0
+[13:03:48] [Render thread/INFO] [ar.ti.r2.PixelFilm/]: PIXEL_OBSERVER f1716f4d-1027-3b35-b6a9-0c216fc41bb0 dirty=0 hash=1742602241 self=0 skin=minecraft:textures/entity/player/slim/sunny.png broad=112 surface=0 nanos=0 uploads=23 allocated=1 released=0 legacyDraws=0
+[13:03:49] [Render thread/INFO] [ar.ti.r2.PixelFilm/]: PIXEL_OBSERVER f1716f4d-1027-3b35-b6a9-0c216fc41bb0 dirty=78 hash=1596917541 self=0 skin=mfqm:pixel_skin/f1716f4d-1027-3b35-b6a9-0c216fc41bb0/slim broad=112 surface=0 nanos=0 uploads=24 allocated=1 released=0 legacyDraws=0
+[13:03:50] [Render thread/INFO] [ar.ti.r2.PixelFilm/]: PIXEL_OBSERVER f1716f4d-1027-3b35-b6a9-0c216fc41bb0 dirty=78 hash=1596917541 self=0 skin=mfqm:pixel_skin/f1716f4d-1027-3b35-b6a9-0c216fc41bb0/slim broad=112 surface=0 nanos=0 uploads=24 allocated=1 released=0 legacyDraws=0
+[13:03:50] [Render thread/INFO] [ar.ti.r2.PixelFilm/]: PIXEL_OBSERVER f1716f4d-1027-3b35-b6a9-0c216fc41bb0 dirty=0 hash=1742602241 self=0 skin=minecraft:textures/entity/player/slim/sunny.png broad=112 surface=0 nanos=0 uploads=24 allocated=1 released=0 legacyDraws=0
+[13:03:51] [Render thread/INFO] [ar.ti.r2.PixelFilm/]: PIXEL_OBSERVER f1716f4d-1027-3b35-b6a9-0c216fc41bb0 dirty=0 hash=1742602241 self=0 skin=minecraft:textures/entity/player/slim/sunny.png broad=112 surface=0 nanos=0 uploads=24 allocated=1 released=0 legacyDraws=0
+[13:03:52] [Render thread/INFO] [ar.ti.r2.PixelFilm/]: PIXEL_OBSERVER f1716f4d-1027-3b35-b6a9-0c216fc41bb0 dirty=32 hash=-1592167350 self=0 skin=mfqm:pixel_skin/f1716f4d-1027-3b35-b6a9-0c216fc41bb0/slim broad=112 surface=0 nanos=0 uploads=25 allocated=1 released=0 legacyDraws=0
+[13:03:53] [Render thread/INFO] [ar.ti.r2.PixelFilm/]: PIXEL_OBSERVER f1716f4d-1027-3b35-b6a9-0c216fc41bb0 dirty=32 hash=-1592167350 self=0 skin=mfqm:pixel_skin/f1716f4d-1027-3b35-b6a9-0c216fc41bb0/slim broad=112 surface=0 nanos=0 uploads=25 allocated=1 released=0 legacyDraws=0
+[13:03:53] [Render thread/INFO] [ar.ti.r2.PixelFilm/]: PIXEL_OBSERVER f1716f4d-1027-3b35-b6a9-0c216fc41bb0 dirty=94 hash=872612484 self=0 skin=mfqm:pixel_skin/f1716f4d-1027-3b35-b6a9-0c216fc41bb0/slim broad=112 surface=0 nanos=0 uploads=26 allocated=1 released=0 legacyDraws=0
+[13:03:54] [Render thread/INFO] [ar.ti.r2.PixelFilm/]: PIXEL_OBSERVER f1716f4d-1027-3b35-b6a9-0c216fc41bb0 dirty=98 hash=2064115925 self=0 skin=mfqm:pixel_skin/f1716f4d-1027-3b35-b6a9-0c216fc41bb0/slim broad=112 surface=0 nanos=0 uploads=27 allocated=1 released=0 legacyDraws=0
+[13:03:55] [Render thread/INFO] [ar.ti.r2.PixelFilm/]: PIXEL_OBSERVER f1716f4d-1027-3b35-b6a9-0c216fc41bb0 dirty=106 hash=1998175337 self=0 skin=mfqm:pixel_skin/f1716f4d-1027-3b35-b6a9-0c216fc41bb0/slim broad=112 surface=0 nanos=0 uploads=28 allocated=1 released=0 legacyDraws=0
+[13:03:56] [Render thread/INFO] [ar.ti.r2.PixelFilm/]: PIXEL_OBSERVER f1716f4d-1027-3b35-b6a9-0c216fc41bb0 dirty=106 hash=1998175337 self=0 skin=mfqm:pixel_skin/f1716f4d-1027-3b35-b6a9-0c216fc41bb0/slim broad=112 surface=0 nanos=0 uploads=28 allocated=1 released=0 legacyDraws=0
+[13:03:56] [Render thread/INFO] [ar.ti.r2.PixelFilm/]: PIXEL_OBSERVER f1716f4d-1027-3b35-b6a9-0c216fc41bb0 dirty=106 hash=1998175337 self=0 skin=mfqm:pixel_skin/f1716f4d-1027-3b35-b6a9-0c216fc41bb0/slim broad=112 surface=0 nanos=0 uploads=28 allocated=1 released=0 legacyDraws=0
+[13:03:57] [Render thread/INFO] [ar.ti.r2.PixelFilm/]: PIXEL_OBSERVER f1716f4d-1027-3b35-b6a9-0c216fc41bb0 dirty=106 hash=1998175337 self=0 skin=mfqm:pixel_skin/f1716f4d-1027-3b35-b6a9-0c216fc41bb0/slim broad=112 surface=0 nanos=0 uploads=28 allocated=1 released=0 legacyDraws=0
+[13:03:58] [Render thread/INFO] [ar.ti.r2.PixelFilm/]: PIXEL_OBSERVER f1716f4d-1027-3b35-b6a9-0c216fc41bb0 dirty=106 hash=1998175337 self=0 skin=mfqm:pixel_skin/f1716f4d-1027-3b35-b6a9-0c216fc41bb0/slim broad=112 surface=0 nanos=0 uploads=28 allocated=1 released=0 legacyDraws=0
+[13:03:59] [Render thread/INFO] [ar.ti.r2.PixelFilm/]: PIXEL_OBSERVER f1716f4d-1027-3b35-b6a9-0c216fc41bb0 dirty=106 hash=1998175337 self=0 skin=mfqm:pixel_skin/f1716f4d-1027-3b35-b6a9-0c216fc41bb0/slim broad=112 surface=0 nanos=0 uploads=28 allocated=1 released=0 legacyDraws=0
+[13:03:59] [Render thread/INFO] [ar.ti.r2.PixelFilm/]: PIXEL_OBSERVER f1716f4d-1027-3b35-b6a9-0c216fc41bb0 dirty=106 hash=1998175337 self=0 skin=mfqm:pixel_skin/f1716f4d-1027-3b35-b6a9-0c216fc41bb0/slim broad=112 surface=0 nanos=0 uploads=28 allocated=1 released=0 legacyDraws=0
+[13:04:00] [Render thread/INFO] [ar.ti.r2.PixelFilm/]: PIXEL_OBSERVER f1716f4d-1027-3b35-b6a9-0c216fc41bb0 dirty=116 hash=1179413561 self=0 skin=mfqm:pixel_skin/f1716f4d-1027-3b35-b6a9-0c216fc41bb0/slim broad=112 surface=0 nanos=0 uploads=29 allocated=1 released=0 legacyDraws=0
+[13:04:01] [Render thread/INFO] [ar.ti.r2.PixelFilm/]: PIXEL_OBSERVER f1716f4d-1027-3b35-b6a9-0c216fc41bb0 dirty=116 hash=1179413561 self=0 skin=mfqm:pixel_skin/f1716f4d-1027-3b35-b6a9-0c216fc41bb0/slim broad=112 surface=0 nanos=0 uploads=29 allocated=1 released=0 legacyDraws=0
+[13:04:02] [Render thread/INFO] [ar.ti.r2.PixelFilm/]: PIXEL_OBSERVER f1716f4d-1027-3b35-b6a9-0c216fc41bb0 dirty=116 hash=1179413561 self=0 skin=mfqm:pixel_skin/f1716f4d-1027-3b35-b6a9-0c216fc41bb0/slim broad=112 surface=0 nanos=0 uploads=29 allocated=1 released=0 legacyDraws=0
+[13:04:02] [Render thread/INFO] [ar.ti.r2.PixelFilm/]: PIXEL_OBSERVER f1716f4d-1027-3b35-b6a9-0c216fc41bb0 dirty=116 hash=1179413561 self=0 skin=mfqm:pixel_skin/f1716f4d-1027-3b35-b6a9-0c216fc41bb0/slim broad=112 surface=0 nanos=0 uploads=29 allocated=1 released=0 legacyDraws=0
+[13:04:03] [Render thread/INFO] [ar.ti.r2.PixelFilm/]: PIXEL_OBSERVER f1716f4d-1027-3b35-b6a9-0c216fc41bb0 dirty=116 hash=1179413561 self=0 skin=mfqm:pixel_skin/f1716f4d-1027-3b35-b6a9-0c216fc41bb0/slim broad=112 surface=0 nanos=0 uploads=29 allocated=1 released=0 legacyDraws=0
+[13:04:04] [Render thread/INFO] [ar.ti.r2.PixelFilm/]: PIXEL_OBSERVER f1716f4d-1027-3b35-b6a9-0c216fc41bb0 dirty=116 hash=1179413561 self=0 skin=mfqm:pixel_skin/f1716f4d-1027-3b35-b6a9-0c216fc41bb0/slim broad=112 surface=0 nanos=0 uploads=29 allocated=1 released=0 legacyDraws=0
+[13:04:05] [Render thread/INFO] [ar.ti.r2.PixelFilm/]: PIXEL_OBSERVER f1716f4d-1027-3b35-b6a9-0c216fc41bb0 dirty=116 hash=1179413561 self=0 skin=mfqm:pixel_skin/f1716f4d-1027-3b35-b6a9-0c216fc41bb0/slim broad=112 surface=0 nanos=0 uploads=29 allocated=1 released=0 legacyDraws=0
+[13:04:05] [Render thread/INFO] [ar.ti.r2.PixelFilm/]: PIXEL_OBSERVER f1716f4d-1027-3b35-b6a9-0c216fc41bb0 dirty=116 hash=1179413561 self=0 skin=mfqm:pixel_skin/f1716f4d-1027-3b35-b6a9-0c216fc41bb0/slim broad=112 surface=0 nanos=0 uploads=29 allocated=1 released=0 legacyDraws=0
+[13:04:06] [Render thread/INFO] [ar.ti.r2.PixelFilm/]: PIXEL_OBSERVER f1716f4d-1027-3b35-b6a9-0c216fc41bb0 dirty=116 hash=1179413561 self=0 skin=mfqm:pixel_skin/f1716f4d-1027-3b35-b6a9-0c216fc41bb0/slim broad=112 surface=0 nanos=0 uploads=29 allocated=1 released=0 legacyDraws=0
+[13:04:07] [Render thread/INFO] [ar.ti.r2.PixelFilm/]: PIXEL_OBSERVER f1716f4d-1027-3b35-b6a9-0c216fc41bb0 dirty=116 hash=1179413561 self=0 skin=mfqm:pixel_skin/f1716f4d-1027-3b35-b6a9-0c216fc41bb0/slim broad=112 surface=0 nanos=0 uploads=29 allocated=1 released=0 legacyDraws=0
+[13:04:08] [Render thread/INFO] [ar.ti.r2.PixelFilm/]: PIXEL_OBSERVER f1716f4d-1027-3b35-b6a9-0c216fc41bb0 dirty=116 hash=1179413561 self=0 skin=mfqm:pixel_skin/f1716f4d-1027-3b35-b6a9-0c216fc41bb0/slim broad=112 surface=0 nanos=0 uploads=29 allocated=1 released=0 legacyDraws=0
+[13:04:08] [Render thread/INFO] [ar.ti.r2.PixelFilm/]: PIXEL_OBSERVER f1716f4d-1027-3b35-b6a9-0c216fc41bb0 dirty=116 hash=1179413561 self=0 skin=mfqm:pixel_skin/f1716f4d-1027-3b35-b6a9-0c216fc41bb0/slim broad=112 surface=0 nanos=0 uploads=29 allocated=1 released=0 legacyDraws=0
+[13:04:09] [Render thread/INFO] [ar.ti.r2.PixelFilm/]: PIXEL_OBSERVER f1716f4d-1027-3b35-b6a9-0c216fc41bb0 dirty=116 hash=1179413561 self=0 skin=mfqm:pixel_skin/f1716f4d-1027-3b35-b6a9-0c216fc41bb0/slim broad=112 surface=0 nanos=0 uploads=29 allocated=1 released=0 legacyDraws=0
+[13:04:10] [Render thread/INFO] [ar.ti.r2.PixelFilm/]: PIXEL_OBSERVER f1716f4d-1027-3b35-b6a9-0c216fc41bb0 dirty=116 hash=1179413561 self=0 skin=mfqm:pixel_skin/f1716f4d-1027-3b35-b6a9-0c216fc41bb0/slim broad=112 surface=0 nanos=0 uploads=29 allocated=1 released=0 legacyDraws=0
+[13:04:10] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] R2Audit has made the advancement [We Need to Go Deeper]
+[13:04:24] [Render thread/INFO] [ar.ti.r2.PixelFilm/]: PIXEL_OBSERVER f1716f4d-1027-3b35-b6a9-0c216fc41bb0 dirty=116 hash=1179413561 self=0 skin=mfqm:pixel_skin/f1716f4d-1027-3b35-b6a9-0c216fc41bb0/slim broad=112 surface=0 nanos=0 uploads=30 allocated=2 released=1 legacyDraws=0
+[13:04:25] [Render thread/INFO] [ar.ti.r2.PixelFilm/]: PIXEL_OBSERVER f1716f4d-1027-3b35-b6a9-0c216fc41bb0 dirty=116 hash=1179413561 self=0 skin=mfqm:pixel_skin/f1716f4d-1027-3b35-b6a9-0c216fc41bb0/slim broad=112 surface=0 nanos=0 uploads=30 allocated=2 released=1 legacyDraws=0
+[13:04:26] [Render thread/INFO] [ar.ti.r2.PixelFilm/]: PIXEL_OBSERVER f1716f4d-1027-3b35-b6a9-0c216fc41bb0 dirty=116 hash=1179413561 self=0 skin=mfqm:pixel_skin/f1716f4d-1027-3b35-b6a9-0c216fc41bb0/slim broad=112 surface=0 nanos=0 uploads=30 allocated=2 released=1 legacyDraws=0
+[13:04:26] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] R2Audit was killed
+[13:04:26] [Render thread/INFO] [ar.ti.r2.PixelFilm/]: PIXEL_OBSERVER f1716f4d-1027-3b35-b6a9-0c216fc41bb0 dirty=116 hash=1179413561 self=0 skin=mfqm:pixel_skin/f1716f4d-1027-3b35-b6a9-0c216fc41bb0/slim broad=112 surface=0 nanos=0 uploads=30 allocated=2 released=1 legacyDraws=0
+[13:04:27] [Render thread/INFO] [ar.ti.r2.PixelFilm/]: PIXEL_OBSERVER f1716f4d-1027-3b35-b6a9-0c216fc41bb0 dirty=116 hash=1179413561 self=0 skin=mfqm:pixel_skin/f1716f4d-1027-3b35-b6a9-0c216fc41bb0/slim broad=112 surface=0 nanos=0 uploads=31 allocated=3 released=2 legacyDraws=0
+[13:04:28] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] R2Audit left the game
