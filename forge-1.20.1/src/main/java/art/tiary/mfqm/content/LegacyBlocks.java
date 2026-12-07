@@ -38,7 +38,7 @@ public final class LegacyBlocks {
     }
     public static class MaterialBlock extends SinkingBlock {
         private final LegacyCatalog.Spec spec;
-        MaterialBlock(LegacyCatalog.Spec spec, BlockBehaviour.Properties p) { super(spec.profile(), p, lightAttenuation(spec.id())); this.spec = spec; }
+        MaterialBlock(LegacyCatalog.Spec spec, BlockBehaviour.Properties p) { super(art.tiary.mfqm.physics.MaterialDefinition.inherited(spec.id(), spec.profile()), p, lightAttenuation(spec.id())); this.spec = spec; }
         private static int lightAttenuation(String id) {
             // Original constructor opacity, capped at 15 for opaque bulk; see ROOT_CAUSE_LIGHT.md.
             return switch (id) {
