@@ -64,9 +64,16 @@ public final class CoreMaterialGameTests {
         var bog = ModBlocks.LEGACY.get("bog").get();
         for (int dx = -3; dx <= 3; dx++) for (int dz = -3; dz <= 3; dz++) {
             helper.setBlock(source.offset(dx, -1, dz), Blocks.STONE);
-            helper.setBlock(source.offset(dx, 0, dz), Blocks.AIR);
+            helper.setBlock(source.offset(dx, 1, dz), Blocks.STONE);
+            helper.setBlock(source.offset(dx, 0, dz), Math.abs(dx) == 3 || Math.abs(dz) == 3 ? Blocks.STONE : Blocks.AIR);
         }
-        for (int i = 0; i < 4; i++) helper.setBlock(shaft.below(i), Blocks.AIR);
+        // GameTests can spawn below gravel. Isolate the fluid experiment from natural falling terrain.
+        helper.setBlock(shaft.above(), Blocks.STONE);
+        for (int i = 0; i < 4; i++) {
+            var cell = shaft.below(i);
+            for (var dir : net.minecraft.core.Direction.Plane.HORIZONTAL) helper.setBlock(cell.relative(dir), Blocks.STONE);
+            helper.setBlock(cell, Blocks.AIR);
+        }
         helper.setBlock(shaft.below(4), Blocks.STONE);
         helper.setBlock(source, bog);
         helper.setBlock(shaft, bog);
