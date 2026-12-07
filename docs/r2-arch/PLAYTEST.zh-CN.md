@@ -19,3 +19,5 @@ python deliverables/r2a/tools/build_private.py --jar "/path/to/original.jar" --v
 ```
 
 回到基线时，先关闭游戏，从升级前的存档备份恢复，再安装基线 P1.1 JAR（哈希见 BASELINE.md）。旧版无法表示 Morass 9 和 Mire 的 ruptured，故回退源码或替换 JAR 本身不足以保留新状态。
+
+下载 PR 工程 ZIP 后也可运行 `python reconstruction/tooling/r2_arch/verify_delivery.py`，逐个核对大小、SHA-256、主包的关键类和两个新增内部状态。
