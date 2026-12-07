@@ -40,6 +40,10 @@ public final class PixelFilm {
       reloading.join();
     }
     ++ticks;
+    if (Boolean.getBoolean("mfqm.boundary.room")) {
+      BoundaryFilm.tick(mc);
+      return;
+    }
     if (mc.player.getGameProfile().getName().equals("MudObserver")) {
       if (ticks % 15 == 0)
         for (var other : mc.level.players())
