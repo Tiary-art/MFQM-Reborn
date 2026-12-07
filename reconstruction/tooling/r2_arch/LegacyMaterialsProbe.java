@@ -5,22 +5,19 @@ import cpw.mods.fml.common.Mod;
 import cpw.mods.fml.common.event.FMLInitializationEvent;
 import cpw.mods.fml.common.eventhandler.SubscribeEvent;
 import cpw.mods.fml.common.gameevent.TickEvent;
-import java.nio.file.*;
 import java.util.List;
 
 /** Separate original-client fixture. Only run in a disposable copied game directory. */
 @Mod(modid="mfqmmaterialaudit",name="Original material boundary audit",version="1")
 public final class LegacyMaterialsProbe {
-    private int clientTicks, age, index;
+    private int clientTicks, age;
     private volatile boolean finished;
-    private List<String> ids;
-    private Object registry, candidate;
+    private Object registry;
     private int x,z;
     private final int y=150;
     private static Class<?> mc(String name)throws Exception{return Class.forName("net.minecraft."+name);}
     private static Object call(Object o,String n,Class<?>[] types,Object... args)throws Exception{return o.getClass().getMethod(n,types).invoke(o,args);}
     @Mod.EventHandler public void init(FMLInitializationEvent e)throws Exception{
-        ids=Files.readAllLines(Paths.get("ids.txt"));
         FMLCommonHandler.instance().bus().register(this);
     }
     @SubscribeEvent public void client(TickEvent.ClientTickEvent e)throws Exception{
@@ -37,6 +34,28 @@ public final class LegacyMaterialsProbe {
     private void put(Object world,int dx,int dy,int dz,Object b)throws Exception{
         call(world,"func_147465_d",new Class[]{int.class,int.class,int.class,mc("block.Block"),int.class,int.class},x+dx,y+dy,z+dz,b,0,3);
     }
+    private void geometry(Object world) throws Exception {
+        int dx=8, dy=4;
+        for(int xx=-1;xx<=1;xx++)for(int zz=-1;zz<=1;zz++)
+            put(world,dx+xx,dy,zz,block("minecraft:stone"));
+        Object mud=block("MFQM:Mud"),soft=block("MFQM:SoftQuicksand");
+        Class[] boxArgs={mc("world.World"),int.class,int.class,int.class};
+        for(int depth=0;depth<=3;depth++) {
+            call(world,"func_147465_d",new Class[]{int.class,int.class,int.class,mc("block.Block"),int.class,int.class},
+                    x+dx,y+dy,z,mud,depth,3);
+            Object box=call(mud,"func_149668_a",boxArgs,world,x+dx,y+dy,z);
+            System.out.println("ARCH_GEOMETRY mud="+depth+" floor="+
+                    (box==null?"none":Double.toString(box.getClass().getField("field_72337_e").getDouble(box)-y-dy)));
+        }
+        put(world,dx,dy,0,soft);
+        for(int stacked=0;stacked<=1;stacked++){
+            put(world,dx,dy+1,0,stacked==0?block("minecraft:air"):soft);
+            call(soft,"func_149719_a",new Class[]{mc("world.IBlockAccess"),int.class,int.class,int.class},world,x+dx,y+dy,z);
+            Object box=call(soft,"func_149633_g",boxArgs,world,x+dx,y+dy,z);
+            System.out.println("ARCH_GEOMETRY soft_stacked="+stacked+" outline="+
+                    (box.getClass().getField("field_72337_e").getDouble(box)-y-dy));
+        }
+    }
     @SubscribeEvent public void world(TickEvent.WorldTickEvent e)throws Exception{
         if(e.phase!=TickEvent.Phase.END || finished)return;
         Object w=e.getClass().getField("world").get(e);
@@ -52,6 +71,11 @@ public final class LegacyMaterialsProbe {
 
         Class[] xyz={int.class,int.class,int.class};
         if(++age==1){
+            if(Boolean.getBoolean("mfqm.audit.geometry")){
+                geometry(w);
+                finished=true;
+                return;
+            }
             for(int dx=-4;dx<=4;dx++)for(int dz=-4;dz<=4;dz++) {
                 put(w,dx,-1,dz,block("minecraft:stone"));
                 put(w,dx,0,dz,block("minecraft:air"));

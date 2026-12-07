@@ -13,3 +13,5 @@
 |BlockMire 89–103、183–203、637 起|Mire 10 是破裂后的落点，Mire 自身还有其他恢复与纹理分支。|区别于 Moor/Morass 的内部状态。其余 0–15 的固有演化单列缺口。|
 
 1.7.10 集成服的可重复探针在平地第 0、1、2 格分别读到 Bog:0、Bog:1 和空气。第 3 格为场景中的 LiquidMire0，并非 Bog。立柱稳定后只在底格保留 Bog。单独调用原版 Breaking 两次得到 Morass:9 和 Mire:10；该探针验证状态转移，不测自然站立时长。见 deliverables/r2-arch/logs/original-materials.log。
+
+独立运行的 1.7.10 几何探针在四面由石头围住的 Mud 上逐个设置 metadata。世界查询所得硬底局部 Y 为 0.6999969482421875、0.5、0.25、无碰撞盒。在同一位置读取 Soft Quicksand 的选取盒，裸露时为 0.8500000238418579，上方同材时为 1.0。旧版在世界 Y 154 使用浮点坐标，现代比较使用高度容差。运行日志为 deliverables/r2-arch/logs/original-geometry.log。
