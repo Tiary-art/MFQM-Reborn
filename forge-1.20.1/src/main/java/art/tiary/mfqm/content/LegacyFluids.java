@@ -34,8 +34,10 @@ public final class LegacyFluids {
     }
     private static ForgeFlowingFluid.Properties properties(String id) {
         var f=ALL.get(id);
+        // BlockBog uses two quanta. Forge 1.20.1 starts a source at eight.
+        int loss = id.equals("bog") ? 4 : 2;
         return new ForgeFlowingFluid.Properties(f.type(),f.source(),f.flowing()).bucket(f.bucket())
-            .block(()->(LiquidBlock)ModBlocks.LEGACY.get(id).get()).tickRate(20).slopeFindDistance(2).levelDecreasePerBlock(2).explosionResistance(100);
+            .block(()->(LiquidBlock)ModBlocks.LEGACY.get(id).get()).tickRate(20).slopeFindDistance(2).levelDecreasePerBlock(loss).explosionResistance(100);
     }
     public static final class MaterialType extends FluidType {
         private final LegacyCatalog.Spec spec;
