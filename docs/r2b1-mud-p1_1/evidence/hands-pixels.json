@@ -1,0 +1,30 @@
+{
+  "both_hands": {
+    "dirty": 178,
+    "clean_rgba": 0,
+    "dirty_rgb": 0,
+    "dirty_alpha": 0,
+    "mask": 0
+  },
+  "hands_held": {
+    "dirty": 180,
+    "clean_rgba": 0,
+    "dirty_rgb": 0,
+    "dirty_alpha": 0,
+    "mask": 0
+  },
+  "initial": {
+    "dirty": 68,
+    "clean_rgba": 0,
+    "dirty_rgb": 0,
+    "dirty_alpha": 0,
+    "mask": 0
+  },
+  "right_mud": {
+    "dirty": 88,
+    "clean_rgba": 0,
+    "dirty_rgb": 0,
+    "dirty_alpha": 0,
+    "mask": 0
+  }
+}
