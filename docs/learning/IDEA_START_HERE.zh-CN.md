@@ -2,7 +2,7 @@
 
 1. 解压完整工程，或克隆本 PR 的分支。打开含 build.gradle 和 gradlew.bat 的 **forge-1.20.1** 文件夹，按 Gradle 工程导入。项目 SDK 和 Settings → Build Tools → Gradle → Gradle JVM 均选 JDK 17。第一次同步需要下载 ForgeGradle 和游戏依赖。
 2. 打开 IDEA Terminal，在该文件夹执行以下命令。先确认 JVM 为 17，再确认任务列表中有 runClient、runGameTestServer。runClient 使用开发资源，游戏数据在该工程的 run 目录。新建一次性创造世界。
-   
+
    ```bat
    gradlew.bat --version
    gradlew.bat tasks --all
