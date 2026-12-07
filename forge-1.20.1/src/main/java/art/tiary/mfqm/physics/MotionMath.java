@@ -22,7 +22,7 @@ public final class MotionMath {
 
     public static double velocity(MaterialDefinition material, double depth, boolean moving, boolean struggle, Policy p) {
         double base = material.baseSpeed().applyAsDouble(p);
-        double safeDepth = Double.isFinite(depth) ? SinkMath.clamp(depth, 0, 16) : 0;
+        double safeDepth = Double.isFinite(depth) ? SinkMath.clamp(depth + material.depthOffset(), 0, 16) : 0;
         return -Math.min(p.terminal(), base + p.depthGain() * Math.min(1, safeDepth / 2)
                 + (moving ? p.movingExtra() : 0) + (struggle ? p.struggleExtra() : 0));
     }

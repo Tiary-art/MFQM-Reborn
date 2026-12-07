@@ -55,6 +55,8 @@ def states(family, variants):
             if family == "wax_wood" and value % 4: doc[key]["y"] = 90*(value%4)
         if damage and family != "sinking_rug":
             put(ASSETS/f"models/item/{item}.json", model("mfqm:block/"+family))
+    if family == "morass":
+        doc["variant=9"] = {"model":"mfqm:block/morass_broken"}
     put(ASSETS/f"blockstates/{family}.json",{"variants":doc})
 
 SILK = {"condition":"minecraft:match_tool","predicate":{"enchantments":[{"enchantment":"minecraft:silk_touch","levels":{"min":1}}]}}
@@ -91,6 +93,9 @@ def loot(family, variants):
         elif family=="morass": add(v,False,"mfqm:peat_item")
         elif family=="meat_wall": add(v,False,"mfqm:meat_wall")
         elif family=="sinking_rug" or (family=="soft_snow" and not v): add(v,False,"mfqm:"+item)
+    if family == "morass":
+        add(9,True,"mfqm:"+variants[8])
+        add(9,False,"mfqm:peat_item")
     put(CAT/f"loot_tables/blocks/{family}.json",{"type":"minecraft:block","pools":pools})
 
 if __name__ == "__main__":

@@ -38,7 +38,7 @@
     "slot": 5,
     "id": "mfqm:morass",
     "property": "variant",
-    "states": 9,
+    "states": 10,
     "evidence": "DIRECT_CONFIRMED"
   },
   {
@@ -114,8 +114,8 @@
   {
     "slot": 16,
     "id": "mfqm:mire",
-    "property": "",
-    "states": 1,
+    "property": "ruptured",
+    "states": 2,
     "evidence": "DIRECT_CONFIRMED"
   },
   {

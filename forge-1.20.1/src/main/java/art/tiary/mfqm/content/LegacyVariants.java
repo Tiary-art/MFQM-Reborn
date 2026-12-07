@@ -15,11 +15,16 @@ public final class LegacyVariants {
     private static final Map<String, IntegerProperty> PROPERTIES = Map.of(
         "brown_clay", CLAY, "soft_snow", property(1), "soft_gravel", property(1),
         "honeycomb", property(2), "blossom", property(11), "blossom_slab", property(5),
-        "meat_wall", property(10), "wax_wood", property(7), "sinking_rug", property(15), "morass", property(8));
+        "meat_wall", property(10), "wax_wood", property(7), "sinking_rug", property(15), "morass", MoorBlocks.GRASS);
 
     private static IntegerProperty property(int maximum) { return IntegerProperty.create("variant",0,maximum); }
 
     public static Block create(LegacyCatalog.Spec spec, BlockBehaviour.Properties properties) {
+        switch (spec.id()) {
+            case "morass": return new MoorBlocks.Morass(spec, properties);
+            case "mire": return new MoorBlocks.Mire(spec, properties);
+            case "moor": return new MoorBlocks.Moor(spec, properties);
+        }
         var variant = PROPERTIES.get(spec.id());
         if (variant == null) return null;
         if (spec.id().equals("soft_snow")) return new SoftSnowBlock(spec, properties, variant);
@@ -61,8 +66,8 @@ public final class LegacyVariants {
         SoftSnowBlock(LegacyCatalog.Spec spec, BlockBehaviour.Properties properties, IntegerProperty variant) {
             super(spec, properties);
             var base = super.definition(defaultBlockState());
-            snow = base.withHorizontalResponse("soft_snow", 0, false);
-            ash = base.withHorizontalResponse("soft_ash", 0, false);
+            snow = base.withSurfaceResponse("soft_snow", 0, false, 0);
+            ash = base.withSurfaceResponse("soft_ash", 0, false, 0);
             registerDefaultState(defaultBlockState().setValue(variant, 0));
         }
 

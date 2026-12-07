@@ -26,6 +26,9 @@
     },
     "variant=8": {
       "model": "mfqm:item/morass_8"
+    },
+    "variant=9": {
+      "model": "mfqm:block/morass_broken"
     }
   }
 }
