@@ -63,6 +63,46 @@ public class MaterialBoundaryTests {
         h.succeed();
     }
 
+    @GameTest(template="pool_test")
+    public static void adjacentReactionsAndChunkEdge(GameTestHelper h) {
+        var l=h.getLevel();
+        var origin=h.absolutePos(new BlockPos(4,5,4));
+        var dst=new BlockPos((origin.getX()+15)&~15, origin.getY(),origin.getZ());
+        var src=dst.west();
+        for(var p:BlockPos.betweenClosed(dst.offset(-2,-1,-1),dst.offset(1,2,1)))
+            l.setBlock(p,Blocks.STONE.defaultBlockState(),18);
+        var mud=ModBlocks.MUD.get().defaultBlockState().setValue(art.tiary.mfqm.physics.MudBlock.DEPTH,3);
+        l.setBlock(dst,mud,18);
+        l.setBlock(src,Blocks.AIR.defaultBlockState(),18);
+        var hit=new net.minecraft.world.phys.BlockHitResult(net.minecraft.world.phys.Vec3.atCenterOf(dst),
+                Direction.WEST,dst,false);
+        var bucket=(BucketItem) Items.WATER_BUCKET;
+        for(int n=0;n<2;n++) {
+            h.assertTrue(bucket.emptyContents(null,l,dst,hit),"bucket should place water against west face");
+            l.getFluidState(src).tick(l,src);
+            h.assertTrue(l.getBlockState(dst)==mud && l.getFluidState(src).isSource(),"edge bucket changed mud");
+        }
+        l.setBlock(dst,Blocks.BARREL.defaultBlockState(),18);
+        var barrel=(net.minecraft.world.level.block.entity.BarrelBlockEntity)l.getBlockEntity(dst);
+        barrel.setItem(0,new net.minecraft.world.item.ItemStack(Items.DIAMOND,7));
+        var saved=barrel.saveWithFullMetadata();
+        l.getFluidState(src).tick(l,src);
+        h.assertTrue(l.getBlockEntity(dst)==barrel && saved.equals(barrel.saveWithFullMetadata()),"barrel NBT changed");
+        for(var block:List.of(ModBlocks.QUICKSAND.get(),ModBlocks.SOFT_QUICKSAND.get())) {
+            for(var neighbor:List.of(Blocks.WATER,Blocks.LAVA,ModBlocks.LEGACY.get("bog").get())) {
+                l.setBlock(src,neighbor.defaultBlockState(),18);
+                var state=block.defaultBlockState();
+                l.setBlock(dst,state,18);
+                state.randomTick(l,dst,net.minecraft.util.RandomSource.create(17));
+                var wanted=neighbor==Blocks.LAVA?(block==ModBlocks.QUICKSAND.get()
+                        ?ModBlocks.LEGACY.get("dry_quicksand").get():Blocks.SAND):block;
+                LogUtils.getLogger().info("P11_REACTION material={} neighbor={} after={}",state,neighbor,l.getBlockState(dst));
+                h.assertTrue(l.getBlockState(dst).is(wanted),"adjacent reaction "+state+" "+neighbor);
+            }
+        }
+        h.succeed();
+    }
+
     private record Room(BlockPos sample, BlockState state, int layers) {}
     private static void buildRoom(ServerLevel level, Room room) {
         var c=room.sample;
@@ -98,8 +138,16 @@ public class MaterialBoundaryTests {
                 int opacity=room.state.getLightBlock(l,p.above());
                 LogUtils.getLogger().info("P11_LIGHT state={} layers={} opacity={} skyDown={} sky={} block={} roof={} wall={}",
                     room.state,room.layers,opacity,room.state.propagatesSkylightDown(l,p.above()),sky,emitted,l.getBlockState(p.above()),l.getBlockState(p.east()));
-                if ((room.state.is(Blocks.AIR) && (sky!=15 || emitted<12))
-                    || (room.state.is(Blocks.SAND) || room.state.is(Blocks.STONE) || room.state.is(ModBlocks.MUD.get()) || room.state.is(ModBlocks.QUICKSAND.get())) && (sky!=0 || emitted!=0))
+                var id=net.minecraftforge.registries.ForgeRegistries.BLOCKS.getKey(room.state.getBlock()).getPath();
+                int expectedOpacity=switch(id) {
+                    case "air","wax","corrupted_sand","temp_meat","tangle_root_moss" -> 0;
+                    case "dense_webbing","soft_quicksand" -> 3;
+                    case "temp_vore" -> 4;
+                    default -> 15;
+                };
+                int expectedSky=expectedOpacity==0?15:Math.max(0,14-room.layers*expectedOpacity);
+                int expectedBlock=Math.max(0,14-room.layers*Math.max(1,expectedOpacity));
+                if(opacity!=expectedOpacity || sky!=expectedSky || emitted!=expectedBlock)
                     failures.add(room.state+"/"+room.layers+"="+sky+","+emitted);
             }
             for (var room:rooms) for(var p:BlockPos.betweenClosed(room.sample.offset(-1,-1,-1),room.sample.offset(room.layers+1,room.layers,1)))
