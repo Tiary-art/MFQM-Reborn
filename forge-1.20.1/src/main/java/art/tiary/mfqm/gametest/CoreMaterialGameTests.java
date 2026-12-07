@@ -58,6 +58,33 @@ public final class CoreMaterialGameTests {
     }
 
     @GameTest(template = "pool_test")
+    public static void mudFloorDoesNotGrantAirJump(GameTestHelper helper) {
+        var pos = new BlockPos(8, 2, 8);
+        helper.setBlock(pos, ModBlocks.MUD.get());
+        var player = playerFixture(helper, false, false);
+        var absolute = helper.absolutePos(pos);
+        player.setPos(absolute.getX() + .5, absolute.getY() + .7, absolute.getZ() + .5);
+        player.setOnGround(true);
+        player.setDeltaMovement(0, .42, 0);
+        MotionRuntime.jump(new net.minecraftforge.event.entity.living.LivingEvent.LivingJumpEvent(player));
+        helper.assertTrue(player.getDeltaMovement().y <= 0, "mud floor must restrain launch");
+        player.setPos(player.getX(), absolute.getY() + 2, player.getZ());
+        player.setDeltaMovement(0, .42, 0);
+        MotionRuntime.jump(new net.minecraftforge.event.entity.living.LivingEvent.LivingJumpEvent(player));
+        helper.assertTrue(player.getDeltaMovement().y == .42, "outside jump restored");
+
+        var snow = ModBlocks.LEGACY.get("soft_snow").get();
+        for (var state : snow.getStateDefinition().getPossibleStates()) {
+            var definition = ((SinkingMedium) snow).definition(state);
+            var variant = state.getValue((net.minecraft.world.level.block.state.properties.IntegerProperty)
+                    snow.getStateDefinition().getProperty("variant"));
+            helper.assertTrue(definition.id().equals(variant == 0 ? "soft_snow" : "soft_ash")
+                    && definition.retention() == 0 && !definition.centerDeep(), "snow/ash contact selection");
+        }
+        helper.succeed();
+    }
+
+    @GameTest(template = "pool_test")
     public static void registeredMaterialsPlaceAndDrop(GameTestHelper helper) {
         for (var material : MaterialProfile.values()) {
             var state = SinkCommands.materialState(material);

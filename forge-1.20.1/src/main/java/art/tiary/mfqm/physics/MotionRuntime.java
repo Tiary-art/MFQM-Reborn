@@ -43,8 +43,8 @@ public final class MotionRuntime {
         double vy = atSurface ? MotionMath.velocity(c.definition(), c.depthBlocks(), e.getDeltaMovement().horizontalDistanceSqr() > 0.00000225,
                 jumping || d.jumpHeld, p) * c.motionScale() : MotionMath.entryStep(e.getY(), entry.surface(), incoming, p);
         if (atSurface) vy = MotionMath.dampEntry(Math.max(-p.terminal(), vy), incoming, d.motionAge, p);
-        // Shallow mud's solid half-height landing/jump remains vanilla geometry.
-        if (atSurface && c.material() == MaterialProfile.MUD && c.mudDepth() == 0 && incoming > 0) return;
+        // Keep inherited jump handling for unmigrated media. Mud hard bottom only supports the feet.
+        if (atSurface && legacyFreeJump(c) && incoming > 0) return;
         double x = e.getDeltaMovement().x, z = e.getDeltaMovement().z;
         if (e.level().isClientSide && atSurface && !art.tiary.mfqm.integration.StuckAdapter.managed(e)) {
             var result = SinkMath.solve(c.definition(), new SinkMath.Motion(x, vy, z), c.immersion(), c.depthBlocks(),
@@ -55,11 +55,16 @@ public final class MotionRuntime {
         d.controlledMotion = atSurface || entry != null;
         if (MotionMath.controlledLanding(true, false, vy, p) || entry != null) e.fallDistance = 0;
     }
+    private static boolean legacyFreeJump(ContactSampler.Contact contact) {
+        return contact.material() == MaterialProfile.MUD && !contact.definition().id().equals("mud")
+                && contact.mudDepth() == 0;
+    }
+
     @SubscribeEvent public static void jump(LivingEvent.LivingJumpEvent event) {
         var e = event.getEntity();
         if (!eligible(e)) return;
         var c = ContactSampler.sample(e.level(), e);
-        if (c.material() != null && !(c.material() == MaterialProfile.MUD && c.mudDepth() == 0)) {
+        if (c.material() != null && !legacyFreeJump(c)) {
             double y = MotionMath.velocity(c.definition(), c.depthBlocks(), true, true, SinkConfig.motionPolicy());
             e.setDeltaMovement(e.getDeltaMovement().x, y, e.getDeltaMovement().z);
         }
