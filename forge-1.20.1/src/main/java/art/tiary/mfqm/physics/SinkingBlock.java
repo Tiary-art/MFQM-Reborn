@@ -2,6 +2,10 @@ package art.tiary.mfqm.physics;
 
 import net.minecraft.core.BlockPos;
 import net.minecraft.world.level.BlockGetter;
+import net.minecraft.world.level.LevelAccessor;
+import net.minecraft.world.level.block.LiquidBlockContainer;
+import net.minecraft.world.level.material.Fluid;
+import net.minecraft.world.level.material.FluidState;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.state.BlockState;
@@ -10,13 +14,42 @@ import net.minecraft.world.phys.shapes.Shapes;
 import net.minecraft.world.phys.shapes.VoxelShape;
 
 /** Shapes plus a default-off evidence-gated Contact callback; motion/physiology remain centrally settled. */
-public class SinkingBlock extends Block implements SinkingMedium {
+public class SinkingBlock extends Block implements SinkingMedium, LiquidBlockContainer {
     private final MaterialProfile profile;
 
+    private final int lightBlock;
+
     public SinkingBlock(MaterialProfile profile, BlockBehaviour.Properties properties) {
+        this(profile, properties, profile == MaterialProfile.SOFT_QUICKSAND ? 3 : 15);
+    }
+
+    protected SinkingBlock(MaterialProfile profile, BlockBehaviour.Properties properties, int lightBlock) {
         super(properties.noOcclusion().dynamicShape().isSuffocating((s, l, p) -> false)
                 .isViewBlocking((s, l, p) -> false));
         this.profile = profile;
+        this.lightBlock = lightBlock;
+    }
+
+    // FlowingFluid checks the container contract before its collision-derived blocksMotion fallback.
+    @Override public boolean canPlaceLiquid(BlockGetter level, BlockPos pos, BlockState state, Fluid fluid) {
+        return false;
+    }
+
+    @Override public boolean placeLiquid(LevelAccessor level, BlockPos pos, BlockState state, FluidState fluid) {
+        return false;
+    }
+
+    // BucketItem also consults this independent replacement contract.
+    @Override public boolean canBeReplaced(BlockState state, Fluid fluid) {
+        return false;
+    }
+
+    @Override public int getLightBlock(BlockState state, BlockGetter level, BlockPos pos) {
+        return lightBlock;
+    }
+
+    @Override public boolean propagatesSkylightDown(BlockState state, BlockGetter level, BlockPos pos) {
+        return lightBlock == 0;
     }
 
     @Override
