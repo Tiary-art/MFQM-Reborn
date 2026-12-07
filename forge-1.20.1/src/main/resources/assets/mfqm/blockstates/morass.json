@@ -1,31 +1,31 @@
 {
   "variants": {
     "variant=0": {
-      "model": "mfqm:block/morass"
+      "model": "mfqm:block/morass_surface_0"
     },
     "variant=1": {
-      "model": "mfqm:item/morass_1"
+      "model": "mfqm:block/morass_surface_1"
     },
     "variant=2": {
-      "model": "mfqm:item/morass_2"
+      "model": "mfqm:block/morass_surface_2"
     },
     "variant=3": {
-      "model": "mfqm:item/morass_3"
+      "model": "mfqm:block/morass_surface_3"
     },
     "variant=4": {
-      "model": "mfqm:item/morass_4"
+      "model": "mfqm:block/morass_surface_4"
     },
     "variant=5": {
-      "model": "mfqm:item/morass_5"
+      "model": "mfqm:block/morass_surface_5"
     },
     "variant=6": {
-      "model": "mfqm:item/morass_6"
+      "model": "mfqm:block/morass_surface_6"
     },
     "variant=7": {
-      "model": "mfqm:item/morass_7"
+      "model": "mfqm:block/morass_surface_7"
     },
     "variant=8": {
-      "model": "mfqm:item/morass_8"
+      "model": "mfqm:block/morass_surface_8"
     },
     "variant=9": {
       "model": "mfqm:block/morass_broken"
