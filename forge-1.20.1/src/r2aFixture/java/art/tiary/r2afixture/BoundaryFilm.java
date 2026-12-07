@@ -37,11 +37,19 @@ final class BoundaryFilm {
             String id=net.minecraftforge.registries.ForgeRegistries.BLOCKS.getKey(block).getPath();
             stages.add(new Stage(id+"_day",state,6000,1,false));
             stages.add(new Stage(id+"_night",state,18000,2,false));
+            if (Boolean.getBoolean("mfqm.boundary.cross")) {
+                stages.add(new Stage(id+"_night_single",state,18000,1,false));
+                stages.add(new Stage(id+"_day_double",state,6000,2,false));
+            }
         }
         var soft=ModBlocks.SOFT_QUICKSAND.get().defaultBlockState().setValue(CoreSinkingBlock.FILLED,true);
         stages.add(new Stage("soft_filled",soft,6000,2,true));
         stages.add(new Stage("outside",mud,6000,1,true));
         stages.add(new Stage("reload",mud,6000,1,true));
+        if (Boolean.getBoolean("mfqm.boundary.cross")) {
+            stages.add(new Stage("packed_wax",ModBlocks.LEGACY.get("wax").get().defaultBlockState(),6000,1,true));
+            stages.add(new Stage("saved_mud",mud,6000,1,true));
+        }
     }
 
     static void tick(Minecraft mc) {
@@ -58,7 +66,11 @@ final class BoundaryFilm {
                 var player=server.getPlayerList().getPlayer(uuid);
                 if (player==null) return;
                 var level=player.serverLevel();
-                if (!stage.name.equals("reopen")) build(level, stage);
+                if (!stage.name.equals("reopen")) {
+                    build(level, stage);
+                    player.connection.send(new net.minecraft.network.protocol.game.ClientboundSetTimePacket(
+                            level.getGameTime(), stage.time, false));
+                }
                 player.setGameMode(GameType.SPECTATOR);
                 player.teleportTo(level,C.getX()+.5,C.getY()+(stage.outside?4:-1.35),
                         C.getZ()+(stage.outside?6.5:.55),180,stage.outside?35:0);
@@ -83,8 +95,8 @@ final class BoundaryFilm {
             var quads=model.getQuads(state,d,RandomSource.create(0));
             faces.add(d+"="+quads.stream().map(q->q.getSprite().contents().name().toString()).toList());
         }
-        LogUtils.getLogger().info("P11_CLIENT {} roof={} sky={} block={} darken={} packs={} faces={}",stage.name,state,
-                mc.level.getBrightness(LightLayer.SKY,C),mc.level.getBrightness(LightLayer.BLOCK,C),mc.level.getSkyDarken(),
+        LogUtils.getLogger().info("P11_CLIENT {} roof={} sky={} block={} darken={} clientTime={} packs={} faces={}",stage.name,state,
+                mc.level.getBrightness(LightLayer.SKY,C),mc.level.getBrightness(LightLayer.BLOCK,C),mc.level.getSkyDarken(),mc.level.getDayTime()%24000,
                 mc.getResourcePackRepository().getSelectedIds(),faces);
         try {
             var dir=Path.of(System.getProperty("mfqm.pixel.output"));Files.createDirectories(dir);
