@@ -29,15 +29,21 @@ public final class P6MiningClient {
         if(ticks<18)return;
         if(ticks>700)throw new IllegalStateException("Could not mine case "+trial+" ray="+mc.hitResult+" state="+mc.level.getBlockState(pos));
         var actual=mc.level.getBlockState(pos);
+        if(started && actual.isAir()){
+            finish=ticks;
+            mc.options.keyAttack.setDown(false);
+            com.mojang.logging.LogUtils.getLogger().info("P6_CLIENT_REMOVED case={} tick={}",trial,ticks);
+            return;
+        }
         if(!actual.is(art.tiary.mfqm.registry.ModBlocks.LEGACY.get(P6MiningStation.FAMILIES[trial]).get()))return;
         mc.player.lookAt(EntityAnchorArgument.Anchor.EYES,Vec3.atLowerCornerOf(pos).add(.5,.16,.5));
         mc.gameRenderer.pick(1);
+        if(ticks%60==20)com.mojang.logging.LogUtils.getLogger().info("P6_AIM case={} eye={} hit={} state={} held={}",trial,mc.player.getEyePosition(),mc.hitResult instanceof BlockHitResult b?b.getBlockPos():mc.hitResult.getType(),actual,started);
         if(!(mc.hitResult instanceof BlockHitResult hit) || !hit.getBlockPos().equals(pos))return;
-        if(!started){mc.gameMode.startDestroyBlock(pos,hit.getDirection());started=true;}
-        else mc.gameMode.continueDestroyBlock(pos,hit.getDirection());
-        if(mc.level.getBlockState(pos).isAir()){
-            finish=ticks;
-            com.mojang.logging.LogUtils.getLogger().info("P6_CLIENT_REMOVED case={} tick={} was={}",trial,ticks,actual);
+        if(!started){
+            started=true;
+            mc.options.keyAttack.setDown(true);
+            mc.gameMode.startDestroyBlock(pos,hit.getDirection());
         }
     }
 }

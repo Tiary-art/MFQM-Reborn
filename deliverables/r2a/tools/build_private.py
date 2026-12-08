@@ -27,7 +27,8 @@ if not args.verify_only:
     subprocess.run(cmd, check=True)
 subprocess.run(cmd + ["--verify"], check=True)
 suffix = "-prototype" if stage == "r2b1-mud" else ""
-jar = out / f"mfqm-reborn-{stage}{suffix}-private.jar"
+edition = "original-assets-local" if stage == "r2-arch-p6" else "private"
+jar = out / f"mfqm-reborn-{stage}{suffix}-{edition}.jar"
 if not args.verify_only:
     wrapper = ["cmd.exe","/d","/c","gradlew.bat"] if os.name == "nt" else ["./gradlew"]
     command = wrapper + ["clean","test","build","--console=plain",f"-PmfqmOriginalAssets={resources}"]

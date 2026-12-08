@@ -57,7 +57,16 @@ public final class P6MiningStation {
             l.setBlockAndUpdate(q,Blocks.STONE.defaultBlockState());
         if(i%2==1)l.setBlockAndUpdate(t.west(),state);
         l.setBlockAndUpdate(t,i%2==0?state:state.setValue(LiquidBlock.LEVEL,FAMILIES[i].equals("bog")?4:2));
-        var feet=t.north(3).below();
+        var feet=t.north(2).above();
+        l.setBlockAndUpdate(feet.below(),Blocks.STONE.defaultBlockState());
+        if(i==4||i==5) {
+            // A level water column holds the observer still above the sloping ray.
+            for(var side:new BlockPos[]{feet.north(),feet.east(),feet.west()}) {
+                l.setBlockAndUpdate(side,Blocks.GLASS.defaultBlockState());
+                l.setBlockAndUpdate(side.above(),Blocks.GLASS.defaultBlockState());
+            }
+            l.setBlockAndUpdate(feet.south(),Blocks.GLASS.defaultBlockState());
+        }
         if(i==4||i==5) {
             for(var q:java.util.List.of(feet,feet.above()))l.setBlockAndUpdate(q,Blocks.WATER.defaultBlockState());
             p.addEffect(new net.minecraft.world.effect.MobEffectInstance(net.minecraft.world.effect.MobEffects.WATER_BREATHING,800));
