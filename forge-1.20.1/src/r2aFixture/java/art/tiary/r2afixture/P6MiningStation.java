@@ -30,6 +30,24 @@ public final class P6MiningStation {
     }
 
     @SubscribeEvent public static void commands(RegisterCommandsEvent event) {
+        if (Boolean.getBoolean("mfqm.p6.disk")) {
+            event.getDispatcher().register(Commands.literal("p6diskseed").requires(src -> src.hasPermission(4)).executes(ctx -> {
+                var level = ctx.getSource().getLevel();
+                var grass = ModBlocks.LEGACY.get("morass").get().defaultBlockState();
+                var variant = grass.getProperties().stream().filter(k -> k.getName().equals("variant")).findFirst().orElseThrow();
+                var seven = grass.setValue((net.minecraft.world.level.block.state.properties.IntegerProperty)variant, 7);
+                var pig = net.minecraft.world.entity.EntityType.PIG.create(level);
+                for (int i=0; i<25; i++) {
+                    var pos = new BlockPos(80+5*(i%5),210,80+4*(i/5));
+                    level.setBlockAndUpdate(pos, Blocks.AIR.defaultBlockState());
+                    level.setBlockAndUpdate(pos, seven);
+                    pig.setPos(pos.getX()+.5,pos.getY()+.6,pos.getZ()+.5);
+                    seven.entityInside(level,pos,pig);
+                }
+                com.mojang.logging.LogUtils.getLogger().info("P6_DISK_SEEDED");
+                return 25;
+            }));
+        }
         if(!Boolean.getBoolean("mfqm.p6.mine"))return;
         var root=Commands.literal("p6mine").requires(s->s.getPlayer()!=null && s.getPlayer().getScoreboardName().equals("R2Audit"));
         root.then(Commands.literal("setup").then(Commands.argument("i",IntegerArgumentType.integer(0,FAMILIES.length-1)).executes(ctx->{
@@ -65,7 +83,12 @@ public final class P6MiningStation {
                 l.setBlockAndUpdate(side,Blocks.GLASS.defaultBlockState());
                 l.setBlockAndUpdate(side.above(),Blocks.GLASS.defaultBlockState());
             }
-            l.setBlockAndUpdate(feet.south(),Blocks.GLASS.defaultBlockState());
+            // Vanilla signs hold the water; their wall-mounted outline leaves the ray clear.
+            for (var front : java.util.List.of(feet.south(), feet.south().above())) {
+                l.setBlockAndUpdate(front.west(), Blocks.GLASS.defaultBlockState());
+                l.setBlockAndUpdate(front, Blocks.OAK_WALL_SIGN.defaultBlockState()
+                        .setValue(WallSignBlock.FACING, net.minecraft.core.Direction.EAST));
+            }
         }
         if(i==4||i==5) {
             for(var q:java.util.List.of(feet,feet.above()))l.setBlockAndUpdate(q,Blocks.WATER.defaultBlockState());
