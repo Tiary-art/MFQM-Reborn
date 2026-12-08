@@ -88,8 +88,8 @@ public final class CoreMaterialGameTests {
             helper.assertTrue(helper.getBlockState(shaft).getFluidState().isSource(), "modern source retained");
             var player = playerFixture(helper, false, false);
             var state = helper.getBlockState(source);
-            helper.assertTrue(state.getDestroyProgress(player, helper.getLevel(), helper.absolutePos(source)) == 0,
-                    "Bog source has no survival mining progress");
+            helper.assertTrue(state.getDestroyProgress(player, helper.getLevel(), helper.absolutePos(source)) > 0,
+                    "P6 Bog source has survival mining progress");
             helper.succeed();
         });
     }

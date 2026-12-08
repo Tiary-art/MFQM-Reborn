@@ -34,11 +34,7 @@ public final class PixelSkin {
   private static int lastTick = Integer.MIN_VALUE;
   private static boolean raw;
   private static final boolean TRACE = Boolean.getBoolean("mfqm.pixel.trace");
-  private static long scans, samples, nanos, uploads, created, released, legacyDraws;
-
-  public static void legacyDraw() {
-    if (TRACE) legacyDraws++;
-  }
+  private static long scans, samples, nanos, uploads, created, released;
 
   public static String metrics() {
     return "broad="
@@ -52,9 +48,7 @@ public final class PixelSkin {
         + " allocated="
         + created
         + " released="
-        + released
-        + " legacyDraws="
-        + legacyDraws;
+        + released;
   }
 
   public static int[] mask(AbstractClientPlayer player) {

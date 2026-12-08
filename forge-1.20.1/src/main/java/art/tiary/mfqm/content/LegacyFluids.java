@@ -63,25 +63,36 @@ public final class LegacyFluids {
         private final LegacyCatalog.Spec spec;
         private final MaterialDefinition definition;
         public MaterialLiquid(LegacyCatalog.Spec s,BlockBehaviour.Properties p) {
-            super(ALL.get(s.id()).source(),p.noCollission().noOcclusion().replaceable().liquid()
+            super(ALL.get(s.id()).source(),p.destroyTime(.5f).noCollission().noOcclusion().replaceable().liquid()
                 .isSuffocating((a,b,c)->false).isViewBlocking((a,b,c)->false)); spec=s;
             definition = MaterialDefinition.inherited(s.id(), s.profile());
         }
         @Override public net.minecraft.world.phys.shapes.VoxelShape getShape(BlockState state, BlockGetter level, BlockPos pos,
+                net.minecraft.world.phys.shapes.CollisionContext context) {
+            return Block.box(0, 0, 0, 16, 16 * surfaceHeight(state, level, pos), 16);
+        }
+        @Override public net.minecraft.world.phys.shapes.VoxelShape getVisualShape(BlockState state, BlockGetter level, BlockPos pos,
                 net.minecraft.world.phys.shapes.CollisionContext context) {
             boolean selectable = switch (spec.id()) {
                 case "acid", "sinky_liquid" -> false;
                 case "liquid_mire", "stable_liquid_mire" -> true;
                 default -> state.getValue(LEVEL) == 0;
             };
-            return selectable ? net.minecraft.world.phys.shapes.Shapes.block() : net.minecraft.world.phys.shapes.Shapes.empty();
+            return selectable ? MaterialCameraShape.faces(net.minecraft.world.phys.shapes.Shapes.block())
+                    : net.minecraft.world.phys.shapes.Shapes.empty();
         }
-        @Override public net.minecraft.world.phys.shapes.VoxelShape getVisualShape(BlockState state, BlockGetter level, BlockPos pos,
-                net.minecraft.world.phys.shapes.CollisionContext context) {
-            return art.tiary.mfqm.physics.MaterialCameraShape.faces(getShape(state, level, pos, context));
+
+        @Override public boolean onDestroyedByPlayer(BlockState state, Level level, BlockPos pos,
+                net.minecraft.world.entity.player.Player player, boolean willHarvest, FluidState fluid) {
+            // The normal Forge implementation restores residual fluid for waterlogged blocks.
+            // This block IS the mined fluid. Any subsequent refill belongs to a separate fluid tick.
+            return super.onDestroyedByPlayer(state, level, pos, player, willHarvest, Fluids.EMPTY.defaultFluidState());
         }
-        @Override public float getDestroyProgress(BlockState state, net.minecraft.world.entity.player.Player player, BlockGetter level, BlockPos pos) {
-            return 0; // Collect with the bucket; an outline does not grant survival mining.
+        @Override public void playerDestroy(Level level, net.minecraft.world.entity.player.Player player, BlockPos pos,
+                BlockState state, net.minecraft.world.level.block.entity.BlockEntity blockEntity, ItemStack tool) {
+            // Existing loot tables remain available to other causes. Mining removes the liquid without an item.
+            player.awardStat(net.minecraft.stats.Stats.BLOCK_MINED.get(this));
+            player.causeFoodExhaustion(.005f);
         }
         @Override public MaterialDefinition definition(BlockState state) { return definition; }
         @Override public MaterialProfile profile() { return spec.profile(); }
