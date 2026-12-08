@@ -17,8 +17,12 @@ public final class MotionMath {
     }
     private MotionMath() { }
     public static double velocity(MaterialProfile material, double depth, boolean moving, boolean struggle, Policy p) {
-        double base = switch (material) { case QUICKSAND -> p.quicksandBase(); case MUD -> p.mudBase(); case SOFT_QUICKSAND -> p.softBase(); };
-        double safeDepth = Double.isFinite(depth) ? SinkMath.clamp(depth, 0, 16) : 0;
+        return velocity(MaterialDefinition.inherited(material.id, material), depth, moving, struggle, p);
+    }
+
+    public static double velocity(MaterialDefinition material, double depth, boolean moving, boolean struggle, Policy p) {
+        double base = material.baseSpeed().applyAsDouble(p);
+        double safeDepth = Double.isFinite(depth) ? SinkMath.clamp(depth + material.depthOffset(), 0, 16) : 0;
         return -Math.min(p.terminal(), base + p.depthGain() * Math.min(1, safeDepth / 2)
                 + (moving ? p.movingExtra() : 0) + (struggle ? p.struggleExtra() : 0));
     }

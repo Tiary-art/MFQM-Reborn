@@ -85,11 +85,11 @@ public final class SinkEngine {
             if (struggle) data.lastStruggleTick = time;
             boolean moving = data.hasPrevious && Math.hypot(entity.getX() - data.previousX, entity.getZ() - data.previousZ) > 0.0015;
             var velocity = entity.getDeltaMovement();
-            var result = SinkMath.solve(data.material, new SinkMath.Motion(velocity.x, velocity.y, velocity.z),
+            var result = SinkMath.solve(contact.definition(), new SinkMath.Motion(velocity.x, velocity.y, velocity.z),
                     data.immersion, contact.depthBlocks(), contact.centerX(), contact.centerZ(), moving, struggle, entity.onGround());
             data.stuck = result.stuck();
             var v = result.motion();
-            double vertical = entity.isPassenger() ? v.y() : Math.max(-SinkConfig.motionPolicy().terminal(), MotionMath.velocity(data.material, contact.depthBlocks(), moving, struggle, SinkConfig.motionPolicy()) * contact.motionScale());
+            double vertical = entity.isPassenger() ? v.y() : Math.max(-SinkConfig.motionPolicy().terminal(), MotionMath.velocity(contact.definition(), contact.depthBlocks(), moving, struggle, SinkConfig.motionPolicy()) * contact.motionScale());
             data.lastVertical = vertical;
             boolean legacyLease = art.tiary.mfqm.integration.StuckAdapter.managed(entity);
             entity.setDeltaMovement(legacyLease ? velocity.x : v.x(), vertical, legacyLease ? velocity.z : v.z());

@@ -27,6 +27,16 @@ final class BoundaryFilm {
 
     private static void init() {
         var mud = ModBlocks.MUD.get().defaultBlockState().setValue(MudBlock.DEPTH,3);
+        if (Boolean.getBoolean("mfqm.arch.surfaces")) {
+            for (String id : List.of("morass", "mire")) {
+                var block = ModBlocks.LEGACY.get(id).get();
+                for (var state : block.getStateDefinition().getPossibleStates()) {
+                    var property = state.getProperties().iterator().next();
+                    stages.add(new Stage(id + "_" + state.getValue(property), state, 6000, 1, true));
+                }
+            }
+            return;
+        }
         if (Boolean.getBoolean("mfqm.boundary.reopen")) {
             stages.add(new Stage("reopen",mud,6000,1,false));
             return;

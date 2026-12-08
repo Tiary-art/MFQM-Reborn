@@ -15,13 +15,19 @@ public final class LegacyVariants {
     private static final Map<String, IntegerProperty> PROPERTIES = Map.of(
         "brown_clay", CLAY, "soft_snow", property(1), "soft_gravel", property(1),
         "honeycomb", property(2), "blossom", property(11), "blossom_slab", property(5),
-        "meat_wall", property(10), "wax_wood", property(7), "sinking_rug", property(15), "morass", property(8));
+        "meat_wall", property(10), "wax_wood", property(7), "sinking_rug", property(15), "morass", MoorBlocks.GRASS);
 
     private static IntegerProperty property(int maximum) { return IntegerProperty.create("variant",0,maximum); }
 
     public static Block create(LegacyCatalog.Spec spec, BlockBehaviour.Properties properties) {
+        switch (spec.id()) {
+            case "morass": return new MoorBlocks.Morass(spec, properties);
+            case "mire": return new MoorBlocks.Mire(spec, properties);
+            case "moor": return new MoorBlocks.Moor(spec, properties);
+        }
         var variant = PROPERTIES.get(spec.id());
         if (variant == null) return null;
+        if (spec.id().equals("soft_snow")) return new SoftSnowBlock(spec, properties, variant);
         if (spec.kind() == LegacyCatalog.Kind.SINKING) return new LegacyBlocks.MaterialBlock(spec, properties) {
             @Override protected void createBlockStateDefinition(StateDefinition.Builder<Block,BlockState> b) {
                 super.createBlockStateDefinition(b);
@@ -51,6 +57,28 @@ public final class LegacyVariants {
                 return spec.id().equals("wax_wood") ? state.setValue(variant,orientation(context)) : state;
             }
         };
+    }
+
+    private static final class SoftSnowBlock extends LegacyBlocks.MaterialBlock {
+        private final art.tiary.mfqm.physics.MaterialDefinition snow;
+        private final art.tiary.mfqm.physics.MaterialDefinition ash;
+
+        SoftSnowBlock(LegacyCatalog.Spec spec, BlockBehaviour.Properties properties, IntegerProperty variant) {
+            super(spec, properties);
+            var base = super.definition(defaultBlockState());
+            snow = base.withSurfaceResponse("soft_snow", 0, false, 0);
+            ash = base.withSurfaceResponse("soft_ash", 0, false, 0);
+            registerDefaultState(defaultBlockState().setValue(variant, 0));
+        }
+
+        @Override protected void createBlockStateDefinition(StateDefinition.Builder<Block,BlockState> builder) {
+            super.createBlockStateDefinition(builder);
+            builder.add(PROPERTIES.get("soft_snow"));
+        }
+
+        @Override public art.tiary.mfqm.physics.MaterialDefinition definition(BlockState state) {
+            return state.getValue(PROPERTIES.get("soft_snow")) == 0 ? snow : ash;
+        }
     }
 
     private static int orientation(BlockPlaceContext context) {

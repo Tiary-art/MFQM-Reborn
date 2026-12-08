@@ -47,7 +47,7 @@ public final class CoatingPalette {
       return with(
           state,
           block.getStateDefinition().getProperty(property),
-          property.equals("filled") ? Boolean.toString(n != 0) : Integer.toString(n));
+          block.getStateDefinition().getProperty(property) instanceof net.minecraft.world.level.block.state.properties.BooleanProperty ? Boolean.toString(n != 0) : Integer.toString(n));
     }
 
     private static <T extends Comparable<T>> BlockState with(

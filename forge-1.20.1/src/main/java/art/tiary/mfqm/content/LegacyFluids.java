@@ -34,8 +34,10 @@ public final class LegacyFluids {
     }
     private static ForgeFlowingFluid.Properties properties(String id) {
         var f=ALL.get(id);
+        // BlockBog uses two quanta. Forge 1.20.1 starts a source at eight.
+        int loss = id.equals("bog") ? 4 : 2;
         return new ForgeFlowingFluid.Properties(f.type(),f.source(),f.flowing()).bucket(f.bucket())
-            .block(()->(LiquidBlock)ModBlocks.LEGACY.get(id).get()).tickRate(20).slopeFindDistance(2).levelDecreasePerBlock(2).explosionResistance(100);
+            .block(()->(LiquidBlock)ModBlocks.LEGACY.get(id).get()).tickRate(20).slopeFindDistance(2).levelDecreasePerBlock(loss).explosionResistance(100);
     }
     public static final class MaterialType extends FluidType {
         private final LegacyCatalog.Spec spec;
@@ -59,9 +61,11 @@ public final class LegacyFluids {
     }
     public static final class MaterialLiquid extends LiquidBlock implements SinkingMedium {
         private final LegacyCatalog.Spec spec;
+        private final MaterialDefinition definition;
         public MaterialLiquid(LegacyCatalog.Spec s,BlockBehaviour.Properties p) {
             super(ALL.get(s.id()).source(),p.noCollission().noOcclusion().replaceable().liquid()
                 .isSuffocating((a,b,c)->false).isViewBlocking((a,b,c)->false)); spec=s;
+            definition = MaterialDefinition.inherited(s.id(), s.profile());
         }
         @Override public net.minecraft.world.phys.shapes.VoxelShape getShape(BlockState state, BlockGetter level, BlockPos pos,
                 net.minecraft.world.phys.shapes.CollisionContext context) {
@@ -79,6 +83,7 @@ public final class LegacyFluids {
         @Override public float getDestroyProgress(BlockState state, net.minecraft.world.entity.player.Player player, BlockGetter level, BlockPos pos) {
             return 0; // Collect with the bucket; an outline does not grant survival mining.
         }
+        @Override public MaterialDefinition definition(BlockState state) { return definition; }
         @Override public MaterialProfile profile() { return spec.profile(); }
         @Override public double motionScale() { return spec.motionScale(); }
         @Override public double surfaceHeight(BlockState s,BlockGetter l,BlockPos p) { return s.getFluidState().getHeight(l,p); }

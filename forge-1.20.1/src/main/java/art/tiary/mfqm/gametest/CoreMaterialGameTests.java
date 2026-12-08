@@ -57,6 +57,70 @@ public final class CoreMaterialGameTests {
         };
     }
 
+    @GameTest(template = "pool_test", timeoutTicks = 170)
+    public static void bogOneLevelOnFlatAndFallsDownShaft(GameTestHelper helper) {
+        var source = new BlockPos(5, 2, 5);
+        var shaft = new BlockPos(12, 5, 12);
+        var bog = ModBlocks.LEGACY.get("bog").get();
+        for (int dx = -3; dx <= 3; dx++) for (int dz = -3; dz <= 3; dz++) {
+            helper.setBlock(source.offset(dx, -1, dz), Blocks.STONE);
+            helper.setBlock(source.offset(dx, 1, dz), Blocks.STONE);
+            helper.setBlock(source.offset(dx, 0, dz), Math.abs(dx) == 3 || Math.abs(dz) == 3 ? Blocks.STONE : Blocks.AIR);
+        }
+        // GameTests can spawn below gravel. Isolate the fluid experiment from natural falling terrain.
+        helper.setBlock(shaft.above(), Blocks.STONE);
+        for (int i = 0; i < 4; i++) {
+            var cell = shaft.below(i);
+            for (var dir : net.minecraft.core.Direction.Plane.HORIZONTAL) helper.setBlock(cell.relative(dir), Blocks.STONE);
+            helper.setBlock(cell, Blocks.AIR);
+        }
+        helper.setBlock(shaft.below(4), Blocks.STONE);
+        helper.setBlock(source, bog);
+        helper.setBlock(shaft, bog);
+        helper.runAfterDelay(130, () -> {
+            helper.assertTrue(helper.getBlockState(source).getFluidState().isSource(), "flat source retained");
+            for (var dir : net.minecraft.core.Direction.Plane.HORIZONTAL) {
+                var flow = helper.getBlockState(source.relative(dir)).getFluidState();
+                helper.assertTrue(!flow.isEmpty() && !flow.isSource() && flow.getAmount() == 4, "first flat step");
+                helper.assertBlockPresent(Blocks.AIR, source.relative(dir, 2));
+            }
+            helper.assertBlockPresent(bog, shaft.below(3));
+            helper.assertTrue(helper.getBlockState(shaft).getFluidState().isSource(), "modern source retained");
+            var player = playerFixture(helper, false, false);
+            var state = helper.getBlockState(source);
+            helper.assertTrue(state.getDestroyProgress(player, helper.getLevel(), helper.absolutePos(source)) == 0,
+                    "Bog source has no survival mining progress");
+            helper.succeed();
+        });
+    }
+
+    @GameTest(template = "pool_test")
+    public static void mudFloorDoesNotGrantAirJump(GameTestHelper helper) {
+        var pos = new BlockPos(8, 2, 8);
+        helper.setBlock(pos, ModBlocks.MUD.get());
+        var player = playerFixture(helper, false, false);
+        var absolute = helper.absolutePos(pos);
+        player.setPos(absolute.getX() + .5, absolute.getY() + .7, absolute.getZ() + .5);
+        player.setOnGround(true);
+        player.setDeltaMovement(0, .42, 0);
+        MotionRuntime.jump(new net.minecraftforge.event.entity.living.LivingEvent.LivingJumpEvent(player));
+        helper.assertTrue(player.getDeltaMovement().y <= 0, "mud floor must restrain launch");
+        player.setPos(player.getX(), absolute.getY() + 2, player.getZ());
+        player.setDeltaMovement(0, .42, 0);
+        MotionRuntime.jump(new net.minecraftforge.event.entity.living.LivingEvent.LivingJumpEvent(player));
+        helper.assertTrue(player.getDeltaMovement().y == .42, "outside jump restored");
+
+        var snow = ModBlocks.LEGACY.get("soft_snow").get();
+        for (var state : snow.getStateDefinition().getPossibleStates()) {
+            var definition = ((SinkingMedium) snow).definition(state);
+            var variant = state.getValue((net.minecraft.world.level.block.state.properties.IntegerProperty)
+                    snow.getStateDefinition().getProperty("variant"));
+            helper.assertTrue(definition.id().equals(variant == 0 ? "soft_snow" : "soft_ash")
+                    && definition.retention() == 0 && !definition.centerDeep(), "snow/ash contact selection");
+        }
+        helper.succeed();
+    }
+
     @GameTest(template = "pool_test")
     public static void registeredMaterialsPlaceAndDrop(GameTestHelper helper) {
         for (var material : MaterialProfile.values()) {

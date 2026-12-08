@@ -17,6 +17,7 @@ import net.minecraft.world.phys.shapes.VoxelShape;
 public class SinkingBlock extends Block implements SinkingMedium, LiquidBlockContainer {
     private final MaterialProfile profile;
 
+    private final MaterialDefinition definition;
     private final int lightBlock;
 
     public SinkingBlock(MaterialProfile profile, BlockBehaviour.Properties properties) {
@@ -24,9 +25,14 @@ public class SinkingBlock extends Block implements SinkingMedium, LiquidBlockCon
     }
 
     protected SinkingBlock(MaterialProfile profile, BlockBehaviour.Properties properties, int lightBlock) {
+        this(MaterialDefinition.inherited(profile.id, profile), properties, lightBlock);
+    }
+
+    protected SinkingBlock(MaterialDefinition definition, BlockBehaviour.Properties properties, int lightBlock) {
         super(properties.noOcclusion().dynamicShape().isSuffocating((s, l, p) -> false)
                 .isViewBlocking((s, l, p) -> false));
-        this.profile = profile;
+        this.definition = definition;
+        this.profile = definition.legacy();
         this.lightBlock = lightBlock;
     }
 
@@ -58,6 +64,8 @@ public class SinkingBlock extends Block implements SinkingMedium, LiquidBlockCon
     }
 
     public double motionScale() { return 1; }
+
+    public MaterialDefinition definition(BlockState state) { return definition; }
 
     public MaterialProfile profile() { return profile; }
 

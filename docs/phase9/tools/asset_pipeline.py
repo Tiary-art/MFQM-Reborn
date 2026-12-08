@@ -92,6 +92,14 @@ def plan(jar, r11=False, r2a=False):
    sys.path.insert(0,str(ROOT/"reconstruction/tooling/r2a"))
    from variant_resources import private_overlay
    private_overlay(output)
+   for ident, model_name, top, side, bottom in [
+       ('morass','morass_broken','Moor8','Moor_side0','Moor_side1'),
+       ('mire','mire_ruptured','Mire4','Mire_side1','Mire4')]:
+    spec=next(s for s in catalog if s['id']==ident)
+    faces={face:texture(spec,old,'internal world state '+model_name,'BlockMorass / BlockMire getIcon')
+           for face,old in [('top',top),('side',side),('bottom',bottom)]}
+    faces['particle']=faces['side']
+    output['assets/mfqm/models/block/'+model_name+'.json']=jsonbytes({'parent':'minecraft:block/cube_bottom_top','textures':faces})
   output['assets/mfqm/original_texture_bindings.json']=jsonbytes({'mode':'PRIVATE_ORIGINAL_ASSETS_BUILD','original_jar_sha256':EXPECTED,'fluids':bindings})
  for row in inventory:
   original=row['original_path'];base=original[:-7]if original.endswith('.mcmeta')else original
