@@ -21,3 +21,5 @@ python deliverables/r2a/tools/build_private.py --jar "/path/to/original.jar" --v
 回到基线时，先关闭游戏，从升级前的存档备份恢复，再安装基线 P1.1 JAR（哈希见 BASELINE.md）。旧版无法表示 Morass 9 和 Mire 的 ruptured，故回退源码或替换 JAR 本身不足以保留新状态。
 
 下载 PR 工程 ZIP 后也可运行 `python reconstruction/tooling/r2_arch/verify_delivery.py`，逐个核对大小、SHA-256、主包的关键类和两个新增内部状态。
+
+复测图形夹具时在两个相同存档副本中分别使用基线和最终主包。给测试客户端额外安装 mfqm-r2-arch-test-only.jar；JVM 参数 `-Dmfqm.pixel.scene=true -Dmfqm.boundary.room=true -Dmfqm.boundary.cross=true -Dmfqm.pixel.output=/path/to/output` 会在单人世界按相同坐标检查昼夜及单层、双层光室。增加 `-Dmfqm.boundary.pack=true` 可测试已安装的 coating-face-test.zip。把 cross 选项改为 `-Dmfqm.arch.surfaces=true` 可读取全部 Morass、Mire 表面。水洗场景使用 `-Dmfqm.pixel.scene=true -Dmfqm.pixel.p1=true -Dmfqm.pixel.short=true`。本轮同存档光室与水洗复测实际使用 P1.1 已交付的原夹具，新增表面检查使用 R2-ARCH 夹具。

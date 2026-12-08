@@ -14,3 +14,5 @@
 运行 GameTest 可从 forge-1.20.1 执行 `./gradlew clean test build runGameTestServer --console=plain`，可用 `-Pphase7GameTestDir=run/arch-check` 指定独立世界。正式服和客户端只需安装公开主包。复测客户端夹具仅供一次性、备份过的测试实例；它会主动摆放方块及改变游戏模式。原版探针使用独立的 1.7.10 Forge 客户端测试实例，另加 JVM 参数 `-Dmfqm.audit.geometry=true` 可单独采样几何。
 
 原版 JAR、私有成品和含有原版像素的截图保留在本地。日志记录实际执行过程，包括无声卡和离线认证/更新检查产生的运行环境信息。
+
+水洗另用最终公开安装包和 P1.1 测试夹具进入独立集成服。相同场景中手部普通流沙的像素从 92 降到 28，腿部泥浆保持 32。多人运行另行确认状态同步；其 washed_hand 帧读数保持原值。两次运行的原始证据分别在 wash-final.log 和 actor.log。

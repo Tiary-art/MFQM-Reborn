@@ -27,6 +27,12 @@
 
 每阶段的源码提交、世界种子、JAR 大小和校验和见 [ARTIFACTS.json](../../deliverables/r2-arch/ARTIFACTS.json)。逐格前后光照、模型面、镜头距离和污渍同步证据见 [ACCEPTANCE.json](../../deliverables/r2-arch/ACCEPTANCE.json)。
 
+## 最终公开包的同存档对照
+
+初次 P4 光室运行的 air_day、air_night 与历史日志分别相差 (15,12)→(0,0) 和 (15,11)→(12,11)，其它 15 帧相同。为复核这一差异，将同一存档复制两份，使用同一 P1.1 图形夹具、坐标、布景及动作顺序分别加载基线和 P5 的公开安装包。两次存档种子均为 -2219110957863285615。全部 **33/33** 个阶段的屋顶方块状态、天空光、方块光和模型面一致，包含空房间、软流沙、昼夜、单层、双层和资源包重载。初次空房间差异未在同存档复测中重现，具体成因未单独证明。
+
+独立单人水洗复测中，手部普通流沙像素从 92 降为 28，腿部泥浆维持 32。多人运行单独验证追踪同步，两次结果分列。原始记录分别见 matched-baseline.log、matched-final.log 和 wash-final.log。[同存档对照结果](../../deliverables/r2-arch/MATCHED_CLIENT_CHECKS.json)
+
 ## 安装、文件与恢复
 
 公开安装包位于 [deliverables/r2-arch](../../deliverables/r2-arch)。只安装 mfqm-reborn-r2-arch-public.jar。测试专用夹具、P1 至 P5 阶段包、校验和、运行清单与日志均在同目录。核验命令为 `sha256sum -c SHA256SUMS`。私有版仅在本地构建。[操作场景、构建私有版与回退方法](PLAYTEST.zh-CN.md)
