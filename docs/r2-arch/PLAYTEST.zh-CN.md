@@ -1,5 +1,7 @@
 # 安装和复测
 
+本页记录 P5 的历史版本。当前 P6 的下载、流体挖掘规则和 Windows 原版材质版构建见 [P6 安装与复测](../r2-arch-p6/PLAYTEST.zh-CN.md)。
+
 安装 Minecraft 1.20.1、Forge 47.2.0、Java 17。退出游戏，在世界副本上测试。客户端和服务器各自的 mods 目录仅放一份 MFQM。本目录对应的公开成品位于 deliverables/r2-arch/mfqm-reborn-r2-arch-public.jar。stages 目录是历史阶段的独立替换包。无需安装测试夹具。
 
 |场景|复测动作与预期|
