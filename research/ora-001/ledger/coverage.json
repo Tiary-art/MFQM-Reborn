@@ -1,0 +1,121 @@
+{
+  "file_inventory": {
+    "numerator": 463,
+    "denominator": 463,
+    "unit": "non-directory ZIP entries",
+    "percent": 100.0
+  },
+  "class_inventory": {
+    "numerator": 161,
+    "denominator": 161,
+    "unit": "JVM classes",
+    "percent": 100.0
+  },
+  "decompile_attempted": {
+    "numerator": 1955,
+    "denominator": 1955,
+    "unit": "declared methods including constructors and class initializers",
+    "percent": 100.0
+  },
+  "decompile_readable": {
+    "numerator": 1920,
+    "denominator": 1955,
+    "unit": "methods",
+    "percent": 98.2097
+  },
+  "instruction_offsets_crosschecked": {
+    "numerator": 1955,
+    "denominator": 1955,
+    "unit": "methods",
+    "percent": 100.0
+  },
+  "source_semantics_crosschecked": {
+    "numerator": 374,
+    "denominator": 1955,
+    "unit": "methods with a crosschecked source return body",
+    "percent": 19.1304
+  },
+  "semantics_static_or_verified": {
+    "numerator": 376,
+    "denominator": 1955,
+    "unit": "methods",
+    "percent": 19.2327
+  },
+  "semantics_verified": {
+    "numerator": 2,
+    "denominator": 1955,
+    "unit": "methods",
+    "percent": 0.1023
+  },
+  "dynamic_attributed": {
+    "numerator": 4,
+    "denominator": 1955,
+    "unit": "methods with directly attributed observations",
+    "percent": 0.2046
+  },
+  "dynamic_pass": {
+    "numerator": 2,
+    "denominator": 1955,
+    "unit": "methods",
+    "percent": 0.1023
+  },
+  "branch_outcomes_observed": {
+    "numerator": 7,
+    "denominator": 25971,
+    "unit": "normal explicit jump outcomes including goto, switch labels and fallthrough; unreachable not subtracted",
+    "percent": 0.027
+  },
+  "choice_outcomes_observed": {
+    "numerator": 5,
+    "denominator": 23182,
+    "unit": "conditional and switch outcomes only",
+    "percent": 0.0216
+  },
+  "exception_table_entries_observed": {
+    "numerator": 0,
+    "denominator": 98,
+    "unit": "declared handler ranges; no exception probe",
+    "percent": 0.0
+  },
+  "encyclopedia_evidence_accepted": {
+    "numerator": 0,
+    "denominator": 1955,
+    "unit": "original methods linked to verified passages in supplied encyclopedia",
+    "percent": 0.0
+  },
+  "port_implemented_or_differential": {
+    "numerator": 0,
+    "denominator": 1955,
+    "unit": "original methods with method-level port evidence accepted here",
+    "percent": 0.0
+  },
+  "differential_tested": {
+    "numerator": 0,
+    "denominator": 1955,
+    "unit": "original methods",
+    "percent": 0.0
+  },
+  "statuses": {
+    "decompilation": {
+      "BYTECODE_CROSSCHECKED": 374,
+      "PARTIAL": 35,
+      "READABLE": 1546
+    },
+    "semantics": {
+      "PARTIAL": 7,
+      "STATIC_UNDERSTOOD": 374,
+      "UNKNOWN": 1572,
+      "VERIFIED": 2
+    },
+    "dynamic": {
+      "NOT_RUN": 1951,
+      "PARTIAL": 2,
+      "PASS": 2
+    },
+    "port": {
+      "NOT_STARTED": 1060,
+      "PARTIAL": 892,
+      "USER_DESIGN": 3
+    }
+  }
+}
