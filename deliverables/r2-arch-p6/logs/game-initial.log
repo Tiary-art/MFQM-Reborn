@@ -1,0 +1,279 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. See https://docs.gradle.org/8.1.1/userguide/gradle_daemon.html#sec:disabling_the_daemon.
+Daemon will be stopped at the end of the build 
+
+> Task :compileJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources
+> Task :classes
+> Task :jar
+> Task :downloadMcpConfig
+> Task :extractSrg
+> Task :createMcpToSrg
+> Task :reobfJar
+> Task :jarJar SKIPPED
+
+> Task :compileR2aFixtureJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processR2aFixtureResources
+> Task :r2aFixtureClasses
+> Task :r2aFixtureJar
+> Task :compileTestJava
+> Task :processTestResources
+> Task :testClasses
+> Task :test
+> Task :reobfJarJar SKIPPED
+> Task :reobfR2aFixtureJar
+> Task :assemble
+> Task :check
+> Task :build
+> Task :createSrgToMcp
+> Task :downloadMCMeta
+Downloading: https://resources.download.minecraft.net/33/3386c015093719444d464ad3ebf1867df1bbacf9 Asset: minecraft/lang/bar.json
+Downloading: https://resources.download.minecraft.net/e7/e7c155242914fc1d2cec8257dc2f64b1b3baede2 Asset: minecraft/lang/br_fr.json
+Downloading: https://resources.download.minecraft.net/d0/d06aedb5b2945aeae696e5644604a6d947903e1a Asset: minecraft/lang/brb.json
+Downloading: https://resources.download.minecraft.net/01/01e17a171c7cdad7caab67021854d6f76683d5c2 Asset: minecraft/lang/cbk_zam.json
+Downloading: https://resources.download.minecraft.net/3c/3c7ae1edd1c0eb46a666281d9239b727c47fe05b Asset: minecraft/lang/cv_cu.json
+Downloading: https://resources.download.minecraft.net/94/9472c2088ae56afc28fdc4c51b220a310b3d886c Asset: minecraft/lang/da_dk.json
+Downloading: https://resources.download.minecraft.net/60/60959c5f039c2187441747537d0b686df137b66c Asset: minecraft/lang/de_at.json
+Downloading: https://resources.download.minecraft.net/2d/2d82e874f075975f8da97080ab4cb59822d1b8fc Asset: minecraft/lang/de_ch.json
+Downloading: https://resources.download.minecraft.net/fc/fc110bade07909cab055e0182824899df2b334f6 Asset: minecraft/lang/de_de.json
+Downloading: https://resources.download.minecraft.net/7c/7cbea7ef019fdbe765f3afa3290d97d1086a8f1b Asset: minecraft/lang/el_gr.json
+Downloading: https://resources.download.minecraft.net/4c/4cc6c913456ea06609b8f2f57a56e4c783f0d37d Asset: minecraft/lang/eo_uy.json
+Downloading: https://resources.download.minecraft.net/35/35a8642eca187455ae0643a44c35894cb275b49b Asset: minecraft/lang/et_ee.json
+Downloading: https://resources.download.minecraft.net/2f/2f0a383f5496d49a045d6efc116723871365a4ce Asset: minecraft/lang/fa_ir.json
+Downloading: https://resources.download.minecraft.net/2e/2ee8ff280fd09760bbf1c27b3ec2b2ca1495834e Asset: minecraft/lang/fil_ph.json
+Downloading: https://resources.download.minecraft.net/8a/8aa7b7f9710ae4135b0f04128b89aa0e37b8feeb Asset: minecraft/lang/fo_fo.json
+Downloading: https://resources.download.minecraft.net/7c/7c1d828795631d6a978781e07cf3c7202adc3167 Asset: minecraft/lang/fr_ch.json
+Downloading: https://resources.download.minecraft.net/ea/ea603eaf3e664295c68e066c2f26fee4d8b50ece Asset: minecraft/lang/fr_fr.json
+Downloading: https://resources.download.minecraft.net/fc/fc4bd6b9f3ced1d0849dbfafa180874d3d68a554 Asset: minecraft/lang/fy_nl.json
+Downloading: https://resources.download.minecraft.net/04/04ef467b7aba9b14893868a81353f0eda58d2374 Asset: minecraft/lang/go_fr.json
+Downloading: https://resources.download.minecraft.net/a1/a17aeaa70f54abd2c6450f8cbb338e8ca9fddfd6 Asset: minecraft/lang/he_il.json
+Downloading: https://resources.download.minecraft.net/52/52935d682ecc919dc2ed2c7def5d22280e48e340 Asset: minecraft/lang/hr_hr.json
+Downloading: https://resources.download.minecraft.net/c5/c5932129009a55a0cc7ae0681c908fca0a0e7b0e Asset: minecraft/lang/hy_am.json
+Downloading: https://resources.download.minecraft.net/62/627e40e0f7d5d988eb4cc519f1f549d886d05485 Asset: minecraft/lang/ig_ng.json
+Downloading: https://resources.download.minecraft.net/52/52fa87c957c14514d9d799480ede0bbc30eb2210 Asset: minecraft/lang/ja_jp.json
+Downloading: https://resources.download.minecraft.net/9a/9a93abe9c2b86be180928ae041d223f6b8335b9a Asset: minecraft/lang/jbo_en.json
+Downloading: https://resources.download.minecraft.net/86/861008e8d247a6a079caea869aef6428631eb3b4 Asset: minecraft/lang/jv_id.json
+Downloading: https://resources.download.minecraft.net/46/46b2a78cb81c568d6a5715e0594bd4274478f9ad Asset: minecraft/lang/kk_kz.json
+Downloading: https://resources.download.minecraft.net/e3/e3a0a4445b4e39ed8f0452464d194267d618f0e2 Asset: minecraft/lang/ksh.json
+Downloading: https://resources.download.minecraft.net/91/91587c3bef169c0fd6dcd23c0d4e0053bf5174e8 Asset: minecraft/lang/mt_mt.json
+Downloading: https://resources.download.minecraft.net/44/44817547b868b2d94e7465fad7788c412806aaed Asset: minecraft/lang/nl_nl.json
+Downloading: https://resources.download.minecraft.net/8c/8c0bb88ee452e20ab82b174e702cffa4cfa8d590 Asset: minecraft/lang/pt_br.json
+Downloading: https://resources.download.minecraft.net/39/39ce4dd672054c886b870609a1de0f732efde494 Asset: minecraft/lang/pt_pt.json
+Downloading: https://resources.download.minecraft.net/d8/d8f1686aa1236bc853eaec7655b3eb4e7c5263e9 Asset: minecraft/lang/qcb_es.json
+Downloading: https://resources.download.minecraft.net/9b/9bdc41194a1e95eae43bcc3ef4dd4a75ec72a842 Asset: minecraft/lang/qid.json
+Downloading: https://resources.download.minecraft.net/67/67a33b94b3fc8873ba60f9370f746e05f4638676 Asset: minecraft/lang/qya_aa.json
+Downloading: https://resources.download.minecraft.net/6d/6daa46d0e8f5cbaa19d34002cb291ffc48a2a220 Asset: minecraft/lang/ru_ru.json
+Downloading: https://resources.download.minecraft.net/81/812f240c2d30f3246851583a6363ee109fa9a0e2 Asset: minecraft/lang/sxu.json
+Downloading: https://resources.download.minecraft.net/39/39c758080005fbed7b42445779bffc5b5e9da564 Asset: minecraft/lang/tl_ph.json
+Downloading: https://resources.download.minecraft.net/40/404447bcee6769feac995220742f8a0e03328aef Asset: minecraft/lang/vro.json
+Downloading: https://resources.download.minecraft.net/de/de1ae476a280886cd270351333c1f05e4ee9c5a5 Asset: minecraft/lang/zh_cn.json
+
+> Task :downloadAssets
+Downloading: https://piston-meta.mojang.com/v1/packages/52ae5d5c973c93d796aef962ceff3c86d4222dc9/5.json
+
+> Task :extractNatives
+> Task :makeSrcDirs
+> Task :prepareRuns
+> Task :prepareRunGameTestServer
+> Task :prepareRunGameTestServerCompile
+
+> Task :runGameTestServer
+2026-12-08 05:45:16,759 main WARN Advanced terminal features are not available in this environment
+[05:45:16] [main/INFO] [cp.mo.mo.Launcher/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgegametestserveruserdev, --gameDir, ., --fml.forgeVersion, 47.2.0, --fml.mcVersion, 1.20.1, --fml.forgeGroup, net.minecraftforge, --fml.mcpVersion, 20230612.114412]
+[05:45:16] [main/INFO] [cp.mo.mo.Launcher/MODLAUNCHER]: ModLauncher 10.0.9+10.0.9+main.dcd20f30 starting: java version 17.0.21.1 by Eclipse Adoptium; OS Linux arch amd64 version 6.18.64
+[05:45:16] [main/WARN] [ne.mi.fm.lo.FMLConfig/CORE]: Configuration file /workspace/r2a/forge-1.20.1/run/p6-tests/config/fml.toml is not correct. Correcting
+[05:45:16] [main/INFO] [ne.mi.fm.lo.FMLConfig/CORE]: Incorrect key [earlyWindowSkipGLVersions] was corrected from null to []
+[05:45:16] [main/INFO] [ne.mi.fm.lo.FMLConfig/CORE]: Incorrect key [earlyWindowSquir] was corrected from null to false
+[05:45:16] [main/INFO] [ne.mi.fm.lo.ImmediateWindowHandler/]: ImmediateWindowProvider not loading because launch target is forgegametestserveruserdev
+[05:45:17] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.5 Source=union:/workspace/tools/gradle/caches/modules-2/files-2.1/org.spongepowered/mixin/0.8.5/9d1c0c3a304ae6697ecd477218fa61b850bf57fc/mixin-0.8.5.jar%23116!/ Service=ModLauncher Env=SERVER
+[05:45:17] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file /workspace/tools/gradle/caches/modules-2/files-2.1/net.minecraftforge/javafmllanguage/1.20.1-47.2.0/7f9181f85acc66547685a72020713fc8cbde98/javafmllanguage-1.20.1-47.2.0.jar is missing mods.toml file
+[05:45:17] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file /workspace/tools/gradle/caches/modules-2/files-2.1/net.minecraftforge/lowcodelanguage/1.20.1-47.2.0/7872f5205685fdd26fae39b1be79b0e60ca5b7bd/lowcodelanguage-1.20.1-47.2.0.jar is missing mods.toml file
+[05:45:17] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file /workspace/tools/gradle/caches/modules-2/files-2.1/net.minecraftforge/mclanguage/1.20.1-47.2.0/d501d161cabed08b3c139a2c6217b02a39f3c3e9/mclanguage-1.20.1-47.2.0.jar is missing mods.toml file
+[05:45:17] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file /workspace/tools/gradle/caches/modules-2/files-2.1/net.minecraftforge/fmlcore/1.20.1-47.2.0/ffd3c6debac0a388c9e33ac43c9f5eafb91cb466/fmlcore-1.20.1-47.2.0.jar is missing mods.toml file
+[05:45:17] [main/INFO] [ne.mi.fm.lo.mo.JarInJarDependencyLocator/]: No dependencies to load found. Skipping!
+[05:45:19] [main/INFO] [cp.mo.mo.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgegametestserveruserdev' with arguments [--gameDir, .]
+[05:45:24] [modloading-worker-0/INFO] [ne.mi.co.ForgeMod/FORGEMOD]: Forge mod loading, version 47.2.0, for MC 1.20.1 with MCP 20230612.114412
+[05:45:25] [modloading-worker-0/INFO] [ne.mi.co.MinecraftForge/FORGE]: MinecraftForge v47.2.0 Initialized
+[05:45:25] [modloading-worker-0/INFO] [ar.ti.mf.MfqmReborn/]: MFQM Task 003 initialized; three server-authoritative core materials, static-evidence approximation
+[05:45:25] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [forge] Starting version check at https://files.minecraftforge.net/net/minecraftforge/forge/promotions_slim.json
+[05:45:26] [main/ERROR] [minecraft/Settings]: Failed to load properties from file: server.properties
+java.nio.file.NoSuchFileException: server.properties
+	at sun.nio.fs.UnixException.translateToIOException(UnixException.java:92) ~[?:?] {}
+	at sun.nio.fs.UnixException.rethrowAsIOException(UnixException.java:106) ~[?:?] {}
+	at sun.nio.fs.UnixException.rethrowAsIOException(UnixException.java:111) ~[?:?] {}
+	at sun.nio.fs.UnixFileSystemProvider.newByteChannel(UnixFileSystemProvider.java:218) ~[?:?] {}
+	at java.nio.file.Files.newByteChannel(Files.java:380) ~[?:?] {}
+	at java.nio.file.Files.newByteChannel(Files.java:432) ~[?:?] {}
+	at java.nio.file.spi.FileSystemProvider.newInputStream(FileSystemProvider.java:422) ~[?:?] {}
+	at java.nio.file.Files.newInputStream(Files.java:160) ~[?:?] {}
+	at net.minecraft.server.dedicated.Settings.loadFromFile(Settings.java:36) ~[forge-1.20.1-47.2.0_mapped_official_1.20.1.jar:?] {re:classloading}
+	at net.minecraft.server.dedicated.DedicatedServerProperties.fromFile(DedicatedServerProperties.java:137) ~[forge-1.20.1-47.2.0_mapped_official_1.20.1.jar:?] {re:classloading}
+	at net.minecraft.server.dedicated.DedicatedServerSettings.<init>(DedicatedServerSettings.java:12) ~[forge-1.20.1-47.2.0_mapped_official_1.20.1.jar:?] {re:classloading}
+	at net.minecraft.server.Main.main(Main.java:126) ~[forge-1.20.1-47.2.0_mapped_official_1.20.1.jar:?] {re:classloading}
+	at net.minecraftforge.gametest.GameTestMain.main(GameTestMain.java:16) ~[forge-1.20.1-47.2.0_mapped_official_1.20.1.jar:?] {re:classloading}
+	at jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:?] {}
+	at jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[?:?] {}
+	at jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[?:?] {}
+	at java.lang.reflect.Method.invoke(Method.java:569) ~[?:?] {}
+	at net.minecraftforge.fml.loading.targets.ForgeGametestUserdevLaunchHandler.devService(ForgeGametestUserdevLaunchHandler.java:16) ~[fmlloader-1.20.1-47.2.0.jar:?] {}
+	at net.minecraftforge.fml.loading.targets.CommonDevLaunchHandler.lambda$makeService$7(CommonDevLaunchHandler.java:135) ~[fmlloader-1.20.1-47.2.0.jar:?] {}
+	at cpw.mods.modlauncher.LaunchServiceHandlerDecorator.launch(LaunchServiceHandlerDecorator.java:30) ~[modlauncher-10.0.9.jar:?] {}
+	at cpw.mods.modlauncher.LaunchServiceHandler.launch(LaunchServiceHandler.java:53) ~[modlauncher-10.0.9.jar:?] {}
+	at cpw.mods.modlauncher.LaunchServiceHandler.launch(LaunchServiceHandler.java:71) ~[modlauncher-10.0.9.jar:?] {}
+	at cpw.mods.modlauncher.Launcher.run(Launcher.java:108) ~[modlauncher-10.0.9.jar:?] {}
+	at cpw.mods.modlauncher.Launcher.main(Launcher.java:78) ~[modlauncher-10.0.9.jar:?] {}
+	at cpw.mods.modlauncher.BootstrapLaunchConsumer.accept(BootstrapLaunchConsumer.java:26) ~[modlauncher-10.0.9.jar:?] {}
+	at cpw.mods.modlauncher.BootstrapLaunchConsumer.accept(BootstrapLaunchConsumer.java:23) ~[modlauncher-10.0.9.jar:?] {}
+	at cpw.mods.bootstraplauncher.BootstrapLauncher.main(BootstrapLauncher.java:141) ~[bootstraplauncher-1.1.2.jar:?] {}
+[05:45:26] [main/INFO] [mojang/YggdrasilAuthenticationService]: Environment: authHost='https://authserver.mojang.com', accountsHost='https://api.mojang.com', sessionHost='https://sessionserver.mojang.com', servicesHost='https://api.minecraftservices.com', name='PROD'
+[05:45:27] [main/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'union:/workspace/tools/gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.20.1-47.2.0_mapped_official_1.20.1/forge-1.20.1-47.2.0_mapped_official_1.20.1.jar%23181!/assets/.mcassetsroot' uses unexpected schema
+[05:45:27] [main/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'union:/workspace/tools/gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.20.1-47.2.0_mapped_official_1.20.1/forge-1.20.1-47.2.0_mapped_official_1.20.1.jar%23181!/data/.mcassetsroot' uses unexpected schema
+[05:45:28] [main/INFO] [minecraft/RecipeManager]: Loaded 7 recipes
+[05:45:28] [main/INFO] [minecraft/AdvancementList]: Loaded 1271 advancements
+[05:45:29] [main/INFO] [ne.mi.ga.ForgeGameTestHooks/]: Enabled Gametest Namespaces: [mfqm]
+[05:45:29] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Configuration file ./world/serverconfig/mfqm-server.toml is not correct. Correcting
+[05:45:29] [Server thread/WARN] [ne.mi.co.ForgeConfigSpec/CORE]: Incorrect key coatingIncludeUnconfirmed was corrected from null to its default, true. 
+[05:45:29] [Server thread/ERROR] [minecraft/MinecraftServer]: Encountered an unexpected exception
+java.lang.NullPointerException: null
+	at java.util.Objects.requireNonNull(Objects.java:209) ~[?:?] {}
+	at java.util.ImmutableCollections$List12.indexOf(ImmutableCollections.java:590) ~[?:?] {}
+	at java.util.ImmutableCollections$AbstractImmutableList.contains(ImmutableCollections.java:329) ~[?:?] {}
+	at net.minecraftforge.common.ForgeConfigSpec$ValueSpec.test(ForgeConfigSpec.java:800) ~[forge-1.20.1-47.2.0_mapped_official_1.20.1.jar%23180%23188!/:?] {re:classloading}
+	at net.minecraftforge.common.ForgeConfigSpec.correct(ForgeConfigSpec.java:218) ~[forge-1.20.1-47.2.0_mapped_official_1.20.1.jar%23180%23188!/:?] {re:classloading}
+	at net.minecraftforge.common.ForgeConfigSpec.correct(ForgeConfigSpec.java:158) ~[forge-1.20.1-47.2.0_mapped_official_1.20.1.jar%23180%23188!/:?] {re:classloading}
+	at net.minecraftforge.common.ForgeConfigSpec.setConfig(ForgeConfigSpec.java:82) ~[forge-1.20.1-47.2.0_mapped_official_1.20.1.jar%23180%23188!/:?] {re:classloading}
+	at net.minecraftforge.common.ForgeConfigSpec.acceptConfig(ForgeConfigSpec.java:97) ~[forge-1.20.1-47.2.0_mapped_official_1.20.1.jar%23180%23188!/:?] {re:classloading}
+	at net.minecraftforge.fml.config.ModConfig.setConfigData(ModConfig.java:73) ~[fmlcore-1.20.1-47.2.0.jar%23185!/:?] {}
+	at net.minecraftforge.fml.config.ConfigTracker.openConfig(ConfigTracker.java:61) ~[fmlcore-1.20.1-47.2.0.jar%23185!/:?] {}
+	at net.minecraftforge.fml.config.ConfigTracker.lambda$loadConfigs$1(ConfigTracker.java:50) ~[fmlcore-1.20.1-47.2.0.jar%23185!/:?] {}
+	at java.lang.Iterable.forEach(Iterable.java:75) ~[?:?] {}
+	at java.util.Collections$SynchronizedCollection.forEach(Collections.java:2132) ~[?:?] {}
+	at net.minecraftforge.fml.config.ConfigTracker.loadConfigs(ConfigTracker.java:50) ~[fmlcore-1.20.1-47.2.0.jar%23185!/:?] {}
+	at net.minecraftforge.server.ServerLifecycleHooks.handleServerAboutToStart(ServerLifecycleHooks.java:96) ~[forge-1.20.1-47.2.0_mapped_official_1.20.1.jar%23180%23188!/:?] {re:classloading}
+	at net.minecraft.gametest.framework.GameTestServer.initServer(GameTestServer.java:108) ~[forge-1.20.1-47.2.0_mapped_official_1.20.1.jar%23181!/:?] {re:classloading,pl:accesstransformer:B}
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:634) ~[forge-1.20.1-47.2.0_mapped_official_1.20.1.jar%23181!/:?] {re:classloading,pl:accesstransformer:B}
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:251) ~[forge-1.20.1-47.2.0_mapped_official_1.20.1.jar%23181!/:?] {re:classloading,pl:accesstransformer:B}
+	at java.lang.Thread.run(Thread.java:840) ~[?:?] {}
+[05:45:29] [Server thread/FATAL] [ne.mi.co.ForgeMod/]: Preparing crash report with UUID 772d61d4-33ca-4b45-b39f-8f935ed2cc54
+[05:45:29] [Server thread/ERROR] [minecraft/MinecraftServer]: This crash report has been saved to: /workspace/r2a/forge-1.20.1/run/p6-tests/./crash-reports/crash-2026-12-08_05.45.29-server.txt
+[05:45:29] [Server thread/FATAL] [ne.mi.co.ForgeMod/]: Preparing crash report with UUID 6f1cb3d3-e93a-4c3f-bc72-1d91a09fc3f0
+[05:45:29] [Server thread/ERROR] [minecraft/GameTestServer]: Game test server crashed
+---- Minecraft Crash Report ----
+// Daisy, daisy...
+
+Time: 2026-12-08 05:45:29
+Description: Exception in server tick loop
+
+java.lang.NullPointerException: Exception in server tick loop
+	at java.util.Objects.requireNonNull(Objects.java:209) ~[?:?] {}
+	at java.util.ImmutableCollections$List12.indexOf(ImmutableCollections.java:590) ~[?:?] {}
+	at java.util.ImmutableCollections$AbstractImmutableList.contains(ImmutableCollections.java:329) ~[?:?] {}
+	at net.minecraftforge.common.ForgeConfigSpec$ValueSpec.test(ForgeConfigSpec.java:800) ~[forge-1.20.1-47.2.0_mapped_official_1.20.1.jar%23180%23188!/:?] {re:classloading}
+	at net.minecraftforge.common.ForgeConfigSpec.correct(ForgeConfigSpec.java:218) ~[forge-1.20.1-47.2.0_mapped_official_1.20.1.jar%23180%23188!/:?] {re:classloading}
+	at net.minecraftforge.common.ForgeConfigSpec.correct(ForgeConfigSpec.java:158) ~[forge-1.20.1-47.2.0_mapped_official_1.20.1.jar%23180%23188!/:?] {re:classloading}
+	at net.minecraftforge.common.ForgeConfigSpec.setConfig(ForgeConfigSpec.java:82) ~[forge-1.20.1-47.2.0_mapped_official_1.20.1.jar%23180%23188!/:?] {re:classloading}
+	at net.minecraftforge.common.ForgeConfigSpec.acceptConfig(ForgeConfigSpec.java:97) ~[forge-1.20.1-47.2.0_mapped_official_1.20.1.jar%23180%23188!/:?] {re:classloading}
+	at net.minecraftforge.fml.config.ModConfig.setConfigData(ModConfig.java:73) ~[fmlcore-1.20.1-47.2.0.jar%23185!/:?] {}
+	at net.minecraftforge.fml.config.ConfigTracker.openConfig(ConfigTracker.java:61) ~[fmlcore-1.20.1-47.2.0.jar%23185!/:?] {}
+	at net.minecraftforge.fml.config.ConfigTracker.lambda$loadConfigs$1(ConfigTracker.java:50) ~[fmlcore-1.20.1-47.2.0.jar%23185!/:?] {}
+	at java.lang.Iterable.forEach(Iterable.java:75) ~[?:?] {}
+	at java.util.Collections$SynchronizedCollection.forEach(Collections.java:2132) ~[?:?] {}
+	at net.minecraftforge.fml.config.ConfigTracker.loadConfigs(ConfigTracker.java:50) ~[fmlcore-1.20.1-47.2.0.jar%23185!/:?] {}
+	at net.minecraftforge.server.ServerLifecycleHooks.handleServerAboutToStart(ServerLifecycleHooks.java:96) ~[forge-1.20.1-47.2.0_mapped_official_1.20.1.jar%23180%23188!/:?] {re:classloading}
+	at net.minecraft.gametest.framework.GameTestServer.initServer(GameTestServer.java:108) ~[forge-1.20.1-47.2.0_mapped_official_1.20.1.jar%23181!/:?] {re:classloading,pl:accesstransformer:B}
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:634) ~[forge-1.20.1-47.2.0_mapped_official_1.20.1.jar%23181!/:?] {re:classloading,pl:accesstransformer:B}
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:251) ~[forge-1.20.1-47.2.0_mapped_official_1.20.1.jar%23181!/:?] {re:classloading,pl:accesstransformer:B}
+	at java.lang.Thread.run(Thread.java:840) ~[?:?] {}
+
+
+A detailed walkthrough of the error, its code path and all known details is as follows:
+---------------------------------------------------------------------------------------
+
+-- System Details --
+Details:
+	Minecraft Version: 1.20.1
+	Minecraft Version ID: 1.20.1
+	Operating System: Linux (amd64) version 6.18.64
+	Java Version: 17.0.21.1, Eclipse Adoptium
+	Java VM Version: OpenJDK 64-Bit Server VM (mixed mode, sharing), Eclipse Adoptium
+	Memory: 86342624 bytes (82 MiB) / 360710144 bytes (344 MiB) up to 1073741824 bytes (1024 MiB)
+	CPUs: 2
+	Processor Vendor: AuthenticAMD
+	Processor Name: AMD EPYC 9V74 80-Core Processor
+	Identifier: AuthenticAMD Family 25 Model 17 Stepping 1
+	Microarchitecture: Zen 3
+	Frequency (GHz): -0.00
+	Number of physical packages: 1
+	Number of physical CPUs: 3
+	Number of logical CPUs: 3
+	Graphics card #0 name: unknown
+	Graphics card #0 vendor: unknown
+	Graphics card #0 VRAM (MB): 0.00
+	Graphics card #0 deviceId: unknown
+	Graphics card #0 versionInfo: unknown
+	Virtual memory max (MB): 4984.11
+	Virtual memory used (MB): 3512.86
+	Swap memory total (MB): 0.00
+	Swap memory used (MB): 0.00
+	JVM Flags: 2 total; -XX:ActiveProcessorCount=2 -Xmx1G
+	Server Running: true
+	Player Count: 0 / 1; []
+	Data Packs: vanilla, mod:forge, mod:mfqm, mod:r2afixture
+	Enabled Feature Flags: minecraft:vanilla
+	World Generation: Stable
+	Type: Game test server
+	ModLauncher: 10.0.9+10.0.9+main.dcd20f30
+	ModLauncher launch target: forgegametestserveruserdev
+	ModLauncher naming: mcp
+	ModLauncher services: 
+		mixin-0.8.5.jar mixin PLUGINSERVICE 
+		eventbus-6.0.5.jar eventbus PLUGINSERVICE 
+		fmlloader-1.20.1-47.2.0.jar slf4jfixer PLUGINSERVICE 
+		fmlloader-1.20.1-47.2.0.jar object_holder_definalize PLUGINSERVICE 
+		fmlloader-1.20.1-47.2.0.jar runtime_enum_extender PLUGINSERVICE 
+		fmlloader-1.20.1-47.2.0.jar capability_token_subclass PLUGINSERVICE 
+		accesstransformers-8.0.4.jar accesstransformer PLUGINSERVICE 
+		fmlloader-1.20.1-47.2.0.jar runtimedistcleaner PLUGINSERVICE 
+		modlauncher-10.0.9.jar mixin TRANSFORMATIONSERVICE 
+		modlauncher-10.0.9.jar fml TRANSFORMATIONSERVICE 
+	FML Language Providers: 
+		minecraft@1.0
+		lowcodefml@null
+		javafml@null
+	Mod List: 
+		forge-1.20.1-47.2.0_mapped_official_1.20.1.jar    |Minecraft                     |minecraft                     |1.20.1              |DONE      |Manifest: a1:d4:5e:04:4f:d3:d6:e0:7b:37:97:cf:77:b0:de:ad:4a:47:ce:8c:96:49:5f:0a:cf:8c:ae:b2:6d:4b:8a:3f
+		                                                  |Forge                         |forge                         |47.2.0              |DONE      |Manifest: NOSIGNATURE
+		main                                              |More Fun Quicksand Reborn     |mfqm                          |0.2.7-r2-arch-p6    |DONE      |Manifest: NOSIGNATURE
+		r2aFixture                                        |R2-A Compatibility Fixture    |r2afixture                    |1                   |DONE      |Manifest: NOSIGNATURE
+	Crash Report UUID: 6f1cb3d3-e93a-4c3f-bc72-1d91a09fc3f0
+	FML: 47.2
+	Forge: net.minecraftforge:47.2.0
+
+> Task :runGameTestServer FAILED
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':runGameTestServer'.
+> Process 'command '/workspace/tools/jdk-17.0.21.1+2/bin/java'' finished with non-zero exit value 1
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+
+* Get more help at https://help.gradle.org
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+See https://docs.gradle.org/8.1.1/userguide/command_line_interface.html#sec:command_line_warnings
+
+BUILD FAILED in 43s
+20 actionable tasks: 20 executed

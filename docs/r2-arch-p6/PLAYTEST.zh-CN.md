@@ -46,3 +46,13 @@ Get-FileHash .\mfqm-reborn-r2-arch-p6-original-assets.jar -Algorithm SHA256
 3. 分别在区块接缝两边铺 Morass 0–8。单独的 0 不主动抽签，能作为相邻传播目标；9 是过渡态。连续站在草面上时，每一轮合格尝试只有一个结果。40 游戏刻按 20 TPS 换算约 2 秒。
 4. 在旧世界副本中让 `coatingMode="legacy"` 迁移后重开，复查手臂和第三人称污渍、水洗与其他玩家看到的状态。显式关闭使用 `off`。同时测试第三人称前后碰撞与第一人称进入材料后实际挖掘的格子。
 5. 如需回退，停服并恢复升级前的整个世界、原配置和前版 JAR。P6 保存进行中破裂任务的数据位于各维度的 `data/mfqm_moor_ruptures.dat`。
+
+## 开发用回归命令
+
+在 forge-1.20.1 目录运行。GameTest 使用隔离的测试世界。
+
+```powershell
+.\gradlew.bat clean test build reobfR2aFixtureJar runGameTestServer -Pphase7GameTestDir=run/p6-closure-tests --console=plain
+```
+
+安装包实验使用单独世界和附带的测试夹具。在隔离客户端和实验专服同时添加 JVM 参数 `-Dmfqm.p6.mine=true`，以实验玩家 R2Audit 进入；夹具自动布置、实际瞄准和按住挖掘，并记录 P6_BREAK、P6_CLIENT_REMOVED 与 P6_VERIFIED。专服重启测试仅在隔离测试世界启用 `-Dmfqm.p6.disk=true`。控制台运行 `forceload add 80 80 105 98`，等区块载入，连续提交 `p6diskseed`、`save-all flush`、`stop`。实验会占用该区域 y=210 的 25 格。读取维度保存的 pending 列表，然后重启，待至少 43 个游戏刻后逐位置比较。COOLDOWN 保留 variant=7，BREAK 与 FINISH 最终应为 ruptured Mire。相机目标复测另行使用 `-Dr2afixture.pickScene=true`。
