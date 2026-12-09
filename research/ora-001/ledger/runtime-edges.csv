@@ -1,0 +1,8 @@
+method_id,pc,opcode,outcome,target,observed,proof
+MoreFunQuicksandMod/main/blocks/BlockMorass#func_149668_a(Lnet/minecraft/world/World;III)Lnet/minecraft/util/AxisAlignedBB;,14,if_icmpge,fallthrough,17,1,logs/server-jdi/branch.trace
+MoreFunQuicksandMod/main/blocks/BlockMorass#func_149668_a(Lnet/minecraft/world/World;III)Lnet/minecraft/util/AxisAlignedBB;,33,if_icmpgt,fallthrough,36,1,logs/server-jdi/branch.trace
+MoreFunQuicksandMod/main/blocks/BlockMorass#func_149668_a(Lnet/minecraft/world/World;III)Lnet/minecraft/util/AxisAlignedBB;,38,tableswitch,0,68,1,logs/server-jdi/branch.trace
+MoreFunQuicksandMod/main/blocks/BlockMorass#func_149668_a(Lnet/minecraft/world/World;III)Lnet/minecraft/util/AxisAlignedBB;,80,goto,jump,125,1,logs/server-jdi/branch.trace
+MoreFunQuicksandMod/main/blocks/BlockMorass#func_149668_a(Lnet/minecraft/world/World;III)Lnet/minecraft/util/AxisAlignedBB;,141,ifne,fallthrough,144,1,logs/server-jdi/branch.trace
+MoreFunQuicksandMod/main/blocks/BlockMorass#func_149668_a(Lnet/minecraft/world/World;III)Lnet/minecraft/util/AxisAlignedBB;,147,goto,jump,156,1,logs/server-jdi/branch.trace
+MoreFunQuicksandMod/main/blocks/BlockMorass#func_149668_a(Lnet/minecraft/world/World;III)Lnet/minecraft/util/AxisAlignedBB;,159,if_icmpne,fallthrough,162,1,logs/server-jdi/branch.trace
