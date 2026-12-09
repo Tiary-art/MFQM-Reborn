@@ -24,6 +24,7 @@ public final class OriginalPickCases {
             for(var line:rows.lines().toList()) {
                 var v=line.split("\t");
                 var block=ModBlocks.LEGACY.get(v[0]).get();
+                if (block instanceof LiquidBlock) continue; // P6 fluid design override has its own full registry matrix.
                 var state=block.defaultBlockState();
                 level.setBlock(pos,state,2);
                 for(int i=0;i<3;i++){
@@ -39,12 +40,6 @@ public final class OriginalPickCases {
                     double old=Double.parseDouble(v[4]);
                     h.assertTrue(old<=0 ? air<=0 : old>=1 ? air>=1 : Math.abs(old-air)<.000001,"air progress "+line+" actual "+air);
                     h.assertTrue((ground>0)==(Double.parseDouble(v[5])>0),"ground permission "+line);
-                }
-                if(block instanceof LiquidBlock){
-                    level.setBlock(pos,state.setValue(LiquidBlock.LEVEL,1),2);
-                    var start=Vec3.atCenterOf(pos);
-                    var ray=level.clip(new ClipContext(start,start.add(0,0,3),ClipContext.Block.OUTLINE,ClipContext.Fluid.NONE,player));
-                    h.assertTrue(ray.getBlockPos().equals(pos.south(Integer.parseInt(v[6]))),"legacy moving ray "+line);
                 }
                 com.mojang.logging.LogUtils.getLogger().info("P0_FAMILY id={} outside={} inside={} high={} airborne={} grounded={}",v[0],v[1],v[2],v[3],air,ground);
             }

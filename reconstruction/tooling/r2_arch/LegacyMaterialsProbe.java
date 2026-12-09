@@ -56,6 +56,36 @@ public final class LegacyMaterialsProbe {
                     (box.getClass().getField("field_72337_e").getDouble(box)-y-dy));
         }
     }
+    private final java.util.List<Object> pigs=new java.util.ArrayList<>();
+    private void moorTrial(Object w) throws Exception {
+        int sample=0;
+        for(int meta=-1;meta<=8;meta++) for(int closed=0;closed<=1;closed++) for(int bottom=0;bottom<=1;bottom++){
+            int dx=(meta+1)*4-18, dz=(closed*2+bottom)*4-6;
+            Object b=block(meta<0?"MFQM:Moor":"MFQM:Morass");
+            if(age==1){
+                for(int a=-1;a<=1;a++)for(int z1=-1;z1<=1;z1++)
+                    put(w,dx+a,0,dz+z1,block(closed==1?"minecraft:stone":"minecraft:air"));
+                put(w,dx,-1,dz,block(bottom==1?"minecraft:stone":"minecraft:air"));
+                call(w,"func_147465_d",new Class[]{int.class,int.class,int.class,mc("block.Block"),int.class,int.class},x+dx,y,z+dz,b,Math.max(0,meta),3);
+                Object box=call(b,"func_149668_a",new Class[]{mc("world.World"),int.class,int.class,int.class},w,x+dx,y,z+dz);
+                Object pig=mc("entity.passive.EntityPig").getConstructor(mc("world.World")).newInstance(w);
+                call(pig,"func_70107_b",new Class[]{double.class,double.class,double.class},x+dx+.5,y+1.01,z+dz+.5);
+                call(w,"func_72838_d",new Class[]{mc("entity.Entity")},pig);
+                pigs.add(pig);
+                System.out.println("P6_OLD_FLOOR meta="+meta+" closed="+closed+" bottom="+bottom+" floor="+
+                    (box==null?"none":box.getClass().getField("field_72337_e").getDouble(box)-y));
+            }
+            if(age==1||age==10||age==40){
+                Object pig=pigs.get(sample);
+                Object actual=call(w,"func_147439_a",new Class[]{int.class,int.class,int.class},x+dx,y,z+dz);
+                System.out.println("P6_OLD_ENTITY age="+age+" meta="+meta+" closed="+closed+" bottom="+bottom+" feet="+
+                    (pig.getClass().getField("field_70163_u").getDouble(pig)-y)+" onGround="+pig.getClass().getField("field_70122_E").getBoolean(pig)+
+                    " block="+call(registry,"func_148750_c",new Class[]{Object.class},actual));
+            }
+            sample++;
+        }
+        if(age==40) finished=true;
+    }
     @SubscribeEvent public void world(TickEvent.WorldTickEvent e)throws Exception{
         if(e.phase!=TickEvent.Phase.END || finished)return;
         Object w=e.getClass().getField("world").get(e);
@@ -70,6 +100,7 @@ public final class LegacyMaterialsProbe {
         }
 
         Class[] xyz={int.class,int.class,int.class};
+        if(Boolean.getBoolean("mfqm.audit.moor")){age++;moorTrial(w);return;}
         if(++age==1){
             if(Boolean.getBoolean("mfqm.audit.geometry")){
                 geometry(w);

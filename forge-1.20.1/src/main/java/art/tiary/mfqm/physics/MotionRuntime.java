@@ -56,7 +56,7 @@ public final class MotionRuntime {
         if (MotionMath.controlledLanding(true, false, vy, p) || entry != null) e.fallDistance = 0;
     }
     private static boolean legacyFreeJump(ContactSampler.Contact contact) {
-        return contact.material() == MaterialProfile.MUD && !contact.definition().id().equals("mud")
+        return contact.material() == MaterialProfile.MUD && !contact.definition().id().equals("mud") && !contact.definition().id().equals("morass")
                 && contact.mudDepth() == 0;
     }
 

@@ -55,13 +55,20 @@ final class MoorBlocks {
         @Override protected void createBlockStateDefinition(StateDefinition.Builder<Block, BlockState> b) { b.add(GRASS); }
         @Override public MaterialDefinition definition(BlockState state) { return stages[state.getValue(GRASS)]; }
         @Override public VoxelShape getCollisionShape(BlockState s, BlockGetter l, BlockPos p, CollisionContext c) {
-            if (s.getValue(GRASS) != 9) for (var dir : Direction.Plane.HORIZONTAL) {
-                var n = p.relative(dir);
-                if (l instanceof LevelReader world && !world.hasChunkAt(n)) continue;
-                var other = l.getBlockState(n);
-                if (!other.is(this) && !other.blocksMotion()) return Block.box(0, 0, 0, 16, 8.16, 16);
-            }
-            return Shapes.empty();
+            return switch (s.getValue(GRASS)) {
+                case 0 -> Block.box(0, 0, 0, 16, 11.2, 16);
+                case 1 -> Block.box(0, 0, 0, 16, 8, 16);
+                case 2 -> Block.box(0, 0, 0, 16, 4, 16);
+                default -> Shapes.empty();
+            };
+        }
+        @Override public void tick(BlockState state, ServerLevel level, BlockPos pos, RandomSource random) {
+            MoorSurface.tick(level, pos, state);
+        }
+        @Override public void onRemove(BlockState state, Level level, BlockPos pos, BlockState next, boolean moved) {
+            if (level instanceof ServerLevel server && (!next.is(this) || !state.getValue(GRASS).equals(next.getValue(GRASS))))
+                MoorRuptures.get(server).remove(pos);
+            super.onRemove(state, level, pos, next, moved);
         }
         @Override public void entityInside(BlockState s, Level l, BlockPos p, Entity e) {
             super.entityInside(s, l, p, e);

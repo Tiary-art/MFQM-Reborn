@@ -1,0 +1,8 @@
+disk_saved [(80, 80, 'BREAK'), (85, 80, 'BREAK'), (80, 84, 'COOLDOWN'), (85, 84, 'COOLDOWN'), (80, 88, 'COOLDOWN'), (90, 80, 'COOLDOWN'), (85, 88, 'BREAK'), (80, 92, 'FINISH'), (95, 80, 'BREAK'), (90, 84, 'BREAK'), (85, 92, 'COOLDOWN'), (80, 96, 'COOLDOWN'), (95, 84, 'BREAK'), (90, 88, 'COOLDOWN'), (85, 96, 'BREAK'), (100, 80, 'BREAK'), (95, 88, 'COOLDOWN'), (90, 92, 'FINISH'), (100, 84, 'COOLDOWN'), (95, 92, 'COOLDOWN'), (90, 96, 'BREAK'), (100, 88, 'BREAK'), (95, 96, 'COOLDOWN'), (100, 92, 'BREAK'), (100, 96, 'FINISH')]
+Traceback (most recent call last):
+  File "/tmp/p6disk2.py", line 20, in <module>
+    until(log,'For help, type "help"',p);cmd('forceload add 80 80 105 98');time.sleep(2)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/p6disk2.py", line 13, in until
+    raise RuntimeError(word)
+RuntimeError: For help, type "help"

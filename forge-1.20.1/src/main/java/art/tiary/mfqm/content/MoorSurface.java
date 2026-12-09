@@ -60,30 +60,55 @@ final class MoorSurface {
 
     static void contact(ServerLevel level, BlockPos pos, BlockState state, LivingEntity entity, RandomSource random) {
         int stage = state.getValue(MoorBlocks.GRASS);
-        if (stage == 0) return;
-        long tick = level.getGameTime();
-        double dx = entity.getX() - entity.xo, dz = entity.getZ() - entity.zo;
-        boolean moving = Math.abs(dx) > .0015 || Math.abs(dz) > .0015 || entity.yRotO != entity.getYRot();
-        int interval = (int) (Math.max(16, 32 / (1 + 10 * Math.hypot(dx, dz))) / 2);
-        boolean jump = entity.getY() - entity.yo > .2;
-        boolean splash = entity.getDeltaMovement().y < -.1 / Math.max(1, (1 + stage / 3) / 2.0);
-        if (!(tick % 128 == 0 || moving && tick % interval == 0 || jump && tick % 8 == 0 || splash)) return;
-        boolean submerged = entity.getY() - pos.getY() + .5 < .9 || stage > 6;
-        if (!submerged && !(stage > 4 && random.nextInt(20 - stage) == 0)) return;
-        if (!advance(level, pos, pos, state) || stage == 9) return;
+        if (stage == 0 || entity.getBoundingBox().minY >= pos.getY() + 1) return;
+        var data = MoorRuptures.get(level);
+        var current = data.at(pos);
+        if (current != null && current.variant() == stage) return;
+        if (current != null) data.remove(pos);
+        if (stage == 9) {
+            // Imported broken surface with no pending entry: resume without a second draw.
+            data.schedule(level, pos, 9, MoorRuptures.Step.FINISH, 20, pos);
+            return;
+        }
+        if (!attempt(level, pos, pos, state, random)) return;
         for (int z = -1; z <= 1; z++) for (int x = -1; x <= 1; x++) {
             if (x == 0 && z == 0) continue;
             var neighbor = pos.offset(x, 0, z);
             if (!available(level, neighbor)) continue;
             var other = level.getBlockState(neighbor);
-            if (other.is(state.getBlock()) && random.nextInt(x == 0 || z == 0 ? 4 : 6) == 0)
-                advance(level, pos, neighbor, other);
+            if (other.is(state.getBlock()) && other.getValue(MoorBlocks.GRASS) < 9 && random.nextInt(x == 0 || z == 0 ? 4 : 6) == 0)
+                attempt(level, pos, neighbor, other, random);
         }
     }
 
-    private static boolean advance(ServerLevel level, BlockPos from, BlockPos pos, BlockState old) {
-        return replace(level, from, pos, old, old.getValue(MoorBlocks.GRASS) < 9
-                ? old.setValue(MoorBlocks.GRASS, 9) : mire());
+    static boolean attempt(ServerLevel level, BlockPos from, BlockPos pos, BlockState state, RandomSource random) {
+        if (!available(level, pos) || level.getBlockState(pos) != state || state.getValue(MoorBlocks.GRASS) >= 9) return false;
+        var data = MoorRuptures.get(level);
+        if (data.at(pos) != null) return false;
+        var step = MoorRuptures.outcome(random.nextInt(100));
+        if (step != MoorRuptures.Step.COOLDOWN) {
+            var proposed = step == MoorRuptures.Step.BREAK ? state.setValue(MoorBlocks.GRASS, 9) : mire();
+            if (!SafeMaterialFluid.authorized(level, from, pos, proposed) || level.getBlockState(pos) != state) return false;
+        }
+        data.schedule(level, pos, state.getValue(MoorBlocks.GRASS), step, step == MoorRuptures.Step.BREAK ? 20 : 40, from);
+        return step != MoorRuptures.Step.COOLDOWN;
+    }
+
+    static void tick(ServerLevel level, BlockPos pos, BlockState state) {
+        var data = MoorRuptures.get(level);
+        var job = data.at(pos);
+        if (job == null) return;
+        if (state.getValue(MoorBlocks.GRASS) != job.variant()) { data.remove(pos); return; }
+        long remaining = job.due() - level.getGameTime();
+        if (remaining > 0) {
+            level.scheduleTick(pos, state.getBlock(), (int)Math.min(40, remaining));
+            return;
+        }
+        data.remove(pos);
+        if (job.step() == MoorRuptures.Step.COOLDOWN) return;
+        var next = job.step() == MoorRuptures.Step.BREAK ? state.setValue(MoorBlocks.GRASS, 9) : mire();
+        if (replace(level, job.origin(), pos, state, next) && job.step() == MoorRuptures.Step.BREAK)
+            data.schedule(level, pos, 9, MoorRuptures.Step.FINISH, 20, job.origin());
     }
     private MoorSurface() {}
 }
