@@ -1,0 +1,42 @@
+--- lab/StageA.java
++++ lab/StageA.java
+@@ -36,15 +36,6 @@
+             put(a+offset[0],y+offset[1],z+offset[2],material,0);
+     }
+     private boolean can(int a,Object b,int meta) throws Exception {
+-        StringBuilder layout=new StringBuilder();
+-        Object registry=block.getField("field_149771_c").get(null);
+-        int[][] offsets={{0,0,0},{0,1,0},{0,-1,0},{-1,0,0},{1,0,0},{0,0,-1},{0,0,1},{-1,0,-1},{1,0,-1},{-1,0,1},{1,0,1},{0,15,0},{0,16,0}};
+-        for(int[] o:offsets){
+-            Object here=invoke(w,"func_147439_a",sig(int.class,int.class,int.class),a+o[0],y+o[1],z+o[2]);
+-            if(layout.length()>0)layout.append("|");
+-            layout.append(invoke(registry,"func_148750_c",sig(Object.class),here));
+-        }
+-        record("layout",a+","+meta+","+layout);
+         return (Boolean)original("CanBeMudTentacles",sig(world,int.class,int.class,int.class,block,int.class),w,a,y,z,b,meta);
+     }
+     private void geometry() throws Exception {
+@@ -52,9 +43,8 @@
+         for(int i=0;i<materials.length;i++) {
+             Object chunk=invoke(w,"func_72938_d",sig(int.class,int.class),x,z);
+             Random r=(Random)invoke(chunk,"func_76617_a",sig(long.class),987654321L);
+-            int cell=(i==0 ? x : i==1 ? x-4 : x+4);
+-            cross(cell,materials[i]);
+-            record("chunk-"+bounds[i],r.nextInt(bounds[i])+","+can(cell,materials[i],0));
++            cross(x,materials[i]);
++            record("chunk-"+bounds[i],r.nextInt(bounds[i])+","+can(x,materials[i],0));
+         }
+         cross(x,mud);
+         record("cross-no-diagonals",can(x,mud,0));
+@@ -155,11 +145,6 @@
+             Object blocked=makePig();effect(blocked,18,0);effect(blocked,4,3);spawn("weak-fatigue3",blocked,128);
+             Object allowed=makePig();effect(allowed,18,0);effect(allowed,4,2);spawn("weak-fatigue2",allowed,128);
+             Object vertical=makePig();vertical.getClass().getField("field_70124_G").setBoolean(vertical,true);spawn("vertical",vertical,64);
+-            Object wide=makePig();wide.getClass().getField("field_70130_N").setFloat(wide,1.75f);spawn("width-equal",wide,64);
+-            spawn("null-target",null,64);spawn("item-target",food("field_151147_al"),64);
+-            Object weakless=makePig();effect(weakless,4,3);spawn("fatigue3-alone",weakless,128);
+-            // Slot 5 (Can) is deliberately varied independently of the center cell's metadata.
+-            record("passed-meta-15",can(x,mud,15));
+             particles();
+             System.out.println("STAGE_A_COMPLETE "+enabled);
+             Object server=mc("server.MinecraftServer").getMethod("func_71276_C").invoke(null);

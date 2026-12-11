@@ -1,0 +1,408 @@
+{
+  "server-1": {
+    "authority_ticks": 128,
+    "config": true,
+    "direct_calls": {
+      "offtime-meat": [
+        64,
+        0,
+        0
+      ],
+      "offtime-pig": [
+        64,
+        0
+      ],
+      "meat": [
+        64,
+        5,
+        5
+      ],
+      "apple": [
+        64,
+        0,
+        0
+      ],
+      "stick": [
+        64,
+        0,
+        0
+      ],
+      "eligible-pig": [
+        128,
+        13
+      ],
+      "weak-fatigue2": [
+        128,
+        13
+      ],
+      "weak-fatigue3": [
+        128,
+        0
+      ],
+      "vertical": [
+        64,
+        0
+      ]
+    },
+    "pink_events": 22,
+    "layout_control": "PILOT_CONFOUNDED"
+  },
+  "server-2": {
+    "authority_ticks": 128,
+    "config": true,
+    "direct_calls": {
+      "offtime-meat": [
+        64,
+        0,
+        0
+      ],
+      "offtime-pig": [
+        64,
+        0
+      ],
+      "meat": [
+        64,
+        11,
+        11
+      ],
+      "apple": [
+        64,
+        0,
+        0
+      ],
+      "stick": [
+        64,
+        0,
+        0
+      ],
+      "eligible-pig": [
+        128,
+        10
+      ],
+      "weak-fatigue2": [
+        128,
+        11
+      ],
+      "weak-fatigue3": [
+        128,
+        0
+      ],
+      "vertical": [
+        64,
+        0
+      ]
+    },
+    "pink_events": 17,
+    "layout_control": "PILOT_CONFOUNDED"
+  },
+  "server-config-off": {
+    "authority_ticks": 128,
+    "config": false,
+    "direct_calls": {
+      "offtime-meat": [
+        64,
+        0,
+        0
+      ],
+      "offtime-pig": [
+        64,
+        0
+      ],
+      "meat": [
+        64,
+        0,
+        0
+      ],
+      "apple": [
+        64,
+        0,
+        0
+      ],
+      "stick": [
+        64,
+        0,
+        0
+      ],
+      "eligible-pig": [
+        128,
+        0
+      ],
+      "weak-fatigue2": [
+        128,
+        0
+      ],
+      "weak-fatigue3": [
+        128,
+        0
+      ],
+      "vertical": [
+        64,
+        0
+      ]
+    },
+    "pink_events": 19,
+    "layout_control": "PILOT_CONFOUNDED"
+  },
+  "server-jdi": {
+    "authority_ticks": 128,
+    "config": true,
+    "direct_calls": {
+      "offtime-meat": [
+        64,
+        0,
+        0
+      ],
+      "offtime-pig": [
+        64,
+        0
+      ],
+      "meat": [
+        64,
+        15,
+        15
+      ],
+      "apple": [
+        64,
+        0,
+        0
+      ],
+      "stick": [
+        64,
+        0,
+        0
+      ],
+      "eligible-pig": [
+        128,
+        8
+      ],
+      "weak-fatigue2": [
+        128,
+        15
+      ],
+      "weak-fatigue3": [
+        128,
+        0
+      ],
+      "vertical": [
+        64,
+        0
+      ]
+    },
+    "pink_events": 16,
+    "layout_control": "PILOT_CONFOUNDED"
+  },
+  "verified-1": {
+    "authority_ticks": 128,
+    "config": true,
+    "direct_calls": {
+      "offtime-meat": [
+        64,
+        0,
+        0
+      ],
+      "offtime-pig": [
+        64,
+        0
+      ],
+      "meat": [
+        64,
+        15,
+        15
+      ],
+      "apple": [
+        64,
+        0,
+        0
+      ],
+      "stick": [
+        64,
+        0,
+        0
+      ],
+      "eligible-pig": [
+        128,
+        9
+      ],
+      "weak-fatigue2": [
+        128,
+        13
+      ],
+      "weak-fatigue3": [
+        128,
+        0
+      ],
+      "vertical": [
+        64,
+        0
+      ],
+      "width-equal": [
+        64,
+        0
+      ],
+      "null-target": [
+        64,
+        0
+      ],
+      "item-target": [
+        64,
+        0
+      ],
+      "fatigue3-alone": [
+        128,
+        10
+      ]
+    },
+    "pink_events": 22,
+    "layout_control": "PASS"
+  },
+  "verified-2": {
+    "authority_ticks": 128,
+    "config": true,
+    "direct_calls": {
+      "offtime-meat": [
+        64,
+        0,
+        0
+      ],
+      "offtime-pig": [
+        64,
+        0
+      ],
+      "meat": [
+        64,
+        15,
+        15
+      ],
+      "apple": [
+        64,
+        0,
+        0
+      ],
+      "stick": [
+        64,
+        0,
+        0
+      ],
+      "eligible-pig": [
+        128,
+        15
+      ],
+      "weak-fatigue2": [
+        128,
+        9
+      ],
+      "weak-fatigue3": [
+        128,
+        0
+      ],
+      "vertical": [
+        64,
+        0
+      ],
+      "width-equal": [
+        64,
+        0
+      ],
+      "null-target": [
+        64,
+        0
+      ],
+      "item-target": [
+        64,
+        0
+      ],
+      "fatigue3-alone": [
+        128,
+        15
+      ]
+    },
+    "pink_events": 18,
+    "layout_control": "PASS"
+  },
+  "verified-off": {
+    "authority_ticks": 128,
+    "config": false,
+    "direct_calls": {
+      "offtime-meat": [
+        64,
+        0,
+        0
+      ],
+      "offtime-pig": [
+        64,
+        0
+      ],
+      "meat": [
+        64,
+        0,
+        0
+      ],
+      "apple": [
+        64,
+        0,
+        0
+      ],
+      "stick": [
+        64,
+        0,
+        0
+      ],
+      "eligible-pig": [
+        128,
+        0
+      ],
+      "weak-fatigue2": [
+        128,
+        0
+      ],
+      "weak-fatigue3": [
+        128,
+        0
+      ],
+      "vertical": [
+        64,
+        0
+      ],
+      "width-equal": [
+        64,
+        0
+      ],
+      "null-target": [
+        64,
+        0
+      ],
+      "item-target": [
+        64,
+        0
+      ],
+      "fatigue3-alone": [
+        128,
+        0
+      ]
+    },
+    "pink_events": 17,
+    "layout_control": "PASS"
+  },
+  "client": {
+    "pink_events": 69,
+    "rgb": "CD5CAB",
+    "texture_cases": 16,
+    "observation_ticks": 180,
+    "remote_can": false
+  },
+  "jungle-geometry": {
+    "cases": 15,
+    "eligible_chunk_draw": 0,
+    "qualified": [
+      "full",
+      "missing-ne",
+      "missing-nw",
+      "missing-se",
+      "missing-sw",
+      "no-diagonals",
+      "roof16"
+    ],
+    "protocol": "dedicated_direct_helper",
+    "new_traced_edges": 0
+  }
+}
