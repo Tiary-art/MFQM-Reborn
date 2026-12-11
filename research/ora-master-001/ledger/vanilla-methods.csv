@@ -1,0 +1,9 @@
+srg,descriptor,notch,notch_descriptor,pc_scope,code_sha256,class_sha256
+net/minecraft/block/material/Material/func_76218_k,()Z,awt/k,()Z,whole,81d2cdf9ac51bb090eec881b23bf8647d1eb7255cb99944da8f0320699f6f1a4,1a60158b8c2c0f9cd09fa49cb2e325f3fe735d5dbc2d5a38177ebb930039f25d
+net/minecraft/client/particle/EntityFX/func_70538_b,(FFF)V,bkm/b,(FFF)V,whole,678f6e4029fa6436c1d9acef45cbc734dffe1dd72d935cf9d551d2158de42bc9,aac8473a31a31f00de9a6c383d3558fe295e3feee5da8785589d5184bc19378e
+net/minecraft/client/renderer/RenderGlobal/func_72726_b,(Ljava/lang/String;DDDDDD)Lnet/minecraft/client/particle/EntityFX;,bma/b,(Ljava/lang/String;DDDDDD)Lbkm;,593-636,e1d5c532251c13250f2131bdf645dec6ebfa647c3cc2e28c2bac95e5a180a3e9,c3008bd9e5e5a0aff40413f947085ddfcf7e4e080a2f7038dc82bd2c813f9f58
+net/minecraft/entity/EntityLivingBase/func_70679_bo,()V,sv/aO,()V,328-473,4c08d2a59b6c8f31dfdc9def8ee51c3229a2f21e213252030209acc848b6e082,b6805bda2f7e2430bf0a90e34393c2621135bc50efe1fe28832a44a37d6e103d
+net/minecraft/item/ItemFood/func_77845_h,()Z,acx/i,()Z,whole,4c3ee618f94f6d0a299215efb4305a6d1d2298178196a7dfce14be8f959a5200,61f49fbd3439c48205a231664a66579d24359a8fefd9b45d8a750b31ca2f4434
+net/minecraft/potion/Potion/func_76401_j,()I,rv/j,()I,whole,bf45994f2d348b9b448f067d3d31614f83633a7d3d87d2b463e9debe05e01e76,89e286d6e1691083c89c48cb43af8d5f4302ad9bb0e07aeacccc7a1331b76e50
+net/minecraft/world/World/func_72869_a,(Ljava/lang/String;DDDDDD)V,ahb/a,(Ljava/lang/String;DDDDDD)V,whole,c50dc01ac2d021e91e4f079a4c04702af68240d68c55d855b7c6005ba07fd2c9,e682175e53be8972a6d04dff07da5780467754a7ffce2e396643c102893fd58a
+net/minecraft/world/chunk/Chunk/func_76617_a,(J)Ljava/util/Random;,apx/a,(J)Ljava/util/Random;,0-63,c0b6a393c3e1508ee94ee0059dc7467525c8291da3ff06ccaa6ba8aca4768cab,3c72c3c1eb377f7d073d01f50bc979b632206085d2a68c19c9c98d3596872efe

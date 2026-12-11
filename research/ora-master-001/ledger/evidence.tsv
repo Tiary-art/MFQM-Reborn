@@ -1,0 +1,22 @@
+evidence_id	type	locator	status	scope
+S-T01	ORIGINAL_BYTECODE	MFQM.CanBeMudTentacles; CustomWorldGen.isAboveSky; BC-A01; BC-A04	CHECKED	与私有 starter T01 对照，加入 15 格扫描、槽5未读和原版区块种子。
+S-T02	ORIGINAL_BYTECODE	MFQM.SpawnMudTentacles; BC-A02	CHECKED	补明垂直碰撞、虚弱、挖掘疲劳及生成位置。
+S-T03	ORIGINAL_BYTECODE	MFQM.HandleMudTentacles; BC-A03	CHECKED	补明食物谓词、generic 伤害、LongStick 与未用的返回值。
+S-T04	ORIGINAL_BYTECODE	BC-A08; BC-A09; BC-A10	CHECKED	三个实际调用点及其前置条件。
+S-T05	ORIGINAL_BYTECODE	BC-A05	CHECKED	BlockTent 与实体抓取分开归档。
+S-ENTITY	ORIGINAL_BYTECODE	BC-A06; BC-A07; BC-A11; BC-A12; BC-A13	PARTIAL	生物继承、存在性和渲染链；基类全部运动未验。
+S-B01	ORIGINAL_BYTECODE	BC-A09; BC-A14; BC-A15; BC-A16	CHECKED	SandBlob 与 MuddyBlob 的直接父类、各自材料分支。
+R-GEO	DEDICATED	logs/verified-1/game.log;logs/verified-2/game.log;logs/verified-off/game.log	PASS	第1刻布局快照及返回值；同一坐标系三个不同中心。
+R-LIVE	DEDICATED	logs/verified-1/game.log;logs/verified-2/game.log;logs/verified-off/game.log	PASS	第63与128刻，调用真实生成方法。
+R-FOOD	DEDICATED	logs/verified-1/game.log;logs/verified-2/game.log;logs/verified-off/game.log	PASS	第63与64刻，原版掉落实体、死亡和新增实体计数。
+R-BLOB	DEDICATED	logs/verified-1/game.log;logs/verified-2/game.log	PASS	原版接触回调、PotionEffect、粒子事件与颜色。
+R-JDI	RUNTIME_PC	logs/server-jdi/offsets.log;logs/server-jdi/edges.csv	PASS	只归属到实际相邻偏移；验证原始/运行时代码归一化哈希。
+R-CLIENT	CLIENT	logs/client/game.log	PASS	真实客户端世界、注册渲染器、集成服生成的 Sandy Blob 及自然更新的粒子事件。
+O-01	USER_OBSERVATION	本对话早期 R2-B1 P0 原版第三人称视角用户实测	REPORTED	未取得该次原始录像；属于独立相机研究线索。
+O-02	USER_OBSERVATION	启动任务书阶段A第3项；本对话历史船只审计	REPORTED	原版船可沉是用户陈述；现代船浮力归于设计，本轮未复测船。
+O-03	USER_RESEARCH	启动任务书阶段A第4项；FIRST_STATIC_FINDINGS 的 B01	QUESTION	粉色粒子问题有新增原版实机证据；未取得提问所指历史截图。
+F-01	THIRD_PARTY	启动任务书阶段A第3项	OUT_OF_SCOPE	胶水为第三方新增；不进入463/161/1955的统计。
+V-01	AUTHOR_VIDEO	资料包未含可验证的作者视频文件、时间戳或版本	BLOCKED	不能确认视频画面及播放条件。
+I-01	WIKI_GALLERY	W-131-372-L67-74	BLOCKED	取得的是画廊说明，缺少对应图片二进制。
+E-01	PRIOR_ENCYCLOPEDIA	../ora-001/GAPS_AND_ENCYCLOPEDIA.zh-CN.md	INHERITED	已获得可逐段定位的社区 Wiki；另行编写的中文百科原稿/图鉴仍待提供，新增章节独立编号。
+E-02	PRIOR_RESEARCH	../../research/task-001/evidence/EntityTentacles.analysis.txt	INHERITED	历史研究导航，结论重新依照原始指令核查。

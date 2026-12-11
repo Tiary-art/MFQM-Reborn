@@ -1,0 +1,378 @@
+[04:43:27] [main/INFO] [LaunchWrapper]: Loading tweak class name cpw.mods.fml.common.launcher.FMLTweaker
+[04:43:27] [main/INFO] [LaunchWrapper]: Using primary tweak class name cpw.mods.fml.common.launcher.FMLTweaker
+[04:43:27] [main/INFO] [LaunchWrapper]: Calling tweak class cpw.mods.fml.common.launcher.FMLTweaker
+[04:43:27] [main/INFO] [FML]: Forge Mod Loader version 7.99.40.1614 for Minecraft 1.7.10 loading
+[04:43:27] [main/INFO] [FML]: Java is OpenJDK 64-Bit Server VM, version 1.8.0_514, running on Linux:amd64:6.18.64, installed at /workspace/tools/jdk8u514-b01-jre
+[04:43:27] [main/INFO] [LaunchWrapper]: Loading tweak class name cpw.mods.fml.common.launcher.FMLInjectionAndSortingTweaker
+[04:43:27] [main/INFO] [LaunchWrapper]: Loading tweak class name cpw.mods.fml.common.launcher.FMLDeobfTweaker
+[04:43:27] [main/INFO] [LaunchWrapper]: Calling tweak class cpw.mods.fml.common.launcher.FMLInjectionAndSortingTweaker
+[04:43:27] [main/INFO] [LaunchWrapper]: Calling tweak class cpw.mods.fml.common.launcher.FMLInjectionAndSortingTweaker
+[04:43:27] [main/INFO] [LaunchWrapper]: Calling tweak class cpw.mods.fml.relauncher.CoreModManager$FMLPluginWrapper
+[04:43:28] [main/INFO] [FML]: Found valid fingerprint for Minecraft. Certificate fingerprint cd99959656f753dc28d863b46769f7f8fbaefcfc
+[04:43:28] [main/ERROR] [FML]: FML appears to be missing any signature data. This is not a good thing
+[04:43:28] [main/INFO] [LaunchWrapper]: Calling tweak class cpw.mods.fml.relauncher.CoreModManager$FMLPluginWrapper
+[04:43:28] [main/INFO] [LaunchWrapper]: Calling tweak class cpw.mods.fml.common.launcher.FMLDeobfTweaker
+[04:43:28] [main/INFO] [LaunchWrapper]: Loading tweak class name cpw.mods.fml.common.launcher.TerminalTweaker
+[04:43:28] [main/INFO] [LaunchWrapper]: Calling tweak class cpw.mods.fml.common.launcher.TerminalTweaker
+[04:43:28] [main/INFO] [LaunchWrapper]: Launching wrapped minecraft {net.minecraft.client.main.Main}
+[04:43:29] [main/INFO]: Setting user: OraLab
+[04:43:30] [Client thread/INFO]: LWJGL Version: 2.9.1
+Failed to create /home/agent/.cache/mesa_shader_cache for shader cache (Read-only file system)---disabling.
+Failed to create /home/agent/.cache/mesa_shader_cache_db for shader cache (Read-only file system)---disabling.
+[04:43:30] [Client thread/INFO] [STDOUT]: [tv.twitch.StandardCoreAPI:<init>:16]: If on Windows, make sure to provide all of the necessary dll's as specified in the twitchsdk README. Also, make sure to set the PATH environment variable to point to the directory containing the dll's.
+[04:43:30] [Client thread/ERROR]: Couldn't initialize twitch stream
+[04:43:30] [Client thread/INFO] [FML]: Could not load splash.properties, will create a default one
+[04:43:30] [Client thread/INFO] [STDOUT]: [cpw.mods.fml.client.SplashProgress:start:188]: ---- Minecraft Crash Report ----
+// Oops.
+
+Time: 12/11/26 4:43 AM
+Description: Loading screen debug info
+
+This is just a prompt for computer specs to be printed. THIS IS NOT A ERROR
+
+
+A detailed walkthrough of the error, its code path and all known details is as follows:
+---------------------------------------------------------------------------------------
+
+-- System Details --
+Details:
+	Minecraft Version: 1.7.10
+	Operating System: Linux (amd64) version 6.18.64
+	Java Version: 1.8.0_514, Temurin
+	Java VM Version: OpenJDK 64-Bit Server VM (mixed mode), Temurin
+	Memory: 107476136 bytes (102 MB) / 348651520 bytes (332 MB) up to 716177408 bytes (683 MB)
+	JVM Flags: 2 total; -Xmx768m -XX:ActiveProcessorCount=2
+	AABB Pool Size: 0 (0 bytes; 0 MB) allocated, 0 (0 bytes; 0 MB) used
+	IntCache: cache: 0, tcache: 0, allocated: 0, tallocated: 0
+	FML: 
+	GL info: ' Vendor: 'Mesa' Version: '4.5 (Compatibility Profile) Mesa 25.0.7-2+deb13u1' Renderer: 'llvmpipe (LLVM 19.1.7, 256 bits)'
+[04:43:30] [Client thread/INFO] [MinecraftForge]: Attempting early MinecraftForge initialization
+[04:43:30] [Client thread/INFO] [FML]: MinecraftForge v10.13.4.1614 Initialized
+[04:43:30] [Client thread/INFO] [FML]: Replaced 183 ore recipies
+[04:43:30] [Client thread/INFO] [MinecraftForge]: Completed early MinecraftForge initialization
+[04:43:30] [Client thread/INFO] [FML]: Found 0 mods from the command line. Injecting into mod discoverer
+[04:43:30] [Client thread/INFO] [FML]: Searching /tmp/mfqm-a-7l5mnwz1/mods for mods
+[04:43:34] [Client thread/INFO] [FML]: Forge Mod Loader has identified 5 mods to load
+[04:43:35] [Client thread/INFO] [FML]: Attempting connection with missing mods [mcp, FML, Forge, oramasterclient, MFQM] at CLIENT
+[04:43:35] [Client thread/INFO] [FML]: Attempting connection with missing mods [mcp, FML, Forge, oramasterclient, MFQM] at SERVER
+[04:43:35] [Client thread/INFO]: Reloading ResourceManager: Default, FMLFileResourcePack:Forge Mod Loader, FMLFileResourcePack:Minecraft Forge, FMLFileResourcePack:ORA Stage A client observer, FMLFileResourcePack:More Fun Quicksand Mod
+[04:43:35] [Client thread/INFO] [FML]: Processing ObjectHolder annotations
+[04:43:35] [Client thread/INFO] [FML]: Found 341 ObjectHolder annotations
+[04:43:35] [Client thread/INFO] [FML]: Identifying ItemStackHolder annotations
+[04:43:35] [Client thread/INFO] [FML]: Found 0 ItemStackHolder annotations
+[04:43:35] [Client thread/INFO] [FML]: Configured a dormant chunk cache size of 0
+[04:43:35] [Client thread/INFO] [STDOUT]: [MoreFunQuicksandMod.main.MFQM:preInit:903]: (MFQM)BiomesOPlenty not found
+[04:43:36] [Client thread/INFO] [FML]: Applying holder lookups
+[04:43:36] [Client thread/INFO] [FML]: Holder lookups applied
+[04:43:36] [Client thread/INFO] [FML]: Injecting itemstacks
+[04:43:36] [Client thread/INFO] [FML]: Itemstack injection complete
+[04:43:36] [Sound Library Loader/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]: 
+[04:43:36] [Sound Library Loader/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]: Starting up SoundSystem...
+[04:43:36] [Thread-6/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]: Initializing LWJGL OpenAL
+[04:43:36] [Thread-6/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]:     (The LWJGL binding of OpenAL.  For more information, see http://www.lwjgl.org)
+Failed to create secure directory (/home/agent/.config/pulse): Read-only file system
+ALSA lib confmisc.c:855:(parse_card) cannot find card '0'
+ALSA lib conf.c:5205:(_snd_config_evaluate) function snd_func_card_inum returned error: No such file or directory
+ALSA lib confmisc.c:422:(snd_func_concat) error evaluating strings
+ALSA lib conf.c:5205:(_snd_config_evaluate) function snd_func_concat returned error: No such file or directory
+ALSA lib confmisc.c:1342:(snd_func_refer) error evaluating name
+ALSA lib conf.c:5205:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+ALSA lib conf.c:5728:(snd_config_expand) Evaluate error: No such file or directory
+ALSA lib pcm.c:2722:(snd_pcm_open_noupdate) Unknown PCM default
+AL lib: (EE) alsa_open_playback: Could not open playback device 'default': No such file or directory
+[04:43:36] [Thread-6/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:errorMessage:131]: Error in class 'LibraryLWJGLOpenAL'
+[04:43:36] [Thread-6/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:errorMessage:132]:     Unable to initialize OpenAL.  Probable cause: OpenAL not supported.
+[04:43:36] [Thread-6/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:importantMessage:90]:     ERROR MESSAGE:
+[04:43:36] [Thread-6/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]:         Could not locate OpenAL library.
+[04:43:36] [Thread-6/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:importantMessage:90]:     STACK TRACE:
+[04:43:36] [Thread-6/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]:         org.lwjgl.openal.AL.create(AL.java:151)
+[04:43:36] [Thread-6/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]:         org.lwjgl.openal.AL.create(AL.java:102)
+[04:43:36] [Thread-6/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]:         org.lwjgl.openal.AL.create(AL.java:201)
+[04:43:36] [Thread-6/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]:         paulscode.sound.libraries.LibraryLWJGLOpenAL.init(LibraryLWJGLOpenAL.java:164)
+[04:43:36] [Thread-6/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]:         paulscode.sound.SoundSystem.CommandNewLibrary(SoundSystem.java:1576)
+[04:43:36] [Thread-6/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]:         paulscode.sound.SoundSystem.CommandQueue(SoundSystem.java:2572)
+[04:43:36] [Thread-6/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]:         paulscode.sound.CommandThread.run(CommandThread.java:121)
+[04:43:36] [Client thread/INFO]: Created: 16x16 textures/blocks-atlas
+[04:43:36] [Client thread/INFO]: Created: 16x16 textures/items-atlas
+[04:43:36] [Client thread/INFO] [FML]: Injecting itemstacks
+[04:43:36] [Client thread/INFO] [FML]: Itemstack injection complete
+[04:43:36] [Client thread/INFO] [STDOUT]: [MoreFunQuicksandMod.main.MFQM:postInit:2186]: (MFQM)Fertilizer not founded
+[04:43:36] [Client thread/INFO] [STDOUT]: [MoreFunQuicksandMod.main.MFQM:postInit:2431]: (MFQM)Customizning water color for swamps...
+[04:43:36] [Client thread/INFO] [STDOUT]: [MoreFunQuicksandMod.main.client.ClientProxy:registerRenderInformation:28]: (MFQM)Init rope render
+[04:43:36] [Client thread/INFO] [STDOUT]: [MoreFunQuicksandMod.main.client.ClientProxy:registerRenderInformation:31]: (MFQM)Init hook render
+[04:43:36] [Client thread/INFO] [STDOUT]: [MoreFunQuicksandMod.main.client.ClientProxy:registerRenderInformation:34]: (MFQM)Init long stick render
+[04:43:36] [Client thread/INFO] [STDOUT]: [MoreFunQuicksandMod.main.client.ClientProxy:registerRenderInformation:37]: (MFQM)Init slime hole render
+[04:43:36] [Client thread/INFO] [STDOUT]: [MoreFunQuicksandMod.main.client.ClientProxy:registerRenderInformation:40]: (MFQM)Init tentacles render
+[04:43:36] [Client thread/INFO] [STDOUT]: [MoreFunQuicksandMod.main.client.ClientProxy:registerRenderInformation:43]: (MFQM)Init mud tentacles render
+[04:43:36] [Client thread/INFO] [STDOUT]: [MoreFunQuicksandMod.main.client.ClientProxy:registerRenderInformation:46]: (MFQM)Init vore slime render
+[04:43:36] [Client thread/INFO] [STDOUT]: [MoreFunQuicksandMod.main.client.ClientProxy:registerRenderInformation:49]: (MFQM)Init muddy blob render
+[04:43:36] [Client thread/INFO] [STDOUT]: [MoreFunQuicksandMod.main.client.ClientProxy:registerRenderInformation:52]: (MFQM)Init tar slime render
+[04:43:36] [Client thread/INFO] [STDOUT]: [MoreFunQuicksandMod.main.client.ClientProxy:registerRenderInformation:55]: (MFQM)Init sandy blob render
+[04:43:36] [Client thread/INFO] [STDOUT]: [MoreFunQuicksandMod.main.client.ClientProxy:registerRenderInformation:58]: (MFQM)Init bee render
+[04:43:36] [Client thread/INFO] [STDOUT]: [MoreFunQuicksandMod.main.client.ClientProxy:registerRenderInformation:61]: (MFQM)Init Larvae render
+[04:43:36] [Client thread/INFO] [STDOUT]: [MoreFunQuicksandMod.main.client.ClientProxy:registerRenderInformation:64]: (MFQM)Init Meat wall render
+[04:43:36] [Client thread/INFO] [STDOUT]: [MoreFunQuicksandMod.main.client.ClientProxy:registerRenderInformation:67]: (MFQM)Init Plant wall render
+[04:43:36] [Client thread/INFO] [STDOUT]: [MoreFunQuicksandMod.main.client.ClientProxy:registerRenderInformation:70]: (MFQM)Init bubble render
+[04:43:36] [Client thread/INFO] [STDOUT]: [MoreFunQuicksandMod.main.client.ClientProxy:registerRenderInformation:73]: (MFQM)Init tar treads render
+[04:43:36] [Client thread/INFO] [STDOUT]: [MoreFunQuicksandMod.main.MFQM:postInit:2500]: (MFQM)Init complete
+[04:43:36] [Sound Library Loader/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:importantMessage:90]:     ERROR MESSAGE:
+[04:43:36] [Sound Library Loader/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]:         Could not locate OpenAL library.
+[04:43:36] [Sound Library Loader/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]: 
+[04:43:36] [Sound Library Loader/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]: Starting up SoundSystem...
+[04:43:36] [Client thread/INFO] [STDOUT]: [MoreFunQuicksandMod.main.MFQM:Init:1800]: (MFQM)Registered World Generation!
+[04:43:36] [Client thread/INFO] [FML]: Forge Mod Loader has successfully loaded 5 mods
+[04:43:36] [Client thread/INFO]: Reloading ResourceManager: Default, FMLFileResourcePack:Forge Mod Loader, FMLFileResourcePack:Minecraft Forge, FMLFileResourcePack:ORA Stage A client observer, FMLFileResourcePack:More Fun Quicksand Mod
+[04:43:37] [Thread-8/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]: Switching to No Sound
+[04:43:37] [Thread-8/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]:     (Silent Mode)
+[04:43:37] [Sound Library Loader/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]: 
+[04:43:37] [Sound Library Loader/INFO]: Sound engine started
+[04:43:37] [Client thread/INFO]: Created: 512x512 textures/blocks-atlas
+[04:43:37] [Client thread/INFO]: Created: 512x256 textures/items-atlas
+[04:43:37] [Client thread/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]: 
+[04:43:37] [Client thread/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]: SoundSystem shutting down...
+[04:43:37] [Client thread/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:importantMessage:90]:     Author: Paul Lamb, www.paulscode.com
+[04:43:37] [Client thread/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]: 
+[04:43:37] [Sound Library Loader/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]: 
+[04:43:37] [Sound Library Loader/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]: Starting up SoundSystem...
+[04:43:37] [Thread-10/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]: Initializing LWJGL OpenAL
+[04:43:37] [Thread-10/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]:     (The LWJGL binding of OpenAL.  For more information, see http://www.lwjgl.org)
+Failed to create secure directory (/home/agent/.config/pulse): Read-only file system
+ALSA lib confmisc.c:855:(parse_card) cannot find card '0'
+ALSA lib conf.c:5205:(_snd_config_evaluate) function snd_func_card_inum returned error: No such file or directory
+ALSA lib confmisc.c:422:(snd_func_concat) error evaluating strings
+ALSA lib conf.c:5205:(_snd_config_evaluate) function snd_func_concat returned error: No such file or directory
+ALSA lib confmisc.c:1342:(snd_func_refer) error evaluating name
+ALSA lib conf.c:5205:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+ALSA lib conf.c:5728:(snd_config_expand) Evaluate error: No such file or directory
+ALSA lib pcm.c:2722:(snd_pcm_open_noupdate) Unknown PCM default
+AL lib: (EE) alsa_open_playback: Could not open playback device 'default': No such file or directory
+[04:43:37] [Thread-10/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:errorMessage:131]: Error in class 'LibraryLWJGLOpenAL'
+[04:43:37] [Thread-10/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:errorMessage:132]:     Unable to initialize OpenAL.  Probable cause: OpenAL not supported.
+[04:43:37] [Thread-10/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:importantMessage:90]:     ERROR MESSAGE:
+[04:43:37] [Thread-10/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]:         Could not locate OpenAL library.
+[04:43:37] [Thread-10/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:importantMessage:90]:     STACK TRACE:
+[04:43:37] [Thread-10/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]:         org.lwjgl.openal.AL.create(AL.java:151)
+[04:43:37] [Thread-10/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]:         org.lwjgl.openal.AL.create(AL.java:102)
+[04:43:37] [Thread-10/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]:         org.lwjgl.openal.AL.create(AL.java:201)
+[04:43:37] [Thread-10/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]:         paulscode.sound.libraries.LibraryLWJGLOpenAL.init(LibraryLWJGLOpenAL.java:164)
+[04:43:37] [Thread-10/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]:         paulscode.sound.SoundSystem.CommandNewLibrary(SoundSystem.java:1576)
+[04:43:37] [Thread-10/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]:         paulscode.sound.SoundSystem.CommandQueue(SoundSystem.java:2572)
+[04:43:37] [Thread-10/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]:         paulscode.sound.CommandThread.run(CommandThread.java:121)
+[04:43:38] [Sound Library Loader/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:importantMessage:90]:     ERROR MESSAGE:
+[04:43:38] [Sound Library Loader/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]:         Could not locate OpenAL library.
+[04:43:38] [Sound Library Loader/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]: 
+[04:43:38] [Sound Library Loader/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]: Starting up SoundSystem...
+[04:43:38] [Thread-12/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]: Switching to No Sound
+[04:43:38] [Thread-12/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]:     (Silent Mode)
+[04:43:38] [Sound Library Loader/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]: 
+[04:43:38] [Sound Library Loader/INFO]: Sound engine started
+[04:43:40] [Server thread/INFO]: Starting integrated minecraft server version 1.7.10
+[04:43:40] [Server thread/INFO]: Generating keypair
+[04:43:40] [Server thread/ERROR] [fml.ModTracker]: This world was saved with mod oralab which appears to be missing, things may not work well
+[04:43:40] [Server thread/INFO] [FML]: Injecting existing block and item data into this server instance
+[04:43:40] [Server thread/INFO] [FML]: Applying holder lookups
+[04:43:40] [Server thread/INFO] [FML]: Holder lookups applied
+[04:43:40] [Server thread/INFO] [FML]: Loading dimension 0 (ora-lab) (net.minecraft.server.integrated.IntegratedServer@44be2fa2)
+[04:43:40] [Server thread/INFO] [FML]: Loading dimension 1 (ora-lab) (net.minecraft.server.integrated.IntegratedServer@44be2fa2)
+[04:43:40] [Server thread/INFO] [FML]: Loading dimension -1 (ora-lab) (net.minecraft.server.integrated.IntegratedServer@44be2fa2)
+[04:43:40] [Server thread/INFO]: Preparing start region for level 0
+[04:43:40] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: java.net.ConnectException: Connection refused (Connection refused)
+[04:43:40] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at java.net.PlainSocketImpl.socketConnect(Native Method)
+[04:43:40] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at java.net.AbstractPlainSocketImpl.doConnect(AbstractPlainSocketImpl.java:350)
+[04:43:40] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at java.net.AbstractPlainSocketImpl.connectToAddress(AbstractPlainSocketImpl.java:206)
+[04:43:40] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at java.net.AbstractPlainSocketImpl.connect(AbstractPlainSocketImpl.java:188)
+[04:43:40] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:405)
+[04:43:40] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at java.net.Socket.connect(Socket.java:607)
+[04:43:40] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at java.net.Socket.connect(Socket.java:556)
+[04:43:40] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at sun.net.NetworkClient.doConnect(NetworkClient.java:180)
+[04:43:40] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at sun.net.www.http.HttpClient.openServer(HttpClient.java:473)
+[04:43:40] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at sun.net.www.http.HttpClient.openServer(HttpClient.java:568)
+[04:43:40] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at sun.net.www.http.HttpClient.<init>(HttpClient.java:254)
+[04:43:40] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at sun.net.www.http.HttpClient.New(HttpClient.java:349)
+[04:43:40] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at sun.net.www.http.HttpClient.New(HttpClient.java:367)
+[04:43:40] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(HttpURLConnection.java:1248)
+[04:43:40] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1182)
+[04:43:40] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at sun.net.www.protocol.http.HttpURLConnection$6.run(HttpURLConnection.java:1066)
+[04:43:40] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at sun.net.www.protocol.http.HttpURLConnection$6.run(HttpURLConnection.java:1064)
+[04:43:40] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at java.security.AccessController.doPrivileged(Native Method)
+[04:43:40] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at java.security.AccessController.doPrivilegedWithCombiner(AccessController.java:784)
+[04:43:40] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1063)
+[04:43:40] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:1010)
+[04:43:40] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at sun.net.www.protocol.http.HttpURLConnection.getInputStream0(HttpURLConnection.java:1591)
+[04:43:40] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at sun.net.www.protocol.http.HttpURLConnection.access$200(HttpURLConnection.java:94)
+[04:43:40] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at sun.net.www.protocol.http.HttpURLConnection$9.run(HttpURLConnection.java:1512)
+[04:43:40] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at sun.net.www.protocol.http.HttpURLConnection$9.run(HttpURLConnection.java:1510)
+[04:43:40] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at java.security.AccessController.doPrivileged(Native Method)
+[04:43:40] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at java.security.AccessController.doPrivilegedWithCombiner(AccessController.java:784)
+[04:43:40] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at sun.net.www.protocol.http.HttpURLConnection.getInputStream(HttpURLConnection.java:1509)
+[04:43:40] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at java.net.URL.openStream(URL.java:1093)
+[04:43:40] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at net.minecraftforge.common.ForgeVersion$1.run(ForgeVersion.java:90)
+[04:43:40] [Server thread/INFO]: Changing view distance to 4, from 10
+[04:43:41] [Netty Client IO #0/INFO] [FML]: Server protocol version 2
+[04:43:41] [Netty IO #1/INFO] [FML]: Client protocol version 2
+[04:43:41] [Netty IO #1/INFO] [FML]: Client attempting to join with 5 mods : MFQM@1.1.1,FML@7.10.99.99,Forge@10.13.4.1614,mcp@9.05,oramasterclient@1
+[04:43:41] [Netty IO #1/INFO] [FML]: Attempting connection with missing mods [] at CLIENT
+[04:43:41] [Netty Client IO #0/INFO] [FML]: Attempting connection with missing mods [] at SERVER
+[04:43:41] [Server thread/INFO] [FML]: [Server thread] Server side modded connection established
+[04:43:41] [Client thread/INFO] [FML]: [Client thread] Client side modded connection established
+[04:43:41] [Server thread/INFO]: OraLab[local:E:d20636d9] logged in with entity id 5 at (1077.5, 4.0, 759.5)
+[04:43:41] [Server thread/INFO]: OraLab joined the game
+[04:43:41] [Client thread/INFO] [STDOUT]: [ora.master.ClientA:client:51]: CLIENT_A_REMOTE false
+[04:43:41] [Client thread/INFO] [STDOUT]: [ora.master.ClientA:client:59]: CLIENT_A_TEXTURE EntityTentacles 0 morefunquicksandmod:textures/blocks/Tentacles0.png
+[04:43:41] [Client thread/INFO] [STDOUT]: [ora.master.ClientA:client:59]: CLIENT_A_TEXTURE EntityTentacles 60 morefunquicksandmod:textures/blocks/Tentacles0.png
+[04:43:41] [Client thread/INFO] [STDOUT]: [ora.master.ClientA:client:59]: CLIENT_A_TEXTURE EntityTentacles 61 morefunquicksandmod:textures/blocks/Tentacles1.png
+[04:43:41] [Client thread/INFO] [STDOUT]: [ora.master.ClientA:client:59]: CLIENT_A_TEXTURE EntityTentacles 80 morefunquicksandmod:textures/blocks/Tentacles1.png
+[04:43:41] [Client thread/INFO] [STDOUT]: [ora.master.ClientA:client:59]: CLIENT_A_TEXTURE EntityTentacles 81 morefunquicksandmod:textures/blocks/Tentacles2.png
+[04:43:41] [Client thread/INFO] [STDOUT]: [ora.master.ClientA:client:59]: CLIENT_A_TEXTURE EntityTentacles 10020 morefunquicksandmod:textures/blocks/Tentacles1.png
+[04:43:41] [Client thread/INFO] [STDOUT]: [ora.master.ClientA:client:59]: CLIENT_A_TEXTURE EntityTentacles 10040 morefunquicksandmod:textures/blocks/Tentacles0.png
+[04:43:41] [Client thread/INFO] [STDOUT]: [ora.master.ClientA:client:59]: CLIENT_A_TEXTURE EntityTentacles 10100 morefunquicksandmod:textures/blocks/Tentacles0.png
+[04:43:41] [Client thread/INFO] [STDOUT]: [ora.master.ClientA:client:59]: CLIENT_A_TEXTURE EntityMudTentacles 0 morefunquicksandmod:textures/blocks/Tentacles0_1.png
+[04:43:41] [Client thread/INFO] [STDOUT]: [ora.master.ClientA:client:59]: CLIENT_A_TEXTURE EntityMudTentacles 60 morefunquicksandmod:textures/blocks/Tentacles0_1.png
+[04:43:41] [Client thread/INFO] [STDOUT]: [ora.master.ClientA:client:59]: CLIENT_A_TEXTURE EntityMudTentacles 61 morefunquicksandmod:textures/blocks/Tentacles1_1.png
+[04:43:41] [Client thread/INFO] [STDOUT]: [ora.master.ClientA:client:59]: CLIENT_A_TEXTURE EntityMudTentacles 80 morefunquicksandmod:textures/blocks/Tentacles1_1.png
+[04:43:41] [Client thread/INFO] [STDOUT]: [ora.master.ClientA:client:59]: CLIENT_A_TEXTURE EntityMudTentacles 81 morefunquicksandmod:textures/blocks/Tentacles2_1.png
+[04:43:41] [Client thread/INFO] [STDOUT]: [ora.master.ClientA:client:59]: CLIENT_A_TEXTURE EntityMudTentacles 10020 morefunquicksandmod:textures/blocks/Tentacles1_1.png
+[04:43:41] [Client thread/INFO] [STDOUT]: [ora.master.ClientA:client:59]: CLIENT_A_TEXTURE EntityMudTentacles 10040 morefunquicksandmod:textures/blocks/Tentacles0_1.png
+[04:43:41] [Client thread/INFO] [STDOUT]: [ora.master.ClientA:client:59]: CLIENT_A_TEXTURE EntityMudTentacles 10100 morefunquicksandmod:textures/blocks/Tentacles0_1.png
+[04:43:41] [Server thread/INFO] [STDOUT]: [ora.master.ClientA:worldTick:36]: CLIENT_A_SERVER_SPAWN 1080 5 759 true
+[04:43:41] [Client thread/INFO] [STDOUT]: [MoreFunQuicksandMod.main.client.CustomRenderPlayerEvent:registerPlayerMuddyModel:105]: (MFQM)REGISTERED CUSTOM MODEL to PLAYER: EntityClientPlayerMP['OraLab'/5, l='MpServer', x=1077.50, y=5.62, z=759.50]
+[04:43:42] [Client thread/INFO] [STDOUT]: [ora.master.ClientA:lambda$client$0:69]: CLIENT_A_BLOB 13 0.803921568627451 0.3607843137254902 0.6705882352941176
+[04:43:42] [Client thread/INFO] [STDOUT]: [ora.master.ClientA:lambda$client$0:69]: CLIENT_A_BLOB 14 0.803921568627451 0.3607843137254902 0.6705882352941176
+[04:43:42] [Client thread/INFO] [STDOUT]: [ora.master.ClientA:lambda$client$0:69]: CLIENT_A_BLOB 15 0.803921568627451 0.3607843137254902 0.6705882352941176
+[04:43:42] [Client thread/INFO] [STDOUT]: [ora.master.ClientA:lambda$client$0:69]: CLIENT_A_BLOB 16 0.803921568627451 0.3607843137254902 0.6705882352941176
+[04:43:42] [Client thread/INFO] [STDOUT]: [ora.master.ClientA:lambda$client$0:69]: CLIENT_A_BLOB 17 0.803921568627451 0.3607843137254902 0.6705882352941176
+[04:43:42] [Client thread/INFO] [STDOUT]: [ora.master.ClientA:lambda$client$0:69]: CLIENT_A_BLOB 18 0.803921568627451 0.3607843137254902 0.6705882352941176
+[04:43:42] [Client thread/INFO] [STDOUT]: [ora.master.ClientA:lambda$client$0:69]: CLIENT_A_BLOB 22 0.803921568627451 0.3607843137254902 0.6705882352941176
+[04:43:42] [Client thread/INFO] [STDOUT]: [ora.master.ClientA:lambda$client$0:69]: CLIENT_A_BLOB 25 0.803921568627451 0.3607843137254902 0.6705882352941176
+[04:43:42] [Client thread/INFO] [STDOUT]: [ora.master.ClientA:lambda$client$0:69]: CLIENT_A_BLOB 26 0.803921568627451 0.3607843137254902 0.6705882352941176
+[04:43:43] [Client thread/INFO] [STDOUT]: [ora.master.ClientA:lambda$client$0:69]: CLIENT_A_BLOB 27 0.803921568627451 0.3607843137254902 0.6705882352941176
+[04:43:43] [Client thread/INFO] [STDOUT]: [ora.master.ClientA:lambda$client$0:69]: CLIENT_A_BLOB 37 0.803921568627451 0.3607843137254902 0.6705882352941176
+[04:43:43] [Client thread/INFO] [STDOUT]: [ora.master.ClientA:lambda$client$0:69]: CLIENT_A_BLOB 38 0.803921568627451 0.3607843137254902 0.6705882352941176
+[04:43:43] [Client thread/INFO] [STDOUT]: [ora.master.ClientA:lambda$client$0:69]: CLIENT_A_BLOB 39 0.803921568627451 0.3607843137254902 0.6705882352941176
+[04:43:43] [Client thread/INFO] [STDOUT]: [ora.master.ClientA:lambda$client$0:69]: CLIENT_A_BLOB 41 0.803921568627451 0.3607843137254902 0.6705882352941176
+[04:43:43] [Client thread/INFO] [STDOUT]: [ora.master.ClientA:lambda$client$0:69]: CLIENT_A_BLOB 43 0.803921568627451 0.3607843137254902 0.6705882352941176
+[04:43:43] [Client thread/INFO] [STDOUT]: [ora.master.ClientA:lambda$client$0:69]: CLIENT_A_BLOB 44 0.803921568627451 0.3607843137254902 0.6705882352941176
+[04:43:44] [Client thread/INFO] [STDOUT]: [ora.master.ClientA:lambda$client$0:69]: CLIENT_A_BLOB 45 0.803921568627451 0.3607843137254902 0.6705882352941176
+[04:43:44] [Client thread/INFO] [STDOUT]: [ora.master.ClientA:lambda$client$0:69]: CLIENT_A_BLOB 47 0.803921568627451 0.3607843137254902 0.6705882352941176
+[04:43:44] [Client thread/INFO] [STDOUT]: [ora.master.ClientA:lambda$client$0:69]: CLIENT_A_BLOB 50 0.803921568627451 0.3607843137254902 0.6705882352941176
+[04:43:44] [Client thread/INFO] [STDOUT]: [ora.master.ClientA:lambda$client$0:69]: CLIENT_A_BLOB 58 0.803921568627451 0.3607843137254902 0.6705882352941176
+[04:43:44] [Client thread/INFO] [STDOUT]: [ora.master.ClientA:lambda$client$0:69]: CLIENT_A_BLOB 59 0.803921568627451 0.3607843137254902 0.6705882352941176
+[04:43:44] [Client thread/INFO] [STDOUT]: [ora.master.ClientA:lambda$client$0:69]: CLIENT_A_BLOB 60 0.803921568627451 0.3607843137254902 0.6705882352941176
+[04:43:44] [Client thread/INFO] [STDOUT]: [ora.master.ClientA:lambda$client$0:69]: CLIENT_A_BLOB 61 0.803921568627451 0.3607843137254902 0.6705882352941176
+[04:43:44] [Client thread/INFO] [STDOUT]: [ora.master.ClientA:lambda$client$0:69]: CLIENT_A_BLOB 62 0.803921568627451 0.3607843137254902 0.6705882352941176
+[04:43:45] [Client thread/INFO] [STDOUT]: [ora.master.ClientA:lambda$client$0:69]: CLIENT_A_BLOB 65 0.803921568627451 0.3607843137254902 0.6705882352941176
+[04:43:45] [Client thread/INFO] [STDOUT]: [ora.master.ClientA:lambda$client$0:69]: CLIENT_A_BLOB 67 0.803921568627451 0.3607843137254902 0.6705882352941176
+[04:43:45] [Client thread/INFO] [STDOUT]: [ora.master.ClientA:lambda$client$0:69]: CLIENT_A_BLOB 68 0.803921568627451 0.3607843137254902 0.6705882352941176
+[04:43:45] [Client thread/INFO] [STDOUT]: [ora.master.ClientA:lambda$client$0:69]: CLIENT_A_BLOB 69 0.803921568627451 0.3607843137254902 0.6705882352941176
+[04:43:45] [Client thread/INFO] [STDOUT]: [ora.master.ClientA:lambda$client$0:69]: CLIENT_A_BLOB 71 0.803921568627451 0.3607843137254902 0.6705882352941176
+[04:43:45] [Client thread/INFO] [STDOUT]: [ora.master.ClientA:lambda$client$0:69]: CLIENT_A_BLOB 72 0.803921568627451 0.3607843137254902 0.6705882352941176
+[04:43:45] [Client thread/INFO] [STDOUT]: [ora.master.ClientA:lambda$client$0:69]: CLIENT_A_BLOB 74 0.803921568627451 0.3607843137254902 0.6705882352941176
+[04:43:45] [Client thread/INFO] [STDOUT]: [ora.master.ClientA:lambda$client$0:69]: CLIENT_A_BLOB 76 0.803921568627451 0.3607843137254902 0.6705882352941176
+[04:43:46] [Client thread/INFO] [STDOUT]: [ora.master.ClientA:lambda$client$0:69]: CLIENT_A_BLOB 92 0.803921568627451 0.3607843137254902 0.6705882352941176
+[04:43:46] [Client thread/INFO] [STDOUT]: [ora.master.ClientA:lambda$client$0:69]: CLIENT_A_BLOB 95 0.803921568627451 0.3607843137254902 0.6705882352941176
+[04:43:46] [pool-2-thread-1/WARN]: Couldn't look up profile properties for com.mojang.authlib.GameProfile@16abcfae[id=df297916-d382-3c9a-95fa-6413cbc6999d,name=OraLab,properties={},legacy=false]
+com.mojang.authlib.exceptions.AuthenticationUnavailableException: Cannot contact authentication server
+	at com.mojang.authlib.yggdrasil.YggdrasilAuthenticationService.makeRequest(YggdrasilAuthenticationService.java:71) ~[YggdrasilAuthenticationService.class:?]
+	at com.mojang.authlib.yggdrasil.YggdrasilMinecraftSessionService.fillGameProfile(YggdrasilMinecraftSessionService.java:175) [YggdrasilMinecraftSessionService.class:?]
+	at com.mojang.authlib.yggdrasil.YggdrasilMinecraftSessionService$1.load(YggdrasilMinecraftSessionService.java:59) [YggdrasilMinecraftSessionService$1.class:?]
+	at com.mojang.authlib.yggdrasil.YggdrasilMinecraftSessionService$1.load(YggdrasilMinecraftSessionService.java:56) [YggdrasilMinecraftSessionService$1.class:?]
+	at com.google.common.cache.LocalCache$LoadingValueReference.loadFuture(LocalCache.java:3524) [guava-17.0.jar:?]
+	at com.google.common.cache.LocalCache$Segment.loadSync(LocalCache.java:2317) [guava-17.0.jar:?]
+	at com.google.common.cache.LocalCache$Segment.lockedGetOrLoad(LocalCache.java:2280) [guava-17.0.jar:?]
+	at com.google.common.cache.LocalCache$Segment.get(LocalCache.java:2195) [guava-17.0.jar:?]
+	at com.google.common.cache.LocalCache.get(LocalCache.java:3934) [guava-17.0.jar:?]
+	at com.google.common.cache.LocalCache.getOrLoad(LocalCache.java:3938) [guava-17.0.jar:?]
+	at com.google.common.cache.LocalCache$LocalLoadingCache.get(LocalCache.java:4821) [guava-17.0.jar:?]
+	at com.google.common.cache.LocalCache$LocalLoadingCache.getUnchecked(LocalCache.java:4827) [guava-17.0.jar:?]
+	at com.mojang.authlib.yggdrasil.YggdrasilMinecraftSessionService.fillProfileProperties(YggdrasilMinecraftSessionService.java:165) [YggdrasilMinecraftSessionService.class:?]
+	at net.minecraft.client.resources.SkinManager$3.run(SourceFile:106) [brm.class:?]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:511) [?:1.8.0_514]
+	at java.util.concurrent.FutureTask.run(FutureTask.java:266) [?:1.8.0_514]
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1149) [?:1.8.0_514]
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624) [?:1.8.0_514]
+	at java.lang.Thread.run(Thread.java:750) [?:1.8.0_514]
+Caused by: java.net.ConnectException: Connection refused (Connection refused)
+	at java.net.PlainSocketImpl.socketConnect(Native Method) ~[?:1.8.0_514]
+	at java.net.AbstractPlainSocketImpl.doConnect(AbstractPlainSocketImpl.java:350) ~[?:1.8.0_514]
+	at java.net.AbstractPlainSocketImpl.connectToAddress(AbstractPlainSocketImpl.java:206) ~[?:1.8.0_514]
+	at java.net.AbstractPlainSocketImpl.connect(AbstractPlainSocketImpl.java:188) ~[?:1.8.0_514]
+	at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:405) ~[?:1.8.0_514]
+	at java.net.Socket.connect(Socket.java:607) ~[?:1.8.0_514]
+	at sun.security.ssl.SSLSocketImpl.connect(SSLSocketImpl.java:303) ~[?:1.8.0_514]
+	at sun.net.NetworkClient.doConnect(NetworkClient.java:175) ~[?:1.8.0_514]
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:473) ~[?:1.8.0_514]
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:568) ~[?:1.8.0_514]
+	at sun.net.www.protocol.https.HttpsClient.<init>(HttpsClient.java:264) ~[?:1.8.0_514]
+	at sun.net.www.protocol.https.HttpsClient.New(HttpsClient.java:367) ~[?:1.8.0_514]
+	at sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.getNewHttpClient(AbstractDelegateHttpsURLConnection.java:203) ~[?:1.8.0_514]
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1227) ~[?:1.8.0_514]
+	at sun.net.www.protocol.http.HttpURLConnection$6.run(HttpURLConnection.java:1066) ~[?:1.8.0_514]
+	at sun.net.www.protocol.http.HttpURLConnection$6.run(HttpURLConnection.java:1064) ~[?:1.8.0_514]
+	at java.security.AccessController.doPrivileged(Native Method) ~[?:1.8.0_514]
+	at java.security.AccessController.doPrivilegedWithCombiner(AccessController.java:784) ~[?:1.8.0_514]
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1063) ~[?:1.8.0_514]
+	at sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:1010) ~[?:1.8.0_514]
+	at sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.connect(AbstractDelegateHttpsURLConnection.java:189) ~[?:1.8.0_514]
+	at sun.net.www.protocol.http.HttpURLConnection.getInputStream0(HttpURLConnection.java:1591) ~[?:1.8.0_514]
+	at sun.net.www.protocol.http.HttpURLConnection.access$200(HttpURLConnection.java:94) ~[?:1.8.0_514]
+	at sun.net.www.protocol.http.HttpURLConnection$9.run(HttpURLConnection.java:1512) ~[?:1.8.0_514]
+	at sun.net.www.protocol.http.HttpURLConnection$9.run(HttpURLConnection.java:1510) ~[?:1.8.0_514]
+	at java.security.AccessController.doPrivileged(Native Method) ~[?:1.8.0_514]
+	at java.security.AccessController.doPrivilegedWithCombiner(AccessController.java:784) ~[?:1.8.0_514]
+	at sun.net.www.protocol.http.HttpURLConnection.getInputStream(HttpURLConnection.java:1509) ~[?:1.8.0_514]
+	at sun.net.www.protocol.https.HttpsURLConnectionImpl.getInputStream(HttpsURLConnectionImpl.java:268) ~[?:1.8.0_514]
+	at com.mojang.authlib.HttpAuthenticationService.performGetRequest(HttpAuthenticationService.java:126) ~[HttpAuthenticationService.class:?]
+	at com.mojang.authlib.yggdrasil.YggdrasilAuthenticationService.makeRequest(YggdrasilAuthenticationService.java:54) ~[YggdrasilAuthenticationService.class:?]
+	... 18 more
+[04:43:46] [Client thread/INFO] [STDOUT]: [ora.master.ClientA:lambda$client$0:69]: CLIENT_A_BLOB 98 0.803921568627451 0.3607843137254902 0.6705882352941176
+[04:43:47] [Client thread/INFO] [STDOUT]: [ora.master.ClientA:lambda$client$0:69]: CLIENT_A_BLOB 108 0.803921568627451 0.3607843137254902 0.6705882352941176
+[04:43:47] [Client thread/INFO] [STDOUT]: [ora.master.ClientA:lambda$client$0:69]: CLIENT_A_BLOB 109 0.803921568627451 0.3607843137254902 0.6705882352941176
+[04:43:47] [Client thread/INFO] [STDOUT]: [ora.master.ClientA:lambda$client$0:69]: CLIENT_A_BLOB 111 0.803921568627451 0.3607843137254902 0.6705882352941176
+[04:43:47] [Client thread/INFO] [STDOUT]: [ora.master.ClientA:lambda$client$0:69]: CLIENT_A_BLOB 113 0.803921568627451 0.3607843137254902 0.6705882352941176
+[04:43:47] [Client thread/INFO] [STDOUT]: [ora.master.ClientA:lambda$client$0:69]: CLIENT_A_BLOB 115 0.803921568627451 0.3607843137254902 0.6705882352941176
+[04:43:47] [Client thread/INFO] [STDOUT]: [ora.master.ClientA:lambda$client$0:69]: CLIENT_A_BLOB 116 0.803921568627451 0.3607843137254902 0.6705882352941176
+[04:43:47] [Client thread/INFO] [STDOUT]: [ora.master.ClientA:lambda$client$0:69]: CLIENT_A_BLOB 119 0.803921568627451 0.3607843137254902 0.6705882352941176
+[04:43:47] [Client thread/INFO] [STDOUT]: [ora.master.ClientA:lambda$client$0:69]: CLIENT_A_BLOB 121 0.803921568627451 0.3607843137254902 0.6705882352941176
+[04:43:48] [Client thread/INFO] [STDOUT]: [ora.master.ClientA:lambda$client$0:69]: CLIENT_A_BLOB 122 0.803921568627451 0.3607843137254902 0.6705882352941176
+[04:43:48] [Client thread/INFO] [STDOUT]: [ora.master.ClientA:lambda$client$0:69]: CLIENT_A_BLOB 123 0.803921568627451 0.3607843137254902 0.6705882352941176
+[04:43:48] [Client thread/INFO] [STDOUT]: [ora.master.ClientA:lambda$client$0:69]: CLIENT_A_BLOB 134 0.803921568627451 0.3607843137254902 0.6705882352941176
+[04:43:48] [Client thread/INFO] [STDOUT]: [ora.master.ClientA:lambda$client$0:69]: CLIENT_A_BLOB 136 0.803921568627451 0.3607843137254902 0.6705882352941176
+[04:43:48] [Client thread/INFO] [STDOUT]: [ora.master.ClientA:lambda$client$0:69]: CLIENT_A_BLOB 137 0.803921568627451 0.3607843137254902 0.6705882352941176
+[04:43:48] [Client thread/INFO] [STDOUT]: [ora.master.ClientA:lambda$client$0:69]: CLIENT_A_BLOB 138 0.803921568627451 0.3607843137254902 0.6705882352941176
+[04:43:48] [Client thread/INFO] [STDOUT]: [ora.master.ClientA:lambda$client$0:69]: CLIENT_A_BLOB 141 0.803921568627451 0.3607843137254902 0.6705882352941176
+[04:43:49] [Client thread/INFO] [STDOUT]: [ora.master.ClientA:lambda$client$0:69]: CLIENT_A_BLOB 142 0.803921568627451 0.3607843137254902 0.6705882352941176
+[04:43:49] [Client thread/INFO] [STDOUT]: [ora.master.ClientA:lambda$client$0:69]: CLIENT_A_BLOB 144 0.803921568627451 0.3607843137254902 0.6705882352941176
+[04:43:49] [Client thread/INFO] [STDOUT]: [ora.master.ClientA:lambda$client$0:69]: CLIENT_A_BLOB 148 0.803921568627451 0.3607843137254902 0.6705882352941176
+[04:43:49] [Client thread/INFO] [STDOUT]: [ora.master.ClientA:lambda$client$0:69]: CLIENT_A_BLOB 149 0.803921568627451 0.3607843137254902 0.6705882352941176
+[04:43:49] [Client thread/INFO] [STDOUT]: [ora.master.ClientA:lambda$client$0:69]: CLIENT_A_BLOB 158 0.803921568627451 0.3607843137254902 0.6705882352941176
+[04:43:49] [Client thread/INFO] [STDOUT]: [ora.master.ClientA:lambda$client$0:69]: CLIENT_A_BLOB 159 0.803921568627451 0.3607843137254902 0.6705882352941176
+[04:43:49] [Client thread/INFO] [STDOUT]: [ora.master.ClientA:lambda$client$0:69]: CLIENT_A_BLOB 160 0.803921568627451 0.3607843137254902 0.6705882352941176
+[04:43:50] [Client thread/INFO] [STDOUT]: [ora.master.ClientA:lambda$client$0:69]: CLIENT_A_BLOB 161 0.803921568627451 0.3607843137254902 0.6705882352941176
+[04:43:50] [Client thread/INFO] [STDOUT]: [ora.master.ClientA:lambda$client$0:69]: CLIENT_A_BLOB 162 0.803921568627451 0.3607843137254902 0.6705882352941176
+[04:43:50] [Client thread/INFO] [STDOUT]: [ora.master.ClientA:lambda$client$0:69]: CLIENT_A_BLOB 164 0.803921568627451 0.3607843137254902 0.6705882352941176
+[04:43:50] [Client thread/INFO] [STDOUT]: [ora.master.ClientA:lambda$client$0:69]: CLIENT_A_BLOB 165 0.803921568627451 0.3607843137254902 0.6705882352941176
+[04:43:50] [Client thread/INFO] [STDOUT]: [ora.master.ClientA:lambda$client$0:69]: CLIENT_A_BLOB 166 0.803921568627451 0.3607843137254902 0.6705882352941176
+[04:43:50] [Client thread/INFO] [STDOUT]: [ora.master.ClientA:lambda$client$0:69]: CLIENT_A_BLOB 168 0.803921568627451 0.3607843137254902 0.6705882352941176
+[04:43:50] [Client thread/INFO] [STDOUT]: [ora.master.ClientA:lambda$client$0:69]: CLIENT_A_BLOB 169 0.803921568627451 0.3607843137254902 0.6705882352941176
+[04:43:50] [Client thread/INFO] [STDOUT]: [ora.master.ClientA:lambda$client$0:69]: CLIENT_A_BLOB 170 0.803921568627451 0.3607843137254902 0.6705882352941176
+[04:43:50] [Client thread/INFO] [STDOUT]: [ora.master.ClientA:lambda$client$0:69]: CLIENT_A_BLOB 172 0.803921568627451 0.3607843137254902 0.6705882352941176
+[04:43:50] [Client thread/INFO] [STDOUT]: [ora.master.ClientA:lambda$client$0:69]: CLIENT_A_BLOB 173 0.803921568627451 0.3607843137254902 0.6705882352941176
+[04:43:50] [Client thread/INFO] [STDOUT]: [ora.master.ClientA:lambda$client$0:69]: CLIENT_A_BLOB 174 0.803921568627451 0.3607843137254902 0.6705882352941176
+[04:43:50] [Client thread/INFO] [STDOUT]: [ora.master.ClientA:lambda$client$0:69]: CLIENT_A_BLOB 176 0.803921568627451 0.3607843137254902 0.6705882352941176
+[04:43:50] [Client thread/INFO] [STDOUT]: [ora.master.ClientA:client:78]: CLIENT_A_COMPLETE 69
+[04:43:50] [Client thread/INFO]: Stopping!
+[04:43:50] [Server thread/INFO]: Stopping server
+[04:43:50] [Server thread/INFO]: Saving players
+[04:43:50] [Client thread/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]: 
+[04:43:50] [Client thread/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]: SoundSystem shutting down...
+[04:43:50] [Server thread/INFO]: Saving worlds
+[04:43:50] [Server thread/INFO]: Saving chunks for level 'ora-lab'/Overworld
+[04:43:50] [Server thread/INFO]: Saving chunks for level 'ora-lab'/Nether
+[04:43:50] [Server thread/INFO]: Saving chunks for level 'ora-lab'/The End
+[04:43:51] [Server thread/INFO] [FML]: Unloading dimension 0
+[04:43:51] [Server thread/INFO] [FML]: Unloading dimension -1
+[04:43:51] [Server thread/INFO] [FML]: Unloading dimension 1
+[04:43:51] [Server thread/INFO] [FML]: Applying holder lookups
+[04:43:51] [Server thread/INFO] [FML]: Holder lookups applied
+[04:43:51] [Client thread/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:importantMessage:90]:     Author: Paul Lamb, www.paulscode.com
+[04:43:51] [Client thread/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]: 
