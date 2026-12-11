@@ -27,6 +27,11 @@ def run(a):
         raise ValueError(
             "Read and accept the Minecraft EULA before starting a dedicated server."
         )
+    if a.jungle_only and (a.template or a.trace):
+        raise ValueError("The Jungle geometry protocol requires a standalone dedicated server")
+    probe = "ClientA.java" if a.template else "StageA.java"
+    if a.jungle_only:
+        probe = "JungleGeometry.java"
     original = a.jar.resolve()
     rt = a.runtime.resolve()
     if sha(original) != versions["input"]["sha256"]:
@@ -68,7 +73,7 @@ def run(a):
                 cp,
                 "-d",
                 w / "classes",
-                HERE / ("ClientA.java" if a.template else "StageA.java"),
+                HERE / probe,
             ],
             check=True,
         )
@@ -209,6 +214,7 @@ if __name__ == "__main__":
         type=Path,
         help="Use a disposable copy of an ORA-001 seed-42 world in a real client",
     )
+    p.add_argument("--jungle-only", action="store_true", help="Run only the isolated Jungle geometry acceptance matrix")
     p.add_argument("--trace", action="store_true")
     p.add_argument("--accept-eula", action="store_true")
     run(p.parse_args())

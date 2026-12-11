@@ -318,7 +318,7 @@ def main(args):
         f"PASS baseline and SQLite integrity. {len(ids)} reviewed methods, {len(rules)} directed explanations, {len(trace_edges)} new observed edges, {len(claims)} linked literature claims."
     )
     print(
-        "PASS 7 dedicated runs (4 pilot, 3 layout-verified) and 1 client run. Raw log comparisons and release metrics match."
+        "PASS 8 dedicated runs (4 pilot, 3 Mud layout protocols, 1 Jungle geometry matrix) and 1 client run. Raw log comparisons and release metrics match."
     )
 
 

@@ -6,7 +6,7 @@ S-T04	ORIGINAL_BYTECODE	BC-A08; BC-A09; BC-A10	CHECKED	三个实际调用点及�
 S-T05	ORIGINAL_BYTECODE	BC-A05	CHECKED	BlockTent 与实体抓取分开归档。
 S-ENTITY	ORIGINAL_BYTECODE	BC-A06; BC-A07; BC-A11; BC-A12; BC-A13	PARTIAL	生物继承、存在性和渲染链；基类全部运动未验。
 S-B01	ORIGINAL_BYTECODE	BC-A09; BC-A14; BC-A15; BC-A16	CHECKED	SandBlob 与 MuddyBlob 的直接父类、各自材料分支。
-R-GEO	DEDICATED	logs/verified-1/game.log;logs/verified-2/game.log;logs/verified-off/game.log	PASS	第1刻布局快照及返回值；同一坐标系三个不同中心。
+R-GEO	DEDICATED	logs/verified-1/game.log;logs/verified-2/game.log;logs/verified-off/game.log;logs/jungle-geometry/game.log	PASS	原终版核对 Mud 布局。专项专服直接调用 A01，15 处独立 Jungle 布局逐格回读。
 R-LIVE	DEDICATED	logs/verified-1/game.log;logs/verified-2/game.log;logs/verified-off/game.log	PASS	第63与128刻，调用真实生成方法。
 R-FOOD	DEDICATED	logs/verified-1/game.log;logs/verified-2/game.log;logs/verified-off/game.log	PASS	第63与64刻，原版掉落实体、死亡和新增实体计数。
 R-BLOB	DEDICATED	logs/verified-1/game.log;logs/verified-2/game.log	PASS	原版接触回调、PotionEffect、粒子事件与颜色。

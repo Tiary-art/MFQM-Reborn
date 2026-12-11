@@ -131,6 +131,40 @@ def parse_server(run):
     return report
 
 
+def read_jungle_geometry():
+    raw = (LOG / "jungle-geometry/game.log").read_text(encoding="utf-8")
+    check("JUNGLE_WORLD 42 1 66 50 0 true" in raw, "Jungle world")
+    check("STAGE_A_COMPLETE true" in raw, "Jungle completion marker")
+    # Offsets: center, below, W/E/N/S, NW/NE/SW/SE, above, Y+15, Y+16.
+    expected = {
+        "full": ("JJJJJJJJJJAAA", True),
+        "no-diagonals": ("JJJJJJAAAAAAA", True),
+        "same-above": ("JJJJJJJJJJJAA", False),
+        "stone-above": ("JJJJJJJJJJSAA", False),
+        "roof15": ("JJJJJJJJJJASA", False),
+        "roof16": ("JJJJJJJJJJAAS", True),
+    }
+    for index, side in enumerate(("below","west","east","north","south","nw","ne","sw","se"), 1):
+        layout = list("JJJJJJJJJJAAA")
+        layout[index] = "A"
+        expected["missing-" + side] = ("".join(layout), index >= 6)
+    observations = {}
+    occupied = set()
+    for name, x, y, z, meta, layout, value in re.findall(
+        r"JUNGLE_CASE (\S+) (\d+) (\d+) (\d+) (\d+) ([JAS]+) (true|false)", raw
+    ):
+        x, z = int(x), int(z)
+        check((x // 16, z // 16, int(y), int(meta)) == (66, 50, 160, 0), name)
+        footprint = {(x+dx, z+dz) for dx in (-1,0,1) for dz in (-1,0,1)}
+        check(not occupied.intersection(footprint) and name not in observations, name)
+        occupied.update(footprint)
+        observations[name] = (layout, value == "true")
+    check(observations == expected, "Jungle snapshot and results")
+    return {"cases": len(observations), "eligible_chunk_draw": 0,
+            "qualified": sorted(name for name, (_, ok) in observations.items() if ok),
+            "protocol": "dedicated_direct_helper", "new_traced_edges": 0}
+
+
 def calculate():
     servers = (
         "server-1",
@@ -175,6 +209,7 @@ def calculate():
         "observation_ticks": 180,
         "remote_can": False,
     }
+    out["jungle-geometry"] = read_jungle_geometry()
     return out
 
 

@@ -389,5 +389,20 @@
     "texture_cases": 16,
     "observation_ticks": 180,
     "remote_can": false
+  },
+  "jungle-geometry": {
+    "cases": 15,
+    "eligible_chunk_draw": 0,
+    "qualified": [
+      "full",
+      "missing-ne",
+      "missing-nw",
+      "missing-se",
+      "missing-sw",
+      "no-diagonals",
+      "roof16"
+    ],
+    "protocol": "dedicated_direct_helper",
+    "new_traced_edges": 0
   }
 }

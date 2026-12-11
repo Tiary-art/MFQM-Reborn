@@ -43,6 +43,7 @@ $rt = '..\ora-001\private\runtime'
 $common = @('--java','C:\Java\jre8\bin\java.exe','--javac','C:\Java\jdk-17\bin\javac.exe','--runtime',$rt,'--jar',$jar,'--server','C:\Research\minecraft_server.1.7.10.jar')
 py -3 tooling/vanilla.py --forge "$rt\forge.jar" --client "$rt\vanilla.jar"
 # 仅在同意 Minecraft EULA 后运行专服并传入 --accept-eula
+py -3 lab/run.py @common --tentacles true --accept-eula --jungle-only --out private/jungle-only
 py -3 lab/run.py @common --tentacles true --accept-eula --out private/run-on
 py -3 lab/run.py @common --tentacles false --accept-eula --out private/run-off
 py -3 lab/run.py @common --tentacles true --accept-eula --trace --out private/run-trace
@@ -53,4 +54,10 @@ py -3 lab/run.py @common --tentacles true --template '..\ora-001\private\seed42'
 
 终版在同一区块的不同坐标分别放置三种材料。若要复核首版的布局问题，在独立工作副本的本目录内对 lab/StageA.java 应用 logs/pilot-fixture.patch（例如 patch -p0），再运行同一协议。调试器的本地 runtime-private.log 含运行时字节，只发布偏移、校验指纹与命中的边。JDI 调试端口绑定至回环。客户端需要能启动 LWJGL 的图形环境。
 
-新输出目录的 game.log 保留实际时间、布局和事件。在终版专服中搜索 STAGE_A，按实验名称比较；客户端搜索 CLIENT_A_BLOB、CLIENT_A_TEXTURE 及完成标记。tooling/results.py 从本次已归档的八组原始日志重新执行验收，tooling/progress.py 将运行结果、分支、方法主键、Wiki 段落与全量基线关联。若未来接受新证据，请保留原有试验与反例，在独立分支增加记录。覆盖率 --write 用于维护已审阅增量，不是执行 Minecraft 的命令。
+新输出目录的 game.log 保留实际时间、布局和事件。在终版专服中搜索 STAGE_A，按实验名称比较；客户端搜索 CLIENT_A_BLOB、CLIENT_A_TEXTURE 及完成标记。tooling/results.py 从本次已归档的九组原始日志重新执行验收，tooling/progress.py 将运行结果、分支、方法主键、Wiki 段落与全量基线关联。若未来接受新证据，请保留原有试验与反例，在独立分支增加记录。覆盖率 --write 用于维护已审阅增量，不是执行 Minecraft 的命令。
+
+在 Git 工作副本中可执行下面的公开文件复核。使用本地提供的原件作哈希对照，审计输出只包含数量及校验结果。
+
+~~~powershell
+py -3 tooling/release_audit.py --tree HEAD --jar "$jar" --starter "$starter"
+~~~
