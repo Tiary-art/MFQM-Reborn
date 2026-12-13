@@ -1,0 +1,18 @@
+fragment,count,materials
+gate -0.1/10.0,1,Mud
+gate -0.1/5.0,1,Bog
+gate -0.1/2.0,18,SoftSnow|DryQuicksand|SoftQuicksand|Wax|Quicksand|JungleQuicksand|SinkyLiquid|SinkingSlime|Mucus|Mire|TangleRootMoss|DenseWebbing|Tar|Larvae|CorruptedSand|SwallowingFlesh|LiquidChocolate|SinkingRug
+independent Morass,1,Morass
+gate -0.1/1.5,4,WetPeat|BrownClay|Slurry|Honey
+external,10,HPeat|SandstoneTrapBlock|HardenedClay|Honeycomb|ChocolateBlock|LureBlock|WaxWood|CustomLilyPad|MoorGrass|LeavesPile
+wave,3,LiquidMire0|LiquidMire1|Acid
+web-only,2,Moor|Tendrils
+gate -0.1/1.5|-0.1/10.0,1,SinkingClay
+independent Gas,1,Gas
+gate 0.0/1.5,1,SoftGravel
+independent SolidHoney,1,SolidHoney
+independent BlossomBlock,1,BlossomBlock
+independent BlossomBlockSlab,1,BlossomBlockSlab
+independent TempVore,1,TempVore
+independent MeatWall,1,MeatWall
+independent TempMeat,1,TempMeat
