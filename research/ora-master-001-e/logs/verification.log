@@ -1,0 +1,8 @@
+scope 404 phase F indexed sites 5049 attributed 27 new PARTIAL 27
+PASS 20 masks, pinned original SHA 2a0809e13f2267b0eb981606164e863bc52bcdc326120b0ca27fd845a2f0db6b
+PASS 225 direct updates, 75 equipment pairs; no observed air/coating difference
+PASS 192 wash, 64 drown gates and death packed state ['death', 32, 65535, 255, 255, 0]
+PASS 31 depth levels
+PASS player 620 server 423 client 344 pairs <25ms
+PASS controlled 260 server 182 client 152 pairs <25ms
+PASS off 260 server 211 client 193 pairs <25ms

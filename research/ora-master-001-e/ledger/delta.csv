@@ -1,0 +1,28 @@
+method,codeSHA,entryPC,prior,dynamic,run,locator
+MoreFunQuicksandMod/main/AirEvent#onLivingUpdateEvent(Lnet/minecraftforge/event/entity/living/LivingEvent$LivingUpdateEvent;)V,8b58011b59998b56d41db95a5aba1e5291613081d26180b8cd9ca18aebd294b9,0,NOT_RUN,PARTIAL,matrix,all 225 direct calls
+MoreFunQuicksandMod/main/MuddyEvent#onLivingUpdateEvent(Lnet/minecraftforge/event/entity/living/LivingEvent$LivingUpdateEvent;)V,d88d201d76dc6ce227539c3d99cd7fd2d2173bc4430bc1d6d5588233b1051118,0,NOT_RUN,PARTIAL,life,wash
+MoreFunQuicksandMod/main/MuddyEvent#onLivingDeathEvent(Lnet/minecraftforge/event/entity/living/LivingDeathEvent;)V,f43221ab6e93b999702bfdd945eb87bbbb3ca04fe136e778736e64c1ee6d5338,0,NOT_RUN,PARTIAL,life,death
+MoreFunQuicksandMod/main/MFQM#isDrowning(Lnet/minecraft/entity/Entity;)Z,cf220b8b4ee1276f0b35470d034ceb28c716949a0afabdfced88af6fc06f23c1,0,NOT_RUN,PARTIAL,life,drown
+MoreFunQuicksandMod/main/MFQM#getMuddyLevel(Lnet/minecraft/entity/player/EntityPlayer;DLnet/minecraft/world/World;)I,dcaeea6bdfe3e8e56f1855a297f1fd01dda106c9c3f73c9a5b3f57884604465d,0,NOT_RUN,PARTIAL,controlled,game.log E_LEVEL
+MoreFunQuicksandMod/main/MFQM#getMuddyAir(Lnet/minecraft/entity/Entity;)I,1cffa512ab5abee8315f03d8f30b5031d3bd46e66055a03da6a88a34c58cf93b,0,NOT_RUN,PARTIAL,matrix,after
+MoreFunQuicksandMod/main/MFQM#setMuddyAir(Lnet/minecraft/entity/Entity;I)V,4591e013892308bd64b5da927b27c7591385f6ca6f99f6ac330c4ddff30e2697,0,NOT_RUN,PARTIAL,matrix,120
+MoreFunQuicksandMod/main/CustomVarPlayer#saveNBTData(Lnet/minecraft/nbt/NBTTagCompound;)V,74443a3ea41c918954cae6eeb1565a397c2255f384004273f0b4bd1a175caa11,0,NOT_RUN,PARTIAL,player,E_NBT
+MoreFunQuicksandMod/main/CustomVarPlayer#loadNBTData(Lnet/minecraft/nbt/NBTTagCompound;)V,b5679c4331b59eba771c3280776553bdc15c58f3c4dfc8c34b555c25782115b9,0,NOT_RUN,PARTIAL,player,E_NBT
+MoreFunQuicksandMod/main/CustomVarPlayer#getData()I,e4ac04f99a382e306f5cd01c10e64e085a1681e7411b711b7eee7adac5cffd7e,0,NOT_RUN,PARTIAL,life,death
+MoreFunQuicksandMod/main/CustomVarPlayer#setMuddyTime(I)V,0b2d441b621366d4e0f42761cb717625d0e87863c46b7b18bc44cec8d8cbfc73,0,NOT_RUN,PARTIAL,matrix,reset
+MoreFunQuicksandMod/main/CustomVarPlayer#setMuddyLevel(I)V,1e44edf3a828d4d99574223f64ef05a869475e7c8d9038a756cb4b0fac7261f7,0,NOT_RUN,PARTIAL,matrix,reset
+MoreFunQuicksandMod/main/CustomVarPlayer#setMuddyType(I)V,b0104f44d82be18b3684dc77f722cb9090b82c6bc7767a8f5c1c370a4d94ab5a,0,NOT_RUN,PARTIAL,matrix,reset
+MoreFunQuicksandMod/main/CustomVarPlayer#getMuddyTime()I,13223f101ce8c46bff6f9325718cc3f4bda0290aa8b4e25f7c6dfde9aebd0154,0,NOT_RUN,PARTIAL,life,death
+MoreFunQuicksandMod/main/CustomVarPlayer#getMuddyType()I,1df3156e13a25c7e2a5a3fa52b0c5533eea01ae15aa3819784684e7313fcebe4,0,NOT_RUN,PARTIAL,life,death
+MoreFunQuicksandMod/main/CustomVarPlayer#getMuddyLevel()I,33bf3dad39e177ade5b1e1e6c0a748e73fa60e28f5a125b85b6fb48590d7abf8,0,NOT_RUN,PARTIAL,life,death
+MoreFunQuicksandMod/main/liquids/BlockBog#checkPlayerMuddy(Lnet/minecraft/entity/player/EntityPlayer;IIILnet/minecraft/world/World;)V,e0a32aa0666fa704112fb988fe47b2da0c25308d7e8049a78bf8594cbf5633a5,0,NOT_RUN,PARTIAL,matrix,Bog player/boots x5 x2
+MoreFunQuicksandMod/main/liquids/BlockHoney#checkPlayerMuddy(Lnet/minecraft/entity/player/EntityPlayer;IIILnet/minecraft/world/World;)V,baa3bce91406be7a25a83694f9d17d1981d1be6dc2613e1c3baa628e672f0803,0,NOT_RUN,PARTIAL,matrix,Honey player/boots x5 x2
+MoreFunQuicksandMod/main/liquids/BlockLiquidMire#checkPlayerMuddy(Lnet/minecraft/entity/player/EntityPlayer;IIILnet/minecraft/world/World;)V,3897527dd981ab0f44d0170a78f8dcc0e8fa37ad921053eb54a60a57177af147,0,NOT_RUN,PARTIAL,matrix,LiquidMire0 player/boots x5 x2
+MoreFunQuicksandMod/main/liquids/BlockStableLiquidMire#checkPlayerMuddy(Lnet/minecraft/entity/player/EntityPlayer;IIILnet/minecraft/world/World;)V,5d4eb86994ac43547a9cb21f98c4912b26b29d3f9c553ea75ec89ea4adf2559c,0,NOT_RUN,PARTIAL,matrix,LiquidMire1 player/boots x5 x2
+MoreFunQuicksandMod/main/blocks/BlockMorass#checkPlayerMuddy(Lnet/minecraft/entity/player/EntityPlayer;IIILnet/minecraft/world/World;)V,e9206ecc3db2eb6db76fc9c7ce86361947d46d2b09a46ba45aca3d29271a182a,0,NOT_RUN,PARTIAL,matrix,Morass player/boots x5 x2
+MoreFunQuicksandMod/main/blocks/BlockMud#checkPlayerMuddy(Lnet/minecraft/entity/player/EntityPlayer;IIILnet/minecraft/world/World;)V,46424bef5cb172f531575ce73aeed841239515b11d6eaeb9584ca0366798eb14,0,NOT_RUN,PARTIAL,matrix,Mud player/boots x5 x2
+MoreFunQuicksandMod/main/blocks/BlockQuicksand#checkPlayerMuddy(Lnet/minecraft/entity/player/EntityPlayer;IIILnet/minecraft/world/World;)V,94c429ab6493eeffd2cc90dac7cfda25c24e9743c188ea697d871043fd8bec16,0,NOT_RUN,PARTIAL,matrix,Quicksand player/boots x5 x2
+MoreFunQuicksandMod/main/blocks/BlockSinkingClay#checkPlayerMuddy(Lnet/minecraft/entity/player/EntityPlayer;IIILnet/minecraft/world/World;)V,57eaa82cfd1dff19ad26268de3d0163a50c948c126ce7a8fef783f7f069d464d,0,NOT_RUN,PARTIAL,matrix,SinkingClay player/boots x5 x2
+MoreFunQuicksandMod/main/blocks/BlockSoftQuicksand#checkPlayerMuddy(Lnet/minecraft/entity/player/EntityPlayer;IIILnet/minecraft/world/World;)V,1b2a1ae6690e2e5158bbc0bb6b07352fecc386c0b7ca8c7a7b07e89142add93c,0,NOT_RUN,PARTIAL,matrix,SoftQuicksand player/boots x5 x2
+MoreFunQuicksandMod/main/liquids/BlockTar#checkPlayerMuddy(Lnet/minecraft/entity/player/EntityPlayer;IIILnet/minecraft/world/World;)V,ae7c3f329e1eb72d71bc2a728b2c31b08f3546e8d3a5b25f9c119737f3e036ee,0,NOT_RUN,PARTIAL,matrix,Tar player/boots x5 x2
+MoreFunQuicksandMod/main/blocks/BlockWax#checkPlayerMuddy(Lnet/minecraft/entity/player/EntityPlayer;IIILnet/minecraft/world/World;)V,7fdf84e80c0b5165f5859e6dd9ed7f22386baef2001c5a7da7a506fb2d31f869,0,NOT_RUN,PARTIAL,matrix,Wax player/boots x5 x2
