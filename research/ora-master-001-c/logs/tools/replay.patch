@@ -1,0 +1,49 @@
+--- a/lab/RegistryProbe.java
++++ b/lab/RegistryProbe.java
+@@ -128,8 +128,6 @@
+             get(e, "field_70173_aa")));
+   }
+ 
+-  Map<Object, Object> riders = new HashMap<>();
+-
+   void init() throws Exception {
+     world = mc("world.World");
+     entity = mc("entity.Entity");
+@@ -176,14 +174,6 @@
+           pos(e, x, z, y + 1.4, 0., -.12);
+           if (!(Boolean) call(w, "func_72838_d", sig(entity), e))
+             throw new IllegalStateException(kind);
+-          if (Boolean.getBoolean("ora.details") && kind.equals("item.EntityBoat") && layers == 3) {
+-            Object rider = make("passive.EntityPig");
+-            pos(rider, x, z, y + 2., 0., 0.);
+-            if (!(Boolean) call(w, "func_72838_d", sig(entity), rider))
+-              throw new IllegalStateException("rider");
+-            call(rider, "func_70078_a", sig(entity), e);
+-            riders.put(e, rider);
+-          }
+           active.put(e, mat + "/" + kind + "/" + layers);
+           cells.put(e, new int[] {x, z});
+         }
+@@ -286,22 +276,6 @@
+     for (Object e : active.keySet()) {
+       int[] c = cells.get(e);
+       sample(active.get(e), "world", e, c[0], c[1]);
+-      if (Boolean.getBoolean("ora.details") && active.get(e).contains("EntityBoat")) {
+-        Field web = entity.getDeclaredField("field_70134_J");
+-        web.setAccessible(true);
+-        Object rider = riders.get(e);
+-        System.out.println(
+-            "BOAT_C "
+-                + tick
+-                + " "
+-                + active.get(e)
+-                + " "
+-                + web.getBoolean(e)
+-                + " "
+-                + (rider != null && get(rider, "field_70154_o") == e)
+-                + " "
+-                + (rider == null ? "NA" : get(rider, "field_70163_u")));
+-      }
+     }
+     if (tick == 61) {
+       for (Object e : active.keySet()) {
