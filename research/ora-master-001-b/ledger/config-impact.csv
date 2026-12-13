@@ -1,0 +1,210 @@
+key_id,read_guard,reader_count,client_package_readers,reader_systems_excluding_preinit,impact_candidates,guarded_sites,side_evidence,granularity
+AoA.cfg|biome|Abyss Biome ID,"AOA AND Loader.isModLoaded((String)""nevermine"")",5,0,16,生成,,EXTERNAL_NOT_LOADED,ARRAY_SCOPE
+AoA.cfg|biome|Abyss Eye Biome ID,"AOA AND Loader.isModLoaded((String)""nevermine"")",5,0,16,生成,,EXTERNAL_NOT_LOADED,ARRAY_SCOPE
+AoA.cfg|biome|Abyss Shadow Biome ID,"AOA AND Loader.isModLoaded((String)""nevermine"")",5,0,16,生成,,EXTERNAL_NOT_LOADED,ARRAY_SCOPE
+AoA.cfg|biome|Ancient Cavern Biome ID,"AOA AND Loader.isModLoaded((String)""nevermine"")",5,0,16,生成,,EXTERNAL_NOT_LOADED,ARRAY_SCOPE
+AoA.cfg|biome|Barathos Biome ID,"AOA AND Loader.isModLoaded((String)""nevermine"")",5,0,16,生成,,EXTERNAL_NOT_LOADED,ARRAY_SCOPE
+AoA.cfg|biome|Baron Forest Biome ID,"AOA AND Loader.isModLoaded((String)""nevermine"")",5,0,16,生成,,EXTERNAL_NOT_LOADED,ARRAY_SCOPE
+AoA.cfg|biome|Candyland Biome ID,"AOA AND Loader.isModLoaded((String)""nevermine"")",5,0,16,生成,,EXTERNAL_NOT_LOADED,ARRAY_SCOPE
+AoA.cfg|biome|Celeve Biome ID,"AOA AND Loader.isModLoaded((String)""nevermine"")",5,0,16,生成,,EXTERNAL_NOT_LOADED,ARRAY_SCOPE
+AoA.cfg|biome|Chocolate Forest Biome ID,"AOA AND Loader.isModLoaded((String)""nevermine"")",5,0,16,生成,,EXTERNAL_NOT_LOADED,ARRAY_SCOPE
+AoA.cfg|biome|Creeponia Biome ID,"AOA AND Loader.isModLoaded((String)""nevermine"")",5,0,16,生成,,EXTERNAL_NOT_LOADED,ARRAY_SCOPE
+AoA.cfg|biome|Crystevia Biome ID,"AOA AND Loader.isModLoaded((String)""nevermine"")",5,0,16,生成,,EXTERNAL_NOT_LOADED,ARRAY_SCOPE
+AoA.cfg|biome|Deeplands Biome ID,"AOA AND Loader.isModLoaded((String)""nevermine"")",5,0,16,生成,,EXTERNAL_NOT_LOADED,ARRAY_SCOPE
+AoA.cfg|biome|Deeplands Fungal Biome ID,"AOA AND Loader.isModLoaded((String)""nevermine"")",5,0,16,生成,,EXTERNAL_NOT_LOADED,ARRAY_SCOPE
+AoA.cfg|biome|Deeplands Shine Biome ID,"AOA AND Loader.isModLoaded((String)""nevermine"")",5,0,16,生成,,EXTERNAL_NOT_LOADED,ARRAY_SCOPE
+AoA.cfg|biome|Dustopia Biome ID,"AOA AND Loader.isModLoaded((String)""nevermine"")",5,0,16,生成,,EXTERNAL_NOT_LOADED,ARRAY_SCOPE
+AoA.cfg|biome|Dustopian Marsh Biome ID,"AOA AND Loader.isModLoaded((String)""nevermine"")",5,0,16,生成,,EXTERNAL_NOT_LOADED,ARRAY_SCOPE
+AoA.cfg|biome|Dustopian Plains Biome ID,"AOA AND Loader.isModLoaded((String)""nevermine"")",5,0,16,生成,,EXTERNAL_NOT_LOADED,ARRAY_SCOPE
+AoA.cfg|biome|Gardencia Biome ID,"AOA AND Loader.isModLoaded((String)""nevermine"")",5,0,16,生成,,EXTERNAL_NOT_LOADED,ARRAY_SCOPE
+AoA.cfg|biome|Gardencia Fungal Biome ID,"AOA AND Loader.isModLoaded((String)""nevermine"")",5,0,16,生成,,EXTERNAL_NOT_LOADED,ARRAY_SCOPE
+AoA.cfg|biome|Gardencian Marsh Biome ID,"AOA AND Loader.isModLoaded((String)""nevermine"")",5,0,16,生成,,EXTERNAL_NOT_LOADED,ARRAY_SCOPE
+AoA.cfg|biome|Greckon Biome ID,"AOA AND Loader.isModLoaded((String)""nevermine"")",5,0,16,生成,,EXTERNAL_NOT_LOADED,ARRAY_SCOPE
+AoA.cfg|biome|Haunted Forest Biome ID,"AOA AND Loader.isModLoaded((String)""nevermine"")",5,0,16,生成,,EXTERNAL_NOT_LOADED,ARRAY_SCOPE
+AoA.cfg|biome|Haunted Skulls Biome ID,"AOA AND Loader.isModLoaded((String)""nevermine"")",5,0,16,生成,,EXTERNAL_NOT_LOADED,ARRAY_SCOPE
+AoA.cfg|biome|Haven Biome ID,"AOA AND Loader.isModLoaded((String)""nevermine"")",5,0,16,生成,,EXTERNAL_NOT_LOADED,ARRAY_SCOPE
+AoA.cfg|biome|Immortallis Biome ID,"AOA AND Loader.isModLoaded((String)""nevermine"")",5,0,16,生成,,EXTERNAL_NOT_LOADED,ARRAY_SCOPE
+AoA.cfg|biome|Iro-Tech Biome ID,"AOA AND Loader.isModLoaded((String)""nevermine"")",5,0,16,生成,,EXTERNAL_NOT_LOADED,ARRAY_SCOPE
+AoA.cfg|biome|Iromine Biome ID,"AOA AND Loader.isModLoaded((String)""nevermine"")",5,0,16,生成,,EXTERNAL_NOT_LOADED,ARRAY_SCOPE
+AoA.cfg|biome|L'Borean Bubble Forest Biome ID,"AOA AND Loader.isModLoaded((String)""nevermine"")",5,0,16,生成,,EXTERNAL_NOT_LOADED,ARRAY_SCOPE
+AoA.cfg|biome|L'Borean Forest Biome ID,"AOA AND Loader.isModLoaded((String)""nevermine"")",5,0,16,生成,,EXTERNAL_NOT_LOADED,ARRAY_SCOPE
+AoA.cfg|biome|L'Borean Reds Biome ID,"AOA AND Loader.isModLoaded((String)""nevermine"")",5,0,16,生成,,EXTERNAL_NOT_LOADED,ARRAY_SCOPE
+AoA.cfg|biome|L'borean Biome ID,"AOA AND Loader.isModLoaded((String)""nevermine"")",5,0,16,生成,,EXTERNAL_NOT_LOADED,ARRAY_SCOPE
+AoA.cfg|biome|Labricon Biome ID,"AOA AND Loader.isModLoaded((String)""nevermine"")",5,0,16,生成,,EXTERNAL_NOT_LOADED,ARRAY_SCOPE
+AoA.cfg|biome|Lelyetia Biome ID,"AOA AND Loader.isModLoaded((String)""nevermine"")",5,0,16,生成,,EXTERNAL_NOT_LOADED,ARRAY_SCOPE
+AoA.cfg|biome|Lunalus Biome ID,"AOA AND Loader.isModLoaded((String)""nevermine"")",5,0,16,生成,,EXTERNAL_NOT_LOADED,ARRAY_SCOPE
+AoA.cfg|biome|Marshmallow Hills Biome ID,"AOA AND Loader.isModLoaded((String)""nevermine"")",5,0,16,生成,,EXTERNAL_NOT_LOADED,ARRAY_SCOPE
+AoA.cfg|biome|Mysterium Biome ID,"AOA AND Loader.isModLoaded((String)""nevermine"")",5,0,16,生成,,EXTERNAL_NOT_LOADED,ARRAY_SCOPE
+AoA.cfg|biome|Precasia Biome ID,"AOA AND Loader.isModLoaded((String)""nevermine"")",5,0,16,生成,,EXTERNAL_NOT_LOADED,ARRAY_SCOPE
+AoA.cfg|biome|Precasian Desert Biome ID,"AOA AND Loader.isModLoaded((String)""nevermine"")",5,0,16,生成,,EXTERNAL_NOT_LOADED,ARRAY_SCOPE
+AoA.cfg|biome|Precasian Field Biome ID,"AOA AND Loader.isModLoaded((String)""nevermine"")",5,0,16,生成,,EXTERNAL_NOT_LOADED,ARRAY_SCOPE
+AoA.cfg|biome|Precasian Tall Forest Biome ID,"AOA AND Loader.isModLoaded((String)""nevermine"")",5,0,16,生成,,EXTERNAL_NOT_LOADED,ARRAY_SCOPE
+AoA.cfg|biome|Rock Candy Hills Biome ID,"AOA AND Loader.isModLoaded((String)""nevermine"")",5,0,16,生成,,EXTERNAL_NOT_LOADED,ARRAY_SCOPE
+AoA.cfg|biome|Rocky Maze Biome ID,"AOA AND Loader.isModLoaded((String)""nevermine"")",5,0,16,生成,,EXTERNAL_NOT_LOADED,ARRAY_SCOPE
+AoA.cfg|biome|Runandor Biome ID,"AOA AND Loader.isModLoaded((String)""nevermine"")",5,0,16,生成,,EXTERNAL_NOT_LOADED,ARRAY_SCOPE
+AoA.cfg|biome|Shyrelands Biome ID,"AOA AND Loader.isModLoaded((String)""nevermine"")",5,0,16,生成,,EXTERNAL_NOT_LOADED,ARRAY_SCOPE
+AoA.cfg|biome|Silvro Biome ID,"AOA AND Loader.isModLoaded((String)""nevermine"")",5,0,16,生成,,EXTERNAL_NOT_LOADED,ARRAY_SCOPE
+AoA.cfg|biome|Voxponds Biome ID,"AOA AND Loader.isModLoaded((String)""nevermine"")",5,0,16,生成,,EXTERNAL_NOT_LOADED,ARRAY_SCOPE
+AoA.cfg|dimension|Abyss ID,"AOA AND Loader.isModLoaded((String)""nevermine"")",14,0,"02,03,05,06,11,12,13,14,16","实体,渲染/效果候选,生成,运动/受困/伤害候选",,EXTERNAL_NOT_LOADED,FIELD_SCOPE
+AoA.cfg|dimension|Barathos ID,"AOA AND Loader.isModLoaded((String)""nevermine"")",5,0,"02,03,04,05,06,07,11,14,16","实体,渲染/效果候选,生成,运动/受困/伤害候选",,EXTERNAL_NOT_LOADED,FIELD_SCOPE
+AoA.cfg|dimension|Candyland ID,"AOA AND Loader.isModLoaded((String)""nevermine"")",1,0,16,生成,,EXTERNAL_NOT_LOADED,FIELD_SCOPE
+AoA.cfg|dimension|Celeve ID,"AOA AND Loader.isModLoaded((String)""nevermine"")",2,0,"02,05,06,11,16","渲染/效果候选,生成,运动/受困/伤害候选",,EXTERNAL_NOT_LOADED,FIELD_SCOPE
+AoA.cfg|dimension|Creeponia ID,"AOA AND Loader.isModLoaded((String)""nevermine"")",1,0,16,生成,,EXTERNAL_NOT_LOADED,FIELD_SCOPE
+AoA.cfg|dimension|Crystevia ID,"AOA AND Loader.isModLoaded((String)""nevermine"")",5,0,"02,03,05,06,07,11,13,16","渲染/效果候选,生成,运动/受困/伤害候选",,EXTERNAL_NOT_LOADED,FIELD_SCOPE
+AoA.cfg|dimension|Deeplands ID,"AOA AND Loader.isModLoaded((String)""nevermine"")",2,0,"02,03,04,05,06,07,11,14,16","实体,渲染/效果候选,生成,运动/受困/伤害候选",,EXTERNAL_NOT_LOADED,FIELD_SCOPE
+AoA.cfg|dimension|Dustopia ID,"AOA AND Loader.isModLoaded((String)""nevermine"")",2,0,"02,03,04,05,06,07,11,14,16","实体,渲染/效果候选,生成,运动/受困/伤害候选",,EXTERNAL_NOT_LOADED,FIELD_SCOPE
+AoA.cfg|dimension|Gardencia ID,"AOA AND Loader.isModLoaded((String)""nevermine"")",6,0,"02,03,05,06,11,12,13,14,16","实体,渲染/效果候选,生成,运动/受困/伤害候选",,EXTERNAL_NOT_LOADED,FIELD_SCOPE
+AoA.cfg|dimension|Greckon ID,"AOA AND Loader.isModLoaded((String)""nevermine"")",4,0,"02,03,04,05,06,07,11,12,13,14,16","实体,渲染/效果候选,生成,运动/受困/伤害候选",,EXTERNAL_NOT_LOADED,FIELD_SCOPE
+AoA.cfg|dimension|Haven ID,"AOA AND Loader.isModLoaded((String)""nevermine"")",1,0,16,生成,,EXTERNAL_NOT_LOADED,FIELD_SCOPE
+AoA.cfg|dimension|Iromine ID,"AOA AND Loader.isModLoaded((String)""nevermine"")",11,0,"02,03,04,05,06,07,11,12,13,14,16","实体,渲染/效果候选,生成,运动/受困/伤害候选",,EXTERNAL_NOT_LOADED,FIELD_SCOPE
+AoA.cfg|dimension|L'borean ID,"AOA AND Loader.isModLoaded((String)""nevermine"")",5,0,"02,05,06,11,16","渲染/效果候选,生成,运动/受困/伤害候选",,EXTERNAL_NOT_LOADED,FIELD_SCOPE
+AoA.cfg|dimension|Lelyetia ID,"AOA AND Loader.isModLoaded((String)""nevermine"")",5,0,"02,12,16",生成,,EXTERNAL_NOT_LOADED,FIELD_SCOPE
+AoA.cfg|dimension|Lunalus ID,"AOA AND Loader.isModLoaded((String)""nevermine"")",1,0,16,生成,,EXTERNAL_NOT_LOADED,FIELD_SCOPE
+AoA.cfg|dimension|Mysterium ID,"AOA AND Loader.isModLoaded((String)""nevermine"")",1,0,16,生成,,EXTERNAL_NOT_LOADED,FIELD_SCOPE
+AoA.cfg|dimension|Precasia ID,"AOA AND Loader.isModLoaded((String)""nevermine"")",7,0,"02,03,16",生成,,EXTERNAL_NOT_LOADED,FIELD_SCOPE
+AoA.cfg|dimension|Shyrelands ID,"AOA AND Loader.isModLoaded((String)""nevermine"")",1,0,16,生成,,EXTERNAL_NOT_LOADED,FIELD_SCOPE
+AoA.cfg|dimension|Voxponds ID,"AOA AND Loader.isModLoaded((String)""nevermine"")",3,0,"02,03,05,06,11,13,14,16","实体,渲染/效果候选,生成,运动/受困/伤害候选",,EXTERNAL_NOT_LOADED,FIELD_SCOPE
+ExtraUtilities.cfg|options|deepDarkDimensionID,"EUD AND Loader.isModLoaded((String)""ExtraUtilities"")",7,0,"02,03,05,06,11,13,14,15,16","实体,渲染/效果候选,生成,运动/受困/伤害候选",,EXTERNAL_NOT_LOADED,FIELD_SCOPE
+MFQM.cfg|Items receipts|Add gasmask,unconditional,1,0,,"addRecipe,配方",MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@9319|MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@9417,BOTH_READ,FIELD_SCOPE
+MFQM.cfg|Items receipts|Add grappling hook,unconditional,1,0,,"addRecipe,addShapelessRecipe,配方",MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@9529|MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@9595|MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@9661|MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@9775|MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@9831,BOTH_READ,FIELD_SCOPE
+MFQM.cfg|Items receipts|Add life jacket,unconditional,1,0,,"addRecipe,配方",MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@10769,BOTH_READ,FIELD_SCOPE
+MFQM.cfg|Items receipts|Add liquid gun,unconditional,1,0,,"addRecipe,配方",MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@9988,BOTH_READ,FIELD_SCOPE
+MFQM.cfg|Items receipts|Add long stick,unconditional,1,0,,"addRecipe,配方",MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@10137,BOTH_READ,FIELD_SCOPE
+MFQM.cfg|Items receipts|Add rope,unconditional,1,0,,"addRecipe,配方",MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@10209|MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@10275|MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@10341,BOTH_READ,FIELD_SCOPE
+MFQM.cfg|Items receipts|Add sinking potion,unconditional,1,0,,"addShapelessRecipe,配方",MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@13974|MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@14021|MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@14068,BOTH_READ,FIELD_SCOPE
+MFQM.cfg|Items receipts|Add wading boots,unconditional,1,0,"01,02,03,13,20","addRecipe,addSmelting,配方",MoreFunQuicksandMod/main/MFQM#postInit(Lcpw/mods/fml/common/event/FMLPostInitializationEvent;)V@4596|MoreFunQuicksandMod/main/MFQM#postInit(Lcpw/mods/fml/common/event/FMLPostInitializationEvent;)V@4662|MoreFunQuicksandMod/main/MFQM#postInit(Lcpw/mods/fml/common/event/FMLPostInitializationEvent;)V@4681,BOTH_READ,FIELD_SCOPE
+MFQM.cfg|Mobs spawn|Add custom Slimes,unconditional,1,0,,"addSpawn,registerGlobalEntityID,registerModEntity,实体",MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@15091|MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@15109|MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@15129|MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@15170|MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@15188|MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@15208|MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@15249|MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@15267|MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@15287|MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@15328|MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@15346|MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@15367,BOTH_READ,FIELD_SCOPE
+MFQM.cfg|Mobs spawn|Spawn Muddy Blob in swamps,unconditional,1,0,,"addSpawn,实体",MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@15208,BOTH_READ,FIELD_SCOPE
+MFQM.cfg|Mobs spawn|Spawn Sandy Blob in desert,unconditional,1,0,,"addSpawn,实体",MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@15287,BOTH_READ,FIELD_SCOPE
+MFQM.cfg|Mobs spawn|Spawn Tar Slime near tar pits,unconditional,1,0,,"addSpawn,实体",MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@15367,BOTH_READ,FIELD_SCOPE
+MFQM.cfg|Mobs spawn|Spawn Vore Slime in caves,unconditional,1,0,,"addSpawn,实体",MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@15129,BOTH_READ,FIELD_SCOPE
+MFQM.cfg|Mods|Checking AdventOfAscension,unconditional,45,0,"01,02,03,04,05,06,07,11,12,13,14,16,20","addRecipe,实体,渲染/效果候选,生成,联动/世界选择,运动/受困/伤害候选",MoreFunQuicksandMod/main/MFQM#postInit(Lcpw/mods/fml/common/event/FMLPostInitializationEvent;)V@4774,BOTH_READ,FIELD_SCOPE
+MFQM.cfg|Mods|Checking BiomesOPlenty,unconditional,13,0,"01,02,03,13,16,20","addRecipe,addSmelting,registerItem,生成,联动/世界选择",MoreFunQuicksandMod/main/MFQM#postInit(Lcpw/mods/fml/common/event/FMLPostInitializationEvent;)V@2777|MoreFunQuicksandMod/main/MFQM#postInit(Lcpw/mods/fml/common/event/FMLPostInitializationEvent;)V@2812|MoreFunQuicksandMod/main/MFQM#postInit(Lcpw/mods/fml/common/event/FMLPostInitializationEvent;)V@2848|MoreFunQuicksandMod/main/MFQM#postInit(Lcpw/mods/fml/common/event/FMLPostInitializationEvent;)V@2888|MoreFunQuicksandMod/main/MFQM#postInit(Lcpw/mods/fml/common/event/FMLPostInitializationEvent;)V@2926|MoreFunQuicksandMod/main/MFQM#postInit(Lcpw/mods/fml/common/event/FMLPostInitializationEvent;)V@2971|MoreFunQuicksandMod/main/MFQM#postInit(Lcpw/mods/fml/common/event/FMLPostInitializationEvent;)V@3009|MoreFunQuicksandMod/main/MFQM#postInit(Lcpw/mods/fml/common/event/FMLPostInitializationEvent;)V@3394|MoreFunQuicksandMod/main/MFQM#postInit(Lcpw/mods/fml/common/event/FMLPostInitializationEvent;)V@3485|MoreFunQuicksandMod/main/MFQM#postInit(Lcpw/mods/fml/common/event/FMLPostInitializationEvent;)V@3576|MoreFunQuicksandMod/main/MFQM#postInit(Lcpw/mods/fml/common/event/FMLPostInitializationEvent;)V@4991,BOTH_READ,FIELD_SCOPE
+MFQM.cfg|Mods|Checking ExtraUtilities,unconditional,7,0,"02,03,05,06,11,13,14,15,16","实体,渲染/效果候选,生成,联动/世界选择,运动/受困/伤害候选",,BOTH_READ,FIELD_SCOPE
+MFQM.cfg|Mods|Checking TheAbyssalCraft,unconditional,15,0,"01,02,03,04,05,06,07,11,12,13,14,20","实体,渲染/效果候选,联动/世界选择,运动/受困/伤害候选",,BOTH_READ,FIELD_SCOPE
+MFQM.cfg|Mods|Checking TheBetweenLands,unconditional,9,0,"01,02,03,04,05,06,07,11,12,13,14,16,20","实体,渲染/效果候选,生成,联动/世界选择,运动/受困/伤害候选",,BOTH_READ,FIELD_SCOPE
+MFQM.cfg|Mods|Checking TwilightForest,unconditional,1,0,,联动/世界选择,,BOTH_READ,FIELD_SCOPE
+MFQM.cfg|Mods|Checking Wildycraft,unconditional,12,0,"01,02,03,04,05,06,07,11,13,14,20","实体,渲染/效果候选,联动/世界选择,运动/受困/伤害候选",,BOTH_READ,FIELD_SCOPE
+MFQM.cfg|Mods|Forced custom world gen,unconditional,1,0,16,"生成,联动/世界选择",,BOTH_READ,FIELD_SCOPE
+MFQM.cfg|Mods|Forced using default world,unconditional,3,0,"02,16","生成,联动/世界选择",,BOTH_READ,FIELD_SCOPE
+MFQM.cfg|Options|Add tar threads effect,unconditional,1,0,"02,03,04,05,06,07,11,14","实体,渲染/效果候选,运动/受困/伤害候选",,BOTH_READ,FIELD_SCOPE
+MFQM.cfg|Options|Add tentacles in fleshy pits,unconditional,2,0,"02,05,06,11,14","registerModEntity,实体,渲染/效果候选,运动/受困/伤害候选",MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@6850,BOTH_READ,FIELD_SCOPE
+MFQM.cfg|Options|Add tentacles in mud and quicksand pits,unconditional,4,0,"07,13,16,21","registerModEntity,生成,运动/受困/伤害候选",MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@6874,BOTH_READ,FIELD_SCOPE
+MFQM.cfg|Options|Allow gasify for Slurry,unconditional,3,0,"02,03,11,12",渲染/效果候选,,BOTH_READ,FIELD_SCOPE
+MFQM.cfg|Options|Allow players rescue each other by hands,unconditional,1,0,,实体交互,,BOTH_READ,FIELD_SCOPE
+MFQM.cfg|Options|Calculate inventory weight,unconditional,1,0,"05,06,09,13,15","渲染/效果候选,运动/受困/伤害候选",,BOTH_READ,FIELD_SCOPE
+MFQM.cfg|Options|Covering player with mud,unconditional,30,0,"02,03,06,14","实体,运动/受困/伤害候选",,BOTH_READ,FIELD_SCOPE
+MFQM.cfg|Options|Drowning damage multiplier,unconditional,26,0,"02,03,07",运动/受困/伤害候选,,BOTH_READ,FIELD_SCOPE
+MFQM.cfg|Options|Force camera to firstperson in deep,unconditional,1,1,"09,10",渲染/效果候选,,BOTH_READ,FIELD_SCOPE
+MFQM.cfg|Options|Hooks used ride script,unconditional,3,0,21,实体交互,,BOTH_READ,FIELD_SCOPE
+MFQM.cfg|Options|Make Tar been hot,unconditional,1,0,"02,03,04,05,06,07,11,14","实体,渲染/效果候选,运动/受困/伤害候选",,BOTH_READ,FIELD_SCOPE
+MFQM.cfg|Options|Makes Quicksands is opacity,unconditional,25,0,"01,02,03,11",渲染/效果候选,,BOTH_READ,FIELD_SCOPE
+MFQM.cfg|Options|More realistic armor relations,unconditional,1,0,"05,06,09,13,15","渲染/效果候选,运动/受困/伤害候选",,BOTH_READ,FIELD_SCOPE
+MFQM.cfg|Options|More realistic boots relations,unconditional,2,0,"05,06,09,13,15","渲染/效果候选,运动/受困/伤害候选",,BOTH_READ,FIELD_SCOPE
+MFQM.cfg|Options|More realistic suffocation mobs,unconditional,4,0,"07,13,21",运动/受困/伤害候选,,BOTH_READ,FIELD_SCOPE
+MFQM.cfg|Options|More realistic suffocation players,unconditional,5,1,"07,09,10,13,14,21","实体,渲染/效果候选,运动/受困/伤害候选",,BOTH_READ,FIELD_SCOPE
+MFQM.cfg|Options|Muddy Air Datawatcher,unconditional,5,0,"07,21",运动/受困/伤害候选,,BOTH_READ,FIELD_SCOPE
+MFQM.cfg|Options|Muddy Level Datawatcher,unconditional,4,0,06,运动/受困/伤害候选,,BOTH_READ,FIELD_SCOPE
+MFQM.cfg|Options|Muddy Mobs Air Datawatcher,unconditional,5,0,"07,21",运动/受困/伤害候选,,BOTH_READ,FIELD_SCOPE
+MFQM.cfg|Options|Spawn bubbles on surface of quicksands,unconditional,2,0,"02,03,11,12",渲染/效果候选,,BOTH_READ,FIELD_SCOPE
+MFQM.cfg|Options|Use custom Air HUD,unconditional,1,1,"07,09,10,14","实体,渲染/效果候选,运动/受困/伤害候选",,BOTH_READ,FIELD_SCOPE
+MFQM.cfg|Terrain Generator|Customize water color in swamps,unconditional,1,0,"01,02,03,13,20",生成,,BOTH_READ,FIELD_SCOPE
+MFQM.cfg|Terrain Generator|Generate Bee Hives,unconditional,2,0,"02,16",生成,,BOTH_READ,FIELD_SCOPE
+MFQM.cfg|Terrain Generator|Generate Bog in swamps,unconditional,3,0,"02,16",生成,,BOTH_READ,FIELD_SCOPE
+MFQM.cfg|Terrain Generator|Generate Brown Clay pits,unconditional,2,0,"02,16",生成,,BOTH_READ,FIELD_SCOPE
+MFQM.cfg|Terrain Generator|Generate Corrupted Sands in Nether,unconditional,1,0,16,生成,,BOTH_READ,FIELD_SCOPE
+MFQM.cfg|Terrain Generator|Generate Deep mud in swamps,unconditional,4,0,"02,09,16","渲染/效果候选,生成",,BOTH_READ,FIELD_SCOPE
+MFQM.cfg|Terrain Generator|Generate Desert Tombs,unconditional,1,0,"02,16",生成,,BOTH_READ,FIELD_SCOPE
+MFQM.cfg|Terrain Generator|Generate Dry Quicksand pits in desert,unconditional,3,0,"02,16",生成,,BOTH_READ,FIELD_SCOPE
+MFQM.cfg|Terrain Generator|Generate Fleshy Pits in Nether,unconditional,1,0,16,生成,,BOTH_READ,FIELD_SCOPE
+MFQM.cfg|Terrain Generator|Generate Hardened Clay,unconditional,1,0,"02,16",生成,,BOTH_READ,FIELD_SCOPE
+MFQM.cfg|Terrain Generator|Generate Hardened Clay path in jungle,unconditional,1,0,"02,16",生成,,BOTH_READ,FIELD_SCOPE
+MFQM.cfg|Terrain Generator|Generate Larvae Pits,unconditional,1,0,"02,16",生成,,BOTH_READ,FIELD_SCOPE
+MFQM.cfg|Terrain Generator|Generate Liquid Mire in swamps,unconditional,9,0,"02,09,15,16","渲染/效果候选,生成",,BOTH_READ,FIELD_SCOPE
+MFQM.cfg|Terrain Generator|Generate Mineral Clay pits,unconditional,1,0,"02,16",生成,,BOTH_READ,FIELD_SCOPE
+MFQM.cfg|Terrain Generator|Generate Mire in swamps,unconditional,3,0,"02,16",生成,,BOTH_READ,FIELD_SCOPE
+MFQM.cfg|Terrain Generator|Generate Moor in marsh,unconditional,2,0,"02,16",生成,,BOTH_READ,FIELD_SCOPE
+MFQM.cfg|Terrain Generator|Generate Mucus Blossom in jungle and roofed forest,unconditional,2,0,"02,16",生成,,BOTH_READ,FIELD_SCOPE
+MFQM.cfg|Terrain Generator|Generate Mud in swamps,unconditional,8,0,"02,09,15,16","渲染/效果候选,生成",,BOTH_READ,FIELD_SCOPE
+MFQM.cfg|Terrain Generator|Generate Peat Bogs,unconditional,2,0,"02,16",生成,,BOTH_READ,FIELD_SCOPE
+MFQM.cfg|Terrain Generator|Generate Quicksand in desert,unconditional,4,0,"02,09,15,16","渲染/效果候选,生成",,BOTH_READ,FIELD_SCOPE
+MFQM.cfg|Terrain Generator|Generate Quicksand in jungle,unconditional,9,0,"02,09,15,16","渲染/效果候选,生成",,BOTH_READ,FIELD_SCOPE
+MFQM.cfg|Terrain Generator|Generate Sinking Clay pits,unconditional,2,0,"02,16",生成,,BOTH_READ,FIELD_SCOPE
+MFQM.cfg|Terrain Generator|Generate Sinking Slime pits,unconditional,6,0,"02,09,15,16","渲染/效果候选,生成",,BOTH_READ,FIELD_SCOPE
+MFQM.cfg|Terrain Generator|Generate Soft Quicksand in jungle,unconditional,1,0,"02,16",生成,,BOTH_READ,FIELD_SCOPE
+MFQM.cfg|Terrain Generator|Generate Soft Snow,unconditional,4,0,"02,09,15,16","渲染/效果候选,生成",,BOTH_READ,FIELD_SCOPE
+MFQM.cfg|Terrain Generator|Generate Spider Spawner in nests,unconditional,1,0,"02,15,16,17",生成,,BOTH_READ,FIELD_SCOPE
+MFQM.cfg|Terrain Generator|Generate Swallowing Flesh in Nether,unconditional,3,0,"02,09,15,16","渲染/效果候选,生成",,BOTH_READ,FIELD_SCOPE
+MFQM.cfg|Terrain Generator|Generate Tangleroot Moss in swamps,unconditional,6,0,"02,09,15,16","渲染/效果候选,生成",,BOTH_READ,FIELD_SCOPE
+MFQM.cfg|Terrain Generator|Generate Tar pits,unconditional,15,0,"02,09,15,16","渲染/效果候选,生成",,BOTH_READ,FIELD_SCOPE
+MFQM.cfg|Terrain Generator|Generate Waste pits in Nether,unconditional,1,0,16,生成,,BOTH_READ,FIELD_SCOPE
+MFQM.cfg|Terrain Generator|Generate Wax Trees in jungle,unconditional,2,0,"02,16",生成,,BOTH_READ,FIELD_SCOPE
+MFQM.cfg|Terrain Generator|Generate Webbing Nest,unconditional,1,0,"02,16",生成,,BOTH_READ,FIELD_SCOPE
+MFQM.cfg|Terrain Generator|Generate natural gravel pits,unconditional,1,0,"02,16",生成,,BOTH_READ,FIELD_SCOPE
+MFQM.cfg|Terrain Generator|Generate new Honey in Nether,unconditional,1,0,"02,16",生成,,BOTH_READ,FIELD_SCOPE
+MFQM.cfg|Terrain Generator|Generate rare Soft Quicksand in forest,unconditional,4,0,"02,16",生成,,BOTH_READ,FIELD_SCOPE
+MFQM.cfg|Terrain Generator|Generate replace TNT with Dry QS,unconditional,1,0,"02,16",生成,,BOTH_READ,FIELD_SCOPE
+MFQM.cfg|Terrain Generator|Generate slurry pits in Wasteland,unconditional,5,0,"02,09,15,16","渲染/效果候选,生成",,BOTH_READ,FIELD_SCOPE
+MFQM.cfg|Terrain Generator|Reforming marsh (BoP only),unconditional,1,0,"01,02,03,13,20",生成,,BOTH_READ,FIELD_SCOPE
+"MFQM.cfg|Terrain Generator|Water level (62 Default, 144 TerraFirmaCraft)",unconditional,1,0,16,生成,,BOTH_READ,FIELD_SCOPE
+TwilightForest.cfg|dimension|dimensionID,"TF AND Loader.isModLoaded((String)""TwilightForest"")",2,0,"02,16",生成,,EXTERNAL_NOT_LOADED,FIELD_SCOPE
+abyssalcraft.cfg|biomes|Coralium Infested Swamp,"ABC AND Loader.isModLoaded((String)""abyssalcraft"")",2,0,"02,09,15,16","渲染/效果候选,生成",,EXTERNAL_NOT_LOADED,ARRAY_SCOPE
+abyssalcraft.cfg|biomes|Darklands,"ABC AND Loader.isModLoaded((String)""abyssalcraft"")",2,0,"02,09,15,16","渲染/效果候选,生成",,EXTERNAL_NOT_LOADED,ARRAY_SCOPE
+abyssalcraft.cfg|biomes|Darklands Forest,"ABC AND Loader.isModLoaded((String)""abyssalcraft"")",2,0,"02,09,15,16","渲染/效果候选,生成",,EXTERNAL_NOT_LOADED,ARRAY_SCOPE
+abyssalcraft.cfg|biomes|Darklands Highland,"ABC AND Loader.isModLoaded((String)""abyssalcraft"")",2,0,"02,09,15,16","渲染/效果候选,生成",,EXTERNAL_NOT_LOADED,ARRAY_SCOPE
+abyssalcraft.cfg|biomes|Darklands Mountains,"ABC AND Loader.isModLoaded((String)""abyssalcraft"")",2,0,"02,09,15,16","渲染/效果候选,生成",,EXTERNAL_NOT_LOADED,ARRAY_SCOPE
+abyssalcraft.cfg|biomes|Darklands Plains,"ABC AND Loader.isModLoaded((String)""abyssalcraft"")",2,0,"02,09,15,16","渲染/效果候选,生成",,EXTERNAL_NOT_LOADED,ARRAY_SCOPE
+abyssalcraft.cfg|biomes|Dreadlands,"ABC AND Loader.isModLoaded((String)""abyssalcraft"")",2,0,"02,09,15,16","渲染/效果候选,生成",,EXTERNAL_NOT_LOADED,ARRAY_SCOPE
+abyssalcraft.cfg|biomes|Dreadlands Forest,"ABC AND Loader.isModLoaded((String)""abyssalcraft"")",2,0,"02,09,15,16","渲染/效果候选,生成",,EXTERNAL_NOT_LOADED,ARRAY_SCOPE
+abyssalcraft.cfg|biomes|Dreadlands Mountains,"ABC AND Loader.isModLoaded((String)""abyssalcraft"")",2,0,"02,09,15,16","渲染/效果候选,生成",,EXTERNAL_NOT_LOADED,ARRAY_SCOPE
+abyssalcraft.cfg|biomes|Purified Dreadlands,"ABC AND Loader.isModLoaded((String)""abyssalcraft"")",2,0,"02,09,15,16","渲染/效果候选,生成",,EXTERNAL_NOT_LOADED,ARRAY_SCOPE
+abyssalcraft.cfg|dimensions|Omothol,"ABC AND Loader.isModLoaded((String)""abyssalcraft"")",10,0,"02,03,04,05,06,07,11,13,14,16","实体,渲染/效果候选,生成,运动/受困/伤害候选",,EXTERNAL_NOT_LOADED,FIELD_SCOPE
+abyssalcraft.cfg|dimensions|The Abyssal Wasteland,"ABC AND Loader.isModLoaded((String)""abyssalcraft"")",3,0,"02,03,05,06,11,13,14,16","实体,渲染/效果候选,生成,运动/受困/伤害候选",,EXTERNAL_NOT_LOADED,FIELD_SCOPE
+abyssalcraft.cfg|dimensions|The Dark Realm,"ABC AND Loader.isModLoaded((String)""abyssalcraft"")",8,0,"02,03,04,05,06,07,11,14,16","实体,渲染/效果候选,生成,运动/受困/伤害候选",,EXTERNAL_NOT_LOADED,FIELD_SCOPE
+abyssalcraft.cfg|dimensions|The Dreadlands,"ABC AND Loader.isModLoaded((String)""abyssalcraft"")",11,0,"02,03,04,05,06,07,11,12,14,16","实体,渲染/效果候选,生成,运动/受困/伤害候选",,EXTERNAL_NOT_LOADED,FIELD_SCOPE
+biomesoplenty/ids.cfg|biome ids|Arctic ID,"BoP AND Loader.isModLoaded((String)""BiomesOPlenty"")",2,0,16,生成,,EXTERNAL_NOT_LOADED,ARRAY_SCOPE
+biomesoplenty/ids.cfg|biome ids|Bamboo Forest ID,"BoP AND Loader.isModLoaded((String)""BiomesOPlenty"")",3,0,16,生成,,EXTERNAL_NOT_LOADED,ARRAY_SCOPE
+biomesoplenty/ids.cfg|biome ids|Bayou ID,"BoP AND Loader.isModLoaded((String)""BiomesOPlenty"")",7,0,"01,02,03,13,16,20",生成,,EXTERNAL_NOT_LOADED,ARRAY_SCOPE
+biomesoplenty/ids.cfg|biome ids|Blessed Bog (Promised Land) ID,"BoP AND Loader.isModLoaded((String)""BiomesOPlenty"")",7,0,"01,02,03,13,16,20",生成,,EXTERNAL_NOT_LOADED,ARRAY_SCOPE
+biomesoplenty/ids.cfg|biome ids|Bog ID,"BoP AND Loader.isModLoaded((String)""BiomesOPlenty"")",7,0,"01,02,03,13,16,20",生成,,EXTERNAL_NOT_LOADED,ARRAY_SCOPE
+biomesoplenty/ids.cfg|biome ids|Boreal Forest ID,"BoP AND Loader.isModLoaded((String)""BiomesOPlenty"")",3,0,16,生成,,EXTERNAL_NOT_LOADED,ARRAY_SCOPE
+biomesoplenty/ids.cfg|biome ids|Brushland ID,"BoP AND Loader.isModLoaded((String)""BiomesOPlenty"")",2,0,16,生成,,EXTERNAL_NOT_LOADED,ARRAY_SCOPE
+biomesoplenty/ids.cfg|biome ids|Corrupted Sands ID,"BoP AND Loader.isModLoaded((String)""BiomesOPlenty"")",2,0,16,生成,,EXTERNAL_NOT_LOADED,ARRAY_SCOPE
+biomesoplenty/ids.cfg|biome ids|Dead Forest ID,"BoP AND Loader.isModLoaded((String)""BiomesOPlenty"")",3,0,"02,16",生成,,EXTERNAL_NOT_LOADED,ARRAY_SCOPE
+biomesoplenty/ids.cfg|biome ids|Dead Swamp ID,"BoP AND Loader.isModLoaded((String)""BiomesOPlenty"")",7,0,"01,02,03,13,16,20",生成,,EXTERNAL_NOT_LOADED,ARRAY_SCOPE
+biomesoplenty/ids.cfg|biome ids|Deadlands ID,"BoP AND Loader.isModLoaded((String)""BiomesOPlenty"")",2,0,16,生成,,EXTERNAL_NOT_LOADED,ARRAY_SCOPE
+biomesoplenty/ids.cfg|biome ids|Deciduous Forest ID,"BoP AND Loader.isModLoaded((String)""BiomesOPlenty"")",3,0,16,生成,,EXTERNAL_NOT_LOADED,ARRAY_SCOPE
+biomesoplenty/ids.cfg|biome ids|Fen ID,"BoP AND Loader.isModLoaded((String)""BiomesOPlenty"")",9,0,"01,02,03,13,16,20",生成,,EXTERNAL_NOT_LOADED,ARRAY_SCOPE
+biomesoplenty/ids.cfg|biome ids|Highland ID,"BoP AND Loader.isModLoaded((String)""BiomesOPlenty"")",2,0,16,生成,,EXTERNAL_NOT_LOADED,ARRAY_SCOPE
+biomesoplenty/ids.cfg|biome ids|Jade Cliffs ID,"BoP AND Loader.isModLoaded((String)""BiomesOPlenty"")",2,0,16,生成,,EXTERNAL_NOT_LOADED,ARRAY_SCOPE
+biomesoplenty/ids.cfg|biome ids|Lush Swamp ID,"BoP AND Loader.isModLoaded((String)""BiomesOPlenty"")",8,0,"01,02,03,13,16,20",生成,,EXTERNAL_NOT_LOADED,ARRAY_SCOPE
+biomesoplenty/ids.cfg|biome ids|Mangrove ID,"BoP AND Loader.isModLoaded((String)""BiomesOPlenty"")",7,0,"01,02,03,13,16,20",生成,,EXTERNAL_NOT_LOADED,ARRAY_SCOPE
+biomesoplenty/ids.cfg|biome ids|Marsh ID,"BoP AND Loader.isModLoaded((String)""BiomesOPlenty"")",7,0,"01,02,03,13,16,20",生成,,EXTERNAL_NOT_LOADED,ARRAY_SCOPE
+biomesoplenty/ids.cfg|biome ids|Moor ID,"BoP AND Loader.isModLoaded((String)""BiomesOPlenty"")",7,0,"01,02,03,13,16,20",生成,,EXTERNAL_NOT_LOADED,ARRAY_SCOPE
+biomesoplenty/ids.cfg|biome ids|Mountain ID,"BoP AND Loader.isModLoaded((String)""BiomesOPlenty"")",2,0,16,生成,,EXTERNAL_NOT_LOADED,ARRAY_SCOPE
+biomesoplenty/ids.cfg|biome ids|Oasis ID,"BoP AND Loader.isModLoaded((String)""BiomesOPlenty"")",2,0,16,生成,,EXTERNAL_NOT_LOADED,ARRAY_SCOPE
+biomesoplenty/ids.cfg|biome ids|Ominous Woods ID,"BoP AND Loader.isModLoaded((String)""BiomesOPlenty"")",2,0,16,生成,,EXTERNAL_NOT_LOADED,ARRAY_SCOPE
+biomesoplenty/ids.cfg|biome ids|Orchard ID,"BoP AND Loader.isModLoaded((String)""BiomesOPlenty"")",3,0,16,生成,,EXTERNAL_NOT_LOADED,ARRAY_SCOPE
+biomesoplenty/ids.cfg|biome ids|Phantasmagoric Inferno ID,"BoP AND Loader.isModLoaded((String)""BiomesOPlenty"")",2,0,16,生成,,EXTERNAL_NOT_LOADED,ARRAY_SCOPE
+biomesoplenty/ids.cfg|biome ids|Quagmire ID,"BoP AND Loader.isModLoaded((String)""BiomesOPlenty"")",7,0,"01,02,03,13,16,20",生成,,EXTERNAL_NOT_LOADED,ARRAY_SCOPE
+biomesoplenty/ids.cfg|biome ids|Seasonal Forest ID,"BoP AND Loader.isModLoaded((String)""BiomesOPlenty"")",3,0,16,生成,,EXTERNAL_NOT_LOADED,ARRAY_SCOPE
+biomesoplenty/ids.cfg|biome ids|Shrubland ID,"BoP AND Loader.isModLoaded((String)""BiomesOPlenty"")",3,0,16,生成,,EXTERNAL_NOT_LOADED,ARRAY_SCOPE
+biomesoplenty/ids.cfg|biome ids|Silkglades ID,"BoP AND Loader.isModLoaded((String)""BiomesOPlenty"")",3,0,"02,16",生成,,EXTERNAL_NOT_LOADED,ARRAY_SCOPE
+biomesoplenty/ids.cfg|biome ids|Sludgepit ID,"BoP AND Loader.isModLoaded((String)""BiomesOPlenty"")",7,0,"01,02,03,13,16,20",生成,,EXTERNAL_NOT_LOADED,ARRAY_SCOPE
+biomesoplenty/ids.cfg|biome ids|Spruce Woods ID,"BoP AND Loader.isModLoaded((String)""BiomesOPlenty"")",3,0,16,生成,,EXTERNAL_NOT_LOADED,ARRAY_SCOPE
+biomesoplenty/ids.cfg|biome ids|Temperate Rainforest ID,"BoP AND Loader.isModLoaded((String)""BiomesOPlenty"")",3,0,16,生成,,EXTERNAL_NOT_LOADED,ARRAY_SCOPE
+biomesoplenty/ids.cfg|biome ids|Tropical Rainforest ID,"BoP AND Loader.isModLoaded((String)""BiomesOPlenty"")",4,0,"02,16",生成,,EXTERNAL_NOT_LOADED,ARRAY_SCOPE
+biomesoplenty/ids.cfg|biome ids|Visceral Heap ID,"BoP AND Loader.isModLoaded((String)""BiomesOPlenty"")",2,0,16,生成,,EXTERNAL_NOT_LOADED,ARRAY_SCOPE
+biomesoplenty/ids.cfg|biome ids|Volcano ID,"BoP AND Loader.isModLoaded((String)""BiomesOPlenty"")",2,0,16,生成,,EXTERNAL_NOT_LOADED,ARRAY_SCOPE
+biomesoplenty/ids.cfg|biome ids|Wasteland ID,"BoP AND Loader.isModLoaded((String)""BiomesOPlenty"")",2,0,16,生成,,EXTERNAL_NOT_LOADED,ARRAY_SCOPE
+biomesoplenty/ids.cfg|biome ids|Wetland ID,"BoP AND Loader.isModLoaded((String)""BiomesOPlenty"")",7,0,"01,02,03,13,16,20",生成,,EXTERNAL_NOT_LOADED,ARRAY_SCOPE
+biomesoplenty/ids.cfg|biome ids|Woodland ID,"BoP AND Loader.isModLoaded((String)""BiomesOPlenty"")",5,0,16,生成,,EXTERNAL_NOT_LOADED,ARRAY_SCOPE
+biomesoplenty/ids.cfg|biome ids|Xeric Shrubland ID,"BoP AND Loader.isModLoaded((String)""BiomesOPlenty"")",2,0,16,生成,,EXTERNAL_NOT_LOADED,ARRAY_SCOPE
+nolpfij_wildycraft.cfg|general|Desert Biome ID,"WLD AND Loader.isModLoaded((String)""nolpfij_wildycraft"")",2,0,"02,09,15,16","渲染/效果候选,生成",,EXTERNAL_NOT_LOADED,ARRAY_SCOPE
+nolpfij_wildycraft.cfg|general|Forest Biome ID,"WLD AND Loader.isModLoaded((String)""nolpfij_wildycraft"")",2,0,"02,09,15,16","渲染/效果候选,生成",,EXTERNAL_NOT_LOADED,ARRAY_SCOPE
+nolpfij_wildycraft.cfg|general|Fremennik Biome ID,"WLD AND Loader.isModLoaded((String)""nolpfij_wildycraft"")",2,0,"02,09,15,16","渲染/效果候选,生成",,EXTERNAL_NOT_LOADED,ARRAY_SCOPE
+nolpfij_wildycraft.cfg|general|Morytania Biome ID,"WLD AND Loader.isModLoaded((String)""nolpfij_wildycraft"")",2,0,"02,09,15,16","渲染/效果候选,生成",,EXTERNAL_NOT_LOADED,ARRAY_SCOPE
+nolpfij_wildycraft.cfg|general|Runescape Dimension ID,"WLD AND Loader.isModLoaded((String)""nolpfij_wildycraft"")",8,0,"02,03,04,05,06,07,11,13,14,16","实体,渲染/效果候选,生成,运动/受困/伤害候选",,EXTERNAL_NOT_LOADED,FIELD_SCOPE
+nolpfij_wildycraft.cfg|general|Volcanic Biome ID,"WLD AND Loader.isModLoaded((String)""nolpfij_wildycraft"")",2,0,"02,09,15,16","渲染/效果候选,生成",,EXTERNAL_NOT_LOADED,ARRAY_SCOPE
+nolpfij_wildycraft.cfg|general|Wildy Biome ID,"WLD AND Loader.isModLoaded((String)""nolpfij_wildycraft"")",2,0,"02,09,15,16","渲染/效果候选,生成",,EXTERNAL_NOT_LOADED,ARRAY_SCOPE
+thebetweenlands/mainConfig.cfg|world and dimension|The Betweenlands Dimension ID,"TBL AND Loader.isModLoaded((String)""thebetweenlands"")",5,0,"02,03,04,16","生成,运动/受困/伤害候选",,EXTERNAL_NOT_LOADED,FIELD_SCOPE
