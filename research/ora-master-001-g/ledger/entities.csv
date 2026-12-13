@@ -1,0 +1,17 @@
+object,class,key,guard,registration,defaultClient,clientOff,spawnOff,renderer,methodCount,poolRows,weights,eggIDs
+object:e5ba4adbb25d0bcef7ace037,EntitySlimeHole,EntitySlimeHole,no enclosing if in source,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@6307,1,1,1,RenderSlimeHole,10,0,,
+object:a7d120fee2e0ffcc14bc4e22,EntityTentacles,EntityTentacles,QSTentacles,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@6850,1,0,1,RenderTentacles,19,0,,
+object:9e68afb6e50452b62c07aa83,EntityMudTentacles,EntityMudTentacles,QSMudTentacles,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@6874,1,0,1,RenderTentacles,4,0,,
+object:23dbc6f8d7f10b8ad0bc03f1,EntityLongStick,EntityLongStick,no enclosing if in source,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@8931,1,1,1,UNKNOWN,16,0,,
+object:5535a6932af57596b82b4a15,EntityRope,EntityRope,no enclosing if in source,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@14587,1,1,1,RenderFish2,51,0,,
+object:f8c2f7a5dbd441f6d425e2e4,EntityHook,EntityHook,no enclosing if in source,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@14605,1,1,1,RenderFish3,54,0,,
+object:fd4ac407b01e5b859b33ecd0,EntityRescue,EntityRescue,no enclosing if in source,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@14623,1,1,1,UNKNOWN,48,0,,
+object:59bb6877618930bbd15a3b69,EntityLiqBall,EntityLiqBall,no enclosing if in source,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@14641,1,1,1,UNKNOWN,19,0,,
+object:5cf49582f4943a1e64b03f7e,EntitySPotion,EntitySPotion,no enclosing if in source,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@14659,1,1,1,RenderSnowball,10,0,,
+object:c36ec203cadddab910fb102b,EntityVoreSlime,VoreSlime,InitMobs,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@15109,1,0,1,RenderVoreSlime,33,63,2,3
+object:eff1eef296312af07eeb1bce,EntityMuddyBlob,MuddyBlob,InitMobs,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@15188,1,0,1,RenderMuddyBlob,35,3,2,4
+object:4d7826aa352e7661ee5ffa5d,EntitySandBlob,SandBlob,InitMobs,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@15267,1,0,1,RenderSandBlob,32,11,2,5
+object:60d9f7dc97c4e3ec84ef2364,EntityTarSlime,TarSlime,InitMobs,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@15346,1,0,1,RenderTarSlime,35,63,12,6
+object:2da9396a27343366bcc1d3ca,EntityBee,Bee,no enclosing if in source,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@15410,1,1,1,RenderBee,12,0,,301
+object:c1192066bf4a5619003b3f7c,EntityBubble,EntityBubble,no enclosing if in source,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@15453,1,1,1,RenderBubble,9,0,,
+object:91ea99c10e5bf5f302f0ebf4,EntityTarTreads,EntityTarTreads,no enclosing if in source,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@15471,1,1,1,RenderTarTreads,8,0,,
