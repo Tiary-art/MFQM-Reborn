@@ -1,0 +1,25 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. See https://docs.gradle.org/8.1.1/userguide/gradle_daemon.html#sec:disabling_the_daemon.
+Daemon will be stopped at the end of the build 
+> Task :clean
+> Task :compileJava
+> Task :processResources NO-SOURCE
+> Task :classes
+> Task :compileTestJava
+> Task :processTestResources NO-SOURCE
+> Task :testClasses
+
+> Task :test
+
+ReplayTest > ordered() PASSED
+
+ReplayTest > replay() STANDARD_OUT
+    C callback rows 1680, deterministic Y comparisons 56
+
+ReplayTest > replay() PASSED
+
+ReplayTest > contracts() PASSED
+
+ReplayTest > tools() PASSED
+
+BUILD SUCCESSFUL in 8s
+4 actionable tasks: 4 executed
