@@ -1,0 +1,7 @@
+allprojects {
+    afterEvaluate { p ->
+        if (p.sourceSets.findByName("r2aFixture")) {
+            p.sourceSets.r2aFixture.java.srcDirs('../dev-002/game','../dev-002/core','../dev-001/src/main/java')
+        }
+    }
+}

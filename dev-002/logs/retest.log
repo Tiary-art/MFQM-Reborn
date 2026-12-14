@@ -1,0 +1,32 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. See https://docs.gradle.org/8.1.1/userguide/gradle_daemon.html#sec:disabling_the_daemon.
+Daemon will be stopped at the end of the build
+> Task :compileJava UP-TO-DATE
+> Task :processResources UP-TO-DATE
+> Task :classes UP-TO-DATE
+> Task :jar
+> Task :downloadMcpConfig
+> Task :extractSrg UP-TO-DATE
+> Task :createMcpToSrg UP-TO-DATE
+> Task :reobfJar
+> Task :jarJar SKIPPED
+> Task :compileR2aFixtureJava UP-TO-DATE
+> Task :processR2aFixtureResources UP-TO-DATE
+> Task :r2aFixtureClasses UP-TO-DATE
+> Task :r2aFixtureJar
+> Task :compileTestJava UP-TO-DATE
+> Task :processTestResources UP-TO-DATE
+> Task :testClasses UP-TO-DATE
+> Task :test
+> Task :reobfJarJar SKIPPED
+> Task :reobfR2aFixtureJar
+> Task :assemble
+> Task :check
+> Task :build
+
+BUILD SUCCESSFUL in 23s
+14 actionable tasks: 6 executed, 8 up-to-date
+8 production suites 53 tests
+9e16a457b0a629e61ac674ad7e3ab3898558ad086bcaf6eccb176d84ffa25295 159 class entries 0 PNG
+9e16a457b0a629e61ac674ad7e3ab3898558ad086bcaf6eccb176d84ffa25295 159 class entries 0 PNG
+429383a6a34e55c7ddc1c44db39cc1b306b824a943c11509b8bc34861fdc081c 159 class entries 136 PNG
+PASS public/private/restored class bytes identical; tracked production trees unchanged
