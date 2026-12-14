@@ -1,0 +1,16 @@
+[10:05:30] [Render thread/ERROR] [ne.mi.re.GameData/REGISTRIES]: Unidentified mapping from registry minecraft:block
+	r2afixture:assembly_part: 1054
+	r2afixture:channel: 1058
+	r2afixture:device: 1055
+	r2afixture:frame: 1057
+	r2afixture:machine: 1056
+	r2afixture:wire: 1053
+    r2afixture:assembly_part
+    r2afixture:channel
+    r2afixture:device
+    r2afixture:frame
+    r2afixture:machine
+    r2afixture:wire
+[10:06:02] [Server thread/INFO] [minecraft/MinecraftServer]: D3Slim joined the game
+[10:06:29] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] Unknown or incomplete command, see below for error
+[10:06:29] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] gamemode survival<--[HERE]
