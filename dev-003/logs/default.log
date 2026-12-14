@@ -1,0 +1,109 @@
+> Task :clean
+> Task :compileJava
+> Task :processResources
+> Task :classes
+> Task :jar
+> Task :downloadMcpConfig
+> Task :extractSrg
+> Task :createMcpToSrg
+> Task :reobfJar
+> Task :jarJar SKIPPED
+> Task :compileR2aFixtureJava
+> Task :processR2aFixtureResources
+> Task :r2aFixtureClasses
+> Task :r2aFixtureJar
+> Task :compileTestJava
+> Task :processTestResources
+> Task :testClasses
+> Task :test
+> Task :reobfJarJar SKIPPED
+> Task :reobfR2aFixtureJar
+> Task :assemble
+> Task :check
+> Task :build
+> Task :createSrgToMcp
+> Task :downloadMCMeta
+> Task :downloadAssets UP-TO-DATE
+> Task :extractNatives
+> Task :makeSrcDirs
+> Task :prepareRuns
+> Task :prepareRunGameTestServer
+> Task :prepareRunGameTestServerCompile
+> Task :runGameTestServer
+[23:38:21] [main/ERROR] [minecraft/Settings]: Failed to load properties from file: server.properties
+[23:38:26] [Yggdrasil Key Fetcher/ERROR] [mojang/YggdrasilServicesKeyInfo]: Failed to request yggdrasil public key
+[23:39:42] [Server thread/INFO] [ar.ti.mf.co.MoorSurfaceGameTests/]: P6_FLOOR variant=0 closed=false bottom=false stacked=false feet=0.7000000000000028
+[23:39:42] [Server thread/INFO] [ar.ti.mf.co.MoorSurfaceGameTests/]: P6_FLOOR variant=0 closed=true bottom=false stacked=false feet=0.7000000000000028
+[23:39:42] [Server thread/INFO] [ar.ti.mf.co.MoorSurfaceGameTests/]: P6_FLOOR variant=0 closed=false bottom=true stacked=false feet=0.7000000000000028
+[23:39:42] [Server thread/INFO] [ar.ti.mf.co.MoorSurfaceGameTests/]: P6_FLOOR variant=0 closed=true bottom=true stacked=false feet=0.7000000000000028
+[23:39:42] [Server thread/INFO] [ar.ti.mf.co.MoorSurfaceGameTests/]: P6_FLOOR variant=0 closed=false bottom=false stacked=true feet=0.7000000000000028
+[23:39:42] [Server thread/INFO] [ar.ti.mf.co.MoorSurfaceGameTests/]: P6_FLOOR variant=0 closed=true bottom=false stacked=true feet=0.7000000000000028
+[23:39:42] [Server thread/INFO] [ar.ti.mf.co.MoorSurfaceGameTests/]: P6_FLOOR variant=0 closed=false bottom=true stacked=true feet=0.7000000000000028
+[23:39:42] [Server thread/INFO] [ar.ti.mf.co.MoorSurfaceGameTests/]: P6_FLOOR variant=0 closed=true bottom=true stacked=true feet=0.7000000000000028
+[23:39:42] [Server thread/INFO] [ar.ti.mf.co.MoorSurfaceGameTests/]: P6_FLOOR variant=1 closed=false bottom=false stacked=false feet=0.5
+[23:39:42] [Server thread/INFO] [ar.ti.mf.co.MoorSurfaceGameTests/]: P6_FLOOR variant=1 closed=true bottom=false stacked=false feet=0.5
+[23:39:42] [Server thread/INFO] [ar.ti.mf.co.MoorSurfaceGameTests/]: P6_FLOOR variant=1 closed=false bottom=true stacked=false feet=0.5
+[23:39:42] [Server thread/INFO] [ar.ti.mf.co.MoorSurfaceGameTests/]: P6_FLOOR variant=1 closed=true bottom=true stacked=false feet=0.5
+[23:39:42] [Server thread/INFO] [ar.ti.mf.co.MoorSurfaceGameTests/]: P6_FLOOR variant=1 closed=false bottom=false stacked=true feet=0.5
+[23:39:42] [Server thread/INFO] [ar.ti.mf.co.MoorSurfaceGameTests/]: P6_FLOOR variant=1 closed=true bottom=false stacked=true feet=0.5
+[23:39:42] [Server thread/INFO] [ar.ti.mf.co.MoorSurfaceGameTests/]: P6_FLOOR variant=1 closed=false bottom=true stacked=true feet=0.5
+[23:39:42] [Server thread/INFO] [ar.ti.mf.co.MoorSurfaceGameTests/]: P6_FLOOR variant=1 closed=true bottom=true stacked=true feet=0.5
+[23:39:42] [Server thread/INFO] [ar.ti.mf.co.MoorSurfaceGameTests/]: P6_FLOOR variant=2 closed=false bottom=false stacked=false feet=0.25
+[23:39:42] [Server thread/INFO] [ar.ti.mf.co.MoorSurfaceGameTests/]: P6_FLOOR variant=2 closed=true bottom=false stacked=false feet=0.25
+[23:39:42] [Server thread/INFO] [ar.ti.mf.co.MoorSurfaceGameTests/]: P6_FLOOR variant=2 closed=false bottom=true stacked=false feet=0.25
+[23:39:42] [Server thread/INFO] [ar.ti.mf.co.MoorSurfaceGameTests/]: P6_FLOOR variant=2 closed=true bottom=true stacked=false feet=0.25
+[23:39:42] [Server thread/INFO] [ar.ti.mf.co.MoorSurfaceGameTests/]: P6_FLOOR variant=2 closed=false bottom=false stacked=true feet=0.25
+[23:39:42] [Server thread/INFO] [ar.ti.mf.co.MoorSurfaceGameTests/]: P6_FLOOR variant=2 closed=true bottom=false stacked=true feet=0.25
+[23:39:42] [Server thread/INFO] [ar.ti.mf.co.MoorSurfaceGameTests/]: P6_FLOOR variant=2 closed=false bottom=true stacked=true feet=0.25
+[23:39:42] [Server thread/INFO] [ar.ti.mf.co.MoorSurfaceGameTests/]: P6_FLOOR variant=2 closed=true bottom=true stacked=true feet=0.25
+[23:39:42] [Server thread/INFO] [ar.ti.mf.co.MoorSurfaceGameTests/]: P6_FLOOR variant=3 closed=false bottom=false stacked=false feet=-0.7899999999999991
+[23:39:42] [Server thread/INFO] [ar.ti.mf.co.MoorSurfaceGameTests/]: P6_FLOOR variant=3 closed=true bottom=false stacked=false feet=-0.7899999999999991
+[23:39:42] [Server thread/INFO] [ar.ti.mf.co.MoorSurfaceGameTests/]: P6_FLOOR variant=3 closed=false bottom=true stacked=false feet=0.0
+[23:39:42] [Server thread/INFO] [ar.ti.mf.co.MoorSurfaceGameTests/]: P6_FLOOR variant=3 closed=true bottom=true stacked=false feet=0.0
+[23:39:42] [Server thread/INFO] [ar.ti.mf.co.MoorSurfaceGameTests/]: P6_FLOOR variant=3 closed=false bottom=false stacked=true feet=-0.7899999999999991
+[23:39:42] [Server thread/INFO] [ar.ti.mf.co.MoorSurfaceGameTests/]: P6_FLOOR variant=3 closed=true bottom=false stacked=true feet=-0.7899999999999991
+[23:39:42] [Server thread/INFO] [ar.ti.mf.co.MoorSurfaceGameTests/]: P6_FLOOR variant=3 closed=false bottom=true stacked=true feet=-0.7899999999999991
+[23:39:42] [Server thread/INFO] [ar.ti.mf.co.MoorSurfaceGameTests/]: P6_FLOOR variant=3 closed=true bottom=true stacked=true feet=-0.7899999999999991
+[23:39:42] [Server thread/INFO] [ar.ti.mf.co.MoorSurfaceGameTests/]: P6_FLOOR variant=4 closed=false bottom=false stacked=false feet=-0.7899999999999991
+[23:39:42] [Server thread/INFO] [ar.ti.mf.co.MoorSurfaceGameTests/]: P6_FLOOR variant=4 closed=true bottom=false stacked=false feet=-0.7899999999999991
+[23:39:42] [Server thread/INFO] [ar.ti.mf.co.MoorSurfaceGameTests/]: P6_FLOOR variant=4 closed=false bottom=true stacked=false feet=0.0
+[23:39:42] [Server thread/INFO] [ar.ti.mf.co.MoorSurfaceGameTests/]: P6_FLOOR variant=4 closed=true bottom=true stacked=false feet=0.0
+[23:39:42] [Server thread/INFO] [ar.ti.mf.co.MoorSurfaceGameTests/]: P6_FLOOR variant=4 closed=false bottom=false stacked=true feet=-0.7899999999999991
+[23:39:42] [Server thread/INFO] [ar.ti.mf.co.MoorSurfaceGameTests/]: P6_FLOOR variant=4 closed=true bottom=false stacked=true feet=-0.7899999999999991
+[23:39:42] [Server thread/INFO] [ar.ti.mf.co.MoorSurfaceGameTests/]: P6_FLOOR variant=4 closed=false bottom=true stacked=true feet=-0.7899999999999991
+[23:39:42] [Server thread/INFO] [ar.ti.mf.co.MoorSurfaceGameTests/]: P6_FLOOR variant=4 closed=true bottom=true stacked=true feet=-0.7899999999999991
+[23:39:42] [Server thread/INFO] [ar.ti.mf.co.MoorSurfaceGameTests/]: P6_FLOOR variant=5 closed=false bottom=false stacked=false feet=-0.7899999999999991
+[23:39:42] [Server thread/INFO] [ar.ti.mf.co.MoorSurfaceGameTests/]: P6_FLOOR variant=5 closed=true bottom=false stacked=false feet=-0.7899999999999991
+[23:39:42] [Server thread/INFO] [ar.ti.mf.co.MoorSurfaceGameTests/]: P6_FLOOR variant=5 closed=false bottom=true stacked=false feet=0.0
+[23:39:42] [Server thread/INFO] [ar.ti.mf.co.MoorSurfaceGameTests/]: P6_FLOOR variant=5 closed=true bottom=true stacked=false feet=0.0
+[23:39:42] [Server thread/INFO] [ar.ti.mf.co.MoorSurfaceGameTests/]: P6_FLOOR variant=5 closed=false bottom=false stacked=true feet=-0.7899999999999991
+[23:39:42] [Server thread/INFO] [ar.ti.mf.co.MoorSurfaceGameTests/]: P6_FLOOR variant=5 closed=true bottom=false stacked=true feet=-0.7899999999999991
+[23:39:42] [Server thread/INFO] [ar.ti.mf.co.MoorSurfaceGameTests/]: P6_FLOOR variant=5 closed=false bottom=true stacked=true feet=-0.7899999999999991
+[23:39:42] [Server thread/INFO] [ar.ti.mf.co.MoorSurfaceGameTests/]: P6_FLOOR variant=5 closed=true bottom=true stacked=true feet=-0.7899999999999991
+[23:39:42] [Server thread/INFO] [ar.ti.mf.co.MoorSurfaceGameTests/]: P6_FLOOR variant=6 closed=false bottom=false stacked=false feet=-0.7899999999999991
+[23:39:42] [Server thread/INFO] [ar.ti.mf.co.MoorSurfaceGameTests/]: P6_FLOOR variant=6 closed=true bottom=false stacked=false feet=-0.7899999999999991
+[23:39:42] [Server thread/INFO] [ar.ti.mf.co.MoorSurfaceGameTests/]: P6_FLOOR variant=6 closed=false bottom=true stacked=false feet=0.0
+[23:39:42] [Server thread/INFO] [ar.ti.mf.co.MoorSurfaceGameTests/]: P6_FLOOR variant=6 closed=true bottom=true stacked=false feet=0.0
+[23:39:42] [Server thread/INFO] [ar.ti.mf.co.MoorSurfaceGameTests/]: P6_FLOOR variant=6 closed=false bottom=false stacked=true feet=-0.7899999999999991
+[23:39:42] [Server thread/INFO] [ar.ti.mf.co.MoorSurfaceGameTests/]: P6_FLOOR variant=6 closed=true bottom=false stacked=true feet=-0.7899999999999991
+[23:39:42] [Server thread/INFO] [ar.ti.mf.co.MoorSurfaceGameTests/]: P6_FLOOR variant=6 closed=false bottom=true stacked=true feet=-0.7899999999999991
+[23:39:42] [Server thread/INFO] [ar.ti.mf.co.MoorSurfaceGameTests/]: P6_FLOOR variant=6 closed=true bottom=true stacked=true feet=-0.7899999999999991
+[23:39:42] [Server thread/INFO] [ar.ti.mf.co.MoorSurfaceGameTests/]: P6_FLOOR variant=7 closed=false bottom=false stacked=false feet=-0.7899999999999991
+[23:39:42] [Server thread/INFO] [ar.ti.mf.co.MoorSurfaceGameTests/]: P6_FLOOR variant=7 closed=true bottom=false stacked=false feet=-0.7899999999999991
+[23:39:42] [Server thread/INFO] [ar.ti.mf.co.MoorSurfaceGameTests/]: P6_FLOOR variant=7 closed=false bottom=true stacked=false feet=0.0
+[23:39:42] [Server thread/INFO] [ar.ti.mf.co.MoorSurfaceGameTests/]: P6_FLOOR variant=7 closed=true bottom=true stacked=false feet=0.0
+[23:39:42] [Server thread/INFO] [ar.ti.mf.co.MoorSurfaceGameTests/]: P6_FLOOR variant=7 closed=false bottom=false stacked=true feet=-0.7899999999999991
+[23:39:42] [Server thread/INFO] [ar.ti.mf.co.MoorSurfaceGameTests/]: P6_FLOOR variant=7 closed=true bottom=false stacked=true feet=-0.7899999999999991
+[23:39:42] [Server thread/INFO] [ar.ti.mf.co.MoorSurfaceGameTests/]: P6_FLOOR variant=7 closed=false bottom=true stacked=true feet=-0.7899999999999991
+[23:39:42] [Server thread/INFO] [ar.ti.mf.co.MoorSurfaceGameTests/]: P6_FLOOR variant=7 closed=true bottom=true stacked=true feet=-0.7899999999999991
+[23:39:42] [Server thread/INFO] [ar.ti.mf.co.MoorSurfaceGameTests/]: P6_FLOOR variant=8 closed=false bottom=false stacked=false feet=-0.7899999999999991
+[23:39:42] [Server thread/INFO] [ar.ti.mf.co.MoorSurfaceGameTests/]: P6_FLOOR variant=8 closed=true bottom=false stacked=false feet=-0.7899999999999991
+[23:39:42] [Server thread/INFO] [ar.ti.mf.co.MoorSurfaceGameTests/]: P6_FLOOR variant=8 closed=false bottom=true stacked=false feet=0.0
+[23:39:42] [Server thread/INFO] [ar.ti.mf.co.MoorSurfaceGameTests/]: P6_FLOOR variant=8 closed=true bottom=true stacked=false feet=0.0
+[23:39:42] [Server thread/INFO] [ar.ti.mf.co.MoorSurfaceGameTests/]: P6_FLOOR variant=8 closed=false bottom=false stacked=true feet=-0.7899999999999991
+[23:39:42] [Server thread/INFO] [ar.ti.mf.co.MoorSurfaceGameTests/]: P6_FLOOR variant=8 closed=true bottom=false stacked=true feet=-0.7899999999999991
+[23:39:42] [Server thread/INFO] [ar.ti.mf.co.MoorSurfaceGameTests/]: P6_FLOOR variant=8 closed=false bottom=true stacked=true feet=-0.7899999999999991
+[23:39:42] [Server thread/INFO] [ar.ti.mf.co.MoorSurfaceGameTests/]: P6_FLOOR variant=8 closed=true bottom=true stacked=true feet=-0.7899999999999991
+[23:39:48] [Server thread/INFO] [minecraft/GameTestServer]: All 62 required tests passed :)
+[23:39:54] [Server thread/ERROR] [ne.mi.fm.co.ConfigFileTypeHandler/]: Failed to remove config ./world/serverconfig/forge-server.toml from tracker!
+BUILD SUCCESSFUL in 2m 26s
