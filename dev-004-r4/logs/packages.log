@@ -1,0 +1,6 @@
+public 78a31f9b0c525ec5bf93ee1e8c7e6eb8a4dafa39185c7b91179415febc405314 176 classes
+exact private manifest files 377
+private 6c09cb107da4c9112d2d2b9433878a5f479f5f78e7809334f355e7a81acbc3e0 176 classes
+PASS identical public/private class bytes
+R3 existing classes compared 175 different ['art/tiary/mfqm/client/MaterialView.class', 'dev004/Client.class']
+PASS R3 Client version label only, shared contact sampler linked

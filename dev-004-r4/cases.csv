@@ -1,0 +1,6 @@
+original_registration_suffix,original,modern,behavior_case,coverage,cleanup
+65c0911d7a2c72d9b7e07f16,Quicksand,mfqm:quicksand,full_height_eye,CLIENT_TESTED,KEEP_R3
+cbb4ea0ff2f8a5306471ab81,Bog,mfqm:bog,source_and_flow_eye,CLIENT_TESTED,KEEP_R3
+62fefb4d399b0212e51e9a06,Mud,mfqm:mud,mud_eye,CLIENT_TESTED,KEEP_R3
+5dea65867b928f6acaf9d5c2,SoftQuicksand,mfqm:soft_quicksand,eye,CLIENT_TESTED,KEEP_R3
+79688879341840bffa91e648,Morass,mfqm:morass,eye,CLIENT_TESTED,KEEP_R3
