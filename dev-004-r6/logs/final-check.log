@@ -1,0 +1,6 @@
+r6.wall6 894 climb 349
+sources Counter({'entry': 7, 'idle': 4})
+r5.lane6 2182 climb 0
+sources Counter({'idle': 10, 'move': 2})
+r6.point6 493 climb 196
+sources Counter({'idle': 2, 'jump': 2})
