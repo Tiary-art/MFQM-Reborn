@@ -1,0 +1,7 @@
+METHOD isTrulySink(Lnet/minecraft/entity/Entity;D)Z disk=271a873024940cde4755149ef001e36e8070902a7364cf2ac6e6f64cddd7cb9c live=f4e40e206346ed08ee690ae84a9317281c88a23e7010e149fd5422e1433e446a masked=80d22e7fe1a3b498086ad611de57d1b2d349a49f110c553d5f18f05f13f438b6
+PCS isTrulySink(Lnet/minecraft/entity/Entity;D)Z 0 1 4 15 16
+METHOD suctionWorldCheck(Lnet/minecraft/entity/Entity;Lnet/minecraft/world/World;D)Z disk=61d1dc9032d4d94d87f54a7d8b2b8eb60e2b30511954edc641618184526cf3f8 live=bba913602baa9ebc29a92e07ac66805f8f210a1907a889e329f204694fbf444b masked=84dfd40a1e49707aff495c43cde42223f3db9dedc027792dba44b624536b10f7
+PCS suctionWorldCheck(Lnet/minecraft/entity/Entity;Lnet/minecraft/world/World;D)Z 0 1 4 5 8 11 13 14 17 67 68 71 72 75 77 80 83 84 85 88 91 92 93 94 110 111
+METHOD setStuckEffect(Lnet/minecraft/entity/EntityLivingBase;I)V disk=ade42c4d3b3a7d3ce3f132f850c057462422b02072d8263ac1683182e0b5e193 live=712bc994bca6737cc65acede517a852e953b7ad30d463695de689cab67b6dbe2 masked=c89997f56c405696d6865039a80e92dc59b1c3e092d1cbee1cebcbe9a8b2aa20
+PCS setStuckEffect(Lnet/minecraft/entity/EntityLivingBase;I)V 0 1 4 7 8 11 12 15
+TRACE_COMPLETE

@@ -1,0 +1,5 @@
+world,tools,recipes,entities,entity methods 201 373 94 16 395
+default/off/spawnOff [16, 10, 16]
+PASS 63 direct predicate cases and 12 codec roundtrips
+PASS 24 classifications, 1955 method links, 12282 inherited exact internal edges
+flow sites, item candidates 1084 44

@@ -1,0 +1,77 @@
+MFQM DEV-004-R2   physics=legacy
+materials=[morass, mud, quicksand, soft_quicksand, bog]
+bubbles=true  coat=true
+swim=true (legacy only) V=0.025 p=2.0
+trace=true local=true | Restart for JVM changes
+R2 CREATE 1 20 155 22 0.1643855307828379 0.7513716445610225 156.0 336.38718 1.14401 1703 1 Block{mfqm:quicksand}[filled=false] mfqm:block/original/quicksand
+R2 DRAW 1 156.0 155.9999998807907 0.0063433247
+R2 CREATE 2 20 155 22 0.20157373588324978 0.008154383341891003 156.0 44.791344 2.1310337 2352 2 Block{mfqm:quicksand}[filled=false] mfqm:block/original/quicksand
+R2 CREATE 3 20 155 22 0.17713201923403776 0.9600644449119168 156.0 349.78006 1.5535746 2145 3 Block{mfqm:quicksand}[filled=false] mfqm:block/original/quicksand
+R2 DRAW 2 156.0 155.9999998807907 0.008588272
+R2 DRAW 3 156.0 155.9999998807907 0.0068586697
+R2 CREATE 4 20 155 22 0.5075161299372634 0.5001609646851538 156.0 114.820625 2.338586 2817 4 Block{mfqm:quicksand}[filled=false] mfqm:block/original/quicksand
+R2 DRAW 4 156.0 155.9999998807907 0.0060392586
+R2 CREATE 5 20 155 22 0.484155272326409 0.4614868578656547 156.0 255.9468 2.3027782 2461 5 Block{mfqm:quicksand}[filled=false] mfqm:block/original/quicksand
+R2 DRAW 5 156.0 155.99999976158142 0.0057609375
+R2 CREATE 6 20 155 22 0.4490987393972028 0.0834440803136498 156.0 120.426636 1.2672671 1666 6 Block{mfqm:quicksand}[filled=false] mfqm:block/original/quicksand
+R2 DRAW 6 156.0 155.99999976158142 0.0042484747
+R2 POP 1 frames=26 debris=4 lava_pop + slime_attack
+R2 CREATE 7 20 155 22 0.4044909747157208 0.887728197882907 156.0 138.53264 1.6728277 1942 6 Block{mfqm:quicksand}[filled=false] mfqm:block/original/quicksand
+R2 CREATE 8 20 155 22 0.768838431345541 0.20343754755465304 156.0 335.73956 0.78932106 790 7 Block{mfqm:quicksand}[filled=false] mfqm:block/original/quicksand
+R2 CREATE 9 20 155 22 0.48816110506693045 0.042107502832599675 156.0 281.70142 1.7003473 2463 8 Block{mfqm:quicksand}[filled=false] mfqm:block/original/quicksand
+R2 POP 6 frames=23 debris=4 lava_pop + slime_attack
+R2 DRAW 7 156.0 155.9999998807907 0.033630922
+R2 DRAW 8 156.0 155.99999976158142 0.036236975
+R2 DRAW 9 156.0 155.99999976158142 0.027247256
+R2 CREATE 10 20 155 22 0.5530104393009462 0.3443188418663511 156.0 303.7035 1.67806 2441 8 Block{mfqm:quicksand}[filled=false] mfqm:block/original/quicksand
+R2 DRAW 10 156.0 155.99999976158142 0.006138579
+R2 CREATE 11 20 155 22 0.5896021200947931 0.27707258347039987 156.0 197.0136 1.8064375 2086 9 Block{mfqm:quicksand}[filled=false] mfqm:block/original/quicksand
+R2 DRAW 11 156.0 155.9999998807907 0.0019456341
+R2 POP 3 frames=30 debris=5 lava_pop + slime_attack
+R2 CREATE 12 20 155 22 0.14493818889711196 0.05340750453729193 156.0 340.10388 1.0509664 1125 9 Block{mfqm:quicksand}[filled=false] mfqm:block/original/quicksand
+R2 DRAW 12 156.0 155.9999998807907 0.008759274
+R2 POP 2 frames=33 debris=7 lava_pop + slime_attack
+R2 POP 5 frames=34 debris=7 lava_pop + slime_attack
+R2 POP 8 frames=11 debris=3 lava_pop + slime_attack
+R2 POP 4 frames=38 debris=8 lava_pop + slime_attack
+R2 POP 12 frames=12 debris=4 lava_pop + slime_attack
+R2 CREATE 13 20 155 22 0.06273625086759738 0.7265504182129184 156.0 272.7109 1.2313203 1235 5 Block{mfqm:quicksand}[filled=false] mfqm:block/original/quicksand
+R2 DRAW 13 156.0 155.99999976158142 0.0038997992
+R2 CREATE 14 20 155 22 0.8353325750876333 0.9281017440864193 156.0 207.89734 1.4212464 1465 6 Block{mfqm:quicksand}[filled=false] mfqm:block/original/quicksand
+R2 DRAW 14 156.0 155.99999976158142 0.024069732
+R2 CREATE 15 20 155 22 0.6539304333097319 0.42216136890310707 156.0 137.78021 1.8649025 2685 7 Block{mfqm:quicksand}[filled=false] mfqm:block/original/quicksand
+R2 POP 7 frames=23 debris=6 lava_pop + slime_attack
+R2 DRAW 15 156.0 155.9999998807907 0.008890806
+R2 CREATE 16 20 155 22 0.28345228693413627 0.25576831947889056 156.0 64.96733 2.301229 2726 7 Block{mfqm:quicksand}[filled=false] mfqm:block/original/quicksand
+R2 DRAW 16 156.0 155.99999976158142 0.009878073
+R2 CREATE 17 20 155 22 0.42932211148483856 0.3607585086276309 156.0 22.483906 2.1253417 3045 8 Block{mfqm:quicksand}[filled=false] mfqm:block/original/quicksand
+R2 DRAW 17 156.0 155.9999998807907 0.0015694927
+R2 CREATE 18 20 155 22 0.42707633453539984 0.2636636332267791 156.0 185.16853 1.3854301 1445 9 Block{mfqm:quicksand}[filled=false] mfqm:block/original/quicksand
+R2 DRAW 18 156.0 155.99999976158142 0.0048179682
+R2 POP 11 frames=26 debris=6 lava_pop + slime_attack
+R2 POP 9 frames=31 debris=6 lava_pop + slime_attack
+R2 POP 10 frames=31 debris=6 lava_pop + slime_attack
+R2 POP 13 frames=15 debris=4 lava_pop + slime_attack
+R2 POP 14 frames=16 debris=5 lava_pop + slime_attack
+R2 CREATE 19 20 155 22 0.9952618151051352 0.7390943868307706 156.0 27.229656 2.4102707 3610 5 Block{mfqm:quicksand}[filled=false] mfqm:block/original/quicksand
+R2 DRAW 19 156.0 155.9999998807907 0.004491488
+R2 CREATE 20 20 155 22 0.42741487098732933 0.339454456458694 156.0 237.25151 1.7554207 2132 6 Block{mfqm:quicksand}[filled=false] mfqm:block/original/quicksand
+R2 POP 18 frames=15 debris=5 lava_pop + slime_attack
+R2 DRAW 20 156.0 155.99999976158142 0.009154547
+R2 CREATE 21 20 155 22 0.8415304157725583 0.09629537304319435 156.0 332.0235 1.5420533 1555 6 Block{mfqm:quicksand}[filled=false] mfqm:block/original/quicksand
+R2 DRAW 21 156.0 155.9999998807907 0.0049863295
+R2 CREATE 22 20 155 22 0.9900034266806605 0.697352888221425 156.0 175.55486 1.3941522 1565 7 Block{mfqm:quicksand}[filled=false] mfqm:block/original/quicksand
+R2 DRAW 22 156.0 155.99999976158142 0.0039852965
+R2 CREATE 23 20 155 22 0.5556394160770368 0.8940981856583661 156.0 192.41783 1.7394303 2596 8 Block{mfqm:quicksand}[filled=false] mfqm:block/original/quicksand
+R2 DRAW 23 156.0 155.9999998807907 0.0037534768
+R2 CREATE 24 20 155 22 0.6490327736997168 0.1175847508283564 156.0 233.15527 1.8109423 2602 9 Block{mfqm:quicksand}[filled=false] mfqm:block/original/quicksand
+R2 DRAW 24 156.0 155.99999976158142 0.004286443
+R2 POP 15 frames=31 debris=6 lava_pop + slime_attack
+R2 POP 16 frames=31 debris=7 lava_pop + slime_attack
+R2 POP 17 frames=33 debris=7 lava_pop + slime_attack
+R2 POP 21 frames=17 debris=5 lava_pop + slime_attack
+R2 POP 22 frames=17 debris=5 lava_pop + slime_attack
+R2 POP 20 frames=25 debris=6 lava_pop + slime_attack
+R2 POP 23 frames=29 debris=6 lava_pop + slime_attack
+R2 POP 24 frames=29 debris=6 lava_pop + slime_attack
+R2 POP 19 frames=41 debris=8 lava_pop + slime_attack

@@ -1,0 +1,147 @@
+{
+  "baseline": "67b70eff18ec88f0f3e4aa9797d629b773d7df9d",
+  "metrics": {
+    "file_inventory": {
+      "before": 463,
+      "after": 463,
+      "delta": 0,
+      "denominator": 463
+    },
+    "class_inventory": {
+      "before": 161,
+      "after": 161,
+      "delta": 0,
+      "denominator": 161
+    },
+    "decompile_attempted": {
+      "before": 1955,
+      "after": 1955,
+      "delta": 0,
+      "denominator": 1955
+    },
+    "decompile_readable": {
+      "before": 1920,
+      "after": 1920,
+      "delta": 0,
+      "denominator": 1955
+    },
+    "instruction_offsets_crosschecked": {
+      "before": 1955,
+      "after": 1955,
+      "delta": 0,
+      "denominator": 1955
+    },
+    "source_semantics_crosschecked": {
+      "before": 374,
+      "after": 374,
+      "delta": 0,
+      "denominator": 1955
+    },
+    "semantics_static_or_verified": {
+      "before": 376,
+      "after": 383,
+      "delta": 7,
+      "denominator": 1955
+    },
+    "semantics_verified": {
+      "before": 2,
+      "after": 2,
+      "delta": 0,
+      "denominator": 1955
+    },
+    "dynamic_attributed": {
+      "before": 4,
+      "after": 10,
+      "delta": 6,
+      "denominator": 1955
+    },
+    "dynamic_pass": {
+      "before": 2,
+      "after": 2,
+      "delta": 0,
+      "denominator": 1955
+    },
+    "branch_outcomes_observed": {
+      "before": 7,
+      "after": 37,
+      "delta": 30,
+      "denominator": 25971
+    },
+    "choice_outcomes_observed": {
+      "before": 5,
+      "after": 34,
+      "delta": 29,
+      "denominator": 23182
+    },
+    "exception_table_entries_observed": {
+      "before": 0,
+      "after": 0,
+      "delta": 0,
+      "denominator": 98
+    },
+    "encyclopedia_evidence_accepted": {
+      "before": 0,
+      "after": 0,
+      "delta": 0,
+      "denominator": 1955
+    },
+    "port_implemented_or_differential": {
+      "before": 0,
+      "after": 0,
+      "delta": 0,
+      "denominator": 1955
+    },
+    "differential_tested": {
+      "before": 0,
+      "after": 0,
+      "delta": 0,
+      "denominator": 1955
+    }
+  },
+  "before_statuses": {
+    "decompilation": {
+      "BYTECODE_CROSSCHECKED": 374,
+      "PARTIAL": 35,
+      "READABLE": 1546
+    },
+    "semantics": {
+      "PARTIAL": 7,
+      "STATIC_UNDERSTOOD": 374,
+      "UNKNOWN": 1572,
+      "VERIFIED": 2
+    },
+    "dynamic": {
+      "NOT_RUN": 1951,
+      "PARTIAL": 2,
+      "PASS": 2
+    },
+    "port": {
+      "NOT_STARTED": 1060,
+      "PARTIAL": 892,
+      "USER_DESIGN": 3
+    }
+  },
+  "after_statuses": {
+    "decompilation": {
+      "BYTECODE_CROSSCHECKED": 374,
+      "PARTIAL": 35,
+      "READABLE": 1546
+    },
+    "semantics": {
+      "PARTIAL": 16,
+      "STATIC_UNDERSTOOD": 381,
+      "UNKNOWN": 1556,
+      "VERIFIED": 2
+    },
+    "dynamic": {
+      "NOT_RUN": 1945,
+      "PARTIAL": 8,
+      "PASS": 2
+    },
+    "port": {
+      "NOT_STARTED": 1060,
+      "PARTIAL": 892,
+      "USER_DESIGN": 3
+    }
+  }
+}

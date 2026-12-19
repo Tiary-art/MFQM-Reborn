@@ -1,0 +1,50 @@
+shape differences [(['MFQM:BrownClay/1', 'MFQM:BrownClay', '3', '1.0', 'none'], ['MFQM:BrownClay/1', 'MFQM:BrownClay', '1', '1.0', 'none']), (['MFQM:BrownClay/7', 'MFQM:BrownClay', '7', '1.0', 'none'], ['MFQM:BrownClay/7', 'MFQM:BrownClay', '4', '1.0', 'none'])]
+Counter({'固态陷入': 17, '流体陷入': 13, '外部继承/功能装饰': 9, '特殊接触': 7, '临时陷阱': 2, '换块陷阱': 1}) 5960 [('9a8c5059f2b18027df135a0ab21e299462f68e5f967c1b6e004e9ed2384bd157', 1), ('7507bca9401eefdf13ed5fe48b1ba9d9b43c3411213527655dbb078fc7862eb0', 1)]
+normal flow 1504 Counter({'field_70181_x': 586, 'field_70122_E': 215, 'func_70110_aj': 164, 'field_70143_R': 155, 'setStuckEffect': 109, 'field_70159_w': 82, 'field_70179_y': 82, 'suctionWorldCheck': 56, 'antiHoldJumpScript': 32, 'func_70107_b': 23})
+shape differences [(['MFQM:BrownClay/1', 'MFQM:BrownClay', '3', '1.0', 'none'], ['MFQM:BrownClay/1', 'MFQM:BrownClay', '1', '1.0', 'none']), (['MFQM:BrownClay/7', 'MFQM:BrownClay', '7', '1.0', 'none'], ['MFQM:BrownClay/7', 'MFQM:BrownClay', '4', '1.0', 'none'])]
+{'semantics_static_or_verified': {'before': 395, 'delta': 0, 'after': 395, 'denominator': 1955}, 'semantics_verified': {'before': 2, 'delta': 0, 'after': 2, 'denominator': 1955}, 'dynamic_attributed': {'before': 19, 'delta': 41, 'after': 60, 'denominator': 1955}, 'dynamic_pass': {'before': 2, 'delta': 0, 'after': 2, 'denominator': 1955}, 'branch_outcomes_observed': {'before': 41, 'delta': 0, 'after': 41, 'denominator': 25971}}
+shape differences [(['MFQM:BrownClay/1', 'MFQM:BrownClay', '3', '1.0', 'none'], ['MFQM:BrownClay/1', 'MFQM:BrownClay', '1', '1.0', 'none']), (['MFQM:BrownClay/7', 'MFQM:BrownClay', '7', '1.0', 'none'], ['MFQM:BrownClay/7', 'MFQM:BrownClay', '4', '1.0', 'none'])]
+PASS matrix & JDI 12 moves / 34 entries
+MFQM:Mud/item.EntityBoat/4 False 2299 0 150.8 150.8 0.0 0.0
+MFQM:Mud/item.EntityBoat/5 False 2299 2300 150.8 150.8 0.0 0.0
+MFQM:Quicksand/item.EntityBoat/4 False 2299 0 150.703036 147.3 0.0 0.0
+MFQM:Quicksand/item.EntityBoat/5 False 2299 532 150.703036 147.3 0.0 0.0
+MFQM:SoftQuicksand/item.EntityBoat/4 False 2299 0 150.92488 147.3 0.0 0.0
+MFQM:SoftQuicksand/item.EntityBoat/5 False 2299 644 150.92488 147.3 0.0 0.0
+MFQM:Bog/item.EntityBoat/4 False 2299 0 150.703036 147.3 0.0 0.0
+MFQM:Bog/item.EntityBoat/5 False 2299 532 150.703036 147.3 0.0 0.0
+MFQM:Morass/item.EntityBoat/4 False 2299 0 151.124 150.918999 0.056 0.001
+MFQM:Morass/item.EntityBoat/5 False 2299 2300 151.124 150.918999 0.056 0.001
+minecraft:water/item.EntityBoat/4 False 2299 0 151.147033 151.17866 0.04034 -0.014009
+minecraft:water/item.EntityBoat/5 False 2299 2300 151.147033 151.17866 0.04034 -0.014009
+minecraft:air/item.EntityBoat/4 True 13 0 147.3 147.3 0.0 0.0
+minecraft:air/item.EntityBoat/5 True 13 13 147.3 147.3 0.0 0.0
+50 stop 1078.5 154.0 742.5 0.0 154.0 0.0 False False
+74 stop 1078.5 150.256 742.5 0.0 150.256 0.0 False False
+109 forward 1078.5 150.2393 742.5 0.0 150.2393 0.0 False False
+144 jump 1078.5 150.2253 742.5 0.0 150.2253 0.0 False False
+179 sneak 1078.5 150.2184 742.5 0.0 150.2184 0.0 True False
+209 stop 1078.5 150.2114 742.5 0.0 150.2114 0.0 False False
+210 stop 1078.5 149.65 742.5 0.0 149.65 0.0 False False
+239 stop 1078.5 149.65 742.5 0.0 149.65 0.0 False False
+250 stop 1078.5 148.0574 742.5 0.0 148.0574 0.0 False False
+300 stop 1078.9 149.9599 742.5 0.0 149.9599 0.0 False True
+370 drive 1078.8433 149.8199 742.6211 0.0 149.8199 81.0 False True
+400 stop 1078.7596 149.7599 742.6257 0.0 149.7599 87.0 False True
+Hook/air (2, 28) -1.73152 ['4.0', 'false', '1']
+Hook/shallow (2, 28) -0.23282 ['4.0', 'false', '1']
+Hook/deep (2, 28) -0.19728 ['4.0', 'false', '1']
+Hook/edge (2, 28) -0.03603 ['4.0', 'false', '1']
+Rope/air (3, 28) -3.42838 ['4.0', 'false', '1']
+Rope/shallow (3, 28) -0.26334 ['4.0', 'false', '1']
+Rope/deep (3, 28) -0.0572 ['4.0', 'false', '1']
+Rope/edge (3, 28) -0.02824 ['4.0', 'false', '1']
+Rescue/air (0, 28) -1.89825 ['1.5', 'false', '0']
+Rescue/shallow (0, 12) -0.18749 ['1.5', 'true', '0']
+Rescue/deep (0, 8) -0.03724 ['1.5', 'true', '0']
+Rescue/edge (0, 24) -0.10281 ['1.5', 'true', '0']
+PASS 245 shapes x2, 882 depth, 141 entities, 51800 boat rows, 837 player rows, 432 cast phases, 288 pull rows
+matching instruction listings [['MFQM:LiquidMire0', 'MFQM:LiquidMire1'], ['MFQM:Moor', 'MFQM:Tendrils']]
+PASS callback comparisons (wave is bounded) Counter({'MFQM:LiquidMire0': 18, 'MFQM:LiquidMire1': 18, 'MFQM:Acid': 18, 'MFQM:SolidHoney': 18, 'MFQM:BlossomBlock': 18, 'MFQM:SoftQuicksand': 4})
+PASS shift and real tool attachment checks
+PASS 784 requests (769 callbacks, 15 replacements), 32 metadata comparisons, two Morass nonliving, 14 boat floor checks

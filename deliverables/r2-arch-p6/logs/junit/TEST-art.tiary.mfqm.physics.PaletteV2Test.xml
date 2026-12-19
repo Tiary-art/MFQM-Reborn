@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="art.tiary.mfqm.physics.PaletteV2Test" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-12-08T11:33:53" hostname="e99a885ece25" time="0.227">
+  <properties/>
+  <testcase name="allSurfacesRemainDistinctInSignedWireWords()" classname="art.tiary.mfqm.physics.PaletteV2Test" time="0.205"/>
+  <testcase name="migrationCopiesBothDomainsOnceAndPreservesBackup()" classname="art.tiary.mfqm.physics.PaletteV2Test" time="0.008"/>
+  <testcase name="legacyDepthEligibilityDoesNotChangeMudOrWater()" classname="art.tiary.mfqm.physics.PaletteV2Test" time="0.008"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

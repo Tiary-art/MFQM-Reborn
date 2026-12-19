@@ -17,6 +17,37 @@ import net.minecraftforge.gametest.*;
 @GameTestHolder(MfqmReborn.MOD_ID)
 @PrefixGameTestTemplate(false)
 public final class FluidAndAirGameTests {
+    @GameTest(template="pool_test") public static void mineAllFluidStates(GameTestHelper h) {
+        var level=h.getLevel();
+        var pos=h.absolutePos(new BlockPos(8,4,8));
+        var player=net.minecraftforge.common.util.FakePlayerFactory.getMinecraft(level);
+        class MiningMode extends net.minecraft.server.level.ServerPlayerGameMode {
+            MiningMode(net.minecraft.server.level.ServerPlayer subject) { super(subject); }
+            void select(net.minecraft.world.level.GameType type) { setGameModeForPlayer(type,null); }
+        }
+        var mining=new MiningMode(player);
+        var aim=Vec3.atLowerCornerOf(pos).add(.5,.03,-.3);
+        var target=aim.add(0,0,1);
+        for(var family:LegacyFluids.ALL.values()) for(int stateLevel=0;stateLevel<16;stateLevel++) {
+            var state=ModBlocks.LEGACY.get(family.spec().id()).get().defaultBlockState().setValue(LiquidBlock.LEVEL,stateLevel);
+            for(var mode:java.util.List.of(net.minecraft.world.level.GameType.SURVIVAL,net.minecraft.world.level.GameType.CREATIVE)){
+                mining.select(mode);
+                for(var tool:java.util.List.of(net.minecraft.world.item.ItemStack.EMPTY,new net.minecraft.world.item.ItemStack(net.minecraft.world.item.Items.IRON_SHOVEL))){
+                    player.setItemInHand(net.minecraft.world.InteractionHand.MAIN_HAND,tool);
+                    level.setBlock(pos,state,2);
+                    var hit=level.clip(new ClipContext(aim,target,ClipContext.Block.OUTLINE,ClipContext.Fluid.NONE,player));
+                    h.assertTrue(hit.getBlockPos().equals(pos),"outline "+state);
+                    h.assertTrue(state.getDestroyProgress(player,level,pos)>0,"progress "+state);
+                    h.assertTrue(mining.destroyBlock(pos) && level.getBlockState(pos).isAir(),"server removal "+state);
+                }
+            }
+            com.mojang.logging.LogUtils.getLogger().info("P6_MINED {} level={} hand/shovel survival/creative",family.spec().id(),stateLevel);
+        }
+        h.assertTrue(level.getEntitiesOfClass(net.minecraft.world.entity.item.ItemEntity.class,new AABB(pos).inflate(.5)).isEmpty(),
+                "mining the fluid must not produce block items");
+        h.succeed();
+    }
+
     @GameTest(template="pool_test") public static void allThirteenNativeFluidBucketsPlaceAndPickUp(GameTestHelper h) {
         h.assertTrue(LegacyFluids.ALL.size()==13,"all thirteen fluid families");int i=0;
         for(var f:LegacyFluids.ALL.values()) {

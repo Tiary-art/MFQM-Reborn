@@ -1,0 +1,17 @@
+proxyLine,object,renderer,models
+67,EntityRope,RenderFish2,
+69,EntityHook,RenderFish3,
+73,EntitySlimeHole,RenderSlimeHole,
+75,EntityTentacles,RenderTentacles,
+77,EntityMudTentacles,RenderTentacles,
+79,EntityVoreSlime,RenderVoreSlime,ModelVoreSlime|ModelVoreSlime
+81,EntityMuddyBlob,RenderMuddyBlob,ModelVoreSlime|ModelVoreSlime
+83,EntityTarSlime,RenderTarSlime,ModelVoreSlime|ModelVoreSlime
+85,EntitySandBlob,RenderSandBlob,ModelVoreSlime|ModelVoreSlime
+87,EntityBee,RenderBee,
+89,TileEntityLarvae,TileEntityLarvaeRenderer,
+91,TileEntityMeat,TileEntityMeatRenderer,
+93,TileEntityBlossom,TileEntityBlossomRenderer,
+95,EntityBubble,RenderBubble,
+97,EntityTarTreads,RenderTarTreads,
+99,EntitySPotion,RenderSnowball,

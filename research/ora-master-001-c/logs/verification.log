@@ -1,0 +1,11 @@
+candidates, selected calls, materials, tool refs, pool literals 503 3207 49 470 3833
+[('', 10), ('direct_motion_or_state|effects|fluid_candidate|jump|meta|stuck|suction|web', 5), ('direct_motion_or_state|jump|meta|stuck|suction|surface_change_candidate|web', 4), ('direct_motion_or_state|fluid_candidate|jump|meta|stuck|suction|web', 3), ('direct_motion_or_state|jump|meta|stuck|suction|web', 3), ('direct_motion_or_state|jump|stuck|suction|web', 3)]
+reconstructed 311 190
+trace2 PASS 56 controlled pig callback comparisons
+tools PASS 56 controlled pig callback comparisons
+supported PASS 56 controlled pig callback comparisons
+PASS 216 tool factor and allowed cap observations
+PASS integrated samples Counter({'server': 150, 'client': 98})
+PASS 12 static reviews; 3 JDI PARTIAL, new unique outcomes 4
+PASS 6 additional direct tool PARTIAL, no new full PASS
+PASS 24 boat movement deltas, including release after tick 61 and mounted status

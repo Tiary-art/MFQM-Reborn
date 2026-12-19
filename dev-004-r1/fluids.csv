@@ -1,0 +1,14 @@
+legacy,modern,originalSite,path,canSwim,status
+liquidmire,liquid_mire,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@5267,LegacyFluids.MaterialType,false,POSSIBLE_NOT_RUN
+liquidmires,stable_liquid_mire,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@5274,LegacyFluids.MaterialType,false,POSSIBLE_NOT_RUN
+bog,bog,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@5281,LegacyFluids.MaterialType,false,LOCAL_JUMP_GUARD
+slurry,slurry,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@5288,LegacyFluids.MaterialType,false,POSSIBLE_NOT_RUN
+junglequicksand,jungle_quicksand,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@5295,LegacyFluids.MaterialType,false,POSSIBLE_NOT_RUN
+sandfluid,dry_quicksand,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@5302,LegacyFluids.MaterialType,false,POSSIBLE_NOT_RUN
+tar,tar,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@5309,LegacyFluids.MaterialType,false,POSSIBLE_NOT_RUN
+slimefluid,sinking_slime,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@5316,LegacyFluids.MaterialType,false,POSSIBLE_NOT_RUN
+acidfluid,acid,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@5323,LegacyFluids.MaterialType,false,POSSIBLE_NOT_RUN
+mucusfluid,mucus,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@5330,LegacyFluids.MaterialType,false,POSSIBLE_NOT_RUN
+liquidchocolate,liquid_chocolate,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@5337,LegacyFluids.MaterialType,false,POSSIBLE_NOT_RUN
+honey,honey,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@5344,LegacyFluids.MaterialType,false,POSSIBLE_NOT_RUN
+sinkyfluid,sinky_liquid,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@5351,LegacyFluids.MaterialType,false,POSSIBLE_NOT_RUN

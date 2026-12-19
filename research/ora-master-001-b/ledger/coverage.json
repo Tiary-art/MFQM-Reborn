@@ -1,0 +1,102 @@
+{
+  "metrics": {
+    "file_inventory": {
+      "before": 463,
+      "after": 463,
+      "delta": 0,
+      "denominator": 463
+    },
+    "class_inventory": {
+      "before": 161,
+      "after": 161,
+      "delta": 0,
+      "denominator": 161
+    },
+    "decompile_attempted": {
+      "before": 1955,
+      "after": 1955,
+      "delta": 0,
+      "denominator": 1955
+    },
+    "decompile_readable": {
+      "before": 1920,
+      "after": 1920,
+      "delta": 0,
+      "denominator": 1955
+    },
+    "instruction_offsets_crosschecked": {
+      "before": 1955,
+      "after": 1955,
+      "delta": 0,
+      "denominator": 1955
+    },
+    "source_semantics_crosschecked": {
+      "before": 374,
+      "after": 374,
+      "delta": 0,
+      "denominator": 1955
+    },
+    "semantics_static_or_verified": {
+      "before": 383,
+      "after": 383,
+      "delta": 0,
+      "denominator": 1955
+    },
+    "semantics_verified": {
+      "before": 2,
+      "after": 2,
+      "delta": 0,
+      "denominator": 1955
+    },
+    "dynamic_attributed": {
+      "before": 10,
+      "after": 10,
+      "delta": 0,
+      "denominator": 1955
+    },
+    "dynamic_pass": {
+      "before": 2,
+      "after": 2,
+      "delta": 0,
+      "denominator": 1955
+    },
+    "branch_outcomes_observed": {
+      "before": 37,
+      "after": 37,
+      "delta": 0,
+      "denominator": 25971
+    },
+    "choice_outcomes_observed": {
+      "before": 34,
+      "after": 34,
+      "delta": 0,
+      "denominator": 23182
+    },
+    "exception_table_entries_observed": {
+      "before": 0,
+      "after": 0,
+      "delta": 0,
+      "denominator": 98
+    },
+    "encyclopedia_evidence_accepted": {
+      "before": 0,
+      "after": 0,
+      "delta": 0,
+      "denominator": 1955
+    },
+    "port_implemented_or_differential": {
+      "before": 0,
+      "after": 0,
+      "delta": 0,
+      "denominator": 1955
+    },
+    "differential_tested": {
+      "before": 0,
+      "after": 0,
+      "delta": 0,
+      "denominator": 1955
+    }
+  },
+  "stage_b_L1_rows": 1955,
+  "new_attributed_branches": 0
+}

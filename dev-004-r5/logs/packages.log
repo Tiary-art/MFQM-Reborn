@@ -1,0 +1,5 @@
+public a41dff1fe518d19734968b92025aa09ac089d4fee647cc628a36f05acd6b82c1 178 classes
+exact private manifest files 377
+private ffe76accd9f8b383fe44b49b95116ecbc2154866c378bd537227c93bbef1b682 178 classes
+PASS identical public/private class bytes
+R4 existing classes compared 176 different ['dev004/Client.class']

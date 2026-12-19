@@ -1,0 +1,4 @@
+original_registration_suffix,original,modern,behavior_case,coverage,cleanup
+65c0911d7a2c72d9b7e07f16,Quicksand,mfqm:quicksand,local_input_temporary,APPROXIMATION,KEEP_R4_DEFAULT
+cbb4ea0ff2f8a5306471ab81,Bog,mfqm:bog,fluid_lane,PARTIAL,KEEP_R4
+67ad39f47fb8edd9ace0cbfa,DryQuicksand,mfqm:dry_quicksand,fluid_lane,PARTIAL,KEEP_R4

@@ -1,0 +1,176 @@
+kind,legacy,modern,status,source,profile,tabRows,pc
+FLUID,liquidmire,liquid_mire,KEY_ONLY,B/registry-objects:10,,,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@5267
+FLUID,liquidmires,stable_liquid_mire,KEY_ONLY,B/registry-objects:11,,,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@5274
+FLUID,bog,bog,KEY_ONLY,B/registry-objects:12,,,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@5281
+FLUID,slurry,slurry,KEY_ONLY,B/registry-objects:13,,,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@5288
+FLUID,junglequicksand,jungle_quicksand,KEY_ONLY,B/registry-objects:14,,,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@5295
+FLUID,sandfluid,dry_quicksand,KEY_ONLY,B/registry-objects:15,,,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@5302
+FLUID,tar,tar,KEY_ONLY,B/registry-objects:16,,,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@5309
+FLUID,slimefluid,sinking_slime,KEY_ONLY,B/registry-objects:17,,,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@5316
+FLUID,acidfluid,acid,KEY_ONLY,B/registry-objects:18,,,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@5323
+FLUID,mucusfluid,mucus,KEY_ONLY,B/registry-objects:19,,,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@5330
+FLUID,liquidchocolate,liquid_chocolate,KEY_ONLY,B/registry-objects:20,,,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@5337
+FLUID,honey,honey,KEY_ONLY,B/registry-objects:21,,,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@5344
+FLUID,sinkyfluid,sinky_liquid,KEY_ONLY,B/registry-objects:22,,,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@5351
+BLOCK,MFQM:Mud,mud,KEY_ONLY,B/registry-objects:23,# MFQM:Mud · 固态陷入 · PARTIAL,4,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@5374
+ItemBlock,MFQM:Mud,mud,KEY_ONLY,B/registry-objects:23,# MFQM:Mud · 固态陷入 · PARTIAL,4,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@5374
+BLOCK,MFQM:Bog,bog,KEY_ONLY,B/registry-objects:24,# MFQM:Bog · 流体陷入 · PARTIAL,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@5481
+ItemBlock,MFQM:Bog,bog,KEY_ONLY,B/registry-objects:24,# MFQM:Bog · 流体陷入 · PARTIAL,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@5481
+BLOCK,MFQM:SoftSnow,soft_snow,KEY_ONLY,B/registry-objects:25,# MFQM:SoftSnow · 固态陷入 · PARTIAL,2,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@5523
+ItemBlock,MFQM:SoftSnow,soft_snow,KEY_ONLY,B/registry-objects:25,# MFQM:SoftSnow · 固态陷入 · PARTIAL,2,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@5523
+BLOCK,MFQM:DryQuicksand,dry_quicksand,KEY_ONLY,B/registry-objects:26,# MFQM:DryQuicksand · 流体陷入 · PARTIAL,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@5579
+ItemBlock,MFQM:DryQuicksand,dry_quicksand,KEY_ONLY,B/registry-objects:26,# MFQM:DryQuicksand · 流体陷入 · PARTIAL,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@5579
+BLOCK,MFQM:SoftQuicksand,soft_quicksand,KEY_ONLY,B/registry-objects:27,# MFQM:SoftQuicksand · 固态陷入 · PARTIAL,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@5636
+ItemBlock,MFQM:SoftQuicksand,soft_quicksand,KEY_ONLY,B/registry-objects:27,# MFQM:SoftQuicksand · 固态陷入 · PARTIAL,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@5636
+BLOCK,MFQM:Morass,morass,KEY_ONLY,B/registry-objects:28,# MFQM:Morass · 固态陷入 · PARTIAL,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@5683
+ItemBlock,MFQM:Morass,morass,KEY_ONLY,B/registry-objects:28,# MFQM:Morass · 固态陷入 · PARTIAL,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@5683
+BLOCK,MFQM:WetPeat,wet_peat,KEY_ONLY,B/registry-objects:29,# MFQM:WetPeat · 固态陷入 · PARTIAL,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@5757
+ItemBlock,MFQM:WetPeat,wet_peat,KEY_ONLY,B/registry-objects:29,# MFQM:WetPeat · 固态陷入 · PARTIAL,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@5757
+BLOCK,MFQM:HPeat,h_peat,KEY_ONLY,B/registry-objects:30,# MFQM:HPeat · 外部继承/功能装饰 · PARTIAL,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@5786
+ItemBlock,MFQM:HPeat,h_peat,KEY_ONLY,B/registry-objects:30,# MFQM:HPeat · 外部继承/功能装饰 · PARTIAL,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@5786
+BLOCK,MFQM:BrownClay,brown_clay,KEY_ONLY,B/registry-objects:31,# MFQM:BrownClay · 固态陷入 · PARTIAL,2,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@5903
+ItemBlock,MFQM:BrownClay,brown_clay,KEY_ONLY,B/registry-objects:31,# MFQM:BrownClay · 固态陷入 · PARTIAL,2,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@5903
+BLOCK,MFQM:Wax,wax,KEY_ONLY,B/registry-objects:32,# MFQM:Wax · 固态陷入 · PARTIAL,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@5981
+ItemBlock,MFQM:Wax,wax,KEY_ONLY,B/registry-objects:32,# MFQM:Wax · 固态陷入 · PARTIAL,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@5981
+BLOCK,MFQM:Quicksand,quicksand,KEY_ONLY,B/registry-objects:33,# MFQM:Quicksand · 固态陷入 · PARTIAL,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@6025
+ItemBlock,MFQM:Quicksand,quicksand,KEY_ONLY,B/registry-objects:33,# MFQM:Quicksand · 固态陷入 · PARTIAL,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@6025
+BLOCK,MFQM:SandstoneTrapBlock,sandstone_trap,KEY_ONLY,B/registry-objects:34,# MFQM:SandstoneTrapBlock · 换块陷阱 · PARTIAL,0,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@6054
+ItemBlock,MFQM:SandstoneTrapBlock,sandstone_trap,KEY_ONLY,B/registry-objects:34,# MFQM:SandstoneTrapBlock · 换块陷阱 · PARTIAL,0,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@6054
+BLOCK,MFQM:JungleQuicksand,jungle_quicksand,KEY_ONLY,B/registry-objects:35,# MFQM:JungleQuicksand · 流体陷入 · PARTIAL,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@6098
+ItemBlock,MFQM:JungleQuicksand,jungle_quicksand,KEY_ONLY,B/registry-objects:35,# MFQM:JungleQuicksand · 流体陷入 · PARTIAL,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@6098
+BLOCK,MFQM:LiquidMire0,liquid_mire,KEY_ONLY,B/registry-objects:36,# MFQM:LiquidMire0 · 流体陷入 · PARTIAL,0,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@6155
+ItemBlock,MFQM:LiquidMire0,liquid_mire,KEY_ONLY,B/registry-objects:36,# MFQM:LiquidMire0 · 流体陷入 · PARTIAL,0,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@6155
+BLOCK,MFQM:LiquidMire1,stable_liquid_mire,KEY_ONLY,B/registry-objects:37,# MFQM:LiquidMire1 · 流体陷入 · PARTIAL,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@6212
+ItemBlock,MFQM:LiquidMire1,stable_liquid_mire,KEY_ONLY,B/registry-objects:37,# MFQM:LiquidMire1 · 流体陷入 · PARTIAL,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@6212
+BLOCK,MFQM:SinkyLiquid,sinky_liquid,KEY_ONLY,B/registry-objects:38,# MFQM:SinkyLiquid · 流体陷入 · PARTIAL,0,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@6269
+ItemBlock,MFQM:SinkyLiquid,sinky_liquid,KEY_ONLY,B/registry-objects:38,# MFQM:SinkyLiquid · 流体陷入 · PARTIAL,0,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@6269
+ENTITY,EntitySlimeHole,UNKNOWN,UNCONFIRMED,B/registry-objects:39,,,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@6307
+BLOCK,MFQM:SinkingSlime,sinking_slime,KEY_ONLY,B/registry-objects:40,# MFQM:SinkingSlime · 流体陷入 · PARTIAL,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@6344
+ItemBlock,MFQM:SinkingSlime,sinking_slime,KEY_ONLY,B/registry-objects:40,# MFQM:SinkingSlime · 流体陷入 · PARTIAL,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@6344
+BLOCK,MFQM:Mucus,mucus,KEY_ONLY,B/registry-objects:41,# MFQM:Mucus · 流体陷入 · PARTIAL,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@6401
+ItemBlock,MFQM:Mucus,mucus,KEY_ONLY,B/registry-objects:41,# MFQM:Mucus · 流体陷入 · PARTIAL,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@6401
+BLOCK,MFQM:Mire,mire,KEY_ONLY,B/registry-objects:42,# MFQM:Mire · 固态陷入 · PARTIAL,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@6458
+ItemBlock,MFQM:Mire,mire,KEY_ONLY,B/registry-objects:42,# MFQM:Mire · 固态陷入 · PARTIAL,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@6458
+BLOCK,MFQM:Moor,moor,KEY_ONLY,B/registry-objects:43,# MFQM:Moor · 特殊接触 · PARTIAL,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@6505
+ItemBlock,MFQM:Moor,moor,KEY_ONLY,B/registry-objects:43,# MFQM:Moor · 特殊接触 · PARTIAL,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@6505
+BLOCK,MFQM:HardenedClay,hardened_clay,KEY_ONLY,B/registry-objects:44,# MFQM:HardenedClay · 外部继承/功能装饰 · PARTIAL,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@6534
+ItemBlock,MFQM:HardenedClay,hardened_clay,KEY_ONLY,B/registry-objects:44,# MFQM:HardenedClay · 外部继承/功能装饰 · PARTIAL,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@6534
+BLOCK,MFQM:SinkingClay,sinking_clay,KEY_ONLY,B/registry-objects:45,# MFQM:SinkingClay · 固态陷入 · PARTIAL,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@6581
+ItemBlock,MFQM:SinkingClay,sinking_clay,KEY_ONLY,B/registry-objects:45,# MFQM:SinkingClay · 固态陷入 · PARTIAL,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@6581
+BLOCK,MFQM:TangleRootMoss,tangle_root_moss,KEY_ONLY,B/registry-objects:46,# MFQM:TangleRootMoss · 固态陷入 · PARTIAL,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@6628
+ItemBlock,MFQM:TangleRootMoss,tangle_root_moss,KEY_ONLY,B/registry-objects:46,# MFQM:TangleRootMoss · 固态陷入 · PARTIAL,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@6628
+BLOCK,MFQM:DenseWebbing,dense_webbing,KEY_ONLY,B/registry-objects:47,# MFQM:DenseWebbing · 固态陷入 · PARTIAL,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@6675
+ItemBlock,MFQM:DenseWebbing,dense_webbing,KEY_ONLY,B/registry-objects:47,# MFQM:DenseWebbing · 固态陷入 · PARTIAL,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@6675
+BLOCK,MFQM:Tar,tar,KEY_ONLY,B/registry-objects:48,# MFQM:Tar · 流体陷入 · PARTIAL,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@6735
+ItemBlock,MFQM:Tar,tar,KEY_ONLY,B/registry-objects:48,# MFQM:Tar · 流体陷入 · PARTIAL,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@6735
+BLOCK,MFQM:Larvae,larvae,KEY_ONLY,B/registry-objects:49,# MFQM:Larvae · 固态陷入 · PARTIAL,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@6774
+ItemBlock,MFQM:Larvae,larvae,KEY_ONLY,B/registry-objects:49,# MFQM:Larvae · 固态陷入 · PARTIAL,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@6774
+BLOCK,MFQM:CorruptedSand,corrupted_sand,KEY_ONLY,B/registry-objects:50,# MFQM:CorruptedSand · 固态陷入 · PARTIAL,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@6816
+ItemBlock,MFQM:CorruptedSand,corrupted_sand,KEY_ONLY,B/registry-objects:50,# MFQM:CorruptedSand · 固态陷入 · PARTIAL,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@6816
+ENTITY,EntityTentacles,UNKNOWN,UNCONFIRMED,B/registry-objects:51,,,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@6850
+ENTITY,EntityMudTentacles,UNKNOWN,UNCONFIRMED,B/registry-objects:52,,,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@6874
+BLOCK,MFQM:SwallowingFlesh,swallowing_flesh,KEY_ONLY,B/registry-objects:53,# MFQM:SwallowingFlesh · 固态陷入 · PARTIAL,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@6911
+ItemBlock,MFQM:SwallowingFlesh,swallowing_flesh,KEY_ONLY,B/registry-objects:53,# MFQM:SwallowingFlesh · 固态陷入 · PARTIAL,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@6911
+BLOCK,MFQM:Acid,acid,KEY_ONLY,B/registry-objects:54,# MFQM:Acid · 流体陷入 · PARTIAL,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@6940
+ItemBlock,MFQM:Acid,acid,KEY_ONLY,B/registry-objects:54,# MFQM:Acid · 流体陷入 · PARTIAL,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@6940
+BLOCK,MFQM:Slurry,slurry,KEY_ONLY,B/registry-objects:55,# MFQM:Slurry · 流体陷入 · PARTIAL,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@6997
+ItemBlock,MFQM:Slurry,slurry,KEY_ONLY,B/registry-objects:55,# MFQM:Slurry · 流体陷入 · PARTIAL,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@6997
+BLOCK,MFQM:Gas,gas,KEY_ONLY,B/registry-objects:56,# MFQM:Gas · 特殊接触 · PARTIAL,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@7036
+ItemBlock,MFQM:Gas,gas,KEY_ONLY,B/registry-objects:56,# MFQM:Gas · 特殊接触 · PARTIAL,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@7036
+BLOCK,MFQM:SoftGravel,soft_gravel,KEY_ONLY,B/registry-objects:57,# MFQM:SoftGravel · 固态陷入 · PARTIAL,2,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@7086
+ItemBlock,MFQM:SoftGravel,soft_gravel,KEY_ONLY,B/registry-objects:57,# MFQM:SoftGravel · 固态陷入 · PARTIAL,2,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@7086
+BLOCK,MFQM:Honey,honey,KEY_ONLY,B/registry-objects:58,# MFQM:Honey · 流体陷入 · PARTIAL,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@7160
+ItemBlock,MFQM:Honey,honey,KEY_ONLY,B/registry-objects:58,# MFQM:Honey · 流体陷入 · PARTIAL,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@7160
+BLOCK,MFQM:SolidHoney,solid_honey,KEY_ONLY,B/registry-objects:59,# MFQM:SolidHoney · 特殊接触 · PARTIAL,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@7199
+ItemBlock,MFQM:SolidHoney,solid_honey,KEY_ONLY,B/registry-objects:59,# MFQM:SolidHoney · 特殊接触 · PARTIAL,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@7199
+BLOCK,MFQM:Honeycomb,honeycomb,KEY_ONLY,B/registry-objects:60,# MFQM:Honeycomb · 外部继承/功能装饰 · PARTIAL,3,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@7231
+ItemBlock,MFQM:Honeycomb,honeycomb,KEY_ONLY,B/registry-objects:60,# MFQM:Honeycomb · 外部继承/功能装饰 · PARTIAL,3,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@7231
+BLOCK,MFQM:LiquidChocolate,liquid_chocolate,KEY_ONLY,B/registry-objects:61,# MFQM:LiquidChocolate · 流体陷入 · PARTIAL,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@7323
+ItemBlock,MFQM:LiquidChocolate,liquid_chocolate,KEY_ONLY,B/registry-objects:61,# MFQM:LiquidChocolate · 流体陷入 · PARTIAL,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@7323
+BLOCK,MFQM:ChocolateBlock,chocolate,KEY_ONLY,B/registry-objects:62,# MFQM:ChocolateBlock · 外部继承/功能装饰 · PARTIAL,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@7362
+ItemBlock,MFQM:ChocolateBlock,chocolate,KEY_ONLY,B/registry-objects:62,# MFQM:ChocolateBlock · 外部继承/功能装饰 · PARTIAL,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@7362
+BLOCK,MFQM:SinkingRug,sinking_rug,KEY_ONLY,B/registry-objects:63,# MFQM:SinkingRug · 固态陷入 · PARTIAL,16,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@7394
+ItemBlock,MFQM:SinkingRug,sinking_rug,KEY_ONLY,B/registry-objects:63,# MFQM:SinkingRug · 固态陷入 · PARTIAL,16,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@7394
+BLOCK,MFQM:LureBlock,lure_block,KEY_ONLY,B/registry-objects:64,# MFQM:LureBlock · 外部继承/功能装饰 · PARTIAL,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@7453
+ItemBlock,MFQM:LureBlock,lure_block,KEY_ONLY,B/registry-objects:64,# MFQM:LureBlock · 外部继承/功能装饰 · PARTIAL,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@7453
+BLOCK,MFQM:BlossomBlock,blossom,KEY_ONLY,B/registry-objects:66,# MFQM:BlossomBlock · 特殊接触 · PARTIAL,12,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@7505
+ItemBlock,MFQM:BlossomBlock,blossom,KEY_ONLY,B/registry-objects:66,# MFQM:BlossomBlock · 特殊接触 · PARTIAL,12,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@7505
+BLOCK,MFQM:BlossomBlockSlab,blossom_slab,KEY_ONLY,B/registry-objects:67,# MFQM:BlossomBlockSlab · 特殊接触 · PARTIAL,6,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@7578
+ItemBlock,MFQM:BlossomBlockSlab,blossom_slab,KEY_ONLY,B/registry-objects:67,# MFQM:BlossomBlockSlab · 特殊接触 · PARTIAL,6,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@7578
+BLOCK,MFQM:TempVore,temp_vore,KEY_ONLY,B/registry-objects:68,# MFQM:TempVore · 临时陷阱 · PARTIAL,0,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@7666
+ItemBlock,MFQM:TempVore,temp_vore,KEY_ONLY,B/registry-objects:68,# MFQM:TempVore · 临时陷阱 · PARTIAL,0,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@7666
+BLOCK,MFQM:MeatWall,meat_wall,KEY_ONLY,B/registry-objects:69,# MFQM:MeatWall · 特殊接触 · PARTIAL,11,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@7854
+ItemBlock,MFQM:MeatWall,meat_wall,KEY_ONLY,B/registry-objects:69,# MFQM:MeatWall · 特殊接触 · PARTIAL,11,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@7854
+BLOCK,MFQM:TempMeat,temp_meat,KEY_ONLY,B/registry-objects:70,# MFQM:TempMeat · 临时陷阱 · PARTIAL,0,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@7952
+ItemBlock,MFQM:TempMeat,temp_meat,KEY_ONLY,B/registry-objects:70,# MFQM:TempMeat · 临时陷阱 · PARTIAL,0,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@7952
+BLOCK,MFQM:WaxWood,wax_wood,KEY_ONLY,B/registry-objects:71,# MFQM:WaxWood · 外部继承/功能装饰 · PARTIAL,2,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@7984
+ItemBlock,MFQM:WaxWood,wax_wood,KEY_ONLY,B/registry-objects:71,# MFQM:WaxWood · 外部继承/功能装饰 · PARTIAL,2,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@7984
+BLOCK,MFQM:CustomLilyPad,custom_lily_pad,KEY_ONLY,B/registry-objects:72,# MFQM:CustomLilyPad · 外部继承/功能装饰 · PARTIAL,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@8054
+ItemBlock,MFQM:CustomLilyPad,custom_lily_pad,KEY_ONLY,B/registry-objects:72,# MFQM:CustomLilyPad · 外部继承/功能装饰 · PARTIAL,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@8054
+BLOCK,MFQM:MoorGrass,moor_grass,KEY_ONLY,B/registry-objects:73,# MFQM:MoorGrass · 外部继承/功能装饰 · PARTIAL,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@8129
+ItemBlock,MFQM:MoorGrass,moor_grass,KEY_ONLY,B/registry-objects:73,# MFQM:MoorGrass · 外部继承/功能装饰 · PARTIAL,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@8129
+BLOCK,MFQM:Tendrils,tendrils,KEY_ONLY,B/registry-objects:74,# MFQM:Tendrils · 特殊接触 · PARTIAL,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@8193
+ItemBlock,MFQM:Tendrils,tendrils,KEY_ONLY,B/registry-objects:74,# MFQM:Tendrils · 特殊接触 · PARTIAL,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@8193
+BLOCK,MFQM:LeavesPile,leaves_pile,KEY_ONLY,B/registry-objects:75,# MFQM:LeavesPile · 外部继承/功能装饰 · PARTIAL,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@8251
+ItemBlock,MFQM:LeavesPile,leaves_pile,KEY_ONLY,B/registry-objects:75,# MFQM:LeavesPile · 外部继承/功能装饰 · PARTIAL,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@8251
+ITEM,MFQM:BucketOfLiquidBog,bog_bucket,KEY_ONLY,B/registry-objects:76,,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@8283
+ITEM,MFQM:Bucket of Clay,brown_clay_bucket,KEY_ONLY,B/registry-objects:77,,2,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@8314
+ITEM,MFQM:BucketOfQuicksand,jungle_quicksand_bucket,KEY_ONLY,B/registry-objects:78,,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@8336
+ITEM,MFQM:BucketOfSand,bucket_of_sand,KEY_ONLY,B/registry-objects:79,,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@8367
+ITEM,MFQM:BucketOfMire,stable_liquid_mire_bucket,KEY_ONLY,B/registry-objects:80,,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@8398
+ITEM,MFQM:BucketOfSlime,sinking_slime_bucket,KEY_ONLY,B/registry-objects:81,,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@8435
+ITEM,MFQM:BucketOfMucus,mucus_bucket,KEY_ONLY,B/registry-objects:82,,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@8472
+ITEM,MFQM:BucketOfTar,tar_bucket,KEY_ONLY,B/registry-objects:83,,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@8509
+ITEM,MFQM:BucketOfAcid,acid_bucket,KEY_ONLY,B/registry-objects:84,,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@8546
+ITEM,MFQM:BucketOfChocolate,liquid_chocolate_bucket,KEY_ONLY,B/registry-objects:85,,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@8583
+ITEM,MFQM:BucketOfChocolatePowder,bucket_of_chocolate_powder,KEY_ONLY,B/registry-objects:86,,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@8611
+ITEM,MFQM:BucketOfHoney,honey_bucket,KEY_ONLY,B/registry-objects:87,,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@8808
+ITEM,MFQM:BucketOfSlurry,slurry_bucket,KEY_ONLY,B/registry-objects:88,,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@8845
+ITEM,MFQM:Fertilizer,fertilizer,KEY_ONLY,B/registry-objects:89,,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@8873
+ENTITY,EntityLongStick,UNKNOWN,UNCONFIRMED,B/registry-objects:90,,,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@8931
+ITEM,MFQM:LongStick,long_stick,KEY_ONLY,B/registry-objects:91,,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@8950
+ITEM,MFQM:Rescuing,rescuing,KEY_ONLY,B/registry-objects:92,,0,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@8978
+ITEM,MFQM:Rope,rope,KEY_ONLY,B/registry-objects:93,,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@9006
+ITEM,MFQM:Cable,cable,KEY_ONLY,B/registry-objects:94,,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@9034
+ITEM,MFQM:Coil,coil,KEY_ONLY,B/registry-objects:95,,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@9080
+ITEM,MFQM:Hook,hook,KEY_ONLY,B/registry-objects:96,,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@9126
+ITEM,MFQM:Filter,filter,KEY_ONLY,B/registry-objects:97,,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@9172
+ITEM,MFQM:GasMask,gas_mask,KEY_ONLY,B/registry-objects:98,,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@9213
+ITEM,MFQM:GrapplingHook,grappling_hook,KEY_ONLY,B/registry-objects:99,,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@9436
+ITEM,MFQM:GrapplingHookBroken,grappling_hook_broken,KEY_ONLY,B/registry-objects:100,,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@9464
+ITEM,MFQM:LiqGunItem,liq_gun_item,KEY_ONLY,B/registry-objects:101,,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@9850
+ITEM,MFQM:WaxPiece,wax_piece,KEY_ONLY,B/registry-objects:102,,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@10007
+ITEM,MFQM:LifeJacket,life_jacket,KEY_ONLY,B/registry-objects:103,,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@10672
+ITEM,MFQM:PeatItem,peat_item,KEY_ONLY,B/registry-objects:104,,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@10806
+ITEM,MFQM:LarvaRaw,larva_raw,KEY_ONLY,B/registry-objects:105,,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@11057
+ITEM,MFQM:LarvaCooked,larva_cooked,KEY_ONLY,B/registry-objects:106,,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@11126
+ITEM,MFQM:Cranberry,cranberry,KEY_ONLY,B/registry-objects:107,,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@11196
+ITEM,MFQM:Donut0,donut0,KEY_ONLY,B/registry-objects:108,,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@11250
+ITEM,MFQM:Donut1,donut1,KEY_ONLY,B/registry-objects:109,,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@11369
+ITEM,MFQM:Donut2,donut2,KEY_ONLY,B/registry-objects:110,,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@11844
+ITEM,MFQM:Donut3,donut3,KEY_ONLY,B/registry-objects:111,,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@12032
+ITEM,MFQM:Donut4,donut4,KEY_ONLY,B/registry-objects:112,,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@13727
+ITEM,MFQM:Potion,bottle_of_mire,KEY_ONLY,B/registry-objects:113,,3,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@13902
+ITEM,MFQM:SPotion,throwable_sinking_potion,KEY_ONLY,B/registry-objects:114,,1,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@13921
+ENTITY,EntityRope,UNKNOWN,UNCONFIRMED,B/registry-objects:115,,,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@14587
+ENTITY,EntityHook,UNKNOWN,UNCONFIRMED,B/registry-objects:116,,,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@14605
+ENTITY,EntityRescue,UNKNOWN,UNCONFIRMED,B/registry-objects:117,,,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@14623
+ENTITY,EntityLiqBall,UNKNOWN,UNCONFIRMED,B/registry-objects:118,,,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@14641
+ENTITY,EntitySPotion,UNKNOWN,UNCONFIRMED,B/registry-objects:119,,,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@14659
+ENTITY,VoreSlime,UNKNOWN,UNCONFIRMED,B/registry-objects:120,,,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@15109
+ENTITY,MuddyBlob,UNKNOWN,UNCONFIRMED,B/registry-objects:121,,,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@15188
+ENTITY,SandBlob,UNKNOWN,UNCONFIRMED,B/registry-objects:122,,,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@15267
+ENTITY,TarSlime,UNKNOWN,UNCONFIRMED,B/registry-objects:123,,,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@15346
+ENTITY,Bee,UNKNOWN,UNCONFIRMED,B/registry-objects:124,,,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@15410
+ENTITY,EntityBubble,UNKNOWN,UNCONFIRMED,B/registry-objects:125,,,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@15453
+ENTITY,EntityTarTreads,UNKNOWN,UNCONFIRMED,B/registry-objects:126,,,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V@15471
+ITEM,MFQM:Emptycomb,emptycomb,KEY_ONLY,B/registry-objects:128,,1,MoreFunQuicksandMod/main/MFQM#postInit(Lcpw/mods/fml/common/event/FMLPostInitializationEvent;)V@2888
+ITEM,MFQM:HoneycombItem,honeycomb_item,KEY_ONLY,B/registry-objects:129,,1,MoreFunQuicksandMod/main/MFQM#postInit(Lcpw/mods/fml/common/event/FMLPostInitializationEvent;)V@2971
+ITEM,MFQM:wadingBoots,wading_boots,KEY_ONLY,B/registry-objects:130,,1,MoreFunQuicksandMod/main/MFQM#postInit(Lcpw/mods/fml/common/event/FMLPostInitializationEvent;)V@3048
+ITEM,MFQM:preWadingBoots0,pre_wading_boots0,KEY_ONLY,B/registry-objects:131,,1,MoreFunQuicksandMod/main/MFQM#postInit(Lcpw/mods/fml/common/event/FMLPostInitializationEvent;)V@3098
+ITEM,MFQM:preWadingBoots1,pre_wading_boots1,KEY_ONLY,B/registry-objects:132,,1,MoreFunQuicksandMod/main/MFQM#postInit(Lcpw/mods/fml/common/event/FMLPostInitializationEvent;)V@3139
+EGG,MoreFunQuicksandMod.main.entity.EntityVoreSlime,UNKNOWN,UNCONFIRMED,B/spawn-eggs:2,,,
+EGG,MoreFunQuicksandMod.main.entity.EntityMuddyBlob,UNKNOWN,UNCONFIRMED,B/spawn-eggs:3,,,
+EGG,MoreFunQuicksandMod.main.entity.EntitySandBlob,UNKNOWN,UNCONFIRMED,B/spawn-eggs:4,,,
+EGG,MoreFunQuicksandMod.main.entity.EntityTarSlime,UNKNOWN,UNCONFIRMED,B/spawn-eggs:5,,,
+EGG,MoreFunQuicksandMod.main.entity.EntityBee,UNKNOWN,UNCONFIRMED,B/spawn-eggs:6,,,

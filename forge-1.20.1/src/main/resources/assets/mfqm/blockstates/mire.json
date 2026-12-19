@@ -1,7 +1,10 @@
 {
   "variants": {
-    "": {
+    "ruptured=false": {
       "model": "mfqm:block/mire"
+    },
+    "ruptured=true": {
+      "model": "mfqm:block/mire_ruptured"
     }
   }
 }

@@ -1,0 +1,210 @@
+key_id,file,category,original_name,property_type,declared_default,getter_fallback,read_guard,fields,sites,client_default,client_off,server_default,server_off
+AoA.cfg|biome|Abyss Biome ID,AoA.cfg,biome,Abyss Biome ID,Int,-1,,"AOA AND Loader.isModLoaded((String)""nevermine"")",AOABiomes,1,UNOBSERVED,UNOBSERVED,UNOBSERVED,UNOBSERVED
+AoA.cfg|biome|Abyss Eye Biome ID,AoA.cfg,biome,Abyss Eye Biome ID,Int,-1,,"AOA AND Loader.isModLoaded((String)""nevermine"")",AOABiomes,1,UNOBSERVED,UNOBSERVED,UNOBSERVED,UNOBSERVED
+AoA.cfg|biome|Abyss Shadow Biome ID,AoA.cfg,biome,Abyss Shadow Biome ID,Int,-1,,"AOA AND Loader.isModLoaded((String)""nevermine"")",AOABiomes,1,UNOBSERVED,UNOBSERVED,UNOBSERVED,UNOBSERVED
+AoA.cfg|biome|Ancient Cavern Biome ID,AoA.cfg,biome,Ancient Cavern Biome ID,Int,-1,,"AOA AND Loader.isModLoaded((String)""nevermine"")",AOABiomes,1,UNOBSERVED,UNOBSERVED,UNOBSERVED,UNOBSERVED
+AoA.cfg|biome|Barathos Biome ID,AoA.cfg,biome,Barathos Biome ID,Int,-1,,"AOA AND Loader.isModLoaded((String)""nevermine"")",AOABiomes,1,UNOBSERVED,UNOBSERVED,UNOBSERVED,UNOBSERVED
+AoA.cfg|biome|Baron Forest Biome ID,AoA.cfg,biome,Baron Forest Biome ID,Int,-1,,"AOA AND Loader.isModLoaded((String)""nevermine"")",AOABiomes,1,UNOBSERVED,UNOBSERVED,UNOBSERVED,UNOBSERVED
+AoA.cfg|biome|Candyland Biome ID,AoA.cfg,biome,Candyland Biome ID,Int,-1,,"AOA AND Loader.isModLoaded((String)""nevermine"")",AOABiomes,1,UNOBSERVED,UNOBSERVED,UNOBSERVED,UNOBSERVED
+AoA.cfg|biome|Celeve Biome ID,AoA.cfg,biome,Celeve Biome ID,Int,-1,,"AOA AND Loader.isModLoaded((String)""nevermine"")",AOABiomes,1,UNOBSERVED,UNOBSERVED,UNOBSERVED,UNOBSERVED
+AoA.cfg|biome|Chocolate Forest Biome ID,AoA.cfg,biome,Chocolate Forest Biome ID,Int,-1,,"AOA AND Loader.isModLoaded((String)""nevermine"")",AOABiomes,1,UNOBSERVED,UNOBSERVED,UNOBSERVED,UNOBSERVED
+AoA.cfg|biome|Creeponia Biome ID,AoA.cfg,biome,Creeponia Biome ID,Int,-1,,"AOA AND Loader.isModLoaded((String)""nevermine"")",AOABiomes,1,UNOBSERVED,UNOBSERVED,UNOBSERVED,UNOBSERVED
+AoA.cfg|biome|Crystevia Biome ID,AoA.cfg,biome,Crystevia Biome ID,Int,-1,,"AOA AND Loader.isModLoaded((String)""nevermine"")",AOABiomes,1,UNOBSERVED,UNOBSERVED,UNOBSERVED,UNOBSERVED
+AoA.cfg|biome|Deeplands Biome ID,AoA.cfg,biome,Deeplands Biome ID,Int,-1,,"AOA AND Loader.isModLoaded((String)""nevermine"")",AOABiomes,1,UNOBSERVED,UNOBSERVED,UNOBSERVED,UNOBSERVED
+AoA.cfg|biome|Deeplands Fungal Biome ID,AoA.cfg,biome,Deeplands Fungal Biome ID,Int,-1,,"AOA AND Loader.isModLoaded((String)""nevermine"")",AOABiomes,1,UNOBSERVED,UNOBSERVED,UNOBSERVED,UNOBSERVED
+AoA.cfg|biome|Deeplands Shine Biome ID,AoA.cfg,biome,Deeplands Shine Biome ID,Int,-1,,"AOA AND Loader.isModLoaded((String)""nevermine"")",AOABiomes,1,UNOBSERVED,UNOBSERVED,UNOBSERVED,UNOBSERVED
+AoA.cfg|biome|Dustopia Biome ID,AoA.cfg,biome,Dustopia Biome ID,Int,-1,,"AOA AND Loader.isModLoaded((String)""nevermine"")",AOABiomes,1,UNOBSERVED,UNOBSERVED,UNOBSERVED,UNOBSERVED
+AoA.cfg|biome|Dustopian Marsh Biome ID,AoA.cfg,biome,Dustopian Marsh Biome ID,Int,-1,,"AOA AND Loader.isModLoaded((String)""nevermine"")",AOABiomes,1,UNOBSERVED,UNOBSERVED,UNOBSERVED,UNOBSERVED
+AoA.cfg|biome|Dustopian Plains Biome ID,AoA.cfg,biome,Dustopian Plains Biome ID,Int,-1,,"AOA AND Loader.isModLoaded((String)""nevermine"")",AOABiomes,1,UNOBSERVED,UNOBSERVED,UNOBSERVED,UNOBSERVED
+AoA.cfg|biome|Gardencia Biome ID,AoA.cfg,biome,Gardencia Biome ID,Int,-1,,"AOA AND Loader.isModLoaded((String)""nevermine"")",AOABiomes,1,UNOBSERVED,UNOBSERVED,UNOBSERVED,UNOBSERVED
+AoA.cfg|biome|Gardencia Fungal Biome ID,AoA.cfg,biome,Gardencia Fungal Biome ID,Int,-1,,"AOA AND Loader.isModLoaded((String)""nevermine"")",AOABiomes,1,UNOBSERVED,UNOBSERVED,UNOBSERVED,UNOBSERVED
+AoA.cfg|biome|Gardencian Marsh Biome ID,AoA.cfg,biome,Gardencian Marsh Biome ID,Int,-1,,"AOA AND Loader.isModLoaded((String)""nevermine"")",AOABiomes,1,UNOBSERVED,UNOBSERVED,UNOBSERVED,UNOBSERVED
+AoA.cfg|biome|Greckon Biome ID,AoA.cfg,biome,Greckon Biome ID,Int,-1,,"AOA AND Loader.isModLoaded((String)""nevermine"")",AOABiomes,1,UNOBSERVED,UNOBSERVED,UNOBSERVED,UNOBSERVED
+AoA.cfg|biome|Haunted Forest Biome ID,AoA.cfg,biome,Haunted Forest Biome ID,Int,-1,,"AOA AND Loader.isModLoaded((String)""nevermine"")",AOABiomes,1,UNOBSERVED,UNOBSERVED,UNOBSERVED,UNOBSERVED
+AoA.cfg|biome|Haunted Skulls Biome ID,AoA.cfg,biome,Haunted Skulls Biome ID,Int,-1,,"AOA AND Loader.isModLoaded((String)""nevermine"")",AOABiomes,1,UNOBSERVED,UNOBSERVED,UNOBSERVED,UNOBSERVED
+AoA.cfg|biome|Haven Biome ID,AoA.cfg,biome,Haven Biome ID,Int,-1,,"AOA AND Loader.isModLoaded((String)""nevermine"")",AOABiomes,1,UNOBSERVED,UNOBSERVED,UNOBSERVED,UNOBSERVED
+AoA.cfg|biome|Immortallis Biome ID,AoA.cfg,biome,Immortallis Biome ID,Int,-1,,"AOA AND Loader.isModLoaded((String)""nevermine"")",AOABiomes,1,UNOBSERVED,UNOBSERVED,UNOBSERVED,UNOBSERVED
+AoA.cfg|biome|Iro-Tech Biome ID,AoA.cfg,biome,Iro-Tech Biome ID,Int,-1,,"AOA AND Loader.isModLoaded((String)""nevermine"")",AOABiomes,1,UNOBSERVED,UNOBSERVED,UNOBSERVED,UNOBSERVED
+AoA.cfg|biome|Iromine Biome ID,AoA.cfg,biome,Iromine Biome ID,Int,-1,,"AOA AND Loader.isModLoaded((String)""nevermine"")",AOABiomes,1,UNOBSERVED,UNOBSERVED,UNOBSERVED,UNOBSERVED
+AoA.cfg|biome|L'Borean Bubble Forest Biome ID,AoA.cfg,biome,L'Borean Bubble Forest Biome ID,Int,-1,,"AOA AND Loader.isModLoaded((String)""nevermine"")",AOABiomes,1,UNOBSERVED,UNOBSERVED,UNOBSERVED,UNOBSERVED
+AoA.cfg|biome|L'Borean Forest Biome ID,AoA.cfg,biome,L'Borean Forest Biome ID,Int,-1,,"AOA AND Loader.isModLoaded((String)""nevermine"")",AOABiomes,1,UNOBSERVED,UNOBSERVED,UNOBSERVED,UNOBSERVED
+AoA.cfg|biome|L'Borean Reds Biome ID,AoA.cfg,biome,L'Borean Reds Biome ID,Int,-1,,"AOA AND Loader.isModLoaded((String)""nevermine"")",AOABiomes,1,UNOBSERVED,UNOBSERVED,UNOBSERVED,UNOBSERVED
+AoA.cfg|biome|L'borean Biome ID,AoA.cfg,biome,L'borean Biome ID,Int,-1,,"AOA AND Loader.isModLoaded((String)""nevermine"")",AOABiomes,1,UNOBSERVED,UNOBSERVED,UNOBSERVED,UNOBSERVED
+AoA.cfg|biome|Labricon Biome ID,AoA.cfg,biome,Labricon Biome ID,Int,-1,,"AOA AND Loader.isModLoaded((String)""nevermine"")",AOABiomes,1,UNOBSERVED,UNOBSERVED,UNOBSERVED,UNOBSERVED
+AoA.cfg|biome|Lelyetia Biome ID,AoA.cfg,biome,Lelyetia Biome ID,Int,-1,,"AOA AND Loader.isModLoaded((String)""nevermine"")",AOABiomes,1,UNOBSERVED,UNOBSERVED,UNOBSERVED,UNOBSERVED
+AoA.cfg|biome|Lunalus Biome ID,AoA.cfg,biome,Lunalus Biome ID,Int,-1,,"AOA AND Loader.isModLoaded((String)""nevermine"")",AOABiomes,1,UNOBSERVED,UNOBSERVED,UNOBSERVED,UNOBSERVED
+AoA.cfg|biome|Marshmallow Hills Biome ID,AoA.cfg,biome,Marshmallow Hills Biome ID,Int,-1,,"AOA AND Loader.isModLoaded((String)""nevermine"")",AOABiomes,1,UNOBSERVED,UNOBSERVED,UNOBSERVED,UNOBSERVED
+AoA.cfg|biome|Mysterium Biome ID,AoA.cfg,biome,Mysterium Biome ID,Int,-1,,"AOA AND Loader.isModLoaded((String)""nevermine"")",AOABiomes,1,UNOBSERVED,UNOBSERVED,UNOBSERVED,UNOBSERVED
+AoA.cfg|biome|Precasia Biome ID,AoA.cfg,biome,Precasia Biome ID,Int,-1,,"AOA AND Loader.isModLoaded((String)""nevermine"")",AOABiomes,1,UNOBSERVED,UNOBSERVED,UNOBSERVED,UNOBSERVED
+AoA.cfg|biome|Precasian Desert Biome ID,AoA.cfg,biome,Precasian Desert Biome ID,Int,-1,,"AOA AND Loader.isModLoaded((String)""nevermine"")",AOABiomes,1,UNOBSERVED,UNOBSERVED,UNOBSERVED,UNOBSERVED
+AoA.cfg|biome|Precasian Field Biome ID,AoA.cfg,biome,Precasian Field Biome ID,Int,-1,,"AOA AND Loader.isModLoaded((String)""nevermine"")",AOABiomes,1,UNOBSERVED,UNOBSERVED,UNOBSERVED,UNOBSERVED
+AoA.cfg|biome|Precasian Tall Forest Biome ID,AoA.cfg,biome,Precasian Tall Forest Biome ID,Int,-1,,"AOA AND Loader.isModLoaded((String)""nevermine"")",AOABiomes,1,UNOBSERVED,UNOBSERVED,UNOBSERVED,UNOBSERVED
+AoA.cfg|biome|Rock Candy Hills Biome ID,AoA.cfg,biome,Rock Candy Hills Biome ID,Int,-1,,"AOA AND Loader.isModLoaded((String)""nevermine"")",AOABiomes,1,UNOBSERVED,UNOBSERVED,UNOBSERVED,UNOBSERVED
+AoA.cfg|biome|Rocky Maze Biome ID,AoA.cfg,biome,Rocky Maze Biome ID,Int,-1,,"AOA AND Loader.isModLoaded((String)""nevermine"")",AOABiomes,1,UNOBSERVED,UNOBSERVED,UNOBSERVED,UNOBSERVED
+AoA.cfg|biome|Runandor Biome ID,AoA.cfg,biome,Runandor Biome ID,Int,-1,,"AOA AND Loader.isModLoaded((String)""nevermine"")",AOABiomes,1,UNOBSERVED,UNOBSERVED,UNOBSERVED,UNOBSERVED
+AoA.cfg|biome|Shyrelands Biome ID,AoA.cfg,biome,Shyrelands Biome ID,Int,-1,,"AOA AND Loader.isModLoaded((String)""nevermine"")",AOABiomes,1,UNOBSERVED,UNOBSERVED,UNOBSERVED,UNOBSERVED
+AoA.cfg|biome|Silvro Biome ID,AoA.cfg,biome,Silvro Biome ID,Int,-1,,"AOA AND Loader.isModLoaded((String)""nevermine"")",AOABiomes,1,UNOBSERVED,UNOBSERVED,UNOBSERVED,UNOBSERVED
+AoA.cfg|biome|Voxponds Biome ID,AoA.cfg,biome,Voxponds Biome ID,Int,-1,,"AOA AND Loader.isModLoaded((String)""nevermine"")",AOABiomes,1,UNOBSERVED,UNOBSERVED,UNOBSERVED,UNOBSERVED
+AoA.cfg|dimension|Abyss ID,AoA.cfg,dimension,Abyss ID,Int,-999999,-999999,"AOA AND Loader.isModLoaded((String)""nevermine"")",AOADimAbyss,1,-999999,-999999,-999999,-999999
+AoA.cfg|dimension|Barathos ID,AoA.cfg,dimension,Barathos ID,Int,-999999,-999999,"AOA AND Loader.isModLoaded((String)""nevermine"")",AOADimBarathos,1,-999999,-999999,-999999,-999999
+AoA.cfg|dimension|Candyland ID,AoA.cfg,dimension,Candyland ID,Int,-999999,-999999,"AOA AND Loader.isModLoaded((String)""nevermine"")",AOADimCandyland,1,-999999,-999999,-999999,-999999
+AoA.cfg|dimension|Celeve ID,AoA.cfg,dimension,Celeve ID,Int,-999999,-999999,"AOA AND Loader.isModLoaded((String)""nevermine"")",AOADimCeleve,1,-999999,-999999,-999999,-999999
+AoA.cfg|dimension|Creeponia ID,AoA.cfg,dimension,Creeponia ID,Int,-999999,-999999,"AOA AND Loader.isModLoaded((String)""nevermine"")",AOADimCreeponia,1,-999999,-999999,-999999,-999999
+AoA.cfg|dimension|Crystevia ID,AoA.cfg,dimension,Crystevia ID,Int,-999999,-999999,"AOA AND Loader.isModLoaded((String)""nevermine"")",AOADimCrystevia,1,-999999,-999999,-999999,-999999
+AoA.cfg|dimension|Deeplands ID,AoA.cfg,dimension,Deeplands ID,Int,-999999,-999999,"AOA AND Loader.isModLoaded((String)""nevermine"")",AOADimDeeplands,1,-999999,-999999,-999999,-999999
+AoA.cfg|dimension|Dustopia ID,AoA.cfg,dimension,Dustopia ID,Int,-999999,-999999,"AOA AND Loader.isModLoaded((String)""nevermine"")",AOADimDustopia,1,-999999,-999999,-999999,-999999
+AoA.cfg|dimension|Gardencia ID,AoA.cfg,dimension,Gardencia ID,Int,-999999,-999999,"AOA AND Loader.isModLoaded((String)""nevermine"")",AOADimGardencia,1,-999999,-999999,-999999,-999999
+AoA.cfg|dimension|Greckon ID,AoA.cfg,dimension,Greckon ID,Int,-999999,-999999,"AOA AND Loader.isModLoaded((String)""nevermine"")",AOADimGreckon,1,-999999,-999999,-999999,-999999
+AoA.cfg|dimension|Haven ID,AoA.cfg,dimension,Haven ID,Int,-999999,-999999,"AOA AND Loader.isModLoaded((String)""nevermine"")",AOADimHeaven,1,-999999,-999999,-999999,-999999
+AoA.cfg|dimension|Iromine ID,AoA.cfg,dimension,Iromine ID,Int,-999999,-999999,"AOA AND Loader.isModLoaded((String)""nevermine"")",AOADimIromine,1,-999999,-999999,-999999,-999999
+AoA.cfg|dimension|L'borean ID,AoA.cfg,dimension,L'borean ID,Int,-999999,-999999,"AOA AND Loader.isModLoaded((String)""nevermine"")",AOADimLBorean,1,-999999,-999999,-999999,-999999
+AoA.cfg|dimension|Lelyetia ID,AoA.cfg,dimension,Lelyetia ID,Int,-999999,-999999,"AOA AND Loader.isModLoaded((String)""nevermine"")",AOADimLandsLelyetia,1,-999999,-999999,-999999,-999999
+AoA.cfg|dimension|Lunalus ID,AoA.cfg,dimension,Lunalus ID,Int,-999999,-999999,"AOA AND Loader.isModLoaded((String)""nevermine"")",AOADimLunalus,1,-999999,-999999,-999999,-999999
+AoA.cfg|dimension|Mysterium ID,AoA.cfg,dimension,Mysterium ID,Int,-999999,-999999,"AOA AND Loader.isModLoaded((String)""nevermine"")",AOADimMysterium,1,-999999,-999999,-999999,-999999
+AoA.cfg|dimension|Precasia ID,AoA.cfg,dimension,Precasia ID,Int,-999999,-999999,"AOA AND Loader.isModLoaded((String)""nevermine"")",AOADimPrecasia,1,-999999,-999999,-999999,-999999
+AoA.cfg|dimension|Shyrelands ID,AoA.cfg,dimension,Shyrelands ID,Int,-999999,-999999,"AOA AND Loader.isModLoaded((String)""nevermine"")",AOADimShyrelands,1,-999999,-999999,-999999,-999999
+AoA.cfg|dimension|Voxponds ID,AoA.cfg,dimension,Voxponds ID,Int,-999999,-999999,"AOA AND Loader.isModLoaded((String)""nevermine"")",AOADimVoxPonds,1,-999999,-999999,-999999,-999999
+ExtraUtilities.cfg|options|deepDarkDimensionID,ExtraUtilities.cfg,options,deepDarkDimensionID,Int,-999999,-999999,"EUD AND Loader.isModLoaded((String)""ExtraUtilities"")",EUDDim,1,-999999,-999999,-999999,-999999
+MFQM.cfg|Items receipts|Add gasmask,MFQM.cfg,Items receipts,Add gasmask,Boolean,true,true,unconditional,TurnGasMask,1,true,false,true,false
+MFQM.cfg|Items receipts|Add grappling hook,MFQM.cfg,Items receipts,Add grappling hook,Boolean,true,true,unconditional,TurnHook,1,true,false,true,false
+MFQM.cfg|Items receipts|Add life jacket,MFQM.cfg,Items receipts,Add life jacket,Boolean,true,true,unconditional,TurnJacket,1,true,false,true,false
+MFQM.cfg|Items receipts|Add liquid gun,MFQM.cfg,Items receipts,Add liquid gun,Boolean,true,true,unconditional,TurnLiqGun,1,true,false,true,false
+MFQM.cfg|Items receipts|Add long stick,MFQM.cfg,Items receipts,Add long stick,Boolean,true,true,unconditional,TurnStick,1,true,false,true,false
+MFQM.cfg|Items receipts|Add rope,MFQM.cfg,Items receipts,Add rope,Boolean,true,true,unconditional,TurnRope,1,true,false,true,false
+MFQM.cfg|Items receipts|Add sinking potion,MFQM.cfg,Items receipts,Add sinking potion,Boolean,true,true,unconditional,TurnPotion,1,true,false,true,false
+MFQM.cfg|Items receipts|Add wading boots,MFQM.cfg,Items receipts,Add wading boots,Boolean,true,true,unconditional,TurnBoots,1,true,false,true,false
+MFQM.cfg|Mobs spawn|Add custom Slimes,MFQM.cfg,Mobs spawn,Add custom Slimes,Boolean,true,true,unconditional,InitMobs,1,true,false,true,false
+MFQM.cfg|Mobs spawn|Spawn Muddy Blob in swamps,MFQM.cfg,Mobs spawn,Spawn Muddy Blob in swamps,Boolean,true,false,unconditional,SpawnMB,1,true,false,true,false
+MFQM.cfg|Mobs spawn|Spawn Sandy Blob in desert,MFQM.cfg,Mobs spawn,Spawn Sandy Blob in desert,Boolean,true,false,unconditional,SpawnSB,1,true,false,true,false
+MFQM.cfg|Mobs spawn|Spawn Tar Slime near tar pits,MFQM.cfg,Mobs spawn,Spawn Tar Slime near tar pits,Boolean,true,false,unconditional,SpawnTS,1,true,false,true,false
+MFQM.cfg|Mobs spawn|Spawn Vore Slime in caves,MFQM.cfg,Mobs spawn,Spawn Vore Slime in caves,Boolean,true,false,unconditional,SpawnVS,1,true,false,true,false
+MFQM.cfg|Mods|Checking AdventOfAscension,MFQM.cfg,Mods,Checking AdventOfAscension,Boolean,true,false,unconditional,AOA,1,false,false,false,false
+MFQM.cfg|Mods|Checking BiomesOPlenty,MFQM.cfg,Mods,Checking BiomesOPlenty,Boolean,true,false,unconditional,BoP,1,false,false,false,false
+MFQM.cfg|Mods|Checking ExtraUtilities,MFQM.cfg,Mods,Checking ExtraUtilities,Boolean,true,false,unconditional,EUD,1,false,false,false,false
+MFQM.cfg|Mods|Checking TheAbyssalCraft,MFQM.cfg,Mods,Checking TheAbyssalCraft,Boolean,true,false,unconditional,ABC,1,false,false,false,false
+MFQM.cfg|Mods|Checking TheBetweenLands,MFQM.cfg,Mods,Checking TheBetweenLands,Boolean,true,false,unconditional,TBL,1,false,false,false,false
+MFQM.cfg|Mods|Checking TwilightForest,MFQM.cfg,Mods,Checking TwilightForest,Boolean,true,false,unconditional,TF,1,false,false,false,false
+MFQM.cfg|Mods|Checking Wildycraft,MFQM.cfg,Mods,Checking Wildycraft,Boolean,true,false,unconditional,WLD,1,false,false,false,false
+MFQM.cfg|Mods|Forced custom world gen,MFQM.cfg,Mods,Forced custom world gen,Boolean,false,false,unconditional,CWG,1,false,false,false,false
+MFQM.cfg|Mods|Forced using default world,MFQM.cfg,Mods,Forced using default world,Boolean,true,false,unconditional,PBoP,1,true,true,true,true
+MFQM.cfg|Options|Add tar threads effect,MFQM.cfg,Options,Add tar threads effect,Boolean,true,false,unconditional,QSTarTreads,1,true,false,true,false
+MFQM.cfg|Options|Add tentacles in fleshy pits,MFQM.cfg,Options,Add tentacles in fleshy pits,Boolean,true,false,unconditional,QSTentacles,1,true,false,true,false
+MFQM.cfg|Options|Add tentacles in mud and quicksand pits,MFQM.cfg,Options,Add tentacles in mud and quicksand pits,Boolean,true,false,unconditional,QSMudTentacles,1,true,false,true,false
+MFQM.cfg|Options|Allow gasify for Slurry,MFQM.cfg,Options,Allow gasify for Slurry,Boolean,true,false,unconditional,QSGas,1,true,true,true,true
+MFQM.cfg|Options|Allow players rescue each other by hands,MFQM.cfg,Options,Allow players rescue each other by hands,Boolean,true,false,unconditional,QSHandRescue,1,true,true,true,true
+MFQM.cfg|Options|Calculate inventory weight,MFQM.cfg,Options,Calculate inventory weight,Boolean,true,false,unconditional,QSWeightCalc,1,true,true,true,true
+MFQM.cfg|Options|Covering player with mud,MFQM.cfg,Options,Covering player with mud,Boolean,true,false,unconditional,QSCover,1,true,true,true,true
+MFQM.cfg|Options|Drowning damage multiplier,MFQM.cfg,Options,Drowning damage multiplier,Double,1.0,1.0,unconditional,DmgMul,1,1.0,1.0,1.0,1.0
+MFQM.cfg|Options|Force camera to firstperson in deep,MFQM.cfg,Options,Force camera to firstperson in deep,Boolean,true,false,unconditional,QSThirdPerson,1,true,true,true,true
+MFQM.cfg|Options|Hooks used ride script,MFQM.cfg,Options,Hooks used ride script,Boolean,true,false,unconditional,HookAsRider,1,true,true,true,true
+MFQM.cfg|Options|Make Tar been hot,MFQM.cfg,Options,Make Tar been hot,Boolean,true,true,unconditional,QSHotTar,1,true,true,true,true
+MFQM.cfg|Options|Makes Quicksands is opacity,MFQM.cfg,Options,Makes Quicksands is opacity,Boolean,false,false,unconditional,QSOpacity,1,false,false,false,false
+MFQM.cfg|Options|More realistic armor relations,MFQM.cfg,Options,More realistic armor relations,Boolean,true,false,unconditional,QSArmorCalc,1,true,true,true,true
+MFQM.cfg|Options|More realistic boots relations,MFQM.cfg,Options,More realistic boots relations,Boolean,true,false,unconditional,QSBootsCalc,1,true,true,true,true
+MFQM.cfg|Options|More realistic suffocation mobs,MFQM.cfg,Options,More realistic suffocation mobs,Boolean,true,false,unconditional,QSMAir,1,true,true,true,true
+MFQM.cfg|Options|More realistic suffocation players,MFQM.cfg,Options,More realistic suffocation players,Boolean,true,false,unconditional,QSAir,1,true,true,true,true
+MFQM.cfg|Options|Muddy Air Datawatcher,MFQM.cfg,Options,Muddy Air Datawatcher,Int,29,29,unconditional,MuddyAir,1,29,29,29,29
+MFQM.cfg|Options|Muddy Level Datawatcher,MFQM.cfg,Options,Muddy Level Datawatcher,Int,25,25,unconditional,MuddyLevel,1,25,25,25,25
+MFQM.cfg|Options|Muddy Mobs Air Datawatcher,MFQM.cfg,Options,Muddy Mobs Air Datawatcher,Int,29,29,unconditional,MuddyMobsAir,1,29,29,29,29
+MFQM.cfg|Options|Spawn bubbles on surface of quicksands,MFQM.cfg,Options,Spawn bubbles on surface of quicksands,Boolean,true,false,unconditional,QSBubble,1,true,false,true,false
+MFQM.cfg|Options|Use custom Air HUD,MFQM.cfg,Options,Use custom Air HUD,Boolean,true,false,unconditional,QSCAir,1,true,true,true,true
+MFQM.cfg|Terrain Generator|Customize water color in swamps,MFQM.cfg,Terrain Generator,Customize water color in swamps,Boolean,true,false,unconditional,GenWaterColor,1,true,true,true,true
+MFQM.cfg|Terrain Generator|Generate Bee Hives,MFQM.cfg,Terrain Generator,Generate Bee Hives,Boolean,true,false,unconditional,GenHoney,1,true,true,true,true
+MFQM.cfg|Terrain Generator|Generate Bog in swamps,MFQM.cfg,Terrain Generator,Generate Bog in swamps,Boolean,true,false,unconditional,GenBog,1,true,true,true,true
+MFQM.cfg|Terrain Generator|Generate Brown Clay pits,MFQM.cfg,Terrain Generator,Generate Brown Clay pits,Boolean,true,false,unconditional,GenBClay,1,true,true,true,true
+MFQM.cfg|Terrain Generator|Generate Corrupted Sands in Nether,MFQM.cfg,Terrain Generator,Generate Corrupted Sands in Nether,Boolean,true,false,unconditional,GenCSand,1,true,true,true,true
+MFQM.cfg|Terrain Generator|Generate Deep mud in swamps,MFQM.cfg,Terrain Generator,Generate Deep mud in swamps,Boolean,true,false,unconditional,GenDeep,1,true,true,true,true
+MFQM.cfg|Terrain Generator|Generate Desert Tombs,MFQM.cfg,Terrain Generator,Generate Desert Tombs,Boolean,true,false,unconditional,GenDesertTombs,1,true,true,true,true
+MFQM.cfg|Terrain Generator|Generate Dry Quicksand pits in desert,MFQM.cfg,Terrain Generator,Generate Dry Quicksand pits in desert,Boolean,true,false,unconditional,GenSSand,1,true,true,true,true
+MFQM.cfg|Terrain Generator|Generate Fleshy Pits in Nether,MFQM.cfg,Terrain Generator,Generate Fleshy Pits in Nether,Boolean,true,false,unconditional,GenMeat,1,true,true,true,true
+MFQM.cfg|Terrain Generator|Generate Hardened Clay,MFQM.cfg,Terrain Generator,Generate Hardened Clay,Boolean,true,false,unconditional,GenHClay,1,true,true,true,true
+MFQM.cfg|Terrain Generator|Generate Hardened Clay path in jungle,MFQM.cfg,Terrain Generator,Generate Hardened Clay path in jungle,Boolean,true,false,unconditional,GenHPClay,1,true,true,true,true
+MFQM.cfg|Terrain Generator|Generate Larvae Pits,MFQM.cfg,Terrain Generator,Generate Larvae Pits,Boolean,true,false,unconditional,GenLarv,1,true,true,true,true
+MFQM.cfg|Terrain Generator|Generate Liquid Mire in swamps,MFQM.cfg,Terrain Generator,Generate Liquid Mire in swamps,Boolean,true,false,unconditional,GenLiqMire,1,true,true,true,true
+MFQM.cfg|Terrain Generator|Generate Mineral Clay pits,MFQM.cfg,Terrain Generator,Generate Mineral Clay pits,Boolean,true,false,unconditional,GenMClay,1,true,true,true,true
+MFQM.cfg|Terrain Generator|Generate Mire in swamps,MFQM.cfg,Terrain Generator,Generate Mire in swamps,Boolean,true,false,unconditional,GenMire,1,true,true,true,true
+MFQM.cfg|Terrain Generator|Generate Moor in marsh,MFQM.cfg,Terrain Generator,Generate Moor in marsh,Boolean,true,false,unconditional,GenMoor,1,true,true,true,true
+MFQM.cfg|Terrain Generator|Generate Mucus Blossom in jungle and roofed forest,MFQM.cfg,Terrain Generator,Generate Mucus Blossom in jungle and roofed forest,Boolean,true,false,unconditional,GenMucBl,1,true,true,true,true
+MFQM.cfg|Terrain Generator|Generate Mud in swamps,MFQM.cfg,Terrain Generator,Generate Mud in swamps,Boolean,true,false,unconditional,GenMud,1,true,true,true,true
+MFQM.cfg|Terrain Generator|Generate Peat Bogs,MFQM.cfg,Terrain Generator,Generate Peat Bogs,Boolean,true,false,unconditional,GenMorass,1,true,true,true,true
+MFQM.cfg|Terrain Generator|Generate Quicksand in desert,MFQM.cfg,Terrain Generator,Generate Quicksand in desert,Boolean,true,false,unconditional,GenQS,1,true,true,true,true
+MFQM.cfg|Terrain Generator|Generate Quicksand in jungle,MFQM.cfg,Terrain Generator,Generate Quicksand in jungle,Boolean,true,false,unconditional,GenJQS,1,true,true,true,true
+MFQM.cfg|Terrain Generator|Generate Sinking Clay pits,MFQM.cfg,Terrain Generator,Generate Sinking Clay pits,Boolean,true,false,unconditional,GenSClay,1,true,true,true,true
+MFQM.cfg|Terrain Generator|Generate Sinking Slime pits,MFQM.cfg,Terrain Generator,Generate Sinking Slime pits,Boolean,true,false,unconditional,GenSlime,1,true,true,true,true
+MFQM.cfg|Terrain Generator|Generate Soft Quicksand in jungle,MFQM.cfg,Terrain Generator,Generate Soft Quicksand in jungle,Boolean,true,false,unconditional,GenSQS,1,true,true,true,true
+MFQM.cfg|Terrain Generator|Generate Soft Snow,MFQM.cfg,Terrain Generator,Generate Soft Snow,Boolean,true,false,unconditional,GenSSnow,1,true,true,true,true
+MFQM.cfg|Terrain Generator|Generate Spider Spawner in nests,MFQM.cfg,Terrain Generator,Generate Spider Spawner in nests,Boolean,true,false,unconditional,GenWebU,1,true,true,true,true
+MFQM.cfg|Terrain Generator|Generate Swallowing Flesh in Nether,MFQM.cfg,Terrain Generator,Generate Swallowing Flesh in Nether,Boolean,true,false,unconditional,GenMeatS,1,true,true,true,true
+MFQM.cfg|Terrain Generator|Generate Tangleroot Moss in swamps,MFQM.cfg,Terrain Generator,Generate Tangleroot Moss in swamps,Boolean,true,false,unconditional,GenMoss,1,true,true,true,true
+MFQM.cfg|Terrain Generator|Generate Tar pits,MFQM.cfg,Terrain Generator,Generate Tar pits,Boolean,true,false,unconditional,GenTar,1,true,true,true,true
+MFQM.cfg|Terrain Generator|Generate Waste pits in Nether,MFQM.cfg,Terrain Generator,Generate Waste pits in Nether,Boolean,true,false,unconditional,GenMeatAss,1,true,true,true,true
+MFQM.cfg|Terrain Generator|Generate Wax Trees in jungle,MFQM.cfg,Terrain Generator,Generate Wax Trees in jungle,Boolean,true,false,unconditional,GenWax,1,true,true,true,true
+MFQM.cfg|Terrain Generator|Generate Webbing Nest,MFQM.cfg,Terrain Generator,Generate Webbing Nest,Boolean,true,false,unconditional,GenWeb,1,true,true,true,true
+MFQM.cfg|Terrain Generator|Generate natural gravel pits,MFQM.cfg,Terrain Generator,Generate natural gravel pits,Boolean,true,false,unconditional,GenGP,1,true,true,true,true
+MFQM.cfg|Terrain Generator|Generate new Honey in Nether,MFQM.cfg,Terrain Generator,Generate new Honey in Nether,Boolean,true,false,unconditional,GenHoney2,1,true,true,true,true
+MFQM.cfg|Terrain Generator|Generate rare Soft Quicksand in forest,MFQM.cfg,Terrain Generator,Generate rare Soft Quicksand in forest,Boolean,true,false,unconditional,GenSQSF,1,true,true,true,true
+MFQM.cfg|Terrain Generator|Generate replace TNT with Dry QS,MFQM.cfg,Terrain Generator,Generate replace TNT with Dry QS,Boolean,true,false,unconditional,GenTempleQS,1,true,true,true,true
+MFQM.cfg|Terrain Generator|Generate slurry pits in Wasteland,MFQM.cfg,Terrain Generator,Generate slurry pits in Wasteland,Boolean,true,false,unconditional,GenWastePit,1,true,true,true,true
+MFQM.cfg|Terrain Generator|Reforming marsh (BoP only),MFQM.cfg,Terrain Generator,Reforming marsh (BoP only),Boolean,true,false,unconditional,GenMarshOver,1,true,true,true,true
+"MFQM.cfg|Terrain Generator|Water level (62 Default, 144 TerraFirmaCraft)",MFQM.cfg,Terrain Generator,"Water level (62 Default, 144 TerraFirmaCraft)",Int,62,62,unconditional,AltitudeShift,1,62,62,62,62
+TwilightForest.cfg|dimension|dimensionID,TwilightForest.cfg,dimension,dimensionID,Int,-999999,-999999,"TF AND Loader.isModLoaded((String)""TwilightForest"")",TFDim,1,-999999,-999999,-999999,-999999
+abyssalcraft.cfg|biomes|Coralium Infested Swamp,abyssalcraft.cfg,biomes,Coralium Infested Swamp,Int,-1,,"ABC AND Loader.isModLoaded((String)""abyssalcraft"")",ABCBiomes,2,UNOBSERVED,UNOBSERVED,UNOBSERVED,UNOBSERVED
+abyssalcraft.cfg|biomes|Darklands,abyssalcraft.cfg,biomes,Darklands,Int,-1,,"ABC AND Loader.isModLoaded((String)""abyssalcraft"")",ABCBiomes,1,UNOBSERVED,UNOBSERVED,UNOBSERVED,UNOBSERVED
+abyssalcraft.cfg|biomes|Darklands Forest,abyssalcraft.cfg,biomes,Darklands Forest,Int,-1,,"ABC AND Loader.isModLoaded((String)""abyssalcraft"")",ABCBiomes,2,UNOBSERVED,UNOBSERVED,UNOBSERVED,UNOBSERVED
+abyssalcraft.cfg|biomes|Darklands Highland,abyssalcraft.cfg,biomes,Darklands Highland,Int,-1,,"ABC AND Loader.isModLoaded((String)""abyssalcraft"")",ABCBiomes,2,UNOBSERVED,UNOBSERVED,UNOBSERVED,UNOBSERVED
+abyssalcraft.cfg|biomes|Darklands Mountains,abyssalcraft.cfg,biomes,Darklands Mountains,Int,-1,,"ABC AND Loader.isModLoaded((String)""abyssalcraft"")",ABCBiomes,1,UNOBSERVED,UNOBSERVED,UNOBSERVED,UNOBSERVED
+abyssalcraft.cfg|biomes|Darklands Plains,abyssalcraft.cfg,biomes,Darklands Plains,Int,-1,,"ABC AND Loader.isModLoaded((String)""abyssalcraft"")",ABCBiomes,1,UNOBSERVED,UNOBSERVED,UNOBSERVED,UNOBSERVED
+abyssalcraft.cfg|biomes|Dreadlands,abyssalcraft.cfg,biomes,Dreadlands,Int,-1,,"ABC AND Loader.isModLoaded((String)""abyssalcraft"")",ABCBiomes,1,UNOBSERVED,UNOBSERVED,UNOBSERVED,UNOBSERVED
+abyssalcraft.cfg|biomes|Dreadlands Forest,abyssalcraft.cfg,biomes,Dreadlands Forest,Int,-1,,"ABC AND Loader.isModLoaded((String)""abyssalcraft"")",ABCBiomes,1,UNOBSERVED,UNOBSERVED,UNOBSERVED,UNOBSERVED
+abyssalcraft.cfg|biomes|Dreadlands Mountains,abyssalcraft.cfg,biomes,Dreadlands Mountains,Int,-1,,"ABC AND Loader.isModLoaded((String)""abyssalcraft"")",ABCBiomes,1,UNOBSERVED,UNOBSERVED,UNOBSERVED,UNOBSERVED
+abyssalcraft.cfg|biomes|Purified Dreadlands,abyssalcraft.cfg,biomes,Purified Dreadlands,Int,-1,,"ABC AND Loader.isModLoaded((String)""abyssalcraft"")",ABCBiomes,1,UNOBSERVED,UNOBSERVED,UNOBSERVED,UNOBSERVED
+abyssalcraft.cfg|dimensions|Omothol,abyssalcraft.cfg,dimensions,Omothol,Int,-999999,-999999,"ABC AND Loader.isModLoaded((String)""abyssalcraft"")",ABCDim3,1,-999999,-999999,-999999,-999999
+abyssalcraft.cfg|dimensions|The Abyssal Wasteland,abyssalcraft.cfg,dimensions,The Abyssal Wasteland,Int,-999999,-999999,"ABC AND Loader.isModLoaded((String)""abyssalcraft"")",ABCDim1,1,-999999,-999999,-999999,-999999
+abyssalcraft.cfg|dimensions|The Dark Realm,abyssalcraft.cfg,dimensions,The Dark Realm,Int,-999999,-999999,"ABC AND Loader.isModLoaded((String)""abyssalcraft"")",ABCDim4,1,-999999,-999999,-999999,-999999
+abyssalcraft.cfg|dimensions|The Dreadlands,abyssalcraft.cfg,dimensions,The Dreadlands,Int,-999999,-999999,"ABC AND Loader.isModLoaded((String)""abyssalcraft"")",ABCDim2,1,-999999,-999999,-999999,-999999
+biomesoplenty/ids.cfg|biome ids|Arctic ID,biomesoplenty/ids.cfg,biome ids,Arctic ID,Int,-1,,"BoP AND Loader.isModLoaded((String)""BiomesOPlenty"")",SnowBiomes,1,UNOBSERVED,UNOBSERVED,UNOBSERVED,UNOBSERVED
+biomesoplenty/ids.cfg|biome ids|Bamboo Forest ID,biomesoplenty/ids.cfg,biome ids,Bamboo Forest ID,Int,-1,,"BoP AND Loader.isModLoaded((String)""BiomesOPlenty"")",SQSBiomes,1,UNOBSERVED,UNOBSERVED,UNOBSERVED,UNOBSERVED
+biomesoplenty/ids.cfg|biome ids|Bayou ID,biomesoplenty/ids.cfg,biome ids,Bayou ID,Int,-1,,"BoP AND Loader.isModLoaded((String)""BiomesOPlenty"")",SwampBiomes,1,UNOBSERVED,UNOBSERVED,UNOBSERVED,UNOBSERVED
+biomesoplenty/ids.cfg|biome ids|Blessed Bog (Promised Land) ID,biomesoplenty/ids.cfg,biome ids,Blessed Bog (Promised Land) ID,Int,-1,,"BoP AND Loader.isModLoaded((String)""BiomesOPlenty"")",SwampBiomes,1,UNOBSERVED,UNOBSERVED,UNOBSERVED,UNOBSERVED
+biomesoplenty/ids.cfg|biome ids|Bog ID,biomesoplenty/ids.cfg,biome ids,Bog ID,Int,-1,,"BoP AND Loader.isModLoaded((String)""BiomesOPlenty"")",SwampBiomes,1,UNOBSERVED,UNOBSERVED,UNOBSERVED,UNOBSERVED
+biomesoplenty/ids.cfg|biome ids|Boreal Forest ID,biomesoplenty/ids.cfg,biome ids,Boreal Forest ID,Int,-1,,"BoP AND Loader.isModLoaded((String)""BiomesOPlenty"")",SQSBiomes,1,UNOBSERVED,UNOBSERVED,UNOBSERVED,UNOBSERVED
+biomesoplenty/ids.cfg|biome ids|Brushland ID,biomesoplenty/ids.cfg,biome ids,Brushland ID,Int,-1,,"BoP AND Loader.isModLoaded((String)""BiomesOPlenty"")",DesertBiomes,1,UNOBSERVED,UNOBSERVED,UNOBSERVED,UNOBSERVED
+biomesoplenty/ids.cfg|biome ids|Corrupted Sands ID,biomesoplenty/ids.cfg,biome ids,Corrupted Sands ID,Int,-1,,"BoP AND Loader.isModLoaded((String)""BiomesOPlenty"")",CorruptedSands,1,UNOBSERVED,UNOBSERVED,UNOBSERVED,UNOBSERVED
+biomesoplenty/ids.cfg|biome ids|Dead Forest ID,biomesoplenty/ids.cfg,biome ids,Dead Forest ID,Int,-1,,"BoP AND Loader.isModLoaded((String)""BiomesOPlenty"")",LarvBiomes,1,UNOBSERVED,UNOBSERVED,UNOBSERVED,UNOBSERVED
+biomesoplenty/ids.cfg|biome ids|Dead Swamp ID,biomesoplenty/ids.cfg,biome ids,Dead Swamp ID,Int,-1,,"BoP AND Loader.isModLoaded((String)""BiomesOPlenty"")",SwampBiomes,1,UNOBSERVED,UNOBSERVED,UNOBSERVED,UNOBSERVED
+biomesoplenty/ids.cfg|biome ids|Deadlands ID,biomesoplenty/ids.cfg,biome ids,Deadlands ID,Int,-1,,"BoP AND Loader.isModLoaded((String)""BiomesOPlenty"")",TarBiomes,1,UNOBSERVED,UNOBSERVED,UNOBSERVED,UNOBSERVED
+biomesoplenty/ids.cfg|biome ids|Deciduous Forest ID,biomesoplenty/ids.cfg,biome ids,Deciduous Forest ID,Int,-1,,"BoP AND Loader.isModLoaded((String)""BiomesOPlenty"")",SQSBiomes,1,UNOBSERVED,UNOBSERVED,UNOBSERVED,UNOBSERVED
+biomesoplenty/ids.cfg|biome ids|Fen ID,biomesoplenty/ids.cfg,biome ids,Fen ID,Int,-1,,"BoP AND Loader.isModLoaded((String)""BiomesOPlenty"")","PeatBogBiomes,SwampBiomes",2,UNOBSERVED,UNOBSERVED,UNOBSERVED,UNOBSERVED
+biomesoplenty/ids.cfg|biome ids|Highland ID,biomesoplenty/ids.cfg,biome ids,Highland ID,Int,-1,,"BoP AND Loader.isModLoaded((String)""BiomesOPlenty"")",MineralBiomes,1,UNOBSERVED,UNOBSERVED,UNOBSERVED,UNOBSERVED
+biomesoplenty/ids.cfg|biome ids|Jade Cliffs ID,biomesoplenty/ids.cfg,biome ids,Jade Cliffs ID,Int,-1,,"BoP AND Loader.isModLoaded((String)""BiomesOPlenty"")",MineralBiomes,1,UNOBSERVED,UNOBSERVED,UNOBSERVED,UNOBSERVED
+biomesoplenty/ids.cfg|biome ids|Lush Swamp ID,biomesoplenty/ids.cfg,biome ids,Lush Swamp ID,Int,-1,,"BoP AND Loader.isModLoaded((String)""BiomesOPlenty"")","JungleBiomes,SwampBiomes",2,UNOBSERVED,UNOBSERVED,UNOBSERVED,UNOBSERVED
+biomesoplenty/ids.cfg|biome ids|Mangrove ID,biomesoplenty/ids.cfg,biome ids,Mangrove ID,Int,-1,,"BoP AND Loader.isModLoaded((String)""BiomesOPlenty"")",SwampBiomes,1,UNOBSERVED,UNOBSERVED,UNOBSERVED,UNOBSERVED
+biomesoplenty/ids.cfg|biome ids|Marsh ID,biomesoplenty/ids.cfg,biome ids,Marsh ID,Int,-1,,"BoP AND Loader.isModLoaded((String)""BiomesOPlenty"")",SwampBiomes,1,UNOBSERVED,UNOBSERVED,UNOBSERVED,UNOBSERVED
+biomesoplenty/ids.cfg|biome ids|Moor ID,biomesoplenty/ids.cfg,biome ids,Moor ID,Int,-1,,"BoP AND Loader.isModLoaded((String)""BiomesOPlenty"")",SwampBiomes,1,UNOBSERVED,UNOBSERVED,UNOBSERVED,UNOBSERVED
+biomesoplenty/ids.cfg|biome ids|Mountain ID,biomesoplenty/ids.cfg,biome ids,Mountain ID,Int,-1,,"BoP AND Loader.isModLoaded((String)""BiomesOPlenty"")",MineralBiomes,1,UNOBSERVED,UNOBSERVED,UNOBSERVED,UNOBSERVED
+biomesoplenty/ids.cfg|biome ids|Oasis ID,biomesoplenty/ids.cfg,biome ids,Oasis ID,Int,-1,,"BoP AND Loader.isModLoaded((String)""BiomesOPlenty"")",DesertBiomes,1,UNOBSERVED,UNOBSERVED,UNOBSERVED,UNOBSERVED
+biomesoplenty/ids.cfg|biome ids|Ominous Woods ID,biomesoplenty/ids.cfg,biome ids,Ominous Woods ID,Int,-1,,"BoP AND Loader.isModLoaded((String)""BiomesOPlenty"")",TarBiomes,1,UNOBSERVED,UNOBSERVED,UNOBSERVED,UNOBSERVED
+biomesoplenty/ids.cfg|biome ids|Orchard ID,biomesoplenty/ids.cfg,biome ids,Orchard ID,Int,-1,,"BoP AND Loader.isModLoaded((String)""BiomesOPlenty"")",PeatBogBiomes,1,UNOBSERVED,UNOBSERVED,UNOBSERVED,UNOBSERVED
+biomesoplenty/ids.cfg|biome ids|Phantasmagoric Inferno ID,biomesoplenty/ids.cfg,biome ids,Phantasmagoric Inferno ID,Int,-1,,"BoP AND Loader.isModLoaded((String)""BiomesOPlenty"")",TarBiomes,1,UNOBSERVED,UNOBSERVED,UNOBSERVED,UNOBSERVED
+biomesoplenty/ids.cfg|biome ids|Quagmire ID,biomesoplenty/ids.cfg,biome ids,Quagmire ID,Int,-1,,"BoP AND Loader.isModLoaded((String)""BiomesOPlenty"")",SwampBiomes,1,UNOBSERVED,UNOBSERVED,UNOBSERVED,UNOBSERVED
+biomesoplenty/ids.cfg|biome ids|Seasonal Forest ID,biomesoplenty/ids.cfg,biome ids,Seasonal Forest ID,Int,-1,,"BoP AND Loader.isModLoaded((String)""BiomesOPlenty"")",SQSBiomes,1,UNOBSERVED,UNOBSERVED,UNOBSERVED,UNOBSERVED
+biomesoplenty/ids.cfg|biome ids|Shrubland ID,biomesoplenty/ids.cfg,biome ids,Shrubland ID,Int,-1,,"BoP AND Loader.isModLoaded((String)""BiomesOPlenty"")",PeatBogBiomes,1,UNOBSERVED,UNOBSERVED,UNOBSERVED,UNOBSERVED
+biomesoplenty/ids.cfg|biome ids|Silkglades ID,biomesoplenty/ids.cfg,biome ids,Silkglades ID,Int,-1,,"BoP AND Loader.isModLoaded((String)""BiomesOPlenty"")",LarvBiomes,1,UNOBSERVED,UNOBSERVED,UNOBSERVED,UNOBSERVED
+biomesoplenty/ids.cfg|biome ids|Sludgepit ID,biomesoplenty/ids.cfg,biome ids,Sludgepit ID,Int,-1,,"BoP AND Loader.isModLoaded((String)""BiomesOPlenty"")",SwampBiomes,1,UNOBSERVED,UNOBSERVED,UNOBSERVED,UNOBSERVED
+biomesoplenty/ids.cfg|biome ids|Spruce Woods ID,biomesoplenty/ids.cfg,biome ids,Spruce Woods ID,Int,-1,,"BoP AND Loader.isModLoaded((String)""BiomesOPlenty"")",SQSBiomes,1,UNOBSERVED,UNOBSERVED,UNOBSERVED,UNOBSERVED
+biomesoplenty/ids.cfg|biome ids|Temperate Rainforest ID,biomesoplenty/ids.cfg,biome ids,Temperate Rainforest ID,Int,-1,,"BoP AND Loader.isModLoaded((String)""BiomesOPlenty"")",SQSBiomes,1,UNOBSERVED,UNOBSERVED,UNOBSERVED,UNOBSERVED
+biomesoplenty/ids.cfg|biome ids|Tropical Rainforest ID,biomesoplenty/ids.cfg,biome ids,Tropical Rainforest ID,Int,-1,,"BoP AND Loader.isModLoaded((String)""BiomesOPlenty"")","JungleBiomes,QSJungleBiomes",2,UNOBSERVED,UNOBSERVED,UNOBSERVED,UNOBSERVED
+biomesoplenty/ids.cfg|biome ids|Visceral Heap ID,biomesoplenty/ids.cfg,biome ids,Visceral Heap ID,Int,-1,,"BoP AND Loader.isModLoaded((String)""BiomesOPlenty"")",BloodHeaps,1,UNOBSERVED,UNOBSERVED,UNOBSERVED,UNOBSERVED
+biomesoplenty/ids.cfg|biome ids|Volcano ID,biomesoplenty/ids.cfg,biome ids,Volcano ID,Int,-1,,"BoP AND Loader.isModLoaded((String)""BiomesOPlenty"")",TarBiomes,1,UNOBSERVED,UNOBSERVED,UNOBSERVED,UNOBSERVED
+biomesoplenty/ids.cfg|biome ids|Wasteland ID,biomesoplenty/ids.cfg,biome ids,Wasteland ID,Int,-1,,"BoP AND Loader.isModLoaded((String)""BiomesOPlenty"")",WastelandBiomes,1,UNOBSERVED,UNOBSERVED,UNOBSERVED,UNOBSERVED
+biomesoplenty/ids.cfg|biome ids|Wetland ID,biomesoplenty/ids.cfg,biome ids,Wetland ID,Int,-1,,"BoP AND Loader.isModLoaded((String)""BiomesOPlenty"")",SwampBiomes,1,UNOBSERVED,UNOBSERVED,UNOBSERVED,UNOBSERVED
+biomesoplenty/ids.cfg|biome ids|Woodland ID,biomesoplenty/ids.cfg,biome ids,Woodland ID,Int,-1,,"BoP AND Loader.isModLoaded((String)""BiomesOPlenty"")","PeatBogBiomes,SQSBiomes",2,UNOBSERVED,UNOBSERVED,UNOBSERVED,UNOBSERVED
+biomesoplenty/ids.cfg|biome ids|Xeric Shrubland ID,biomesoplenty/ids.cfg,biome ids,Xeric Shrubland ID,Int,-1,,"BoP AND Loader.isModLoaded((String)""BiomesOPlenty"")",DesertBiomes,1,UNOBSERVED,UNOBSERVED,UNOBSERVED,UNOBSERVED
+nolpfij_wildycraft.cfg|general|Desert Biome ID,nolpfij_wildycraft.cfg,general,Desert Biome ID,Int,-1,,"WLD AND Loader.isModLoaded((String)""nolpfij_wildycraft"")",WLDBiomes,1,UNOBSERVED,UNOBSERVED,UNOBSERVED,UNOBSERVED
+nolpfij_wildycraft.cfg|general|Forest Biome ID,nolpfij_wildycraft.cfg,general,Forest Biome ID,Int,-1,,"WLD AND Loader.isModLoaded((String)""nolpfij_wildycraft"")",WLDBiomes,1,UNOBSERVED,UNOBSERVED,UNOBSERVED,UNOBSERVED
+nolpfij_wildycraft.cfg|general|Fremennik Biome ID,nolpfij_wildycraft.cfg,general,Fremennik Biome ID,Int,-1,,"WLD AND Loader.isModLoaded((String)""nolpfij_wildycraft"")",WLDBiomes,1,UNOBSERVED,UNOBSERVED,UNOBSERVED,UNOBSERVED
+nolpfij_wildycraft.cfg|general|Morytania Biome ID,nolpfij_wildycraft.cfg,general,Morytania Biome ID,Int,-1,,"WLD AND Loader.isModLoaded((String)""nolpfij_wildycraft"")",WLDBiomes,1,UNOBSERVED,UNOBSERVED,UNOBSERVED,UNOBSERVED
+nolpfij_wildycraft.cfg|general|Runescape Dimension ID,nolpfij_wildycraft.cfg,general,Runescape Dimension ID,Int,-999999,-999999,"WLD AND Loader.isModLoaded((String)""nolpfij_wildycraft"")",WLDDim,1,-999999,-999999,-999999,-999999
+nolpfij_wildycraft.cfg|general|Volcanic Biome ID,nolpfij_wildycraft.cfg,general,Volcanic Biome ID,Int,-1,,"WLD AND Loader.isModLoaded((String)""nolpfij_wildycraft"")",WLDBiomes,1,UNOBSERVED,UNOBSERVED,UNOBSERVED,UNOBSERVED
+nolpfij_wildycraft.cfg|general|Wildy Biome ID,nolpfij_wildycraft.cfg,general,Wildy Biome ID,Int,-1,,"WLD AND Loader.isModLoaded((String)""nolpfij_wildycraft"")",WLDBiomes,1,UNOBSERVED,UNOBSERVED,UNOBSERVED,UNOBSERVED
+thebetweenlands/mainConfig.cfg|world and dimension|The Betweenlands Dimension ID,thebetweenlands/mainConfig.cfg,world and dimension,The Betweenlands Dimension ID,Int,-999999,-999999,"TBL AND Loader.isModLoaded((String)""thebetweenlands"")",TBLDim,1,-999999,-999999,-999999,-999999

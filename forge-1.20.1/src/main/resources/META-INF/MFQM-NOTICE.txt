@@ -1,0 +1,8 @@
+MFQM Reborn is an independent reconstruction for Minecraft 1.20.1.
+Original More Fun Quicksand Mod 1.1.1 credits MrBlackGoo and CrishNate for textures,
+and MrBlackGoo, elix_x, CrishNate, VanderCat and Sanic as authors.
+Project dedication: https://www.curseforge.com/minecraft/mc-mods/more-fun-quicksand-mod/license
+The dedication concerns the original authors' work. Minecraft is a Mojang/Microsoft product.
+The compatibility edition references Minecraft's installed resources. For the public
+Original-Assets Edition, see META-INF/MFQM-ASSET-LICENSE.txt for the included source assets.
+The original authors have not issued this reconstruction.

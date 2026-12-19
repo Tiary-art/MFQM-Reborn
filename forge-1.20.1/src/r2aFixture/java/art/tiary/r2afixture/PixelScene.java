@@ -62,7 +62,7 @@ public final class PixelScene {
                       return 1;
                     }
                     if (stage.equals("record")) {
-                      var tag = p.getPersistentData().getCompound("mfqmPixelCoatingV1");
+                      var tag = p.getPersistentData().getCompound("mfqmPixelCoatingV2");
                       for (var domain : tag.getAllKeys())
                         com.mojang.logging.LogUtils.getLogger()
                             .info(

@@ -1,0 +1,32 @@
+{
+  "mode": "PRIVATE_IMPORT",
+  "files": 377,
+  "pngs": 136,
+  "confirmed_registry_ids": 27,
+  "output": "/workspace/r2a/local-original-assets/r2-arch/resources",
+  "private_artifact": "NOT_FOR_PUBLIC_DISTRIBUTION"
+}
+{"status": "VERIFIED_ORIGINAL_BYTES_AND_REFERENCES", "files": 377, "original_jar_unchanged": true}
+{
+  "source_commit": "f900874dad42c7129051656919c87f3852710c6f",
+  "jar_sha256": "1c8154c3e05527ddd2b083b458accb515f2489dfcb59fe95249de387cbc977a6",
+  "original_jar_sha256": "2a0809e13f2267b0eb981606164e863bc52bcdc326120b0ca27fd845a2f0db6b",
+  "mapped_catalog_rows": 110,
+  "original_pngs": 247,
+  "original_pngs_without_identical_overlay_payload": 111,
+  "model_check": "REGISTERED_MODEL_ROOTS_PARENTS_ALIASES_SPRITES_VERIFIED"
+}
+Verified 377 entries in /workspace/r2a/local-original-assets/r2-arch/mfqm-reborn-r2-arch-private.jar
+SHA256 1c8154c3e05527ddd2b083b458accb515f2489dfcb59fe95249de387cbc977a6
+{"status": "VERIFIED_ORIGINAL_BYTES_AND_REFERENCES", "files": 377, "original_jar_unchanged": true}
+{
+  "source_commit": "f900874dad42c7129051656919c87f3852710c6f",
+  "jar_sha256": "1c8154c3e05527ddd2b083b458accb515f2489dfcb59fe95249de387cbc977a6",
+  "original_jar_sha256": "2a0809e13f2267b0eb981606164e863bc52bcdc326120b0ca27fd845a2f0db6b",
+  "mapped_catalog_rows": 110,
+  "original_pngs": 247,
+  "original_pngs_without_identical_overlay_payload": 111,
+  "model_check": "REGISTERED_MODEL_ROOTS_PARENTS_ALIASES_SPRITES_VERIFIED"
+}
+Verified 377 entries in /workspace/r2a/local-original-assets/r2-arch/mfqm-reborn-r2-arch-private.jar
+SHA256 1c8154c3e05527ddd2b083b458accb515f2489dfcb59fe95249de387cbc977a6
