@@ -10,7 +10,7 @@ import net.minecraftforge.api.distmarker.Dist;
 
 /** Singleplayer only. Server and client hold separate, transient histories. */
 public final class Transition {
- static final Set<String> ids=Set.of("quicksand","soft_quicksand","mud","morass","bog");
+ static final Set<String> ids=Set.of("quicksand","soft_quicksand","mud","morass","bog", "dry_quicksand","jungle_quicksand","mire","wet_peat","brown_clay","sinking_clay","wax","soft_snow","soft_gravel");
  static final boolean enabled=Boolean.parseBoolean(System.getProperty("dev005.entry","true"));
  static final boolean fixed="A".equalsIgnoreCase(System.getProperty("dev005.acceleration","B"));
  static final boolean dynamic=!"r6".equals(System.getProperty("dev005.drag","soft"));

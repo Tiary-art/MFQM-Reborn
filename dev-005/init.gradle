@@ -62,6 +62,12 @@ allprojects {
      .replace('&& c.definition().id().equals("bog")','&& art.tiary.mfqm.content.LegacyFluids.ALL.containsKey(c.definition().id())')
      .replace('ALL.get("bog")','ALL.get(c.definition().id())') }
    }
+   filesMatching('**/Natural.java') {
+    filter { line -> line.replace('if (!contact || old == null) return;', 'Additional.observe(e,p,s,old,last); if (!contact || old == null) return;') }
+   }
+   filesMatching('**/Client.java') {
+    filter { line -> line.replace('return Motion.ids.stream()', 'return Additional.supported(s) || Motion.ids.stream()') }
+   }
   }
   p.sourceSets.r2aFixture.java.srcDir(new File(base,'fixture'))
   p.sourceSets.r2aFixture.java.srcDir('../dev-004-r6/fixture')
