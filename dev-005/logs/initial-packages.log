@@ -1,0 +1,6 @@
+public 54f875f300a706e86a35b4c0c349c6da068771a509d668d2a4be83c2a955b57a 184 classes
+exact private manifest files 377
+private c9e0e3196e6eda4a85fd6886609d07ff9a4bb9b378b2752a232e3f73e5d31619 184 classes
+PASS identical public/private class bytes
+R6 existing classes compared 180 different ['art/tiary/mfqm/content/LegacyBlocks$1.class', 'art/tiary/mfqm/content/LegacyBlocks$MaterialBlock.class', 'art/tiary/mfqm/content/LegacyBlocks$Plant.class', 'art/tiary/mfqm/content/LegacyBlocks$Solid.class', 'art/tiary/mfqm/content/LegacyBlocks$Thin.class', 'art/tiary/mfqm/content/LegacyBlocks$Trap.class', 'art/tiary/mfqm/content/LegacyBlocks.class', 'art/tiary/mfqm/physics/MotionRuntime.class', 'art/tiary/mfqm/physics/SinkEngine.class', 'dev004/Client.class', 'dev004/Horizontal.class', 'dev004/Natural.class', 'dev004/Swim.class', 'dev004/Vertical.class']
+FAIL packages.py line 75 changed-class assertion. Investigate generated nested LegacyBlocks classes and compare unchanged method bodies.
