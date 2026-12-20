@@ -148,7 +148,7 @@ for run in [
     if run == "eye":
         frames = [r for r in data if r[:2] == ["E4", "F"]]
         print(
-            "frames",
+            "frames" if frames else "FAIL_NO_FRAMES",
             Counter(r[16] for r in frames),
             "mismatch",
             sum(
@@ -199,15 +199,18 @@ if (root / "logs/wall.log.gz").exists():
                 continue
             groups.setdefault(r[3], []).append(r)
         for name, g in groups.items():
-            # Omit the first twelve scene ticks to avoid counting reset teleports.
+            # Use R6 windows after the scripted reset. Keep corrections and outliers.
             steps = [
                 float(b[6]) - float(a[6])
                 for a, b in zip(g, g[1:])
-                if int(b[4]) == 1 + int(a[4]) and int(a[2]) - int(g[0][2]) >= 12
+                if int(b[4]) == 1 + int(a[4])
+                and (int(a[2]) % 36 >= 20 or int(a[2]) >= 972)
             ]
             yield name, [
                 len(steps),
                 statistics.median(steps) if steps else "",
+                min(steps, default=""),
+                max(steps, default=""),
                 g[-1][6],
                 g[-1][7],
             ]
@@ -215,11 +218,25 @@ if (root / "logs/wall.log.gz").exists():
     old = dict(wall(baseline("r6.wall")))
     with (root / "wall.csv").open("w") as f:
         writer = csv.writer(f, lineterminator="\n")
-        writer.writerow("case n6 dy6 endY6 endZ6 n005 dy005 endY005 endZ005".split())
+        writer.writerow(
+            "case n6 dy6 min6 max6 endY6 endZ6 n005 dy005 min005 max005 endY005 endZ005".split()
+        )
         for case, values in wall(read("wall")):
             writer.writerow([case, *old[case], *values])
 if (root / "logs/lane.log.gz").exists():
-    for label, rows in [("r6", baseline("r5.lane")), ("dev005", read("lane"))]:
+    for label, rows in [
+        (
+            "r6",
+            [
+                line.split()
+                for line in (root.parent / "dev-004-r6/logs/short6.log")
+                .read_text()
+                .splitlines()
+                if line
+            ],
+        ),
+        ("dev005", read("lane")),
+    ]:
         for i in range(4):
             seq = [
                 r
@@ -230,7 +247,7 @@ if (root / "logs/lane.log.gz").exists():
             ]
             print(
                 label,
-                "lane from first input",
+                "lane from scene tick >=60",
                 i,
                 next(
                     (int(r[3]) - int(seq[0][3]) for r in seq if float(r[7]) >= 18.75),
@@ -248,3 +265,37 @@ if (root / "logs/mix.log.gz").exists():
         for a, b in zip(seq, seq[1:]):
             if a[17] != b[17]:
                 print("boundary", a[3], a[17], b[17], b[5], b[11])
+
+if (root / "logs/final.log.gz").exists():
+    lines = read("final")
+    by_clock = {int(r[3]): r for r in lines if r[:2] == ["W5", "C"]}
+    actions = {int(r[2]): r for r in lines if r[:2] == ["E5", "C"]}
+    with (root / "handoff.csv").open("w") as f:
+        out = csv.writer(f, lineterminator="\n")
+        out.writerow(
+            "material offset entityTick depth dz dy active weight accel".split()
+        )
+        for r in csv.DictReader((root / "walk.csv").open()):
+            if (
+                r["run"] != "final"
+                or not r["at5Tick"]
+                or r["material"] == "sinky_liquid"
+            ):
+                continue
+            for offset in range(-2, 4):
+                tick = int(r["at5Tick"]) + offset
+                a, b = by_clock.get(tick - 1), by_clock.get(tick)
+                if not a or not b or a[17] != r["material"] or b[17] != a[17]:
+                    continue
+                state = actions.get(tick)
+                out.writerow(
+                    [
+                        r["material"],
+                        offset,
+                        tick,
+                        b[11],
+                        float(b[5]) - float(a[5]),
+                        float(b[6]) - float(a[6]),
+                        *[state[i] if state else "" for i in [5, 8, 7]],
+                    ]
+                )

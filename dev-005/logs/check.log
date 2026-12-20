@@ -1,0 +1,66 @@
+A4 client requests 557 transition 288 server records 0
+bubble creations Counter({('Block{mfqm:quicksand}[filled=false]', 'move'): 2, ('Block{mfqm:bog}[level=0]', 'move'): 2, ('Block{mfqm:quicksand}[filled=false]', 'idle'): 1})
+excluded A4 column 5 ticks 103 maxAbs 0.0 different 0
+excluded A4 column 6 ticks 103 maxAbs 0.0 different 0
+excluded A4 column 7 ticks 103 maxAbs 0.0 different 0
+excluded A4 column 8 ticks 103 maxAbs 0.0 different 0
+excluded A4 column 10 ticks 103 maxAbs 0.0 different 0
+excluded A4 column 13 ticks 103 maxAbs 0.0 different 0
+excluded A4 column 14 ticks 103 maxAbs 0.0032657640000000043 different 18
+fixed3 client requests 285 transition 191 server records 0
+bubble creations Counter({('Block{mfqm:bog}[level=0]', 'idle'): 3, ('Block{mfqm:bog}[level=0]', 'move'): 1})
+B client requests 833 transition 535 server records 0
+bubble creations Counter({('Block{mfqm:jungle_quicksand}[level=0]', 'move'): 2, ('Block{mfqm:jungle_quicksand}[level=0]', 'idle'): 1, ('Block{mfqm:brown_clay}[variant=0]', 'idle'): 1})
+C client requests 546 transition 360 server records 0
+bubble creations Counter()
+all client requests 2376 transition 1678 server records 0
+bubble creations Counter({('Block{mfqm:brown_clay}[variant=0]', 'idle'): 2, ('Block{mfqm:quicksand}[filled=false]', 'move'): 1, ('Block{mfqm:quicksand}[filled=false]', 'idle'): 1, ('Block{mfqm:jungle_quicksand}[level=0]', 'move'): 1, ('Block{mfqm:jungle_quicksand}[level=0]', 'idle'): 1, ('Block{mfqm:brown_clay}[variant=0]', 'move'): 1, ('Block{mfqm:slurry}[level=0]', 'move'): 1, ('Block{mfqm:liquid_chocolate}[level=0]', 'idle'): 1})
+excluded all column 5 ticks 72 maxAbs 0.0 different 0
+excluded all column 6 ticks 72 maxAbs 0.0 different 0
+excluded all column 7 ticks 72 maxAbs 0.0 different 0
+excluded all column 8 ticks 72 maxAbs 0.0 different 0
+excluded all column 10 ticks 72 maxAbs 0.0 different 0
+excluded all column 13 ticks 72 maxAbs 0.0 different 0
+excluded all column 14 ticks 72 maxAbs 0.003883120000000004 different 29
+final client requests 2627 transition 1673 server records 2556
+bubble creations Counter({('Block{mfqm:quicksand}[filled=false]', 'move'): 2, ('Block{mfqm:jungle_quicksand}[level=0]', 'move'): 2, ('Block{mfqm:jungle_quicksand}[level=0]', 'idle'): 2, ('Block{mfqm:slurry}[level=0]', 'idle'): 2, ('Block{mfqm:liquid_chocolate}[level=0]', 'idle'): 2, ('Block{mfqm:brown_clay}[variant=0]', 'move'): 1, ('Block{mfqm:slurry}[level=0]', 'move'): 1})
+excluded final column 5 ticks 77 maxAbs 0.0 different 0
+excluded final column 6 ticks 77 maxAbs 0.0 different 0
+excluded final column 7 ticks 77 maxAbs 0.0 different 0
+excluded final column 8 ticks 77 maxAbs 0.0 different 0
+excluded final column 10 ticks 77 maxAbs 0.0 different 0
+excluded final column 13 ticks 77 maxAbs 0.0 different 0
+excluded final column 14 ticks 77 maxAbs 0.003883120000000004 different 35
+mix client requests 248 transition 93 server records 235
+bubble creations Counter({('Block{mfqm:mud}[depth=0]', 'move'): 3})
+point client requests 530 transition 0 server records 0
+bubble creations Counter({('Block{mfqm:quicksand}[filled=false]', 'entry'): 3, ('Block{mfqm:quicksand}[filled=false]', 'idle'): 1})
+point mismatches []
+lane client requests 1149 transition 0 server records 1190
+bubble creations Counter({('Block{mfqm:quicksand}[filled=false]', 'idle'): 7})
+lane 0 ['150.50007555134908', '18.5'] 64
+lane 1 ['150.0', '18.5'] 185
+lane 2 ['150.0', '18.5'] 84
+lane 3 ['150.0', '18.5'] 185
+wall client requests 958 transition 0 server records 904
+bubble creations Counter({('Block{mfqm:quicksand}[filled=false]', 'idle'): 3, ('Block{mfqm:quicksand}[filled=false]', 'jump'): 2, ('Block{mfqm:bog}[level=0]', 'entry'): 2})
+escape C ['151.0', '20.69999998807907']
+escape S ['151.0', '20.69999998807907']
+eye client requests 1099 transition 0 server records 1106
+bubble creations Counter({('Block{mfqm:bog}[level=0]', 'jump'): 3, ('Block{mfqm:mud}[depth=0]', 'entry'): 2, ('Block{mfqm:bog}[level=0]', 'idle'): 2})
+frames Counter({'FIRST_PERSON': 2584, 'THIRD_PERSON_BACK': 207, 'THIRD_PERSON_FRONT': 194}) mismatch 0
+r6 lane from scene tick >=60 0 64
+r6 lane from scene tick >=60 1 185
+r6 lane from scene tick >=60 2 84
+r6 lane from scene tick >=60 3 185
+dev005 lane from scene tick >=60 0 64
+dev005 lane from scene tick >=60 1 185
+dev005 lane from scene tick >=60 2 84
+dev005 lane from scene tick >=60 3 185
+mix quicksand contacts Counter({('mud', 'false'): 99, ('quicksand', 'false'): 21, ('-', 'true'): 12, ('quicksand', 'true'): 4})
+boundary 179 - quicksand 19.81066586013187 0.0
+boundary 204 quicksand mud 25.01713120142004 0.006958852604097346
+mix bog contacts Counter({('mud', 'false'): 69, ('bog', 'false'): 26, ('-', 'true'): 15, ('bog', 'true'): 3})
+boundary 304 mud - 16.627400012409687 0.0
+boundary 347 - bog 20.652407987180197 0.0
+boundary 376 bog mud 24.795997048581633 0.07495179659312688
