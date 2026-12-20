@@ -1,0 +1,3 @@
+[16:37:04] [modloading-worker-0/ERROR] [yes_steve_model/]: Failed to load native lib
+java.lang.RuntimeException: YSM client cannot run under a virtual machine.
+[16:37:04] [modloading-worker-0/ERROR] [yes_steve_model/]: [YSM] Unsatisfied runtime environment: YSM client cannot run under a virtual machine.
