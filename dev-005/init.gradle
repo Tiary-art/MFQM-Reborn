@@ -68,6 +68,17 @@ allprojects {
    filesMatching('**/Client.java') {
     filter { line -> line.replace('return Motion.ids.stream()', 'return Additional.supported(s) || Motion.ids.stream()') }
    }
+   filesMatching('**/LegacyBlocks.java') {
+    filter { line -> line.replace('var variant = LegacyVariants.create(s, p);','''if (s.id().equals("larvae") && net.minecraftforge.fml.loading.FMLEnvironment.dist == net.minecraftforge.api.distmarker.Dist.CLIENT
+      && Boolean.getBoolean("dev004.swim") && "legacy".equals(System.getProperty("dev004.physics","legacy"))
+      && Boolean.parseBoolean(System.getProperty("dev005.larvae","true"))) {
+       return new MaterialBlock(s,p) {
+        @Override public double surfaceHeight(BlockState state, BlockGetter level, BlockPos pos) { return .75; }
+        @Override public VoxelShape getShape(BlockState state, BlockGetter level, BlockPos pos, CollisionContext ctx) { return Block.box(0,0,0,16,12,16); }
+       };
+     }
+     var variant = LegacyVariants.create(s, p);''') }
+   }
   }
   p.sourceSets.r2aFixture.java.srcDir(new File(base,'fixture'))
   p.sourceSets.r2aFixture.java.srcDir('../dev-004-r6/fixture')
