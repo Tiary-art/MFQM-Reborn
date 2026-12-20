@@ -1,0 +1,19 @@
+// Optional fixture build. Never use this init file for the public mod.
+allprojects {
+ afterEvaluate { p ->
+  def root=p.file('../dev-006')
+  def lab=new File(p.buildDir,'field')
+  def prep=p.tasks.register('stageField',Sync){
+    into lab
+    from(new File(root,'lab'))
+    from(new File(root,'java/BatWatch.java')) {
+      filter {l->l.replace('package dev006;', 'package field;').replace('modid = "mfqm"','modid="batlab"').replace('Boolean.getBoolean("dev006.bats")','Boolean.getBoolean("labWatch")')}
+    }
+  }
+  p.sourceSets.r2aFixture.java.setSrcDirs([lab])
+  p.tasks.compileR2aFixtureJava.dependsOn(prep)
+  p.tasks.processR2aFixtureResources {
+    filesMatching('META-INF/mods.toml'){filter {l->l.replace('r2afixture','batlab').replace('R2-A Compatibility Fixture','Bat field probe')}}
+  }
+ }
+}

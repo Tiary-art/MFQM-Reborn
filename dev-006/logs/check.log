@@ -1,0 +1,126 @@
+tabs-first 5 169 matched, search membership, page counts PASS
+tabs-first 70 169 matched, search membership, page counts PASS
+TAB6 PAGE 5 MFQM Nature 86
+TAB6 PAGE 5 MFQM Artificial Sinks 56
+TAB6 PAGE 5 MFQM Countermeasures 27
+TAB6 PAGE 70 MFQM Nature 86
+TAB6 PAGE 70 MFQM Artificial Sinks 56
+TAB6 PAGE 70 MFQM Countermeasures 27
+16 setBlock, profile, item, coat decode, drops, sprites PASS
+tabs 5 169 matched, search membership, page counts PASS
+tabs 70 169 matched, search membership, page counts PASS
+TAB6 ORDER 10 11 12
+TAB6 PAGE 5 MFQM 自然 86
+TAB6 PAGE 5 MFQM 人造沉陷 56
+TAB6 PAGE 5 MFQM 应对措施 27
+TAB6 UI 10 MFQM 自然 1 mud 1 morass
+TAB6 UI 20 MFQM 人造沉陷 1 liquid_chocolate 1 sinking_rug_gray
+TAB6 UI 30 MFQM 应对措施 1 long_stick 1 long_stick
+TAB6 UI 40 搜索物品 1 oak_log 1 oak_door
+TAB6 ORDER 10 11 12
+TAB6 PAGE 70 MFQM 自然 86
+TAB6 PAGE 70 MFQM 人造沉陷 56
+TAB6 PAGE 70 MFQM 应对措施 27
+16 setBlock, profile, item, coat decode, drops, sprites PASS
+quicksand CONTROL quicksand - KEEP_ID 42 5.473093428038048 42 0.11931227380892025
+white_sinking_concrete MODERNIZED quicksand 496 KEEP_ID 42 5.473093428038048 42 0.16998945423641929
+orange_sinking_concrete MODERNIZED quicksand 497 KEEP_ID 42 5.473093428038048 42 0.17196499929404585
+magenta_sinking_concrete MODERNIZED quicksand 498 KEEP_ID 42 5.473093428038048 42 0.17196499929404585
+light_blue_sinking_concrete MODERNIZED quicksand 499 KEEP_ID 42 5.473093428038048 42 0.17196499929404585
+yellow_sinking_concrete MODERNIZED quicksand 500 KEEP_ID 42 5.473093428038048 42 0.17394251989673035
+lime_sinking_concrete MODERNIZED quicksand 501 KEEP_ID 42 5.473093428038048 42 0.16998945423641929
+pink_sinking_concrete MODERNIZED quicksand 502 KEEP_ID 42 5.473093428038048 42 0.17394251989673035
+gray_sinking_concrete MODERNIZED quicksand 503 KEEP_ID 42 5.473093428038048 42 0.17394251989673035
+light_gray_sinking_concrete MODERNIZED quicksand 504 KEEP_ID 42 5.473093428038048 42 0.17196499929404585
+cyan_sinking_concrete MODERNIZED quicksand 505 KEEP_ID 42 5.473093428038048 42 0.16998945423641929
+purple_sinking_concrete MODERNIZED quicksand 506 KEEP_ID 42 5.473093428038048 42 0.17394251989673035
+blue_sinking_concrete MODERNIZED quicksand 507 KEEP_ID 42 5.473093428038048 42 0.16801588275027868
+brown_sinking_concrete MODERNIZED quicksand 508 KEEP_ID 42 5.473093428038048 42 0.17394251989673035
+green_sinking_concrete MODERNIZED quicksand 509 KEEP_ID 42 5.473093428038048 42 0.16801588275027868
+red_sinking_concrete MODERNIZED quicksand 510 KEEP_ID 42 5.473093428038048 42 0.17394251989673035
+black_sinking_concrete MODERNIZED quicksand 511 KEEP_ID 42 5.473093428038048 42 0.16998945423641929
+sinky_liquid CONTROL sinky_liquid - KEEP_ID 28 0.5487999984144665 0 0.2166846764934475
+quicksand 0 dy 0.0 dz 20.188034 multipliers Counter() added 0
+quicksand 1 dy -0.33121 dz 0.0 multipliers Counter({'0': 69}) added 0.0
+quicksand 2 dy -0.259547 dz 0.23128 multipliers Counter({'0': 37, '2': 32}) added 1.791999914
+quicksand 3 dy 0.127049 dz 0.0 multipliers Counter({'0': 37, '2': 32}) added 1.791999924
+quicksand 4 dy 0.073228 dz 0.0 multipliers Counter({'0': 36, '2': 32, '4': 1}) added 1.903999914
+quicksand 5 dy 0.134684 dz 0.28224 multipliers Counter({'0': 37, '4': 32}) added 3.5839999
+quicksand 6 dy -0.071398 dz 0.16856 multipliers Counter({'0': 59, '4': 10}) added 1.120000012
+quicksand 7 dy 0.0 dz 8.162546 multipliers Counter() added 0
+white_sinking_concrete 0 dy 0.0 dz 20.756702 multipliers Counter() added 0
+white_sinking_concrete 1 dy -0.252829 dz 0.0 multipliers Counter({'0': 69}) added 0.0
+white_sinking_concrete 2 dy -0.34575 dz 0.30576 multipliers Counter({'2': 35, '0': 34}) added 1.960000025
+white_sinking_concrete 3 dy 0.104356 dz 0.0 multipliers Counter({'0': 40, '2': 29}) added 1.623999942
+white_sinking_concrete 4 dy 0.081672 dz 0.0 multipliers Counter({'2': 38, '0': 31}) added 2.128000007
+white_sinking_concrete 5 dy 0.134592 dz 0.26656 multipliers Counter({'0': 41, '4': 28}) added 3.135999946
+white_sinking_concrete 6 dy -0.041731 dz 0.19208 multipliers Counter({'0': 61, '4': 8}) added 0.895999972
+white_sinking_concrete 7 dy 0.0 dz 8.769769 multipliers Counter() added 0
+red_sinking_concrete 0 dy 0.0 dz 18.981334 multipliers Counter() added 0
+red_sinking_concrete 1 dy -0.265164 dz 0.0 multipliers Counter({'0': 69}) added 0.0
+red_sinking_concrete 2 dy -0.299902 dz 0.26656 multipliers Counter({'0': 37, '2': 32}) added 1.7919999199999999
+red_sinking_concrete 3 dy 0.131462 dz 0.0 multipliers Counter({'0': 35, '2': 34}) added 1.904000027
+red_sinking_concrete 4 dy 0.085847 dz 0.0 multipliers Counter({'0': 41, '2': 28}) added 1.5679999439999999
+red_sinking_concrete 5 dy 0.121968 dz 0.25872 multipliers Counter({'0': 37, '4': 32}) added 3.5839999
+red_sinking_concrete 6 dy -0.101987 dz 0.14896 multipliers Counter({'0': 61, '4': 8}) added 0.895999972
+red_sinking_concrete 7 dy 0.0 dz 8.367709 multipliers Counter() added 0
+black_sinking_concrete 0 dy 0.0 dz 18.744461 multipliers Counter() added 0
+black_sinking_concrete 1 dy -0.228797 dz 0.0 multipliers Counter({'0': 69}) added 0.0
+black_sinking_concrete 2 dy -0.300767 dz 0.26656 multipliers Counter({'2': 40, '0': 29}) added 2.239999985
+black_sinking_concrete 3 dy 0.135449 dz 0.0 multipliers Counter({'2': 37, '0': 32}) added 2.072000009
+black_sinking_concrete 4 dy 0.070789 dz 0.0 multipliers Counter({'0': 41, '2': 28}) added 1.5679999439999999
+black_sinking_concrete 5 dy 0.131723 dz 0.26656 multipliers Counter({'0': 39, '4': 30}) added 3.359999926
+black_sinking_concrete 6 dy -0.09059 dz 0.1568 multipliers Counter({'0': 59, '4': 10}) added 1.120000012
+black_sinking_concrete 7 dy 0.0 dz 8.769769 multipliers Counter() added 0
+forge samples 84 sky/raw/visible Counter({('15', '15', 'true'): 56, ('12', '12', 'false'): 28}) UUIDs 0 Counter()
+r1false samples 84 sky/raw/visible Counter({('15', '15', 'true'): 56, ('12', '12', 'false'): 28}) UUIDs 0 Counter()
+r1true samples 84 sky/raw/visible Counter({('15', '15', 'true'): 56, ('12', '12', 'false'): 28}) UUIDs 1 Counter({('TRACK', 'UNKNOWN'): 47, ('JOIN', 'NATURAL'): 1, ('UNLOAD', 'UNKNOWN'): 1})
+d6false samples 84 sky/raw/visible Counter({('15', '15', 'true'): 56, ('12', '12', 'false'): 28}) UUIDs 0 Counter()
+d6true samples 84 sky/raw/visible Counter({('15', '15', 'true'): 56, ('12', '12', 'false'): 28}) UUIDs 3 Counter({('TRACK', 'UNKNOWN'): 108, ('JOIN', 'NATURAL'): 3, ('UNLOAD', 'UNKNOWN'): 3})
+r1true denials 0 samples 84
+bc695845-62f3-4d08-a11c-1db29d0ef475 JOIN NATURAL ['25.5', '48.0', '49.5'] first sampled exit 39 last 940
+d6true denials 0 samples 84
+7c070eff-47f3-4cb0-a515-26ab4019de46 JOIN NATURAL ['16.5', '48.0', '50.5'] first sampled exit 119 last 735
+4542681b-90ea-4bd5-8a84-56d0b3b2d302 JOIN NATURAL ['15.5', '48.0', '46.5'] first sampled exit 39 last 735
+58da4ffa-2367-4ae3-a949-ee6c66d123cc JOIN NATURAL ['25.5', '48.0', '48.5'] first sampled exit 139 last 735
+fixed denials 5 samples 84
+write 16 identities PASS
+Counter({'CONSUME': 16})
+SAVE6 rule minecraft:air entity.minecraft.bat NATURAL DEFAULT
+SAVE6 rule minecraft:air entity.minecraft.bat SPAWNER DEFAULT
+SAVE6 rule minecraft:air entity.minecraft.pig NATURAL DEFAULT
+SAVE6 rule minecraft:air entity.minecraft.pig SPAWNER DEFAULT
+SAVE6 rule mfqm:quicksand entity.minecraft.bat NATURAL DENY
+SAVE6 rule mfqm:quicksand entity.minecraft.bat SPAWNER DEFAULT
+SAVE6 rule mfqm:quicksand entity.minecraft.pig NATURAL DEFAULT
+SAVE6 rule mfqm:quicksand entity.minecraft.pig SPAWNER DEFAULT
+SAVE6 rule mfqm:sinking_rug entity.minecraft.bat NATURAL DENY
+SAVE6 rule mfqm:sinking_rug entity.minecraft.bat SPAWNER DEFAULT
+SAVE6 rule mfqm:sinking_rug entity.minecraft.pig NATURAL DEFAULT
+SAVE6 rule mfqm:sinking_rug entity.minecraft.pig SPAWNER DEFAULT
+SAVE6 rule mfqm:white_sinking_concrete entity.minecraft.bat NATURAL DENY
+SAVE6 rule mfqm:white_sinking_concrete entity.minecraft.bat SPAWNER DEFAULT
+SAVE6 rule mfqm:white_sinking_concrete entity.minecraft.pig NATURAL DEFAULT
+SAVE6 rule mfqm:white_sinking_concrete entity.minecraft.pig SPAWNER DEFAULT
+SAVE6 rule mfqm:mud entity.minecraft.bat NATURAL DENY
+SAVE6 rule mfqm:mud entity.minecraft.bat SPAWNER DEFAULT
+SAVE6 rule mfqm:mud entity.minecraft.pig NATURAL DEFAULT
+SAVE6 rule mfqm:mud entity.minecraft.pig SPAWNER DEFAULT
+SAVE6 player 69 20.5 150.87438167991561 3.7993946
+SAVE6 player 90 20.542779283448397 150.84728252977834 3.7993946
+SAVE6 pig mfqm:quicksand 124 150.37780183025214 -0.006744396339495722
+SAVE6 pig mfqm:white_sinking_concrete 124 150.37780183025214 -0.006744396339495722
+SAVE6 pig mfqm:red_sinking_concrete 124 150.34650991868506 -0.006806980162629884
+SAVE6 pig mfqm:black_sinking_concrete 124 150.37780183025214 -0.006744396339495722
+SAVE6 pig minecraft:white_concrete 124 151.0 -0.0784000015258789
+SAVE6 player 124 20.587798828341 150.74179919689087 3.7993946
+read 16 identities PASS
+mixed 0 quicksand 19.91001150448911 25.383104932527157 42 0.05128291111502941 sprint 0 age resets 0 42
+mixed duplicate H1 ticks 0
+cross 0 white_sinking_concrete 19.81066586013187 26.244203892017104 44 0.05133291049660286 sprint 4 age resets 0 44
+cross 1 red_sinking_concrete 19.81066586013187 26.244203892017104 44 0.05133291049660286 sprint 4 age resets 0 44
+cross 2 black_sinking_concrete 19.81066586013187 26.244203892017104 44 0.05133291049660286 sprint 4 age resets 0 44
+cross 3 quicksand 19.81066586013187 26.244203892017104 44 0.05133291049660286 sprint 4 age resets 0 44
+cross 4 white_sinking_concrete 19.81066586013187 26.244203892017104 44 0.05133291049660286 sprint 4 age resets 0 44
+cross duplicate H1 ticks 0
+eye Counter({'FIRST_PERSON': 1011, 'THIRD_PERSON_FRONT': 86, 'THIRD_PERSON_BACK': 77}) brightness mismatch 4
