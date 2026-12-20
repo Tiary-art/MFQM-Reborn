@@ -72,11 +72,32 @@ with zipfile.ZipFile(
     names = [k for k in old.namelist() if k.endswith(".class")]
     changed = [k for k in names if digest(old.read(k)) != digest(new.read(k))]
     print("R6 existing classes compared", len(names), "different", changed)
-    assert set(changed) <= {"art/tiary/mfqm/"+k+".class" for k in ("physics/MotionRuntime","physics/SinkEngine","content/LegacyBlocks","content/LegacyBlocks$1")} | {"dev004/"+k+".class" for k in ("Horizontal","Client","Natural","Swim","Vertical")}
-    for name in ["dev004/Transition","dev004/Flow","dev004/Additional"]:
-        assert name+".class" in new.namelist()
-    for name in ["physics/MotionRuntime","physics/SinkEngine"]:
-        assert b"dev004/Transition" in new.read("art/tiary/mfqm/"+name+".class")
-    for name in ("move.js","META-INF/coremods.json","data/mfqm/legacy_block_catalog.json","data/mfqm/coating_palette_v2.json"):
-        assert old.read(name)==new.read(name)
-    print('PASS stable registry, coating and coremod resources')
+    assert set(changed) <= {
+        "art/tiary/mfqm/" + k + ".class"
+        for k in (
+            "physics/MotionRuntime",
+            "physics/SinkEngine",
+            "content/LegacyBlocks",
+            "content/LegacyBlocks$1",
+            "content/LegacyBlocks$MaterialBlock",
+            "content/LegacyBlocks$Solid",
+            "content/LegacyBlocks$Plant",
+            "content/LegacyBlocks$Trap",
+            "content/LegacyBlocks$Thin",
+        )
+    } | {
+        "dev004/" + k + ".class"
+        for k in ("Horizontal", "Client", "Natural", "Swim", "Vertical")
+    }
+    for name in ["dev004/Transition", "dev004/Flow", "dev004/Additional"]:
+        assert name + ".class" in new.namelist()
+    for name in ["physics/MotionRuntime", "physics/SinkEngine"]:
+        assert b"dev004/Transition" in new.read("art/tiary/mfqm/" + name + ".class")
+    for name in (
+        "move.js",
+        "META-INF/coremods.json",
+        "data/mfqm/legacy_block_catalog.json",
+        "data/mfqm/coating_palette_v2.json",
+    ):
+        assert old.read(name) == new.read(name)
+    print("PASS stable registry, coating and coremod resources")

@@ -39,10 +39,11 @@ allprojects {
       .replace('if (legacyLease) removeModifier', 'if (legacyLease || dev004.Motion.owns(entity)) removeModifier') }
    }
    filesMatching('**/MotionRuntime.java') {
-    filter { line -> line.replace('if (c.material() == null && entry == null)', 'dev004.Transition.begin(e,c,entry); if (c.material() == null && entry == null)')
+    filter { line -> line.replace('if (c.material() == null && entry == null)', 'if (e.level().isClientSide) dev004.Transition.begin(e,c,entry); if (c.material() == null && entry == null)')
      .replace('e.setDeltaMovement(x, vy, z);', 'if(e.level().isClientSide && !art.tiary.mfqm.integration.StuckAdapter.managed(e)){var applied=dev004.Transition.adjust(e,atSurface?c:entry,x,vy,z,false); x=applied.x; vy=applied.y; z=applied.z;} e.setDeltaMovement(x, vy, z);') }
    }
    filesMatching('**/SinkEngine.java') {
+    filter { line -> line.replace('if (contact.material() == null) {','if (entity instanceof ServerPlayer) dev004.Transition.begin(entity,contact,null); if (contact.material() == null) {') }
     filter { line -> line.replace('if (!dev004.Motion.owns(entity)) entity.setDeltaMovement(legacyLease', 'var horizontal=legacyLease?velocity:dev004.Transition.adjust(entity,contact,v.x(),vertical,v.z(),true); if (!dev004.Motion.owns(entity)) entity.setDeltaMovement(legacyLease')
     .replace('velocity.x : v.x(), vertical, legacyLease ? velocity.z : v.z()', 'velocity.x : horizontal.x, vertical, legacyLease ? velocity.z : horizontal.z')
     .replace('setModifier(entity, result.speedFactor())','setModifier(entity, dev004.Transition.attribute(entity,contact.definition().id(),result.speedFactor()))') }
@@ -51,8 +52,8 @@ allprojects {
     filter { line -> line.replace('double k = factor(id);','double k = Transition.input(p,id,factor(id));').replace('+ factor(id)', '+ Transition.input(p,id,factor(id))') }
    }
    filesMatching('**/Vertical.java') {
-    filter { line -> line.replace('if (c == null) return d;', '''if (d.y == 0 && expected < 0 && expected > -.003 && Transition.micro(p)) d = new Vec3(d.x, expected, d.z);
-    if (c == null) { spent = p.tickCount; active = false; return d; }''') }
+    filter { line -> line.replace('if (c == null) return d;', '''if (d.y == 0 && expected < 0 && expected > -.003 && (Transition.micro(p) || (steady && c != null && Transition.accepts(c.definition().id())))) d = new Vec3(d.x, expected, d.z);
+    if (c == null) { if (Transition.micro(p)) { spent = p.tickCount; active = false; } return d; }''') }
     filter { line -> line.replace('Motion.ids.contains(c.definition().id())','Transition.accepts(c.definition().id())')
      .replace('if (!own) y = d.y;', 'if (!own || (Transition.entering(p,c.definition().id()) && !pushing)) y = d.y;') }
    }
