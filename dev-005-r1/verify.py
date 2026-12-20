@@ -158,3 +158,59 @@ with (base / "cases.csv").open("w") as f:
                 "PARTIAL" if key == "quicksand" else "NOT_RUN/isolated",
             ]
         )
+if (base / "logs/point.log.gz").exists():
+
+    def collect(path, i):
+        return [
+            float(r[8])
+            for r in read(path)
+            if r[0] == "P6" and int(r[1]) == i and 10 <= int(r[3]) - 1 - 25 * i < 25
+        ]
+
+    for i in range(22):
+        a, b = [
+            collect(d / "logs/point.log.gz", i) for d in (base.parent / "dev-005", base)
+        ]
+        print(
+            "point",
+            i,
+            len(a),
+            len(b),
+            statistics.median(a) if a else "-",
+            statistics.median(b) if b else "-",
+        )
+if (base / "logs/eye.log.gz").exists():
+    eyes = [r for r in read(base / "logs/eye.log.gz") if r[:2] == ["E4", "F"]]
+    print(
+        "eye",
+        collections.Counter(r[16] for r in eyes),
+        "mismatch",
+        sum(
+            (r[19] != r[20]) != (r[10] == "true" and r[16] == "FIRST_PERSON")
+            for r in eyes
+        ),
+    )
+if (base / "logs/route.log.gz").exists():
+    data = read(base / "logs/route.log.gz")
+    assert not any(r[3] == "sinky_liquid" for r in data if r[0] in ("E5", "H1"))
+    print("R3 creates", sum(r[:2] == ["R3", "CREATE"] for r in data))
+for path in sorted((base / "logs").glob("trial*.log.gz")):
+    rows = read(path)
+    client = {r[2]: r for r in rows if r[:2] == ["H1", "C"]}
+    settled = [r for r in rows if r[:2] == ["H1", "S"] and r[5] != "-1"]
+    assert len(set(r[5] for r in settled)) == len(settled)
+    for r in settled:
+        c = client[r[5]]
+        expected = 0 if int(r[4]) <= 6 else 2 * ((c[5] == "true") + (c[6] == "true"))
+        assert int(r[6]) == expected
+        assert abs(float(r[8]) - max(0, expected * 0.028 - float(r[7]))) < 0.00001
+    print(
+        "matched actions",
+        path.name,
+        len(settled),
+        "native credit",
+        sum(float(r[7]) > 0 for r in settled),
+    )
+    for food in [5, 6, 7]:
+        sub = [r for r in rows if r[:2] == ["H1", "S"] and r[4] == str(food)]
+        print("food", food, len(sub), sum(float(r[8]) > 0 for r in sub))

@@ -22,8 +22,10 @@ sha256sum -c SHA256SUMS
 
 ## 客户端
 
-按 [旧版复现](../dev-005/REPRODUCE.md) 在独立目录准备临时 TrialFour 世界。安装对应公共包和单独重混淆的 fixture。会覆盖地形和背包。各轮均重新复制世界。使用 README 推荐参数，A 模式覆盖 B。生产客户端通过 Xvfb 1024×768 启动，使用 --quickPlaySingleplayer TrialFour。输出筛选行首 W5、E5、R5、R6 MOVE、R3 CREATE、H1、F1、E4，gzip 保留。
+按 [旧版复现](../dev-005/REPRODUCE.md) 在独立目录准备临时 TrialFour 世界。安装对应公共包和单独重混淆的 fixture。会覆盖地形和背包。各轮均重新复制世界。使用 README 推荐参数，A 模式覆盖 B。生产客户端通过 Xvfb 1024×768 启动，使用 --quickPlaySingleplayer TrialFour。输出筛选行首 W5、E5、R5、R6 MOVE、R3 CREATE、H1、F1、E4、P6，gzip 保留。
 
 - old/new + A/B + true/false 分别为旧/新包、固定/实时、疾跑/正常步行。使用相同 DEV-005 Walk 夹具，追加 -Dwalk=true -Dwalk.length=155 -Dwalk.ids=quicksand,quicksand,quicksand -Dwalk.run=true 或 false。按场景时钟分组，32 起前进，用实际玩家刻计算首次接触至首次达到 5% 的位移。edgeDistance 另从 Z=20 计算。服务器与客户端异步，不插补缺刻。
 - route 采用旧版 final 参数，含全部默认状态与排除项。
 - trial 使用本轮 FoodTrial 及 -DfoodTrial=true。每场 190 服务端刻。场景 0 平地疾跑，1 静止，2 前进，3 上浮，4 朝墙前进，5 前进加上浮，6 持续前进加空格并由夹具切换饥饿值及饱和度，7 创造。F1 列为场景、场景刻、服务器玩家刻、食物、疲劳、Z、Y、疾跑。H1 C 记录客户端刻、材料、食物、水平与垂直有效位、moveRelative 新增 X/Z 及 SELF 位移。H1 N 记录原生移动疲劳，H1 S 记录服务器玩家刻、材料、食物、采纳的客户端刻、倍率、原生扣费、补收实测差。只统计场景 26 刻后对应事件，不用饥饿条变化倒推。
+
+R6 定点试验在 R1 客户端附加 -Dr6.point=true。复用 DEV-005 的 22 组比较窗。眼部试验单独换为 R4 EyeTrial 夹具，附加 -Dr4.eye=true -Dr4.out=已创建的截图目录。两项均只在全新 TrialFour 临时世界运行。汇总见 logs/check.log，原始文件按测试名压缩。
