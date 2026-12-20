@@ -115,3 +115,12 @@ SAVE6 pig mfqm:black_sinking_concrete 124 150.37780183025214 -0.0067443963394957
 SAVE6 pig minecraft:white_concrete 124 151.0 -0.0784000015258789
 SAVE6 player 124 20.587798828341 150.74179919689087 3.7993946
 read 16 identities PASS
+mixed 0 quicksand 19.91001150448911 25.383104932527157 42 0.05128291111502941 sprint 0 age resets 0 42
+mixed duplicate H1 ticks 0
+cross 0 white_sinking_concrete 19.81066586013187 26.244203892017104 44 0.05133291049660286 sprint 4 age resets 0 44
+cross 1 red_sinking_concrete 19.81066586013187 26.244203892017104 44 0.05133291049660286 sprint 4 age resets 0 44
+cross 2 black_sinking_concrete 19.81066586013187 26.244203892017104 44 0.05133291049660286 sprint 4 age resets 0 44
+cross 3 quicksand 19.81066586013187 26.244203892017104 44 0.05133291049660286 sprint 4 age resets 0 44
+cross 4 white_sinking_concrete 19.81066586013187 26.244203892017104 44 0.05133291049660286 sprint 4 age resets 0 44
+cross duplicate H1 ticks 0
+eye Counter({'FIRST_PERSON': 1011, 'THIRD_PERSON_FRONT': 86, 'THIRD_PERSON_BACK': 77}) brightness mismatch 4
