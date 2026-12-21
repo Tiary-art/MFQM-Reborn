@@ -1,0 +1,12 @@
+DEV-007-R2 DIAGNOSTIC_ONLY
+START ysm=ABSENT enabled=true coat=true
+PERIODIC tick=100 windows=0 YSM=0 VANILLA=0 UNKNOWN=0
+PERIODIC tick=200 windows=0 YSM=0 VANILLA=0 UNKNOWN=0
+PERIODIC tick=300 windows=0 YSM=0 VANILLA=0 UNKNOWN=0
+SEGMENT tick=369 route=VANILLA reason=ROUTE_OR_TEXTURE model=UNKNOWN
+tick=369 phase=CONTACT route=VANILLA returns=1 builders=1 otherConsumer=0 pos=0 uv=0 end=288 full=288 bulk=0 drawStack=0/0 faces=UNKNOWN contacts=UNKNOWN overlayDrawn=0 reason=DIAGNOSTIC_ONLY
+tick=393 phase=CONTACT route=VANILLA returns=1 builders=1 otherConsumer=0 pos=0 uv=0 end=288 full=288 bulk=0 drawStack=0/0 faces=UNKNOWN contacts=UNKNOWN overlayDrawn=0 reason=DIAGNOSTIC_ONLY
+PERIODIC tick=400 windows=2 YSM=0 VANILLA=2 UNKNOWN=0
+tick=413 phase=CONTACT route=VANILLA returns=1 builders=1 otherConsumer=0 pos=0 uv=0 end=288 full=288 bulk=0 drawStack=0/0 faces=UNKNOWN contacts=UNKNOWN overlayDrawn=0 reason=DIAGNOSTIC_ONLY
+tick=433 phase=CONTACT route=VANILLA returns=1 builders=1 otherConsumer=0 pos=0 uv=0 end=288 full=288 bulk=0 drawStack=0/0 faces=UNKNOWN contacts=UNKNOWN overlayDrawn=0 reason=DIAGNOSTIC_ONLY
+EXIT tick=439 windows=4 YSM=0 VANILLA=4 UNKNOWN=0
