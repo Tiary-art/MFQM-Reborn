@@ -1,0 +1,10 @@
+[16:14:37] [Yggdrasil Key Fetcher/ERROR] [mojang/YggdrasilServicesKeyInfo]: Failed to request yggdrasil public key
+[MFQM-PAIR] absent or unsupported
+[16:15:22] [Server thread/INFO] [minecraft/MinecraftServer]: D3Slim joined the game
+[MFQM-PAIR] events=0 status=NO_EVENT
+[MFQM-PAIR] events=0 status=NO_EVENT
+[MFQM-PAIR] events=0 status=NO_EVENT
+[MFQM-PAIR] events=0 status=NO_EVENT
+[MFQM-PAIR] events=0 status=NO_EVENT
+[16:15:54] [Render thread/INFO] [minecraft/Minecraft]: Stopping!
+[16:15:58] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved

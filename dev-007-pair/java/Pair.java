@@ -1,0 +1,266 @@
+package pair;
+
+import art.tiary.mfqm.client.coating.MaterialBrush;
+import art.tiary.mfqm.coating.MudContact;
+import com.google.gson.JsonParser;
+import com.mojang.blaze3d.platform.NativeImage;
+import java.lang.reflect.*;
+import java.nio.file.*;
+import java.util.*;
+import java.util.function.Consumer;
+import net.minecraft.client.Minecraft;
+import net.minecraft.client.renderer.texture.DynamicTexture;
+import net.minecraft.core.BlockPos;
+import net.minecraft.resources.ResourceLocation;
+import net.minecraftforge.api.distmarker.Dist;
+import net.minecraftforge.client.event.*;
+import net.minecraftforge.common.MinecraftForge;
+import net.minecraftforge.event.TickEvent;
+import net.minecraftforge.eventbus.api.*;
+import net.minecraftforge.fml.ModList;
+import net.minecraftforge.fml.common.Mod;
+
+@Mod.EventBusSubscriber(modid = "mfqm", value = Dist.CLIENT)
+public final class Pair {
+  static final String ID = "yes_steve_model", FOX = "wine_fox/01_taisho_maid";
+  static final boolean ON = Boolean.getBoolean("dev007.ysm") && Boolean.getBoolean("dev004.coat");
+  static boolean attempted, world, failed;
+  static int events;
+  static Method player, model, cap, texture, override, skin, active, data, body, skins, first;
+  static State state;
+  static String reason = "NO_EVENT";
+
+  static void trace(String s) {
+    if (Boolean.getBoolean("dev007.ysmTrace")) System.out.println("[MFQM-PAIR] " + s);
+  }
+
+  @SubscribeEvent
+  public static void phase(RenderLevelStageEvent e) {
+    if (e.getStage() == RenderLevelStageEvent.Stage.AFTER_CUTOUT_BLOCKS) world = true;
+    if (e.getStage() == RenderLevelStageEvent.Stage.AFTER_ENTITIES) world = false;
+  }
+
+  @SubscribeEvent
+  public static void tick(TickEvent.ClientTickEvent e) {
+    if (!ON || failed || e.phase != TickEvent.Phase.END) return;
+    var mc = Minecraft.getInstance();
+    if (!attempted) {
+      attempted = true;
+      var c = ModList.get().getModContainerById(ID);
+      if (c.isEmpty()
+          || !c.get().getModInfo().getVersion().toString().equals("2.6.5-forge+mc1.20.1")) {
+        trace("absent or unsupported");
+        return;
+      }
+      try {
+        install(
+            Class.forName("com.elfmcys.yesstevemodel.oo0o0oOo0O0o00o0oO0O0OO0")
+                .asSubclass(Event.class));
+        trace("registered");
+      } catch (Exception | LinkageError x) {
+        disable(x);
+      }
+    }
+    if (state != null && (mc.player != state.owner || !dev004.Motion.local())) clear();
+    if (mc.player != null && mc.player.tickCount % 100 == 0) {
+      trace(
+          "events=" + events + " status=" + reason + (state == null ? "" : " " + state.summary()));
+      events = 0;
+      reason = "NO_EVENT";
+    }
+  }
+
+  static <T extends Event> void install(Class<T> type) throws Exception {
+    player = type.getMethod("Oo0Oo0o00O00Oo0OOoOOoooo");
+    model = type.getMethod("O00OOOooOoooOoo0o0o0oO0O");
+    cap = type.getMethod("o0OOooo0o0OO00OoOOOo0o0O");
+    skin = cap.getReturnType().getMethod("oOoO0Oo0oO0o00O0oO0ooooo");
+    active = cap.getReturnType().getMethod("oOOo0Ooo0oOoo0O0OOOOo0oo");
+    data = cap.getReturnType().getMethod("O0ooooOO0oOo000O0Oo00OOO");
+    body = data.getReturnType().getMethod("Oo0Oo0o00O00Oo0OOoOOoooo");
+    skins = body.getReturnType().getMethod("oooooooOOoOOoO00OooOo00O");
+    first = skins.getReturnType().getMethod("Oo0Oo0o00O00Oo0OOoOOoooo", int.class);
+    texture = type.getMethod("oOOOo0OOO0ooooo0O00OO0o0");
+    override = type.getMethod("Oo0Oo0o00O00Oo0OOoOOoooo", ResourceLocation.class);
+    MinecraftForge.EVENT_BUS.addListener(
+        EventPriority.LOWEST, false, type, (Consumer<T>) Pair::render);
+  }
+
+  static void disable(Throwable x) {
+    failed = true;
+    trace("disabled " + x.getClass().getSimpleName());
+    clear();
+  }
+
+  static void clear() {
+    if (state != null) {
+      Minecraft.getInstance().getTextureManager().release(state.id);
+      state = null;
+    }
+  }
+
+  @SubscribeEvent
+  public static void vanilla(RenderPlayerEvent.Post e) {
+    if (world
+        && state != null
+        && e.getEntity() == state.owner
+        && state.last != e.getEntity().tickCount) clear();
+  }
+
+  @SubscribeEvent
+  public static void logout(ClientPlayerNetworkEvent.LoggingOut e) {
+    world = false;
+    clear();
+  }
+
+  @SubscribeEvent
+  public static void reload(net.minecraftforge.client.event.TextureStitchEvent.Post e) {
+    clear();
+  }
+
+  static void render(Event e) {
+    var mc = Minecraft.getInstance();
+    if (failed
+        || !world
+        || mc.player == null
+        || mc.screen != null
+        || mc.getCameraEntity() != mc.player
+        || mc.options.getCameraType().isFirstPerson()
+        || !dev004.Motion.local()) return;
+    try {
+      if (player.invoke(e) != mc.player) return;
+      events++;
+      if (texture.invoke(e) != null) {
+        reason = "OTHER_OVERRIDE";
+        clear();
+        return;
+      }
+      String key = String.valueOf(model.invoke(e)).replace('\\', '/');
+      var client = cap.invoke(e);
+      if (!Boolean.TRUE.equals(active.invoke(client))) {
+        reason = "INACTIVE";
+        clear();
+        return;
+      }
+      String image = (String) skin.invoke(client);
+      String path = key.replaceFirst("^(yes_steve_model:)?(builtin[:/])?", "");
+      if (!path.equals("default") && !path.equals(FOX)) {
+        reason =
+            "UNKNOWN_MODEL len="
+                + key.length()
+                + " default="
+                + key.contains("default")
+                + " fox01="
+                + key.contains("01_taisho_maid");
+        clear();
+        return;
+      }
+      String file = path.equals(FOX) ? "skin" : "default";
+      if (state == null
+          || !state.key.equals(key)
+          || state.owner != mc.player
+          || !state.image.equals(image)) {
+        var table = (Map<?, ?>) skins.invoke(body.invoke(data.invoke(client)));
+        if (table.size() != 2 || image == null || !image.equals(first.invoke(table, 0))) {
+          reason = "OTHER_SKIN";
+          clear();
+          return;
+        }
+        clear();
+        state = new State(key, path, file, image);
+      }
+      state.update(mc);
+      if (state.count > 0) {
+        override.invoke(e, state.id);
+        reason = "SUBMITTED";
+      } else reason = "CLEAN";
+    } catch (Exception | LinkageError ex) {
+      disable(ex);
+    }
+  }
+
+  static final class State {
+    final String key, image;
+    final Object owner = Minecraft.getInstance().player;
+    final Atlas atlas;
+    final int[] base, mask;
+    final DynamicTexture target;
+    final ResourceLocation id;
+    int count, last = -1, washed, added;
+
+    State(String key, String path, String file, String image) throws Exception {
+      this.image = image;
+      this.key = key;
+      var root =
+          ModList.get().getModFileById(ID).getFile().findResource("assets", ID, "builtin", path);
+      var geo =
+          JsonParser.parseString(Files.readString(root.resolve("models/main.json")))
+              .getAsJsonObject()
+              .getAsJsonArray("minecraft:geometry")
+              .get(0)
+              .getAsJsonObject();
+      int n = path.equals(FOX) ? 256 : 128;
+      atlas = new Atlas(geo, n, n == 128 ? .7f : 1);
+      base = new int[n * n];
+      mask = new int[n * n];
+      try (var in = Files.newInputStream(root.resolve("textures/" + file + ".png"));
+          var pic = NativeImage.read(in)) {
+        if (pic.getWidth() != n || pic.getHeight() != n) throw new IllegalStateException();
+        target = new DynamicTexture(n, n, false);
+        target.getPixels().copyFrom(pic);
+        for (int i = 0; i < n * n; i++) base[i] = pic.getPixelRGBA(i % n, i / n);
+      }
+      id = Minecraft.getInstance().getTextureManager().register("mfqm_pair", target);
+      trace("profile=" + path + " uv=" + atlas.points.length);
+    }
+
+    String summary() {
+      return "dirty=" + count + " added=" + added + " washed=" + washed;
+    }
+
+    void update(Minecraft mc) {
+      var p = mc.player;
+      if (last == p.tickCount) return;
+      last = p.tickCount;
+      var cells = new HashMap<BlockPos, MudContact.Cell>();
+      var center = p.blockPosition();
+      for (var pos : BlockPos.betweenClosed(center.offset(-2, -1, -2), center.offset(2, 3, 2))) {
+        var c = MudContact.cell(p.level(), pos);
+        if (c != null && c.permits(p.getEyeY(), pos)) cells.put(pos.immutable(), c);
+      }
+      if (cells.isEmpty()) return;
+      double yaw = Math.toRadians(p.yBodyRot), cs = Math.cos(yaw), sn = Math.sin(yaw);
+      var origin = p.position();
+      java.util.function.ToIntFunction<Atlas.Sample> probe =
+          q -> {
+            var v = origin.add(q.x() * cs + q.z() * sn, q.y(), q.x() * sn - q.z() * cs);
+            var pos = BlockPos.containing(v);
+            var cell = cells.get(pos);
+            return cell == null ? -1 : cell.at(v, pos);
+          };
+      int budget = 48, changed = 0, n = atlas.size;
+      var brushes = new HashMap<Integer, MaterialBrush>();
+      for (var q : atlas.points) {
+        int k = q.index();
+        if ((base[k] >>> 24) == 0) continue;
+        int value = atlas.contact(q, probe), old = mask[k], color;
+        if (value > 0 && (old == 0 || old >>> 11 != value >>> 11)) {
+          int pixel = (value & 2047) - 1;
+          var brush = brushes.computeIfAbsent(value >>> 11, v -> MaterialBrush.resolve(value, p));
+          color = brush.color(pixel & 15, (pixel >> 4) & 15);
+          if (old == 0) count++;
+          added++;
+        } else if (value == 0 && old != 0 && budget > 0) {
+          budget--;
+          washed++;
+          count--;
+          color = base[k];
+        } else continue;
+        mask[k] = value;
+        target.getPixels().setPixelRGBA(k % n, k / n, color);
+        changed++;
+      }
+      if (changed > 0) target.upload();
+    }
+  }
+}
