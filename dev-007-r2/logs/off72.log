@@ -1,0 +1,22 @@
+CLEAR7 0 0
+CLEAR7 0 0
+T7 spawn 40ec6ba7-8c23-4522-ab70-9d52593e6acc
+T7 spawn 9448d49a-2af6-47fd-89b3-3c384ec60637
+R2 skin touhou_little_maid:hakurei_reimu 1
+T7 shot 29 39
+T7 shot 48 56
+T7 shot 94 102
+T7 shot 120 125
+T7 shot 136 140
+T7 shot 150 160
+T7 shot 160 164
+T7 shot 185 193
+T7 shot 205 209
+T7 shot 248 257
+T7 shot 29 296
+T7 shot 48 312
+T7 shot 64 330
+CLEAR7 0 0
+CLEAR7 0 0
+PLAYER_TOUCHES 764
+STOP True

@@ -1,0 +1,22 @@
+// Isolated build, invoke after dev-006/init.gradle
+allprojects { afterEvaluate { p ->
+ p.tasks.named('stage004').configure {
+ inputs.file(p.file('../dev-007-r2/init.gradle'))
+ filesMatching('**/PixelSkin.java') {
+  // A glint pass and base pass may never receive the same consumer.
+  filter { l -> l.replace('type -> DISCARD','type -> new SurfaceMap.Sink()') }
+ }
+ }
+ p.sourceSets.main.java.srcDir('../dev-007-r2/java')
+ p.tasks.jar.archiveClassifier.set("experiment007r2")
+}}
+allprojects { afterEvaluate { p ->
+ p.tasks.processResources {
+ from('../dev-007-r2/probe.js')
+ from('../dev-007-r2/pose7.js')
+ doLast {
+ def file=new File(destinationDir,'META-INF/coremods.json')
+ file.text='{"lab004_move":"move.js","meterR2":"probe.js","maid7":"pose7.js"}'
+ }
+ }
+}}
