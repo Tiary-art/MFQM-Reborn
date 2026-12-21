@@ -1,0 +1,17 @@
+CLEAR7 0 false
+CLEAR7 0 false
+T7 shot 29 33
+T7 shot 48 51
+T7 shot 64 68
+T7 shot 94 100
+T7 shot 108 111
+T7 shot 120 124
+T7 shot 136 139
+T7 shot 150 159
+T7 shot 185 187
+T7 shot 205 208
+T7 shot 248 251
+T7 shot 297 299
+CLEAR7 0 false
+PLAYER_TOUCHES 764
+DIAGNOSTIC_HINTS 1
