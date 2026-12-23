@@ -2,8 +2,8 @@ package pair;
 
 import art.tiary.mfqm.client.coating.MaterialBrush;
 import art.tiary.mfqm.coating.MudContact;
-import com.google.gson.JsonParser;
 import com.mojang.blaze3d.platform.NativeImage;
+import java.io.ByteArrayInputStream;
 import java.lang.reflect.*;
 import java.nio.file.*;
 import java.util.*;
@@ -22,12 +22,19 @@ import net.minecraftforge.fml.common.Mod;
 
 @Mod.EventBusSubscriber(modid = "mfqm", value = Dist.CLIENT)
 public final class Pair {
-  static final String ID = "yes_steve_model", FOX = "wine_fox/01_taisho_maid";
+  static final String ID = "yes_steve_model";
   static final boolean ON = Boolean.getBoolean("dev007.ysm") && Boolean.getBoolean("dev004.coat");
   static boolean attempted, world, failed;
   static int events;
   static Method player, model, cap, texture, override, skin, active, data, body, skins, first;
   static State state;
+  static String rejectedKey, rejectedSkin;
+
+  static void forgetRejected() {
+    rejectedKey = null;
+    rejectedSkin = null;
+  }
+
   static String reason = "NO_EVENT";
 
   static void trace(String s) {
@@ -110,11 +117,13 @@ public final class Pair {
   @SubscribeEvent
   public static void logout(ClientPlayerNetworkEvent.LoggingOut e) {
     world = false;
+    forgetRejected();
     clear();
   }
 
   @SubscribeEvent
   public static void reload(net.minecraftforge.client.event.TextureStitchEvent.Post e) {
+    forgetRejected();
     clear();
   }
 
@@ -143,31 +152,40 @@ public final class Pair {
         return;
       }
       String image = (String) skin.invoke(client);
-      String path = key.replaceFirst("^(yes_steve_model:)?(builtin[:/])?", "");
-      if (!path.equals("default") && !path.equals(FOX)) {
-        reason =
-            "UNKNOWN_MODEL len="
-                + key.length()
-                + " default="
-                + key.contains("default")
-                + " fox01="
-                + key.contains("01_taisho_maid");
-        clear();
+      if (key.equals(rejectedKey) && Objects.equals(image, rejectedSkin)) {
+        reason = "UNSUPPORTED_PACK";
         return;
       }
-      String file = path.equals(FOX) ? "skin" : "default";
       if (state == null
           || !state.key.equals(key)
           || state.owner != mc.player
           || !state.image.equals(image)) {
-        var table = (Map<?, ?>) skins.invoke(body.invoke(data.invoke(client)));
-        if (table.size() != 2 || image == null || !image.equals(first.invoke(table, 0))) {
-          reason = "OTHER_SKIN";
-          clear();
+        clear();
+        forgetRejected();
+        try {
+          var table = (Map<?, ?>) skins.invoke(body.invoke(data.invoke(client)));
+          int index = -1;
+          if (image != null && table.size() <= 256)
+            for (int i = 0; i < table.size(); i++)
+              if (image.equals(first.invoke(table, i))) {
+                index = i;
+                break;
+              }
+          if (index < 0) throw new IllegalArgumentException();
+          var builtin =
+              ModList.get().getModFileById(ID).getFile().findResource("assets", ID, "builtin");
+          var custom =
+              Path.of(System.getProperty("dev007.modelRoot", "config/yes_steve_model/custom"));
+          state =
+              new State(
+                  key, image, index, ModelPack.load(builtin, custom, key, index, table.size()));
+        } catch (Exception | StackOverflowError bad) {
+          reason = "UNSUPPORTED_PACK";
+          rejectedKey = key;
+          rejectedSkin = image;
+          trace(reason + " " + bad.getClass().getSimpleName());
           return;
         }
-        clear();
-        state = new State(key, path, file, image);
       }
       state.update(mc);
       if (state.count > 0) {
@@ -188,31 +206,29 @@ public final class Pair {
     final ResourceLocation id;
     int count, last = -1, washed, added;
 
-    State(String key, String path, String file, String image) throws Exception {
+    int cursor;
+
+    State(String key, String image, int index, ModelPack pack) throws Exception {
       this.image = image;
       this.key = key;
-      var root =
-          ModList.get().getModFileById(ID).getFile().findResource("assets", ID, "builtin", path);
-      var geo =
-          JsonParser.parseString(Files.readString(root.resolve("models/main.json")))
-              .getAsJsonObject()
-              .getAsJsonArray("minecraft:geometry")
-              .get(0)
-              .getAsJsonObject();
-      int n = path.equals(FOX) ? 256 : 128;
-      float scale = Atlas.scaleFor(path.equals(FOX));
-      atlas = new Atlas(geo, n, scale);
-      base = new int[n * n];
-      mask = new int[n * n];
-      try (var in = Files.newInputStream(root.resolve("textures/" + file + ".png"));
-          var pic = NativeImage.read(in)) {
-        if (pic.getWidth() != n || pic.getHeight() != n) throw new IllegalStateException();
-        target = new DynamicTexture(n, n, false);
+      atlas = pack.atlas();
+      int n = pack.width(), h = pack.height();
+      base = new int[n * h];
+      mask = new int[n * h];
+      try (var pic = NativeImage.read(new ByteArrayInputStream(pack.png()))) {
+        if (pic.getWidth() != n || pic.getHeight() != h) throw new IllegalArgumentException();
+        for (int i = 0; i < base.length; i++) base[i] = pic.getPixelRGBA(i % n, i / n);
+        target = new DynamicTexture(n, h, false);
         target.getPixels().copyFrom(pic);
-        for (int i = 0; i < n * n; i++) base[i] = pic.getPixelRGBA(i % n, i / n);
       }
       id = Minecraft.getInstance().getTextureManager().register("mfqm_pair", target);
-      trace("profile=" + path + " scale=" + scale + " uv=" + atlas.points.length);
+      trace(
+          "profile=manifest skinIndex="
+              + index
+              + " scale="
+              + pack.scale()
+              + " uv="
+              + atlas.points.length);
     }
 
     String summary() {
@@ -239,9 +255,12 @@ public final class Pair {
             var cell = cells.get(pos);
             return cell == null ? -1 : cell.at(v, pos);
           };
-      int budget = 48, changed = 0, n = atlas.size;
+      int budget = Math.max(48, atlas.points.length / 250), changed = 0, n = atlas.size;
       var brushes = new HashMap<Integer, MaterialBrush>();
-      for (var q : atlas.points) {
+      int work = Math.min(40000, atlas.points.length);
+      for (int i = 0; i < work; i++) {
+        var q = atlas.points[cursor++];
+        if (cursor == atlas.points.length) cursor = 0;
         int k = q.index();
         if ((base[k] >>> 24) == 0) continue;
         int value = atlas.contact(q, probe), old = mask[k], color;
