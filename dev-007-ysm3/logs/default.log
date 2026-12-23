@@ -1,0 +1,23 @@
+[10:16:20] [modloading-worker-0/INFO] [ysm/]: Loading native lib: /dev/shm/game-s3live/ysm/cache/unstable/libysm-core-3.0-snap2-forge+mc1.20.1.so
+[10:16:39] [Render thread/ERROR] [ysm/]: Global model directory SELECT failed at null: XDG_DATA_HOME is empty or unset
+[10:16:51] [Render thread/INFO] [ysm/]: Finished builtin default model initialization targets=9 elapsedMs=5407
+[MFQM-S3] REGISTERED
+[10:17:49] [Server thread/INFO] [minecraft/MinecraftServer]: D3Slim joined the game
+[MFQM-S3] events=6 captured=0 vertices=0 dirty=0 drawn=0 washed=0 NO_BODY
+S3_TRIAL 70 mfqm:quicksand
+[MFQM-S3] events=5 captured=0 vertices=0 dirty=0 drawn=0 washed=0 NO_BODY
+[MFQM-S3] MASK 128x128
+[MFQM-S3] events=10 captured=5 vertices=9740 dirty=1787 drawn=4770 washed=0 OK
+[MFQM-S3] events=8 captured=4 vertices=7792 dirty=1789 drawn=4772 washed=0 OK
+S3_TRIAL 190 minecraft:air
+[MFQM-S3] events=10 captured=5 vertices=9740 dirty=1789 drawn=5965 washed=0 OK
+[MFQM-S3] events=10 captured=5 vertices=9740 dirty=1789 drawn=5369 washed=0 OK
+[MFQM-S3] events=16 captured=8 vertices=15584 dirty=1789 drawn=9544 washed=0 OK
+S3_TRIAL 290 minecraft:water
+[MFQM-S3] events=14 captured=7 vertices=13636 dirty=1597 drawn=7419 washed=192 OK
+[MFQM-S3] events=12 captured=6 vertices=11688 dirty=1309 drawn=5862 washed=288 OK
+[MFQM-S3] events=14 captured=7 vertices=13636 dirty=973 drawn=5361 washed=336 OK
+S3_TRIAL 430 minecraft:air
+[MFQM-S3] events=12 captured=6 vertices=11688 dirty=685 drawn=3310 washed=288 OK
+[MFQM-S3] events=10 captured=5 vertices=9740 dirty=685 drawn=1913 washed=0 OK
+[10:18:36] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved

@@ -1,0 +1,16 @@
+default.log
+events 127
+captured 58
+vertices 112984
+drawn 54285
+washed 1104
+max_dirty 1789 last_dirty 685
+vertices_per_capture [1948.0]
+fox.log
+events 147
+captured 65
+vertices 232440
+drawn 184449
+washed 1440
+max_dirty 9016 last_dirty 7576
+vertices_per_capture [3576.0]

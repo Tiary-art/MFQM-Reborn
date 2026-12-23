@@ -1,0 +1,8 @@
+[10:23:25] [Yggdrasil Key Fetcher/ERROR] [mojang/YggdrasilServicesKeyInfo]: Failed to request yggdrasil public key
+[MFQM-S3] ABSENT_OR_UNSUPPORTED
+[10:23:57] [Server thread/INFO] [minecraft/MinecraftServer]: D3Slim joined the game
+S3_TRIAL 70 mfqm:quicksand
+S3_TRIAL 190 minecraft:air
+S3_TRIAL 290 minecraft:water
+S3_TRIAL 430 minecraft:air
+[10:24:27] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
