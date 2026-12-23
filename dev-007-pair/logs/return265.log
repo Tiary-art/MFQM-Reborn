@@ -1,0 +1,18 @@
+PASS maid event references (static only)
+PASS public
+PASS duplicate MFQM rejected
+PASS snap adapter rejected
+PASS private
+PASS missing YSM rejected
+BUILD SUCCESSFUL in 59s
+9 actionable tasks: 9 executed
+com.google.gson.JsonSyntaxException: Expected name to be an item, was unknown string 'patchouli:guide_book'
+[MFQM-PAIR] absent or unsupported
+[11:31:24] [Server thread/INFO] [minecraft/PlayerList]: logged in (redacted)
+[MFQM-PAIR] events=0 status=NO_EVENT
+[MFQM-PAIR] events=0 status=NO_EVENT
+[MFQM-PAIR] events=0 status=NO_EVENT
+[MFQM-PAIR] events=0 status=NO_EVENT
+[MFQM-PAIR] events=0 status=NO_EVENT
+[11:31:54] [Render thread/INFO] [minecraft/Minecraft]: Stopping!
+[11:31:58] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
