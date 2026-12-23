@@ -200,7 +200,8 @@ public final class Pair {
               .get(0)
               .getAsJsonObject();
       int n = path.equals(FOX) ? 256 : 128;
-      atlas = new Atlas(geo, n, n == 128 ? .7f : 1);
+      float scale = Atlas.scaleFor(path.equals(FOX));
+      atlas = new Atlas(geo, n, scale);
       base = new int[n * n];
       mask = new int[n * n];
       try (var in = Files.newInputStream(root.resolve("textures/" + file + ".png"));
@@ -211,7 +212,7 @@ public final class Pair {
         for (int i = 0; i < n * n; i++) base[i] = pic.getPixelRGBA(i % n, i / n);
       }
       id = Minecraft.getInstance().getTextureManager().register("mfqm_pair", target);
-      trace("profile=" + path + " uv=" + atlas.points.length);
+      trace("profile=" + path + " scale=" + scale + " uv=" + atlas.points.length);
     }
 
     String summary() {

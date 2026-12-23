@@ -14,6 +14,19 @@ public final class Atlas {
   public int ambiguous;
   public final Map<Integer, List<Sample>> shared = new HashMap<>();
 
+  // Bind-pose calibration for the first human Wine Fox only. This is not YSM animation data.
+  static final float FOX_SCALE = .65f;
+
+  public static float scaleFor(boolean fox) {
+    if (!fox) return .7f;
+    try {
+      float scale = Float.parseFloat(System.getProperty("dev007.foxScale", Float.toString(FOX_SCALE)));
+      return scale >= .5f && scale <= 1f ? scale : FOX_SCALE;
+    } catch (NumberFormatException ignored) {
+      return FOX_SCALE;
+    }
+  }
+
   public Atlas(JsonObject geo, int size, float scale) {
     this.size = size;
     var seen = new Sample[size * size];

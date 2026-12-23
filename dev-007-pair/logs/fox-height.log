@@ -1,0 +1,10 @@
+default samples=6057 shared=693 opaqueLowUnique=492 high=3468
+both legs depth .4 mapped=492
+one side=246 simulated full water ticks=11
+legacy opaque=11514 twoSolid=8539 twoWater=8093 washableAfterTwoSolid=8093 maxY=2.7463
+simulated wash ticks=169 left=446
+calibrated opaque=11514 twoSolid=11504 twoWater=11504 washableAfterTwoSolid=11504 maxY=1.7851
+simulated wash ticks=240 left=0
+wine_fox/01_taisho_maid samples=12001 shared=2572 opaqueLowUnique=707 high=5607
+both legs depth .4 mapped=707
+one side=67 simulated full water ticks=15
