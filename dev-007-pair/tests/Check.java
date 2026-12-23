@@ -18,11 +18,22 @@ class Check {
                 .get(0)
                 .getAsJsonObject();
         boolean fox = model.contains("fox");
-        var a = new Atlas(g, fox ? 256 : 128, fox ? 1 : .7f);
+        var a = new Atlas(g, fox ? 256 : 128, Atlas.scaleFor(fox));
         var img =
             ImageIO.read(
                 z.getInputStream(
                     z.getEntry(base + "textures/" + (fox ? "skin" : "default") + ".png")));
+        if (fox) {
+          if (Atlas.scaleFor(true) != .65f) throw new AssertionError();
+          compareDepth(new Atlas(g, 256, 1), a, img);
+          for (String bad : List.of("NaN", "bad", "Infinity", "-1", "2")) {
+            System.setProperty("dev007.foxScale", bad);
+            if (Atlas.scaleFor(true) != .65f) throw new AssertionError();
+          }
+          System.setProperty("dev007.foxScale", "1");
+          if (Atlas.scaleFor(true) != 1 || Atlas.scaleFor(false) != .7f) throw new AssertionError();
+          System.clearProperty("dev007.foxScale");
+        }
         int low = 0, high = 0;
         Set<Integer> keys = new HashSet<>();
         for (var q : a.points) {
@@ -69,6 +80,47 @@ class Check {
         }
         System.out.printf("one side=%d simulated full water ticks=%d%n", single, ticks);
       }
+    }
+  }
+
+  // Wide flat bath, feet at the bottom. A top water source exposes 8/9 block.
+  static void compareDepth(Atlas old, Atlas now, java.awt.image.BufferedImage skin) {
+    if (old.points.length != now.points.length) throw new AssertionError();
+    for (Atlas a : List.of(old, now)) {
+      int total = 0, mud = 0, water = 0, both = 0;
+      double top = 0;
+      Set<Integer> bath = new LinkedHashSet<>();
+      for (var q : a.points) {
+        if ((skin.getRGB(q.index() % 256, q.index() / 256) >>> 24) == 0) continue;
+        total++;
+        top = Math.max(q.y(), top);
+        boolean dyed = a.contact(q, v -> v.y() >= 0 && v.y() < 2 ? 1 : -1) > 0;
+        boolean washed = a.contact(q, v -> v.y() >= 0 && v.y() < 1 + 8.0 / 9 ? 0 : -1) == 0;
+        if (dyed) {
+          mud++;
+          bath.add(q.index());
+        }
+        if (washed) water++;
+        if (dyed && washed) both++;
+        if (a == now && q.y() > 1 && a.contact(q, v -> v.y() < 1 ? 1 : -1) > 0)
+          throw new AssertionError("dry head marked");
+      }
+      System.out.printf(
+          "%s opaque=%d twoSolid=%d twoWater=%d washableAfterTwoSolid=%d maxY=%.4f%n",
+          a == now ? "calibrated" : "legacy", total, mud, water, both, top);
+      var washable = new ArrayDeque<Integer>();
+      for (var q : a.points)
+        if (bath.contains(q.index()) && a.contact(q, v -> v.y() >= 0 && v.y() < 1 + 8.0 / 9 ? 0 : -1) == 0)
+          washable.add(q.index());
+      int ticks = 0;
+      while (!washable.isEmpty()) {
+        ticks++;
+        for (int i = 0; i < 48 && !washable.isEmpty(); i++) bath.remove(washable.remove());
+      }
+      System.out.printf("simulated wash ticks=%d left=%d%n", ticks, bath.size());
+      if (a == now && (!bath.isEmpty() || ticks != 240)) throw new AssertionError();
+      if (a == old && mud >= total * .9) throw new AssertionError("missing reproduction");
+      if (a == now && (mud < total * .99 || both != mud)) throw new AssertionError("coverage");
     }
   }
 }
