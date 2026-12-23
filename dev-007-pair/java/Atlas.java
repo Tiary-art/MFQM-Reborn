@@ -20,7 +20,8 @@ public final class Atlas {
   public static float scaleFor(boolean fox) {
     if (!fox) return .7f;
     try {
-      float scale = Float.parseFloat(System.getProperty("dev007.foxScale", Float.toString(FOX_SCALE)));
+      float scale =
+          Float.parseFloat(System.getProperty("dev007.foxScale", Float.toString(FOX_SCALE)));
       return scale >= .5f && scale <= 1f ? scale : FOX_SCALE;
     } catch (NumberFormatException ignored) {
       return FOX_SCALE;
@@ -28,15 +29,29 @@ public final class Atlas {
   }
 
   public Atlas(JsonObject geo, int size, float scale) {
+    this(geo, size, size, scale, scale);
+  }
+
+  public Atlas(JsonObject geo, int size, int heightPixels, float horizontal, float vertical) {
     this.size = size;
-    var seen = new Sample[size * size];
+    var desc = geo.getAsJsonObject("description");
+    float us = (float) size / desc.get("texture_width").getAsInt();
+    float vs = (float) heightPixels / desc.get("texture_height").getAsInt();
+    if (!(us > 0 && vs > 0 && us <= 64 && vs <= 64)) throw new IllegalArgumentException();
+    int budget = 650000;
+    var list = geo.getAsJsonArray("bones");
+    if (list.size() > 4096) throw new IllegalArgumentException();
+    boolean bodyOnly = false;
+    for (var e : list)
+      if (e.getAsJsonObject().get("name").getAsString().equals("AllBody")) bodyOnly = true;
+    var seen = new Sample[size * heightPixels];
     boolean[] conflict = new boolean[seen.length];
     Map<String, Matrix4f> bones = new HashMap<>();
     for (var e : geo.getAsJsonArray("bones")) {
       var b = e.getAsJsonObject();
       String name = b.get("name").getAsString();
       var parent = b.has("parent") ? bones.get(b.get("parent").getAsString()) : null;
-      if (parent == null && !name.equals("AllBody")) continue;
+      if (parent == null && (bodyOnly ? !name.equals("AllBody") : b.has("parent"))) continue;
       if (name.contains("Locator") || name.equals("Elytra")) continue;
       var mat = rotate(parent == null ? new Matrix4f() : new Matrix4f(parent), b);
       bones.put(name, mat);
@@ -95,14 +110,20 @@ public final class Atlas {
               }
             }
           }
+          u *= us;
+          w *= us;
+          v *= vs;
+          h *= vs;
+          if (w == 0 || h == 0) continue;
           for (int j = Math.max(0, (int) Math.min(v, v + h));
-              j < Math.min(size, Math.max(v, v + h));
+              j < Math.min(heightPixels, Math.max(v, v + h));
               j++)
             for (int i = Math.max(0, (int) Math.min(u, u + w));
                 i < Math.min(size, Math.max(u, u + w));
                 i++) {
               float a = (i + .5f - u) / w, t = (j + .5f - v) / h;
               if (!(a >= 0 && a < 1 && t >= 0 && t < 1)) continue;
+              if (--budget < 0) throw new IllegalArgumentException();
               Vector3f q =
                   switch (face) {
                     case "north" -> new Vector3f(1 - a, 1 - t, 0);
@@ -117,7 +138,7 @@ public final class Atlas {
                   .add(o)
                   .sub(inflate, inflate, inflate);
               m.transformPosition(q);
-              q.mul(scale / 16);
+              q.mul(horizontal / 16, vertical / 16, horizontal / 16);
               int k = j * size + i;
               var old = seen[k];
               var point = new Sample(k, q.x, q.y, q.z);

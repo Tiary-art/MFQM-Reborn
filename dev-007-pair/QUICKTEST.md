@@ -1,20 +1,18 @@
-# 两款 YSM 玩家模型 · Windows 短测
+# YSM 2.6.5 通用玩家污渍 · Windows 短测
 
-酒狐采样高度修正实验版，尚未完成 Windows 实机验收。仅临时单人世界，不开放局域网。备份实例并移走其他 MFQM。使用 Java 17、MC 1.20.1、Forge 47.2.0、YSM 2.6.5 Forge，安装本目录的 mfqm-dev007-pair-public.jar（或私有版，二选一）。先关闭光影和额外渲染插件。无需女仆模组。
+在临时单人世界使用 Java 17、Minecraft 1.20.1、Forge 47.2.0。只留一份 MFQM，换成本目录新构建的 mfqm-dev007-pair-public.jar 或私有包。装 YSM 2.6.5 Forge，不混装 3.0。先关闭光影。不开放局域网。
 
-保留已用的其他实验参数，下面各项只留一份，重启游戏。
+沿用物理参数，下面各项只保留一份并重启。
 
 ```
--Ddev004.coat=true -Ddev007.ysm=true -Ddev007.ysmTrace=true
+-Ddev004.coat=true -Ddev007.ysm=true -Ddev007.ysmTrace=true -Ddev007.maid=true -Ddev007.skins=true
 ```
 
-1. 在 YSM 模型选择界面选内置 Default 默认模型、第一张皮肤。不要选 Alex 或 Steve。关闭菜单，F5 第三人称，站立走入普通流沙，先一只脚再两只脚，停留 5 秒。
-2. 到干地走动、转身，再进水保持双腿浸没。观察离开后是否保留，入水是否逐步消退。
-3. 换酒狐分组第一款 Wine Fox（01_taisho_maid，大正女仆造型），同样选首张皮肤，保持人形，双腿一起陷入，重复离开和清洗。酒狐左右腿共享贴图，单腿不染属于已知限制。切换模型会清空适配器污渍。
+1. F5 第三人称，关闭界面。任选之前不支持的内置模型或第二张皮肤，在宽池浅陷、全浸、离开转身、入水清洗。建议先试默认模型第二张皮肤。高密度模型停留几秒，清洗时保持第三人称直到洗净。
+2. 有普通明文自定义模型时，按 YSM 正常安装并选用，重复上一步。没有则跳过。切换模型或皮肤后应清空旧污渍。酒狐第一款人形仍默认 0.65。
+3. 需要反馈时仅提供模型类型、皮肤序号、截图及 logs/latest.log 里含 [MFQM-PAIR] 的行。skinIndex 从 0 开始，SUBMITTED 为已提交，UNSUPPORTED_PACK 为无法匹配或解析，NO_EVENT 为未收到有效事件。无需提供原模型。
 
-本次只需测酒狐。保持默认大小，第三人称站立，脚落池底，先在宽至少 3 格、深两格的流沙池中心停留，再离开检查头脸和耳朵。用两层水源的宽池浸没，脚贴底，保持第三人称约 15 秒再检查。只有角色在世界中被渲染时才采样，切菜单或第一人称会暂停。原有参数可直接沿用。日志应出现 profile=wine_fox/01_taisho_maid scale=0.65。若调整过模型大小，可用 -Ddev007.foxScale=0.65 调整采样比例，重启生效，范围 0.5 至 1.0，1.0 为旧行为。比例越小，同一深度覆盖越多。不要同时装旧包。
-
-失败时只需发 logs/latest.log 中含 [MFQM-PAIR] 的行及一张双腿离开后的截图。不必重复跑诊断器。registered 表示已监听，profile 表示模型匹配，SUBMITTED 表示已提交材质，不能证明屏幕已显示。dirty 是当前污渍像素，added 和 washed 是当前模型累计着色和洗去数。NO_EVENT 表示当前窗口无有效事件，UNKNOWN_MODEL、OTHER_SKIN、OTHER_OVERRIDE、INACTIVE 表示保留原绘制，disabled 表示异常停用。没有独立 R2.1 日志。
+外置模型默认查找实例的 config/yes_steve_model/custom。若安装在其他目录，可添加 JVM 参数 -Ddev007.modelRoot=D:\Models 指向包含各模型文件夹或 ZIP 的父目录。只使用可信模型，勿指向整个磁盘。模型键与相对路径需一致，新增或改包后重启。未支持加密包、在线专用包和没有 ysm.json 的旧格式。详见 [通用加载规则](GENERAL.md)。
 
 如需同时回归原有女仆路径，另装车万女仆 1.5.3，沿用 -Ddev007.maid=true -Ddev007.skins=true。此次不适配 YSM 女仆。回退时移走本包，换回原 MFQM 并恢复旧参数。仅停用新适配可改 -Ddev007.ysm=false 后重启。
 

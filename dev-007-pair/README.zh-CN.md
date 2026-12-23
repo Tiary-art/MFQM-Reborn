@@ -1,4 +1,6 @@
-# DEV-007 Pair · 两款内置模型专用污渍实验
+# DEV-007 Pair · YSM 2.6.5 通用玩家污渍实验
+
+**当前版本见 [通用加载规则和验证](GENERAL.md)**。下文保留双模型版本的历史依据，原来的首皮肤限制不再适用。
 
 [Windows 短测](QUICKTEST.md) · [公开包](mfqm-dev007-pair-public.jar) · [清单](SHA256SUMS)
 
