@@ -8,9 +8,9 @@
 -Ddev004.coat=true -Ddev007.ysm=true -Ddev007.ysmTrace=true -Ddev007.maid=true -Ddev007.skins=true
 ```
 
-1. F5 第三人称，关闭界面。任选之前不支持的内置模型或第二张皮肤，在宽池浅陷、全浸、离开转身、入水清洗。建议先试默认模型第二张皮肤。高密度模型停留几秒，清洗时保持第三人称直到洗净。
-2. 有普通明文自定义模型时，按 YSM 正常安装并选用，重复上一步。没有则跳过。切换模型或皮肤后应清空旧污渍。酒狐第一款人形仍默认 0.65。
-3. 需要反馈时仅提供模型类型、皮肤序号、截图及 logs/latest.log 里含 [MFQM-PAIR] 的行。skinIndex 从 0 开始，SUBMITTED 为已提交，UNSUPPORTED_PACK 为无法匹配或解析，NO_EVENT 为未收到有效事件。无需提供原模型。
+**本次只需一次短测**。选 YSM 内置 Alex，关菜单，F5 第三人称走进两格深的普通流沙池中央，停 5 秒再出来，等 3 秒后退出。无需安装女仆或切换其他模型。只回传本次实例的 logs/mfqm-pair.log。每次开启诊断启动时都会覆盖该文件，重开游戏前先保存。
+
+若文件不存在，查 logs/latest.log 中 [MFQM-PAIR] build=pair45 的一行。确认 trace、coat、ysm、installed、supported 各开关。没有这行时，先核对实际实例与 JAR 版本。旧 #44 的标准输出可能仅在启动器控制台可见。详见 [诊断说明](TRACE.md)。
 
 外置模型默认查找实例的 config/yes_steve_model/custom。若安装在其他目录，可添加 JVM 参数 -Ddev007.modelRoot=D:\Models 指向包含各模型文件夹或 ZIP 的父目录。只使用可信模型，勿指向整个磁盘。模型键与相对路径需一致，新增或改包后重启。未支持加密包、在线专用包和没有 ysm.json 的旧格式。详见 [通用加载规则](GENERAL.md)。
 

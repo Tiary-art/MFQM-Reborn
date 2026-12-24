@@ -25,7 +25,13 @@ public final class Pair {
   static final String ID = "yes_steve_model";
   static final boolean ON = Boolean.getBoolean("dev007.ysm") && Boolean.getBoolean("dev004.coat");
   static boolean attempted, world, failed;
-  static int events;
+  static int events, callbacks, vanillaFrames, submitted, nearby, hits, water, samples, window;
+  static final boolean TRACE = Boolean.getBoolean("dev007.ysmTrace");
+  static final org.slf4j.Logger LOG = com.mojang.logging.LogUtils.getLogger();
+  static boolean fileFailed;
+  static int records;
+  static final Path REPORT = Path.of("logs", "mfqm-pair.log");
+  static String stage = "INIT";
   static Method player, model, cap, texture, override, skin, active, data, body, skins, first;
   static State state;
   static String rejectedKey, rejectedSkin;
@@ -38,7 +44,52 @@ public final class Pair {
   static String reason = "NO_EVENT";
 
   static void trace(String s) {
-    if (Boolean.getBoolean("dev007.ysmTrace")) System.out.println("[MFQM-PAIR] " + s);
+    if (!TRACE || records >= 1500) return;
+    LOG.info("[MFQM-PAIR] {}", s);
+    if (fileFailed) return;
+    try {
+      Files.createDirectories(REPORT.getParent());
+      Files.writeString(
+          REPORT,
+          s + System.lineSeparator(),
+          StandardOpenOption.CREATE,
+          records++ == 0 ? StandardOpenOption.TRUNCATE_EXISTING : StandardOpenOption.APPEND);
+    } catch (Exception failure) {
+      fileFailed = true;
+      LOG.warn("[MFQM-PAIR] file output unavailable, use latest.log");
+    }
+  }
+
+  static void report() {
+    var mc = Minecraft.getInstance();
+    trace(
+        "callbacks="
+            + callbacks
+            + " events="
+            + events
+            + " vanillaPost="
+            + vanillaFrames
+            + " local="
+            + dev004.Motion.local()
+            + " view="
+            + mc.options.getCameraType()
+            + " gui="
+            + (mc.screen != null)
+            + " status="
+            + reason
+            + " nearbyTicks="
+            + nearby
+            + " samples="
+            + samples
+            + " hits="
+            + hits
+            + " water="
+            + water
+            + " submitted="
+            + submitted
+            + (state == null ? "" : " " + state.summary()));
+    callbacks = events = vanillaFrames = nearby = samples = hits = water = submitted = window = 0;
+    reason = "NO_EVENT";
   }
 
   @SubscribeEvent
@@ -49,11 +100,29 @@ public final class Pair {
 
   @SubscribeEvent
   public static void tick(TickEvent.ClientTickEvent e) {
-    if (!ON || failed || e.phase != TickEvent.Phase.END) return;
+    if (failed || e.phase != TickEvent.Phase.END) return;
     var mc = Minecraft.getInstance();
     if (!attempted) {
       attempted = true;
       var c = ModList.get().getModContainerById(ID);
+      String info =
+          "build=pair45 coat="
+              + Boolean.getBoolean("dev004.coat")
+              + " ysm="
+              + Boolean.getBoolean("dev007.ysm")
+              + " trace="
+              + TRACE
+              + " installed="
+              + c.isPresent()
+              + " supported="
+              + c.map(v -> v.getModInfo().getVersion().toString().equals("2.6.5-forge+mc1.20.1"))
+                  .orElse(false);
+      if (TRACE) trace(info + " file=logs/mfqm-pair.log");
+      else LOG.info("[MFQM-PAIR] {}", info);
+      if (!ON) {
+        trace("OFF");
+        return;
+      }
       if (c.isEmpty()
           || !c.get().getModInfo().getVersion().toString().equals("2.6.5-forge+mc1.20.1")) {
         trace("absent or unsupported");
@@ -68,13 +137,9 @@ public final class Pair {
         disable(x);
       }
     }
+    if (!ON) return;
     if (state != null && (mc.player != state.owner || !dev004.Motion.local())) clear();
-    if (mc.player != null && mc.player.tickCount % 100 == 0) {
-      trace(
-          "events=" + events + " status=" + reason + (state == null ? "" : " " + state.summary()));
-      events = 0;
-      reason = "NO_EVENT";
-    }
+    if (TRACE && mc.player != null && !mc.isPaused() && ++window >= 60) report();
   }
 
   static <T extends Event> void install(Class<T> type) throws Exception {
@@ -108,6 +173,7 @@ public final class Pair {
 
   @SubscribeEvent
   public static void vanilla(RenderPlayerEvent.Post e) {
+    if (TRACE && world && e.getEntity() == Minecraft.getInstance().player) vanillaFrames++;
     if (world
         && state != null
         && e.getEntity() == state.owner
@@ -116,6 +182,7 @@ public final class Pair {
 
   @SubscribeEvent
   public static void logout(ClientPlayerNetworkEvent.LoggingOut e) {
+    if (TRACE && window > 0) report();
     world = false;
     forgetRejected();
     clear();
@@ -128,6 +195,7 @@ public final class Pair {
   }
 
   static void render(Event e) {
+    callbacks++;
     var mc = Minecraft.getInstance();
     if (failed
         || !world
@@ -163,6 +231,7 @@ public final class Pair {
         clear();
         forgetRejected();
         try {
+          stage = "SKIN_TABLE";
           var table = (Map<?, ?>) skins.invoke(body.invoke(data.invoke(client)));
           int index = -1;
           if (image != null && table.size() <= 256)
@@ -171,25 +240,36 @@ public final class Pair {
                 index = i;
                 break;
               }
+          stage = "SKIN_INDEX_" + table.size();
           if (index < 0) throw new IllegalArgumentException();
+          stage = "BUILTIN_ROOT";
           var builtin =
               ModList.get().getModFileById(ID).getFile().findResource("assets", ID, "builtin");
           var custom =
               Path.of(System.getProperty("dev007.modelRoot", "config/yes_steve_model/custom"));
-          state =
-              new State(
-                  key, image, index, ModelPack.load(builtin, custom, key, index, table.size()));
+          stage = "PACK";
+          var pack = ModelPack.load(builtin, custom, key, index, table.size());
+          stage = "TEXTURE";
+          state = new State(key, image, index, pack);
         } catch (Exception | StackOverflowError bad) {
           reason = "UNSUPPORTED_PACK";
           rejectedKey = key;
           rejectedSkin = image;
-          trace(reason + " " + bad.getClass().getSimpleName());
+          int line =
+              Arrays.stream(bad.getStackTrace())
+                  .filter(t -> t.getClassName().equals("pair.ModelPack"))
+                  .mapToInt(StackTraceElement::getLineNumber)
+                  .findFirst()
+                  .orElse(-1);
+          trace(
+              reason + " stage=" + stage + " line=" + line + " " + bad.getClass().getSimpleName());
           return;
         }
       }
       state.update(mc);
       if (state.count > 0) {
         override.invoke(e, state.id);
+        submitted++;
         reason = "SUBMITTED";
       } else reason = "CLEAN";
     } catch (Exception | LinkageError ex) {
@@ -246,6 +326,7 @@ public final class Pair {
         if (c != null && c.permits(p.getEyeY(), pos)) cells.put(pos.immutable(), c);
       }
       if (cells.isEmpty()) return;
+      if (TRACE && cells.values().stream().anyMatch(c -> c.kind() == MudContact.MUD)) nearby++;
       double yaw = Math.toRadians(p.yBodyRot), cs = Math.cos(yaw), sn = Math.sin(yaw);
       var origin = p.position();
       java.util.function.ToIntFunction<Atlas.Sample> probe =
@@ -264,6 +345,11 @@ public final class Pair {
         int k = q.index();
         if ((base[k] >>> 24) == 0) continue;
         int value = atlas.contact(q, probe), old = mask[k], color;
+        if (TRACE) {
+          samples++;
+          if (value > 0) hits++;
+          else if (value == 0) water++;
+        }
         if (value > 0 && (old == 0 || old >>> 11 != value >>> 11)) {
           int pixel = (value & 2047) - 1;
           var brush = brushes.computeIfAbsent(value >>> 11, v -> MaterialBrush.resolve(value, p));
