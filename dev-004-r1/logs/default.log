@@ -1,0 +1,40 @@
+> Task :clean
+> Task :compileJava
+> Task :processResources
+> Task :classes
+> Task :jar
+> Task :downloadMcpConfig
+> Task :extractSrg
+> Task :createMcpToSrg
+> Task :reobfJar
+> Task :jarJar SKIPPED
+> Task :compileR2aFixtureJava
+> Task :processR2aFixtureResources
+> Task :r2aFixtureClasses
+> Task :r2aFixtureJar
+> Task :compileTestJava
+> Task :processTestResources
+> Task :testClasses
+> Task :test
+> Task :reobfJarJar SKIPPED
+> Task :reobfR2aFixtureJar
+> Task :assemble
+> Task :check
+> Task :build
+> Task :createSrgToMcp
+> Task :downloadMCMeta
+> Task :downloadAssets UP-TO-DATE
+> Task :extractNatives
+> Task :makeSrcDirs
+> Task :prepareRuns
+> Task :prepareRunGameTestServer
+> Task :prepareRunGameTestServerCompile
+> Task :runGameTestServer
+[12:32:43] [Server thread/INFO] [minecraft/GameTestServer]: All 62 required tests passed :)
+BUILD SUCCESSFUL in 9m 34s
+{"status": "VERIFIED_ORIGINAL_BYTES_AND_REFERENCES", "files": 377, "original_jar_unchanged": true}
+8 production suites 53 tests
+9e16a457b0a629e61ac674ad7e3ab3898558ad086bcaf6eccb176d84ffa25295 159 class entries 0 PNG
+9e16a457b0a629e61ac674ad7e3ab3898558ad086bcaf6eccb176d84ffa25295 159 class entries 0 PNG
+429383a6a34e55c7ddc1c44db39cc1b306b824a943c11509b8bc34861fdc081c 159 class entries 136 PNG
+PASS public/private/restored class bytes identical; tracked production trees unchanged

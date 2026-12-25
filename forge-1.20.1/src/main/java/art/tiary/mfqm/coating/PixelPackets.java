@@ -15,16 +15,16 @@ import net.minecraftforge.network.simple.SimpleChannel;
 
 @Mod.EventBusSubscriber(modid = "mfqm")
 public final class PixelPackets {
-  private static final String KEY = "mfqmPixelCoatingV1";
+  private static final String KEY = CoatingSave.KEY;
   public static final SimpleChannel CHANNEL =
       NetworkRegistry.newSimpleChannel(
           new ResourceLocation("mfqm", "pixel_coating"),
-          () -> "1",
+          () -> "2",
           PixelPackets::compatible,
           PixelPackets::compatible);
 
   private static boolean compatible(String v) {
-    return v.equals("1")
+    return v.equals("2")
         || NetworkRegistry.ABSENT.version().equals(v)
         || NetworkRegistry.ACCEPTVANILLA.equals(v);
   }
@@ -53,6 +53,20 @@ public final class PixelPackets {
 
   private static final Map<ServerPlayer, Integer> last = new WeakHashMap<>();
   private static final Map<ServerPlayer, Set<ServerPlayer>> tracking = new WeakHashMap<>();
+
+  @SubscribeEvent
+  public static void started(net.minecraftforge.event.server.ServerStartedEvent e) {
+    var all = CoatingPalette.entries();
+    var fallback =
+        all.stream().filter(CoatingPalette.Spec::fallback).map(s -> s.id().toString()).toList();
+    art.tiary.mfqm.MfqmReborn.LOGGER.info(
+        "Pixel coating V2: {} families, {} direct conditional calls; user fallback enabled={}"
+            + " list={}",
+        all.size(),
+        all.size() - fallback.size(),
+        SinkConfig.includeUnconfirmed(),
+        fallback);
+  }
 
   public static void register() {
     CHANNEL.registerMessage(
@@ -103,7 +117,7 @@ public final class PixelPackets {
   }
 
   private static int[] read(ServerPlayer p, boolean slim) {
-    var tag = p.getPersistentData().getCompound(KEY);
+    var tag = CoatingSave.migrate(p.getPersistentData());
     int[] data = tag.getIntArray(slim ? "slim" : "classic");
     return data.length == MudContact.SIZE ? data : new int[MudContact.SIZE];
   }
@@ -130,11 +144,11 @@ public final class PixelPackets {
           || !bounds.contains(t.point())) continue;
       seen.set(t.index);
       var cell = cells.computeIfAbsent(t.pos, pos -> MudContact.cell(owner.level(), pos));
-      if (cell == null) continue;
+      if (cell == null || !cell.permits(owner.getEyeY(), t.pos)) continue;
       int value = cell.at(t.point(), t.pos);
       if (value < 0 || data[t.index] == value || value > 0 && data[t.index] != 0) continue;
       data[t.index] = value;
-      delta.add(t.index << 12 | value);
+      delta.add(t.index << 20 | value);
     }
     if (delta.isEmpty()) return;
     var tag = owner.getPersistentData().getCompound(KEY);
@@ -155,7 +169,7 @@ public final class PixelPackets {
     for (boolean slim : new boolean[] {false, true}) {
       int[] values = read(owner, slim);
       var packed = new ArrayList<Integer>();
-      for (int i = 0; i < values.length; i++) if (values[i] != 0) packed.add(i << 12 | values[i]);
+      for (int i = 0; i < values.length; i++) if (values[i] != 0) packed.add(i << 20 | values[i]);
       send(
           viewer,
           new Update(
@@ -203,6 +217,10 @@ public final class PixelPackets {
   @SubscribeEvent
   public static void clone(PlayerEvent.Clone e) {
     var old = e.getOriginal().getPersistentData();
+    if (old.contains("mfqmPixelCoatingV1"))
+      e.getEntity()
+          .getPersistentData()
+          .put("mfqmPixelCoatingV1", old.getCompound("mfqmPixelCoatingV1").copy());
     if (old.contains(KEY)) e.getEntity().getPersistentData().put(KEY, old.getCompound(KEY).copy());
   }
 }

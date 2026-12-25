@@ -1,23 +1,41 @@
 package art.tiary.mfqm.coating;
 
-import art.tiary.mfqm.physics.MudBlock;
+import art.tiary.mfqm.physics.SinkingMedium;
 import net.minecraft.core.*;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.phys.Vec3;
 
-/** 0 clean; 1..1536 = material slot zero (mud), face ordinal and two 4-bit material coordinates. */
+/** Occupied material volume and world-projected first-contact sample. */
 public final class MudContact {
   public static final int SIZE = 64 * 64;
   public static final int NO_CONTACT = -1;
   public static final int MUD = 1, WATER = 2;
 
-  public record Cell(int kind, double height) {
+  public record Cell(int kind, double height, int stateKey, double floor) {
+    public Cell(int kind, double height, int stateKey) {
+      this(kind, height, stateKey, 0);
+    }
+
+    public Cell(int kind, double height) {
+      this(kind, height, 0);
+    }
+
+    /**
+     * Positive legacy coverage level requires eyeY-blockY < 2.4. Preserve the accepted mud P0
+     * contact rule.
+     */
+    public boolean permits(double eyeY, BlockPos pos) {
+      if (kind == WATER) return true;
+      var spec = CoatingPalette.spec(stateKey);
+      return spec.slot() == 0 || spec.fallback() || eyeY - pos.getY() < 2.4;
+    }
+
     public int at(Vec3 point, BlockPos pos) {
       double x = point.x - pos.getX(), y = point.y - pos.getY(), z = point.z - pos.getZ();
-      if (y < 0 || y >= height || x < 0 || x >= 1 || z < 0 || z >= 1) return NO_CONTACT;
+      if (y < floor || y >= height || x < 0 || x >= 1 || z < 0 || z >= 1) return NO_CONTACT;
       if (kind == WATER) return 0;
-      double[] distances = {y, height - y, z, 1 - z, x, 1 - x};
+      double[] distances = {y - floor, height - y, z, 1 - z, x, 1 - x};
       int face = 1;
       for (int i = 0; i < 6; i++) if (distances[i] < distances[face]) face = i;
       double u =
@@ -33,7 +51,7 @@ public final class MudContact {
             case 1 -> z;
             default -> 1 - y;
           };
-      return 1 + face * 256 + bin(v) * 16 + bin(u);
+      return (stateKey << 11) | (1 + face * 256 + bin(v) * 16 + bin(u));
     }
   }
 
@@ -63,8 +81,31 @@ public final class MudContact {
   public static Cell cell(Level level, BlockPos pos) {
     if (!level.hasChunkAt(pos)) return null;
     var state = level.getBlockState(pos);
-    if (state.getBlock() instanceof MudBlock mud)
-      return new Cell(MUD, mud.surfaceHeight(state, level, pos));
+    // The modern moss represents metadata 0: its body hangs 0.8 blocks below its anchor.
+    // An actual material or structure in that lower cell takes precedence.
+    if (state.isAir()) {
+      var anchor = level.getBlockState(pos.above());
+      if (anchor.is(art.tiary.mfqm.registry.ModBlocks.LEGACY.get("tangle_root_moss").get())
+          && art.tiary.mfqm.physics.SinkConfig.includeUnconfirmed())
+        return new Cell(MUD, 1, CoatingPalette.forState(anchor).key(anchor), .2);
+      return null;
+    }
+    if (state.getBlock() instanceof SinkingMedium medium) {
+      var spec = CoatingPalette.forState(state);
+      if (spec == null
+          || (spec.fallback() && !art.tiary.mfqm.physics.SinkConfig.includeUnconfirmed()))
+        return null;
+      if (spec.id().getPath().equals("tangle_root_moss")) return null;
+      double height;
+      if (spec.fluid()) height = state.getFluidState().getHeight(level, pos);
+      else if (spec.id().getPath().equals("dense_webbing"))
+        height = level.getBlockState(pos.above()).is(state.getBlock()) ? 1 : .8;
+      else if (spec.id().getPath().equals("soft_quicksand")
+          || spec.id().getPath().equals("quicksand")
+          || spec.id().getPath().equals("mud")) height = medium.surfaceHeight(state, level, pos);
+      else height = spec.catalogHeight();
+      return new Cell(MUD, height, spec.key(state));
+    }
     var fluid = state.getFluidState();
     return state.is(Blocks.WATER) ? new Cell(WATER, fluid.getHeight(level, pos)) : null;
   }

@@ -1,0 +1,149 @@
+[12:56:43] [main/INFO] [LaunchWrapper]: Loading tweak class name cpw.mods.fml.common.launcher.FMLServerTweaker
+[12:56:43] [main/INFO] [LaunchWrapper]: Using primary tweak class name cpw.mods.fml.common.launcher.FMLServerTweaker
+[12:56:43] [main/INFO] [LaunchWrapper]: Calling tweak class cpw.mods.fml.common.launcher.FMLServerTweaker
+[12:56:43] [main/INFO] [FML]: Forge Mod Loader version 7.99.40.1614 for Minecraft 1.7.10 loading
+[12:56:43] [main/INFO] [FML]: Java is OpenJDK 64-Bit Server VM, version 1.8.0_514, running on Linux:amd64:6.18.64, installed at /workspace/tools/jdk8u514-b01-jre
+[12:56:44] [main/INFO] [LaunchWrapper]: Loading tweak class name cpw.mods.fml.common.launcher.FMLInjectionAndSortingTweaker
+[12:56:44] [main/INFO] [LaunchWrapper]: Loading tweak class name cpw.mods.fml.common.launcher.FMLDeobfTweaker
+[12:56:44] [main/INFO] [LaunchWrapper]: Calling tweak class cpw.mods.fml.common.launcher.FMLInjectionAndSortingTweaker
+[12:56:44] [main/INFO] [LaunchWrapper]: Calling tweak class cpw.mods.fml.common.launcher.FMLInjectionAndSortingTweaker
+[12:56:44] [main/INFO] [LaunchWrapper]: Calling tweak class cpw.mods.fml.relauncher.CoreModManager$FMLPluginWrapper
+[12:56:45] [main/ERROR] [FML]: FML appears to be missing any signature data. This is not a good thing
+[12:56:45] [main/INFO] [LaunchWrapper]: Calling tweak class cpw.mods.fml.relauncher.CoreModManager$FMLPluginWrapper
+[12:56:45] [main/INFO] [LaunchWrapper]: Calling tweak class cpw.mods.fml.common.launcher.FMLDeobfTweaker
+[12:56:45] [main/INFO] [LaunchWrapper]: Loading tweak class name cpw.mods.fml.common.launcher.TerminalTweaker
+[12:56:45] [main/INFO] [LaunchWrapper]: Calling tweak class cpw.mods.fml.common.launcher.TerminalTweaker
+[12:56:45] [main/INFO] [LaunchWrapper]: Launching wrapped minecraft {net.minecraft.server.MinecraftServer}
+[12:56:47] [Server thread/INFO]: Starting minecraft server version 1.7.10
+[12:56:47] [Server thread/INFO] [MinecraftForge]: Attempting early MinecraftForge initialization
+[12:56:47] [Server thread/INFO] [FML]: MinecraftForge v10.13.4.1614 Initialized
+[12:56:47] [Server thread/INFO] [FML]: Replaced 183 ore recipies
+[12:56:47] [Server thread/INFO] [MinecraftForge]: Completed early MinecraftForge initialization
+[12:56:48] [Server thread/INFO] [FML]: Found 0 mods from the command line. Injecting into mod discoverer
+[12:56:48] [Server thread/INFO] [FML]: Searching /tmp/orab-wyuyc5v7/mods for mods
+[12:56:52] [Server thread/INFO] [FML]: Forge Mod Loader has identified 5 mods to load
+[12:56:52] [Server thread/INFO] [FML]: Attempting connection with missing mods [mcp, FML, Forge, MFQM, oraphysics] at CLIENT
+[12:56:52] [Server thread/INFO] [FML]: Attempting connection with missing mods [mcp, FML, Forge, MFQM, oraphysics] at SERVER
+[12:56:53] [Server thread/INFO] [FML]: Processing ObjectHolder annotations
+[12:56:53] [Server thread/INFO] [FML]: Found 341 ObjectHolder annotations
+[12:56:53] [Server thread/INFO] [FML]: Identifying ItemStackHolder annotations
+[12:56:53] [Server thread/INFO] [FML]: Found 0 ItemStackHolder annotations
+[12:56:53] [Server thread/INFO] [FML]: Configured a dormant chunk cache size of 0
+[12:56:53] [Server thread/INFO] [STDOUT]: [MoreFunQuicksandMod.main.MFQM:preInit:903]: (MFQM)BiomesOPlenty not found
+[12:56:53] [Server thread/INFO] [FML]: Applying holder lookups
+[12:56:53] [Server thread/INFO] [FML]: Holder lookups applied
+[12:56:53] [Server thread/INFO] [FML]: Injecting itemstacks
+[12:56:53] [Server thread/INFO] [FML]: Itemstack injection complete
+[12:56:53] [Server thread/INFO]: Loading properties
+[12:56:53] [Server thread/INFO]: Default game type: SURVIVAL
+[12:56:53] [Server thread/INFO]: Generating keypair
+[12:56:53] [Server thread/INFO]: Starting Minecraft server on 127.0.0.1:0
+[12:56:53] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[12:56:53] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[12:56:53] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[12:56:53] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[12:56:53] [Server thread/INFO] [FML]: Injecting itemstacks
+[12:56:53] [Server thread/INFO] [FML]: Itemstack injection complete
+[12:56:53] [Server thread/INFO] [STDOUT]: [MoreFunQuicksandMod.main.MFQM:postInit:2186]: (MFQM)Fertilizer not founded
+[12:56:53] [Server thread/INFO] [STDOUT]: [MoreFunQuicksandMod.main.MFQM:postInit:2431]: (MFQM)Customizning water color for swamps...
+[12:56:53] [Server thread/INFO] [STDOUT]: [MoreFunQuicksandMod.main.MFQM:postInit:2500]: (MFQM)Init complete
+[12:56:53] [Server thread/INFO] [STDOUT]: [MoreFunQuicksandMod.main.MFQM:Init:1800]: (MFQM)Registered World Generation!
+[12:56:53] [Server thread/INFO] [FML]: Forge Mod Loader has successfully loaded 5 mods
+[12:56:53] [Server thread/WARN]: Failed to load user banlist: 
+java.io.FileNotFoundException: banned-players.json (No such file or directory)
+	at java.io.FileInputStream.open0(Native Method) ~[?:1.8.0_514]
+	at java.io.FileInputStream.open(FileInputStream.java:195) ~[?:1.8.0_514]
+	at java.io.FileInputStream.<init>(FileInputStream.java:138) ~[?:1.8.0_514]
+	at com.google.common.io.Files.newReader(Files.java:86) ~[minecraft_server.1.7.10.jar:?]
+	at net.minecraft.server.management.UserList.func_152679_g(SourceFile:124) ~[om.class:?]
+	at net.minecraft.server.dedicated.DedicatedPlayerList.func_152620_y(SourceFile:99) [ls.class:?]
+	at net.minecraft.server.dedicated.DedicatedPlayerList.<init>(SourceFile:25) [ls.class:?]
+	at net.minecraft.server.dedicated.DedicatedServer.func_71197_b(DedicatedServer.java:211) [lt.class:?]
+	at net.minecraft.server.MinecraftServer.run(MinecraftServer.java:387) [MinecraftServer.class:?]
+	at net.minecraft.server.MinecraftServer$2.run(MinecraftServer.java:685) [li.class:?]
+[12:56:53] [Server thread/WARN]: Failed to load ip banlist: 
+java.io.FileNotFoundException: banned-ips.json (No such file or directory)
+	at java.io.FileInputStream.open0(Native Method) ~[?:1.8.0_514]
+	at java.io.FileInputStream.open(FileInputStream.java:195) ~[?:1.8.0_514]
+	at java.io.FileInputStream.<init>(FileInputStream.java:138) ~[?:1.8.0_514]
+	at com.google.common.io.Files.newReader(Files.java:86) ~[minecraft_server.1.7.10.jar:?]
+	at net.minecraft.server.management.UserList.func_152679_g(SourceFile:124) ~[om.class:?]
+	at net.minecraft.server.dedicated.DedicatedPlayerList.func_152619_x(SourceFile:91) [ls.class:?]
+	at net.minecraft.server.dedicated.DedicatedPlayerList.<init>(SourceFile:27) [ls.class:?]
+	at net.minecraft.server.dedicated.DedicatedServer.func_71197_b(DedicatedServer.java:211) [lt.class:?]
+	at net.minecraft.server.MinecraftServer.run(MinecraftServer.java:387) [MinecraftServer.class:?]
+	at net.minecraft.server.MinecraftServer$2.run(MinecraftServer.java:685) [li.class:?]
+[12:56:53] [Server thread/WARN]: Failed to load operators list: 
+java.io.FileNotFoundException: ops.json (No such file or directory)
+	at java.io.FileInputStream.open0(Native Method) ~[?:1.8.0_514]
+	at java.io.FileInputStream.open(FileInputStream.java:195) ~[?:1.8.0_514]
+	at java.io.FileInputStream.<init>(FileInputStream.java:138) ~[?:1.8.0_514]
+	at com.google.common.io.Files.newReader(Files.java:86) ~[minecraft_server.1.7.10.jar:?]
+	at net.minecraft.server.management.UserList.func_152679_g(SourceFile:124) ~[om.class:?]
+	at net.minecraft.server.dedicated.DedicatedPlayerList.func_72417_t(SourceFile:107) [ls.class:?]
+	at net.minecraft.server.dedicated.DedicatedPlayerList.<init>(SourceFile:29) [ls.class:?]
+	at net.minecraft.server.dedicated.DedicatedServer.func_71197_b(DedicatedServer.java:211) [lt.class:?]
+	at net.minecraft.server.MinecraftServer.run(MinecraftServer.java:387) [MinecraftServer.class:?]
+	at net.minecraft.server.MinecraftServer$2.run(MinecraftServer.java:685) [li.class:?]
+[12:56:53] [Server thread/WARN]: Failed to load white-list: 
+java.io.FileNotFoundException: whitelist.json (No such file or directory)
+	at java.io.FileInputStream.open0(Native Method) ~[?:1.8.0_514]
+	at java.io.FileInputStream.open(FileInputStream.java:195) ~[?:1.8.0_514]
+	at java.io.FileInputStream.<init>(FileInputStream.java:138) ~[?:1.8.0_514]
+	at com.google.common.io.Files.newReader(Files.java:86) ~[minecraft_server.1.7.10.jar:?]
+	at net.minecraft.server.management.UserList.func_152679_g(SourceFile:124) ~[om.class:?]
+	at net.minecraft.server.dedicated.DedicatedPlayerList.func_72418_v(SourceFile:123) [ls.class:?]
+	at net.minecraft.server.dedicated.DedicatedPlayerList.<init>(SourceFile:30) [ls.class:?]
+	at net.minecraft.server.dedicated.DedicatedServer.func_71197_b(DedicatedServer.java:211) [lt.class:?]
+	at net.minecraft.server.MinecraftServer.run(MinecraftServer.java:387) [MinecraftServer.class:?]
+	at net.minecraft.server.MinecraftServer$2.run(MinecraftServer.java:685) [li.class:?]
+[12:56:53] [Server thread/INFO]: Preparing level "world"
+[12:56:54] [Server thread/INFO] [FML]: Loading dimension 0 (world) (net.minecraft.server.dedicated.DedicatedServer@41c55e36)
+[12:56:54] [Server thread/INFO] [FML]: Loading dimension 1 (world) (net.minecraft.server.dedicated.DedicatedServer@41c55e36)
+[12:56:54] [Server thread/INFO] [FML]: Loading dimension -1 (world) (net.minecraft.server.dedicated.DedicatedServer@41c55e36)
+[12:56:54] [Server thread/INFO]: Preparing start region for level 0
+[12:56:54] [Server thread/INFO]: Done (1.019s)! For help, type "help" or "?"
+[12:56:58] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: java.net.ConnectException: Connection refused (Connection refused)
+[12:56:58] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at java.net.PlainSocketImpl.socketConnect(Native Method)
+[12:56:58] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at java.net.AbstractPlainSocketImpl.doConnect(AbstractPlainSocketImpl.java:350)
+[12:56:58] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at java.net.AbstractPlainSocketImpl.connectToAddress(AbstractPlainSocketImpl.java:206)
+[12:56:58] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at java.net.AbstractPlainSocketImpl.connect(AbstractPlainSocketImpl.java:188)
+[12:56:58] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:405)
+[12:56:58] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at java.net.Socket.connect(Socket.java:607)
+[12:56:58] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at java.net.Socket.connect(Socket.java:556)
+[12:56:58] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at sun.net.NetworkClient.doConnect(NetworkClient.java:180)
+[12:56:58] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at sun.net.www.http.HttpClient.openServer(HttpClient.java:473)
+[12:56:58] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at sun.net.www.http.HttpClient.openServer(HttpClient.java:568)
+[12:56:58] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at sun.net.www.http.HttpClient.<init>(HttpClient.java:254)
+[12:56:58] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at sun.net.www.http.HttpClient.New(HttpClient.java:349)
+[12:56:58] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at sun.net.www.http.HttpClient.New(HttpClient.java:367)
+[12:56:58] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(HttpURLConnection.java:1248)
+[12:56:58] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1182)
+[12:56:58] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at sun.net.www.protocol.http.HttpURLConnection$6.run(HttpURLConnection.java:1066)
+[12:56:58] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at sun.net.www.protocol.http.HttpURLConnection$6.run(HttpURLConnection.java:1064)
+[12:56:58] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at java.security.AccessController.doPrivileged(Native Method)
+[12:56:58] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at java.security.AccessController.doPrivilegedWithCombiner(AccessController.java:784)
+[12:56:58] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1063)
+[12:56:58] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:1010)
+[12:56:58] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at sun.net.www.protocol.http.HttpURLConnection.getInputStream0(HttpURLConnection.java:1591)
+[12:56:58] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at sun.net.www.protocol.http.HttpURLConnection.access$200(HttpURLConnection.java:94)
+[12:56:58] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at sun.net.www.protocol.http.HttpURLConnection$9.run(HttpURLConnection.java:1512)
+[12:56:58] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at sun.net.www.protocol.http.HttpURLConnection$9.run(HttpURLConnection.java:1510)
+[12:56:58] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at java.security.AccessController.doPrivileged(Native Method)
+[12:56:58] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at java.security.AccessController.doPrivilegedWithCombiner(AccessController.java:784)
+[12:56:58] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at sun.net.www.protocol.http.HttpURLConnection.getInputStream(HttpURLConnection.java:1509)
+[12:56:58] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at java.net.URL.openStream(URL.java:1093)
+[12:56:58] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at net.minecraftforge.common.ForgeVersion$1.run(ForgeVersion.java:90)
+[12:56:59] [Server thread/INFO] [STDOUT]: [ora.motion.RegistryProbe:observe:254]: ORA_C_COMPLETE 8960
+[12:56:59] [Server thread/INFO] [STDOUT]: [ora.motion.RegistryProbe:observe:255]: ORA_B_COMPLETE server
+[12:56:59] [Server thread/INFO]: Stopping server
+[12:56:59] [Server thread/INFO]: Saving players
+[12:56:59] [Server thread/INFO]: Saving worlds
+[12:56:59] [Server thread/INFO]: Saving chunks for level 'world'/Overworld
+[12:56:59] [Server thread/INFO]: Saving chunks for level 'world'/Nether
+[12:56:59] [Server thread/INFO]: Saving chunks for level 'world'/The End
+[12:56:59] [Server thread/INFO] [FML]: Unloading dimension 0
+[12:56:59] [Server thread/INFO] [FML]: Unloading dimension -1
+[12:56:59] [Server thread/INFO] [FML]: Unloading dimension 1
+[12:56:59] [Server thread/INFO] [FML]: Applying holder lookups
+[12:56:59] [Server thread/INFO] [FML]: Holder lookups applied

@@ -28,22 +28,28 @@ public final class SinkMath {
 
     public static Result solve(MaterialProfile profile, Motion input, double immersion, double depthBlocks,
                                double centerX, double centerZ, boolean moving, boolean struggle, boolean grounded) {
+        return solve(MaterialDefinition.inherited(profile.id, profile), input, immersion, depthBlocks,
+                centerX, centerZ, moving, struggle, grounded);
+    }
+
+    public static Result solve(MaterialDefinition definition, Motion input, double immersion, double depthBlocks,
+                               double centerX, double centerZ, boolean moving, boolean struggle, boolean grounded) {
         double d = clamp(immersion, 0, 1);
         double blocks = clamp(depthBlocks, 0, 4);
         double x = clamp(input.x(), -2, 2);
         double y = clamp(input.y(), -4, 4);
         double z = clamp(input.z(), -2, 2);
-        double movementPenalty = moving ? 1 + Math.hypot(x, z) * (profile == MaterialProfile.MUD ? 5 : 2) : 1;
+        double movementPenalty = moving ? 1 + Math.hypot(x, z) * definition.movementPenalty() : 1;
         // Legacy positive buoyancy was combined with vanilla gravity/web. Here we explicitly return
         // a net sinking velocity. These coefficients are NOT a recovered 1.7.10 trajectory.
-        double support = profile.buoyancy / (1 + blocks * blocks * 0.08) / movementPenalty;
-        double fall = y < -0.1 ? y / (profile == MaterialProfile.MUD ? 10 : 2) : 0;
+        double support = definition.buoyancy() / (1 + blocks * blocks * 0.08) / movementPenalty;
+        double fall = y < -0.1 ? y / definition.fallDivisor() : 0;
         double nextY = fall + (support - 0.08) * 0.98;
         if (struggle) nextY -= 0.05 * (1 + Math.min(0.75, blocks));
-        x *= profile.horizontalRetention;
-        z *= profile.horizontalRetention;
-        if (profile == MaterialProfile.MUD && grounded) { x *= 0.1; z *= 0.1; }
-        if (profile == MaterialProfile.SOFT_QUICKSAND && d >= 0.5) {
+        x *= definition.retention();
+        z *= definition.retention();
+        if (grounded) { x *= definition.groundedRetention(); z *= definition.groundedRetention(); }
+        if (definition.centerDeep() && d >= 0.5) {
             x = 0;
             z = 0;
             double cx = clamp(centerX, -1, 1), cz = clamp(centerZ, -1, 1);
@@ -53,7 +59,7 @@ public final class SinkMath {
                 z = cz / Math.max(10, blocks * 50);
             }
         }
-        int stuck = (int) Math.round(5 + (profile.maxStuck - 5) * d);
+        int stuck = (int) Math.round(5 + (definition.maxStuck() - 5) * d);
         // A single transient vanilla attribute modifier, composed with other mods' modifiers.
         double factor = Math.max(0.02, 1 / Math.pow(1 + Math.max(0, stuck - 5) / 50.0, 2));
         return new Result(new Motion(clamp(x, -0.25, 0.25), clamp(nextY, -0.25, 0.08),

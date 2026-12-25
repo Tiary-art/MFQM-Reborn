@@ -1,0 +1,10 @@
+mud ['136.25', '0.0', '20.0', '300', 'true', 'Block{mfqm:mud}[depth=0]']
+morass ['128.7', '0.0', '20.0', '300', 'true', 'Block{mfqm:morass}[variant=0]']
+quicksand ['120.0', '0.0', '20.0', '300', 'true', 'Block{mfqm:quicksand}[filled=false]']
+soft_quicksand ['112.27777768394316', '0.0', '20.0', '300', 'false', 'Block{mfqm:soft_quicksand}[filled=false]']
+bog ['104.26813700754971', '0.0', '20.0', '300', 'false', 'Block{mfqm:bog}[level=0]']
+Traceback (most recent call last):
+  File "/workspace/r2a/dev-004-r1/check.py", line 26, in <module>
+    assert mask[0] > 0 and mask[-1] == 0 and len(set(mask)) >= 5
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

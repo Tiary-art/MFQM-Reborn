@@ -1,0 +1,14 @@
+PASS bubble threshold, seeded lifetime, delayed entries, growth boundary, five depth curves
+Counter({'MOVE': 2926, 'END': 2926, 'INPUT': 961, 'TICK': 954, 'BOAT': 268, 'PIXELS': 61, 'EYE': 61, 'SOUND': 58, 'RESET': 17, 'REQUEST': 15, 'POOL': 5, 'SPAWN': 5, 'POP': 5, 'COMPLETE': 2, 'mount=true': 1})
+unpaired 0 minAir 299 multi client moves 5
+0 contacts 115 min applied y -0.16542334371359144 clip count 0
+1 contacts 109 min applied y -0.18 clip count 0
+2 contacts 108 min applied y -0.18 clip count 25
+3 contacts 109 min applied y -0.16292720854065432 clip count 10
+4 contacts 107 min applied y -0.18 clip count 57
+pixel counters (940, 608, 608, 978432, 432560317) peak mask 1568 water window [(610, 1568), (620, 1568), (650, 0), (660, 0), (680, 0)]
+boat 268 ridden 44 yaw range -119.23458 0.0
+last 50 unoccupied pre-mount height range 190.6346828559684 190.6346828559684
+Control pairs 2903 reset acknowledgments 17
+remaining landing D3 C 293 18020 1e57ad2e-a076-4912-9124-4c24814d52bf SOUND 297 minecraft:entity.player.small_fall (20.69999998807907, 190.5, 18.53915831046144) (0.0, -0.011613350553133455, 0.002529378356979283) 3.4990637
+remaining landing D3 C 516 18243 1e57ad2e-a076-4912-9124-4c24814d52bf SOUND 520 minecraft:entity.player.small_fall (20.5, 190.7, 18.5) (0.0, -0.03727782785995388, 0.0) 3.2737744

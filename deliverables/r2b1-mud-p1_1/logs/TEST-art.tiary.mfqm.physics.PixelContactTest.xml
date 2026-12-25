@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="art.tiary.mfqm.physics.PixelContactTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-12-06T15:34:33" hostname="c01fc3b5e23b" time="0.003">
+  <properties/>
+  <testcase name="localHeightAndProjectionUseFlooredWorldCell()" classname="art.tiary.mfqm.physics.PixelContactTest" time="0.001"/>
+  <testcase name="vanillaSurfaceNetsHaveNoPadding()" classname="art.tiary.mfqm.physics.PixelContactTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

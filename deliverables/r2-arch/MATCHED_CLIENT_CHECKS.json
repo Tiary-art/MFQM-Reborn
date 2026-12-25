@@ -1,0 +1,77 @@
+{
+  "matched_world_seed": -2219110957863285615,
+  "baseline_sha256": "ad91ee76ee6e61a67d6706c7eabfe907e9cf279f9d15850e5e55ae19dbfbc2cc",
+  "final_sha256": "41156be1b2152563b9c93471c178bfbdaa15a756cbaf8344f137e1c13bf22484",
+  "frame_count": 33,
+  "identical_frames": 33,
+  "differences": {},
+  "air": {
+    "air_day": {
+      "baseline": {
+        "roof": "Block{minecraft:air}",
+        "sky": 15,
+        "block": 12,
+        "faces": "down=[], up=[], north=[], south=[], west=[], east=[]"
+      },
+      "final": {
+        "roof": "Block{minecraft:air}",
+        "sky": 15,
+        "block": 12,
+        "faces": "down=[], up=[], north=[], south=[], west=[], east=[]"
+      }
+    },
+    "air_night": {
+      "baseline": {
+        "roof": "Block{minecraft:air}",
+        "sky": 15,
+        "block": 11,
+        "faces": "down=[], up=[], north=[], south=[], west=[], east=[]"
+      },
+      "final": {
+        "roof": "Block{minecraft:air}",
+        "sky": 15,
+        "block": 11,
+        "faces": "down=[], up=[], north=[], south=[], west=[], east=[]"
+      }
+    },
+    "air_night_single": {
+      "baseline": {
+        "roof": "Block{minecraft:air}",
+        "sky": 15,
+        "block": 12,
+        "faces": "down=[], up=[], north=[], south=[], west=[], east=[]"
+      },
+      "final": {
+        "roof": "Block{minecraft:air}",
+        "sky": 15,
+        "block": 12,
+        "faces": "down=[], up=[], north=[], south=[], west=[], east=[]"
+      }
+    },
+    "air_day_double": {
+      "baseline": {
+        "roof": "Block{minecraft:air}",
+        "sky": 15,
+        "block": 11,
+        "faces": "down=[], up=[], north=[], south=[], west=[], east=[]"
+      },
+      "final": {
+        "roof": "Block{minecraft:air}",
+        "sky": 15,
+        "block": 11,
+        "faces": "down=[], up=[], north=[], south=[], west=[], east=[]"
+      }
+    }
+  },
+  "handwash": {
+    "mud_leg": [
+      32,
+      32
+    ],
+    "quicksand_hand": [
+      92,
+      28
+    ],
+    "partial_wash_observed": true
+  }
+}

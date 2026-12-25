@@ -1,0 +1,189 @@
+dependency,target_owner,sites,methods
+Forge/FML 10.13.4.1614 (tested),cpw/mods/fml/client/registry/ClientRegistry,3,1
+Forge/FML 10.13.4.1614 (tested),cpw/mods/fml/client/registry/RenderingRegistry,14,2
+Forge/FML 10.13.4.1614 (tested),cpw/mods/fml/common/FMLCommonHandler,2,1
+Forge/FML 10.13.4.1614 (tested),cpw/mods/fml/common/Loader,7,1
+Forge/FML 10.13.4.1614 (tested),cpw/mods/fml/common/ObfuscationReflectionHelper,1,1
+Forge/FML 10.13.4.1614 (tested),cpw/mods/fml/common/event/FMLPreInitializationEvent,8,1
+Forge/FML 10.13.4.1614 (tested),cpw/mods/fml/common/eventhandler/Event$Result,9,2
+Forge/FML 10.13.4.1614 (tested),cpw/mods/fml/common/eventhandler/EventBus,8,1
+Forge/FML 10.13.4.1614 (tested),cpw/mods/fml/common/network/NetworkRegistry,2,1
+Forge/FML 10.13.4.1614 (tested),cpw/mods/fml/common/network/simpleimpl/MessageContext,3,3
+Forge/FML 10.13.4.1614 (tested),cpw/mods/fml/common/network/simpleimpl/SimpleNetworkWrapper,6,4
+Forge/FML 10.13.4.1614 (tested),cpw/mods/fml/common/registry/EntityRegistry,28,1
+Forge/FML 10.13.4.1614 (tested),cpw/mods/fml/common/registry/GameRegistry,193,5
+Forge/FML 10.13.4.1614 (tested),cpw/mods/fml/common/registry/GameRegistry$UniqueIdentifier,12,1
+Forge/FML 10.13.4.1614 (tested),cpw/mods/fml/common/registry/LanguageRegistry,106,2
+Forge/FML 10.13.4.1614 (tested),cpw/mods/fml/relauncher/ReflectionHelper,1,1
+Forge/FML 10.13.4.1614 (tested),cpw/mods/fml/relauncher/Side,5,1
+Forge/FML 10.13.4.1614 (tested),net/minecraftforge/client/IItemRenderer$ItemRenderType,6,3
+Forge/FML 10.13.4.1614 (tested),net/minecraftforge/client/MinecraftForgeClient,1,1
+Forge/FML 10.13.4.1614 (tested),net/minecraftforge/client/event/FOVUpdateEvent,10,1
+Forge/FML 10.13.4.1614 (tested),net/minecraftforge/client/event/RenderGameOverlayEvent$ElementType,1,1
+Forge/FML 10.13.4.1614 (tested),net/minecraftforge/client/event/RenderGameOverlayEvent$Pre,2,1
+Forge/FML 10.13.4.1614 (tested),net/minecraftforge/client/event/RenderPlayerEvent$Pre,6,1
+Forge/FML 10.13.4.1614 (tested),net/minecraftforge/common/BiomeDictionary,40,4
+Forge/FML 10.13.4.1614 (tested),net/minecraftforge/common/BiomeDictionary$Type,40,4
+Forge/FML 10.13.4.1614 (tested),net/minecraftforge/common/ChestGenHooks,3,3
+Forge/FML 10.13.4.1614 (tested),net/minecraftforge/common/ForgeHooks,19,19
+Forge/FML 10.13.4.1614 (tested),net/minecraftforge/common/MinecraftForge,8,1
+Forge/FML 10.13.4.1614 (tested),net/minecraftforge/common/config/Configuration,226,1
+Forge/FML 10.13.4.1614 (tested),net/minecraftforge/common/config/Property,216,1
+Forge/FML 10.13.4.1614 (tested),net/minecraftforge/common/util/EnumHelper,1,1
+Forge/FML 10.13.4.1614 (tested),net/minecraftforge/event/entity/EntityEvent$EntityConstructing,12,3
+Forge/FML 10.13.4.1614 (tested),net/minecraftforge/event/entity/living/LivingAttackEvent,10,1
+Forge/FML 10.13.4.1614 (tested),net/minecraftforge/event/entity/living/LivingDeathEvent,3,1
+Forge/FML 10.13.4.1614 (tested),net/minecraftforge/event/entity/living/LivingEvent$LivingUpdateEvent,30,3
+Forge/FML 10.13.4.1614 (tested),net/minecraftforge/event/entity/living/LivingSpawnEvent$CheckSpawn,24,1
+Forge/FML 10.13.4.1614 (tested),net/minecraftforge/event/entity/player/EntityInteractEvent,19,1
+Forge/FML 10.13.4.1614 (tested),net/minecraftforge/event/entity/player/FillBucketEvent,4,1
+Forge/FML 10.13.4.1614 (tested),net/minecraftforge/event/terraingen/PopulateChunkEvent$Post,35,1
+Forge/FML 10.13.4.1614 (tested),net/minecraftforge/fluids/BlockFluidClassic,57,57
+Forge/FML 10.13.4.1614 (tested),net/minecraftforge/fluids/Fluid,25,13
+Forge/FML 10.13.4.1614 (tested),net/minecraftforge/fluids/FluidRegistry,13,1
+Java,java/awt/Color,2,2
+Java,java/io/File,8,1
+Java,java/io/PrintStream,95,10
+Java,java/lang/Boolean,4,4
+Java,java/lang/Byte,8,8
+Java,java/lang/Character,165,2
+Java,java/lang/Class,25,14
+Java,java/lang/Exception,18,12
+Java,java/lang/Float,22,21
+Java,java/lang/Integer,68,25
+Java,java/lang/Math,2847,303
+Java,java/lang/Object,34,34
+Java,java/lang/String,139,15
+Java,java/lang/StringBuilder,442,32
+Java,java/lang/System,95,10
+Java,java/lang/reflect/Field,69,14
+Java,java/lang/reflect/Modifier,2,2
+Java,java/util/ArrayList,52,21
+Java,java/util/Arrays,3,3
+Java,java/util/Collection,2,2
+Java,java/util/HashMap,1,1
+Java,java/util/Iterator,56,20
+Java,java/util/List,184,49
+Java,java/util/Map,16,5
+Java,java/util/Map$Entry,2,2
+Java,java/util/Random,2609,320
+Java,java/util/Set,1,1
+Java,java/util/UUID,5,4
+Minecraft 1.7.10,net/minecraft/block/Block,829,288
+Minecraft 1.7.10,net/minecraft/block/Block$SoundType,11,5
+Minecraft 1.7.10,net/minecraft/block/BlockBush,6,6
+Minecraft 1.7.10,net/minecraft/block/BlockColored,1,1
+Minecraft 1.7.10,net/minecraft/block/BlockContainer,11,11
+Minecraft 1.7.10,net/minecraft/block/BlockFire,7,1
+Minecraft 1.7.10,net/minecraft/block/BlockFlower,3,1
+Minecraft 1.7.10,net/minecraft/block/BlockGrass,1,1
+Minecraft 1.7.10,net/minecraft/block/BlockLilyPad,1,1
+Minecraft 1.7.10,net/minecraft/block/BlockSandStone,2,2
+Minecraft 1.7.10,net/minecraft/block/BlockSnowBlock,4,4
+Minecraft 1.7.10,net/minecraft/block/IGrowable,9,2
+Minecraft 1.7.10,net/minecraft/block/material/MapColor,11,11
+Minecraft 1.7.10,net/minecraft/block/material/Material,776,261
+Minecraft 1.7.10,net/minecraft/client/Minecraft,270,72
+Minecraft 1.7.10,net/minecraft/client/entity/EntityClientPlayerMP,57,36
+Minecraft 1.7.10,net/minecraft/client/entity/EntityOtherPlayerMP,1,1
+Minecraft 1.7.10,net/minecraft/client/gui/GuiIngame,3,1
+Minecraft 1.7.10,net/minecraft/client/gui/ScaledResolution,3,1
+Minecraft 1.7.10,net/minecraft/client/model/ModelBase,3,3
+Minecraft 1.7.10,net/minecraft/client/model/ModelBiped,7,4
+Minecraft 1.7.10,net/minecraft/client/model/ModelBox,9,1
+Minecraft 1.7.10,net/minecraft/client/model/ModelRenderer,113,13
+Minecraft 1.7.10,net/minecraft/client/renderer/ItemRenderer,2,1
+Minecraft 1.7.10,net/minecraft/client/renderer/OpenGlHelper,24,4
+Minecraft 1.7.10,net/minecraft/client/renderer/RenderHelper,4,2
+Minecraft 1.7.10,net/minecraft/client/renderer/Tessellator,380,21
+Minecraft 1.7.10,net/minecraft/client/renderer/entity/Render,6,6
+Minecraft 1.7.10,net/minecraft/client/renderer/entity/RenderLiving,5,5
+Minecraft 1.7.10,net/minecraft/client/renderer/entity/RenderManager,6,3
+Minecraft 1.7.10,net/minecraft/client/renderer/entity/RenderPlayer,7,4
+Minecraft 1.7.10,net/minecraft/client/renderer/entity/RenderSnowball,1,1
+Minecraft 1.7.10,net/minecraft/client/renderer/texture/IIconRegister,176,73
+Minecraft 1.7.10,net/minecraft/client/renderer/texture/TextureManager,6,3
+Minecraft 1.7.10,net/minecraft/client/renderer/texture/TextureMap,3,3
+Minecraft 1.7.10,net/minecraft/client/renderer/tileentity/TileEntitySpecialRenderer,3,3
+Minecraft 1.7.10,net/minecraft/client/settings/GameSettings,30,20
+Minecraft 1.7.10,net/minecraft/client/settings/KeyBinding,7,7
+Minecraft 1.7.10,net/minecraft/crash/CrashReport,3,2
+Minecraft 1.7.10,net/minecraft/creativetab/CreativeTabs,9,3
+Minecraft 1.7.10,net/minecraft/enchantment/EnchantmentHelper,27,25
+Minecraft 1.7.10,net/minecraft/entity/DataWatcher,118,44
+Minecraft 1.7.10,net/minecraft/entity/Entity,3468,156
+Minecraft 1.7.10,net/minecraft/entity/EntityCreature,1,1
+Minecraft 1.7.10,net/minecraft/entity/EntityList,7,5
+Minecraft 1.7.10,net/minecraft/entity/EntityList$EntityEggInfo,1,1
+Minecraft 1.7.10,net/minecraft/entity/EntityLiving,31,31
+Minecraft 1.7.10,net/minecraft/entity/EntityLivingBase,436,101
+Minecraft 1.7.10,net/minecraft/entity/EnumCreatureType,5,2
+Minecraft 1.7.10,net/minecraft/entity/SharedMonsterAttributes,9,8
+Minecraft 1.7.10,net/minecraft/entity/ai/attributes/AttributeModifier,7,4
+Minecraft 1.7.10,net/minecraft/entity/ai/attributes/IAttribute,1,1
+Minecraft 1.7.10,net/minecraft/entity/ai/attributes/IAttributeInstance,11,7
+Minecraft 1.7.10,net/minecraft/entity/item/EntityItem,18,9
+Minecraft 1.7.10,net/minecraft/entity/monster/EntityMob,2,2
+Minecraft 1.7.10,net/minecraft/entity/player/EntityPlayer,735,120
+Minecraft 1.7.10,net/minecraft/entity/player/EntityPlayerMP,3,3
+Minecraft 1.7.10,net/minecraft/entity/player/InventoryPlayer,65,25
+Minecraft 1.7.10,net/minecraft/entity/player/PlayerCapabilities,19,19
+Minecraft 1.7.10,net/minecraft/entity/projectile/EntityThrowable,8,8
+Minecraft 1.7.10,net/minecraft/init/Blocks,8078,112
+Minecraft 1.7.10,net/minecraft/init/Items,195,31
+Minecraft 1.7.10,net/minecraft/item/EnumAction,5,5
+Minecraft 1.7.10,net/minecraft/item/Item,95,34
+Minecraft 1.7.10,net/minecraft/item/ItemArmor,11,6
+Minecraft 1.7.10,net/minecraft/item/ItemArmor$ArmorMaterial,5,1
+Minecraft 1.7.10,net/minecraft/item/ItemBlockWithMetadata,1,1
+Minecraft 1.7.10,net/minecraft/item/ItemBucket,13,13
+Minecraft 1.7.10,net/minecraft/item/ItemColored,1,1
+Minecraft 1.7.10,net/minecraft/item/ItemFood,20,4
+Minecraft 1.7.10,net/minecraft/item/ItemStack,559,123
+Minecraft 1.7.10,net/minecraft/item/crafting/CraftingManager,6,1
+Minecraft 1.7.10,net/minecraft/item/crafting/ShapedRecipes,3,1
+Minecraft 1.7.10,net/minecraft/nbt/NBTTagCompound,73,19
+Minecraft 1.7.10,net/minecraft/nbt/NBTTagList,8,4
+Minecraft 1.7.10,net/minecraft/network/NetHandlerPlayServer,3,3
+Minecraft 1.7.10,net/minecraft/pathfinding/PathNavigate,1,1
+Minecraft 1.7.10,net/minecraft/potion/Potion,15,7
+Minecraft 1.7.10,net/minecraft/potion/PotionEffect,100,28
+Minecraft 1.7.10,net/minecraft/stats/StatList,1,1
+Minecraft 1.7.10,net/minecraft/tileentity/TileEntity,12,12
+Minecraft 1.7.10,net/minecraft/tileentity/TileEntityChest,3,1
+Minecraft 1.7.10,net/minecraft/tileentity/TileEntityMobSpawner,6,3
+Minecraft 1.7.10,net/minecraft/util/AxisAlignedBB,68,45
+Minecraft 1.7.10,net/minecraft/util/DamageSource,76,49
+Minecraft 1.7.10,net/minecraft/util/EnumChatFormatting,26,5
+Minecraft 1.7.10,net/minecraft/util/FoodStats,8,5
+Minecraft 1.7.10,net/minecraft/util/IIcon,20,4
+Minecraft 1.7.10,net/minecraft/util/MathHelper,162,49
+Minecraft 1.7.10,net/minecraft/util/MovingObjectPosition,179,13
+Minecraft 1.7.10,net/minecraft/util/MovingObjectPosition$MovingObjectType,9,7
+Minecraft 1.7.10,net/minecraft/util/ObjectIntIdentityMap,2,2
+Minecraft 1.7.10,net/minecraft/util/RegistryNamespaced,4,2
+Minecraft 1.7.10,net/minecraft/util/ReportedException,3,2
+Minecraft 1.7.10,net/minecraft/util/ResourceLocation,45,14
+Minecraft 1.7.10,net/minecraft/util/StatCollector,48,12
+Minecraft 1.7.10,net/minecraft/util/Vec3,236,20
+Minecraft 1.7.10,net/minecraft/util/WeightedRandomChestContent,40,3
+Minecraft 1.7.10,net/minecraft/world/ColorizerFoliage,1,1
+Minecraft 1.7.10,net/minecraft/world/ColorizerGrass,2,2
+Minecraft 1.7.10,net/minecraft/world/EnumDifficulty,12,12
+Minecraft 1.7.10,net/minecraft/world/EnumSkyBlock,2,2
+Minecraft 1.7.10,net/minecraft/world/IBlockAccess,33,17
+Minecraft 1.7.10,net/minecraft/world/World,5225,703
+Minecraft 1.7.10,net/minecraft/world/WorldProvider,160,71
+Minecraft 1.7.10,net/minecraft/world/WorldType,9,6
+Minecraft 1.7.10,net/minecraft/world/biome/BiomeGenBase,46,34
+Minecraft 1.7.10,net/minecraft/world/biome/BiomeGenBase$SpawnListEntry,3,1
+Minecraft 1.7.10,net/minecraft/world/chunk/Chunk,4,2
+Minecraft 1.7.10,net/minecraft/world/chunk/storage/ExtendedBlockStorage,35,1
+Minecraft 1.7.10,net/minecraft/world/gen/feature/WorldGenTrees,6,1
+Minecraft 1.7.10,net/minecraft/world/gen/feature/WorldGenerator,3,3
+Minecraft 1.7.10,net/minecraft/world/storage/WorldInfo,9,6
+com/google,com/google/common/collect/Multimap,3,3
+io/netty,io/netty/buffer/ByteBuf,30,18
+org/lwjgl,org/lwjgl/Sys,11,6
+org/lwjgl,org/lwjgl/input/Keyboard,7,7
+org/lwjgl,org/lwjgl/opengl/GL11,163,26

@@ -1,0 +1,10 @@
+claim	wiki_passage	reviews	verdict	assertion_or_correction
+C01	W-131-372-L12-26	A01;A13	PARTIAL_MATCH	区块筛选上界相符；生成资格只查十字与下方，已有触手的地形操作另有3×3。
+C02	W-131-372-L28-28	A03	QUALIFY	食物线索要求狼喜爱的肉食、未垂直碰撞及64刻和1/5世界抽样，成功提交 LongStick。
+C03	W-131-372-L7-7	A01;A02	QUALIFY	1.1.1在 AOA 标志开启时也容许配置的 Gardencia；兼容维度动态未验。
+C04	W-103-545-L66-66	A01;A08	QUALIFY	helper 不读 meta；Mud 调用者使用地形修正后的有效深度并对0提前返回，不能据 Wiki 写成限定原始 meta=3。
+C05	W-131-372-L9-9	A11	CONFLICT	1.1.1 吞噬血肉有64总刻和 nextInt(2) 门；单次接触100%不成立。
+C06	W-131-372-L48-48	A02;A12	QUALIFY	已有虚弱和挖掘疲劳会影响生成；后续基类施加的药效 ID 为4和18，另查基类条件。
+C07	W-131-372-L51-63	A13	QUALIFY	已有触手的3×3处理有时间、材料与高度门；不能反推生成所需对角。
+C08	W-112-472-L34-34	A14;A09;A15;A16	CLASSIFICATION_ONLY	Wiki 的物种叙述不证明 JVM 父类或粒子来源；实际继承 EntityLiving，松软流沙再生路径另有运行证据。
+C09	W-131-372-L67-74	A07	BLOCKED_MEDIA	XML 仅有画廊文件名和说明；图片像素、私人视频和作者片段不可在此核验。

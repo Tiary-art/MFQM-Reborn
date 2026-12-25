@@ -1,0 +1,6 @@
+MoreFunQuicksandMod/main/CustomWorldGen#generate(Ljava/util/Random;IILnet/minecraft/world/World;Lnet/minecraft/world/chunk/IChunkProvider;Lnet/minecraft/world/chunk/IChunkProvider;)V	CFR	private/cfr/MoreFunQuicksandMod/main/CustomWorldGen.java	88	WARNING - Removed try catching itself - possible behaviour change.
+MoreFunQuicksandMod/main/CustomWorldGen#generateABC2(Lnet/minecraft/world/World;Ljava/util/Random;II)V	CFR	private/cfr/MoreFunQuicksandMod/main/CustomWorldGen.java	7580	Unable to fully structure code
+MoreFunQuicksandMod/main/CustomWorldGen#generateAOADimGardencia(Lnet/minecraft/world/World;Ljava/util/Random;II)V	CFR	private/cfr/MoreFunQuicksandMod/main/CustomWorldGen.java	5113	Unable to fully structure code
+MoreFunQuicksandMod/main/CustomWorldGen#generateNether(Lnet/minecraft/world/World;Ljava/util/Random;II)V	CFR	private/cfr/MoreFunQuicksandMod/main/CustomWorldGen.java	8873	Unable to fully structure code
+MoreFunQuicksandMod/main/CustomWorldGen#generateSurface(Lnet/minecraft/world/World;Ljava/util/Random;III)V	CFR	private/cfr/MoreFunQuicksandMod/main/CustomWorldGen.java	9123	Unable to fully structure code
+MoreFunQuicksandMod/main/CustomWorldGen#generateWLD(Lnet/minecraft/world/World;Ljava/util/Random;II)V	CFR	private/cfr/MoreFunQuicksandMod/main/CustomWorldGen.java	6747	Unable to fully structure code

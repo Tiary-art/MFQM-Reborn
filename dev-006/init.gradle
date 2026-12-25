@@ -1,0 +1,170 @@
+// Opt-in disposable build only. Never edit production sources.
+allprojects {
+ afterEvaluate { p ->
+  def base=p.file('../dev-006')
+  def temp=p.file('build/dev005src')
+  def stage=p.tasks.register('stage004',Sync) {
+   inputs.file(new File(base,"init.gradle"))
+   from 'src/main/java'
+   from('../dev-005/java') { exclude 'Flow.java' }
+   from('../dev-004-r5/java')
+   from('../dev-004-r6/java')
+   from('../dev-004-r4/java')
+   from('../dev-004-r3/java')
+   filesMatching('**/Client.java') {
+    filter { line -> line.replace('Motion.allowed,','Motion.allowed, Horizontal.status(m.player), Vertical.status(m.player), Transition.status(m.player), Effort.status(m.player),') }
+    filter { line -> line.replace('MFQM DEV-004-R3','MFQM DEV-005-R1').replace('MFQM · R3 status','MFQM · 005 status') }
+   }
+   filesMatching('**/MaterialView.java') {
+    filter { line -> line.replace('var pos=covering(mc,mc.player.getEyePosition(partialTick));','var pos=BreathingView.covering(mc);') }
+   }
+   from('../dev-004-r1/java') { exclude 'Client.java' }
+   from('../dev-004-r2/java') { exclude 'Client.java' }
+   filesMatching('**/MaterialBrush.java') {
+    filter { line -> line.replace('Direction.values()[((value & 2047) - 1) >>> 8]', 'dev004.Motion.coat(player) ? Direction.DOWN : Direction.values()[((value & 2047) - 1) >>> 8]').replace('return 0xff000000 |','if (dev004.Motion.local() && Boolean.getBoolean("dev004.coat")) {r=r*3/4;g=g*3/4;b=b*3/4;} return 0xff000000 |') }
+   }
+   filesMatching('**/PixelSkin.java') {
+    filter { line -> line.replace('(value == 0) == (mask[q.uv()] == 0)', '(dev004.Motion.coat(player) ? value >>> 11 == mask[q.uv()] >>> 11 : (value == 0) == (mask[q.uv()] == 0))') }
+   }
+   filesMatching('**/PixelPackets.java') {
+    filter { line -> line.replace('value > 0 && data[t.index] != 0', '(dev004.Motion.coat(owner) ? (value == 0 ? delta.size() >= 48 : value >>> 11 == data[t.index] >>> 11) : value > 0 && data[t.index] != 0)') }
+   }
+   filesMatching('**/Vertical.java') {
+    filter { line -> line.replace('boolean jump = Minecraft','boolean jump = !Effort.locked(p) && Minecraft').replace('boolean pushing = own','boolean pushing = !Effort.locked(p) && own').replace('var result = new Vec3(d.x, y, d.z);','Effort.rise(p, own && y > 0 && d.y <= 0 && (active || jump)); var result = new Vec3(d.x, y, d.z);') }
+   }
+   filesMatching('**/Swim.java') {
+    filter { line -> line.replace('if (c.depthBlocks() >= .5) {','if (c.depthBlocks() >= .5 || Effort.locked((Player)e)) {') }
+   }
+   exclude '**/ModTabs.java'
+   filesMatching('**/ModBlocks.java'){
+    filter { l -> l.replace('private ModBlocks()', '''static {
+      for (String key : ModTabs.concrete()) LEGACY.put(key,BLOCKS.register(key,()->new art.tiary.mfqm.physics.CoreSinkingBlock(MaterialProfile.QUICKSAND, BlockBehaviour.Properties.copy(Blocks.SAND).strength(2.5F))));
+    }
+    private ModBlocks()''') }
+   }
+   filesMatching('**/ModItems.java'){
+    filter { l -> l.replace('private ModItems()', '''static {
+      for (String key : ModTabs.concrete()) LEGACY.put(key,ITEMS.register(key,()->new BlockItem(ModBlocks.LEGACY.get(key).get(),new Item.Properties())));
+    }
+    private ModItems()''') }
+   }
+   filesMatching('**/R1ContentGameTests.java'){
+    filter { l -> l.replace('var tab = ModTabs.CONTENT.get();','var tabs=List.of(ModTabs.CONTENT.get(),ModTabs.ART.get(),ModTabs.TOOLS.get()); for(var tab:tabs)').replace('for (var stack : tab.getDisplayItems())','for(var tab:tabs) for (var stack : tab.getDisplayItems())') }
+   }
+   filesMatching('**/CoatingPalette.java'){
+    filter { l -> l.replace('if (property.isEmpty()) return slot * 16;', '''if(slot==31){
+        int i=colors.indexOf(id.getPath());
+        return state.getValue(art.tiary.mfqm.physics.CoreSinkingBlock.FILLED) ? 465+(i/8)*16+i%8 : 496+i;
+      }
+       if (property.isEmpty()) return slot * 16;''')
+      .replace('if (property.isEmpty()) return state;', 'if(slot==31)return state.setValue(art.tiary.mfqm.physics.CoreSinkingBlock.FILLED,key<496); if (property.isEmpty()) return state;')
+      .replace('return slots[key >>> 4];','if((key>=465 && key<=472)||(key>=481 && key<=488))return byId.get(new ResourceLocation("mfqm",colors.get(key>=481?key-473:key-465))); return key>=496 && key<512 ? byId.get(new ResourceLocation("mfqm",colors.get(key & 15))) : slots[key >>> 4];')
+      .replace('  static {','''  private static final List<String> colors=dev006.Colors.IDS;
+  static {''').replace('} catch (java.io.IOException e)', '''  if(slots[29].states()!=1||slots[30].states()!=1||slots[31]!=null)throw new IllegalStateException("reserved coat slot");
+      for(String key:colors){
+        var color=new ResourceLocation("mfqm",key);
+        byId.put(color,new Spec(31,color,"",16,"MODERNIZED",1));
+      }
+    } catch (java.io.IOException e)''') }
+   }
+   filesMatching('**/Natural.java'){
+    filter {l -> l.replace('return s.is(art.tiary.mfqm.registry.ModBlocks','if(id.equals("quicksand"))return art.tiary.mfqm.registry.ModTabs.sand(s); return s.is(art.tiary.mfqm.registry.ModBlocks')}
+   }
+   filesMatching('**/Client.java'){
+    filter {l -> l.replace('DEV-005-R1','DEV-006').replace('005 status','006 status')}
+   }
+   into temp
+   filesMatching('**/MotionRuntime.java') {
+    filter { line -> line.replace('e.setDeltaMovement(x, vy, z);','e.setDeltaMovement(x, vy, z); dev004.Vertical.prepared(e, vy, atSurface && d.motionAge > 3);') }
+    filter { line -> line.replace('public static void prepare(LivingEntity e, boolean jumping) {','public static void prepare(LivingEntity e, boolean jumping) { if(dev004.Motion.prepare(e,jumping))return;').replace('if (!eligible(e)) return;', 'if (dev004.Motion.owns(e) || !eligible(e)) return;') }
+   }
+   filesMatching('**/SinkEngine.java') {
+    filter { line -> line.replace('reconcilePlayer(player, data);','if (!dev004.Motion.owns(entity)) reconcilePlayer(player, data);')
+      .replace('entity.setDeltaMovement(legacyLease', 'if (!dev004.Motion.owns(entity)) entity.setDeltaMovement(legacyLease')
+      .replace('if (legacyLease) removeModifier', 'if (legacyLease || dev004.Motion.owns(entity)) removeModifier') }
+   }
+   filesMatching('**/MotionRuntime.java') {
+    filter { line -> line.replace('if (c.material() == null && entry == null)', 'if (e.level().isClientSide) dev004.Transition.begin(e,c,entry); if (c.material() == null && entry == null)')
+     .replace('e.setDeltaMovement(x, vy, z);', 'if(e.level().isClientSide && !art.tiary.mfqm.integration.StuckAdapter.managed(e)){var applied=dev004.Transition.adjust(e,atSurface?c:entry,x,vy,z,false); x=applied.x; vy=applied.y; z=applied.z;} e.setDeltaMovement(x, vy, z);') }
+   }
+   filesMatching('**/SinkEngine.java') {
+    filter { line -> line.replace('if (contact.material() == null) {','if (entity instanceof ServerPlayer) dev004.Transition.begin(entity,contact,null); if (contact.material() == null) {') }
+    filter { line -> line.replace('if (!dev004.Motion.owns(entity)) entity.setDeltaMovement(legacyLease', 'var horizontal=legacyLease?velocity:dev004.Transition.adjust(entity,contact,v.x(),vertical,v.z(),true); if (!dev004.Motion.owns(entity)) entity.setDeltaMovement(legacyLease')
+    .replace('velocity.x : v.x(), vertical, legacyLease ? velocity.z : v.z()', 'velocity.x : horizontal.x, vertical, legacyLease ? velocity.z : horizontal.z')
+    .replace('setModifier(entity, result.speedFactor())','setModifier(entity, dev004.Transition.attribute(entity,contact.definition().id(),result.speedFactor()))') }
+   }
+   filesMatching('**/Horizontal.java') {
+    filter { line -> line.replace('double k = factor(id);','double k = Transition.input(p,id,factor(id));').replace('+ factor(id)', '+ Transition.input(p,id,factor(id))') }
+   }
+   filesMatching('**/Vertical.java') {
+    filter { line -> line.replace('if (c == null) return d;', '''if (d.y == 0 && expected < 0 && expected > -.003 && (Transition.micro(p) || (steady && c != null && Transition.accepts(c.definition().id())))) d = new Vec3(d.x, expected, d.z);
+    if (c == null) { if (Transition.micro(p)) { spent = p.tickCount; active = false; } return d; }''') }
+    filter { line -> line.replace('Motion.ids.contains(c.definition().id())','Transition.accepts(c.definition().id())')
+     .replace('if (!own) y = d.y;', 'if (!own || (Transition.entering(p,c.definition().id()) && !pushing)) y = d.y;') }
+   }
+   filesMatching('**/Swim.java') {
+    filter { line -> line.replace('!Motion.ids.contains(c.definition().id())','!Transition.accepts(c.definition().id())')
+     .replace('|| !Motion.allowed.contains(c.definition().id())','')
+     .replace('&& c.definition().id().equals("bog")','&& art.tiary.mfqm.content.LegacyFluids.ALL.containsKey(c.definition().id())')
+     .replace('ALL.get("bog")','ALL.get(c.definition().id())') }
+   }
+   filesMatching('**/Natural.java') {
+    filter { line -> line.replace('if (!contact || old == null) return;', 'Additional.observe(e,p,s,old,last); if (!contact || old == null) return;') }
+   }
+   filesMatching('**/Client.java') {
+    filter { line -> line.replace('return Motion.ids.stream()', 'return art.tiary.mfqm.registry.ModTabs.sand(s) || Additional.supported(s) || Motion.ids.stream()') }
+   }
+   filesMatching('**/LegacyBlocks.java') {
+    filter { line -> line.replace('var variant = LegacyVariants.create(s, p);','''if (s.id().equals("larvae") && net.minecraftforge.fml.loading.FMLEnvironment.dist == net.minecraftforge.api.distmarker.Dist.CLIENT
+      && Boolean.getBoolean("dev004.swim") && "legacy".equals(System.getProperty("dev004.physics","legacy"))
+      && Boolean.parseBoolean(System.getProperty("dev005.larvae","true"))) {
+       return new MaterialBlock(s,p) {
+        @Override public double surfaceHeight(BlockState state, BlockGetter level, BlockPos pos) { return .75; }
+        @Override public VoxelShape getShape(BlockState state, BlockGetter level, BlockPos pos, CollisionContext ctx) { return Block.box(0,0,0,16,12,16); }
+       };
+     }
+     var variant = LegacyVariants.create(s, p);''') }
+   }
+  }
+  p.sourceSets.r2aFixture.java.srcDir(new File(base,'fixture'))
+  p.sourceSets.r2aFixture.java.srcDir('../dev-004-r6/fixture')
+  p.sourceSets.r2aFixture.java.srcDir('../dev-005/fixture')
+  p.sourceSets.main.java.setSrcDirs([temp,p.file('../dev-005-r1/java'),new File(base,'java')])
+  p.sourceSets.main.resources.srcDir('../dev-005-r1/res')
+  p.tasks.compileJava.dependsOn(stage)
+  p.tasks.jar.archiveClassifier.set("experiment006")
+ }
+}
+allprojects {
+ afterEvaluate { p ->
+  def csv=p.file('../dev-006/tabs.csv')
+  p.tasks.processResources {
+   inputs.files(csv,p.file('../dev-006/init.gradle'))
+   doLast {
+    def dest=destinationDir
+    def fileAt={name-> new File(dest,name)}
+    def write={name,obj-> def f=fileAt(name); f.parentFile.mkdirs();f.setText(groovy.json.JsonOutput.toJson(obj),'UTF-8')}
+    fileAt('data/mfqm/tabs006.csv').bytes=csv.bytes
+    def colors=csv.readLines('UTF-8').findAll{it.endsWith(',MODERNIZED')}.collect{it.split(',')[1]}
+    assert colors.size()==16
+    def zh='白色 橙色 品红色 淡蓝色 黄色 黄绿色 粉红色 灰色 淡灰色 青色 紫色 蓝色 棕色 绿色 红色 黑色'.split(' ')
+    ['zh_cn','en_us'].each {lang->
+     def path="assets/mfqm/lang/${lang}.json"
+     def dict=new groovy.json.JsonSlurper().parse(fileAt(path),'UTF-8')
+     def cn=lang=='zh_cn'
+     dict['itemGroup.mfqm.materials']=cn?'MFQM 自然':'MFQM Nature'
+     dict['itemGroup.mfqm.artificial']=cn?'MFQM 人造沉陷':'MFQM Artificial Sinks'
+     dict['itemGroup.mfqm.countermeasures']=cn?'MFQM 应对措施':'MFQM Countermeasures'
+     colors.eachWithIndex {key,i->dict["block.mfqm.$key".toString()]=cn?zh[i]+'沉陷混凝土':key.split('_').collect{it.capitalize()}.join(' ')}
+     write(path,dict)
+    }
+    colors.each {key->
+      def model='minecraft:block/'+key.replace('_sinking','')
+      write("assets/mfqm/blockstates/${key}.json",[variants:['':[model:model]]])
+      write("assets/mfqm/models/item/${key}.json",[parent:model])
+      write("data/mfqm/loot_tables/blocks/${key}.json",[type:'minecraft:block',pools:[[rolls:1,entries:[[type:'minecraft:item',name:"mfqm:$key"]],conditions:[[condition:'minecraft:survives_explosion']]]]])
+    }
+   }
+  }
+ }
+}

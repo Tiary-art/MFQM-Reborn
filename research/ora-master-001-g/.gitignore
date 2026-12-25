@@ -1,0 +1,7 @@
+private/
+__pycache__/
+*.jar
+*.class
+*.png
+*.zip
+runtime-private.log

@@ -1,0 +1,81 @@
+method_id,pc,outcome,target,meaning
+MoreFunQuicksandMod/main/MFQM#CanBeMudTentacles(Lnet/minecraft/world/World;IIILnet/minecraft/block/Block;I)Z,3,fallthrough,6,条件未取；继续执行目标PC
+MoreFunQuicksandMod/main/MFQM#CanBeMudTentacles(Lnet/minecraft/world/World;IIILnet/minecraft/block/Block;I)Z,3,taken,214,配置关闭→假
+MoreFunQuicksandMod/main/MFQM#CanBeMudTentacles(Lnet/minecraft/world/World;IIILnet/minecraft/block/Block;I)Z,10,fallthrough,13,条件未取；继续执行目标PC
+MoreFunQuicksandMod/main/MFQM#CanBeMudTentacles(Lnet/minecraft/world/World;IIILnet/minecraft/block/Block;I)Z,10,taken,214,逻辑客户端→假
+MoreFunQuicksandMod/main/MFQM#CanBeMudTentacles(Lnet/minecraft/world/World;IIILnet/minecraft/block/Block;I)Z,16,fallthrough,19,条件未取；继续执行目标PC
+MoreFunQuicksandMod/main/MFQM#CanBeMudTentacles(Lnet/minecraft/world/World;IIILnet/minecraft/block/Block;I)Z,16,taken,44,AOA 未加载→只容许维度0
+MoreFunQuicksandMod/main/MFQM#CanBeMudTentacles(Lnet/minecraft/world/World;IIILnet/minecraft/block/Block;I)Z,26,fallthrough,29,条件未取；继续执行目标PC
+MoreFunQuicksandMod/main/MFQM#CanBeMudTentacles(Lnet/minecraft/world/World;IIILnet/minecraft/block/Block;I)Z,26,taken,56,AOA 已加载且维度0→继续空间判定
+MoreFunQuicksandMod/main/MFQM#CanBeMudTentacles(Lnet/minecraft/world/World;IIILnet/minecraft/block/Block;I)Z,39,fallthrough,42,条件未取；继续执行目标PC
+MoreFunQuicksandMod/main/MFQM#CanBeMudTentacles(Lnet/minecraft/world/World;IIILnet/minecraft/block/Block;I)Z,39,taken,56,Gardencia→继续；否则42–43立即返回假
+MoreFunQuicksandMod/main/MFQM#CanBeMudTentacles(Lnet/minecraft/world/World;IIILnet/minecraft/block/Block;I)Z,51,fallthrough,54,条件未取；继续执行目标PC
+MoreFunQuicksandMod/main/MFQM#CanBeMudTentacles(Lnet/minecraft/world/World;IIILnet/minecraft/block/Block;I)Z,51,taken,56,无 AOA 时维度0→继续；否则54–55返回假
+MoreFunQuicksandMod/main/MFQM#CanBeMudTentacles(Lnet/minecraft/world/World;IIILnet/minecraft/block/Block;I)Z,67,fallthrough,70,条件未取；继续执行目标PC
+MoreFunQuicksandMod/main/MFQM#CanBeMudTentacles(Lnet/minecraft/world/World;IIILnet/minecraft/block/Block;I)Z,67,taken,214,上方是传入块→假
+MoreFunQuicksandMod/main/MFQM#CanBeMudTentacles(Lnet/minecraft/world/World;IIILnet/minecraft/block/Block;I)Z,81,fallthrough,84,条件未取；继续执行目标PC
+MoreFunQuicksandMod/main/MFQM#CanBeMudTentacles(Lnet/minecraft/world/World;IIILnet/minecraft/block/Block;I)Z,81,taken,214,下方不同→假
+MoreFunQuicksandMod/main/MFQM#CanBeMudTentacles(Lnet/minecraft/world/World;IIILnet/minecraft/block/Block;I)Z,95,fallthrough,98,条件未取；继续执行目标PC
+MoreFunQuicksandMod/main/MFQM#CanBeMudTentacles(Lnet/minecraft/world/World;IIILnet/minecraft/block/Block;I)Z,95,taken,214,西邻不同→假
+MoreFunQuicksandMod/main/MFQM#CanBeMudTentacles(Lnet/minecraft/world/World;IIILnet/minecraft/block/Block;I)Z,109,fallthrough,112,条件未取；继续执行目标PC
+MoreFunQuicksandMod/main/MFQM#CanBeMudTentacles(Lnet/minecraft/world/World;IIILnet/minecraft/block/Block;I)Z,109,taken,214,东邻不同→假
+MoreFunQuicksandMod/main/MFQM#CanBeMudTentacles(Lnet/minecraft/world/World;IIILnet/minecraft/block/Block;I)Z,123,fallthrough,126,条件未取；继续执行目标PC
+MoreFunQuicksandMod/main/MFQM#CanBeMudTentacles(Lnet/minecraft/world/World;IIILnet/minecraft/block/Block;I)Z,123,taken,214,北邻不同→假
+MoreFunQuicksandMod/main/MFQM#CanBeMudTentacles(Lnet/minecraft/world/World;IIILnet/minecraft/block/Block;I)Z,137,fallthrough,140,条件未取；继续执行目标PC
+MoreFunQuicksandMod/main/MFQM#CanBeMudTentacles(Lnet/minecraft/world/World;IIILnet/minecraft/block/Block;I)Z,137,taken,214,南邻不同→假
+MoreFunQuicksandMod/main/MFQM#CanBeMudTentacles(Lnet/minecraft/world/World;IIILnet/minecraft/block/Block;I)Z,157,fallthrough,160,条件未取；继续执行目标PC
+MoreFunQuicksandMod/main/MFQM#CanBeMudTentacles(Lnet/minecraft/world/World;IIILnet/minecraft/block/Block;I)Z,157,taken,167,不是 Jungle→测试 Mud
+MoreFunQuicksandMod/main/MFQM#CanBeMudTentacles(Lnet/minecraft/world/World;IIILnet/minecraft/block/Block;I)Z,164,jump,186,Jungle 上界10已定→186
+MoreFunQuicksandMod/main/MFQM#CanBeMudTentacles(Lnet/minecraft/world/World;IIILnet/minecraft/block/Block;I)Z,172,fallthrough,175,条件未取；继续执行目标PC
+MoreFunQuicksandMod/main/MFQM#CanBeMudTentacles(Lnet/minecraft/world/World;IIILnet/minecraft/block/Block;I)Z,172,taken,182,不是 Mud→默认上界20
+MoreFunQuicksandMod/main/MFQM#CanBeMudTentacles(Lnet/minecraft/world/World;IIILnet/minecraft/block/Block;I)Z,179,jump,186,Mud 上界40已定→186
+MoreFunQuicksandMod/main/MFQM#CanBeMudTentacles(Lnet/minecraft/world/World;IIILnet/minecraft/block/Block;I)Z,199,fallthrough,202,条件未取；继续执行目标PC
+MoreFunQuicksandMod/main/MFQM#CanBeMudTentacles(Lnet/minecraft/world/World;IIILnet/minecraft/block/Block;I)Z,199,taken,214,区块 RNG 非零→假
+MoreFunQuicksandMod/main/MFQM#CanBeMudTentacles(Lnet/minecraft/world/World;IIILnet/minecraft/block/Block;I)Z,209,fallthrough,212,条件未取；继续执行目标PC
+MoreFunQuicksandMod/main/MFQM#CanBeMudTentacles(Lnet/minecraft/world/World;IIILnet/minecraft/block/Block;I)Z,209,taken,214,15格材质扫描失败→假；顺序落入212时返回真
+MoreFunQuicksandMod/main/MFQM#SpawnMudTentacles(Lnet/minecraft/world/World;Lnet/minecraft/entity/Entity;IIILnet/minecraft/block/Block;III)V,3,fallthrough,6,条件未取；继续执行目标PC
+MoreFunQuicksandMod/main/MFQM#SpawnMudTentacles(Lnet/minecraft/world/World;Lnet/minecraft/entity/Entity;IIILnet/minecraft/block/Block;III)V,3,taken,192,配置关闭→返回
+MoreFunQuicksandMod/main/MFQM#SpawnMudTentacles(Lnet/minecraft/world/World;Lnet/minecraft/entity/Entity;IIILnet/minecraft/block/Block;III)V,10,fallthrough,13,条件未取；继续执行目标PC
+MoreFunQuicksandMod/main/MFQM#SpawnMudTentacles(Lnet/minecraft/world/World;Lnet/minecraft/entity/Entity;IIILnet/minecraft/block/Block;III)V,10,taken,192,逻辑客户端→返回
+MoreFunQuicksandMod/main/MFQM#SpawnMudTentacles(Lnet/minecraft/world/World;Lnet/minecraft/entity/Entity;IIILnet/minecraft/block/Block;III)V,14,fallthrough,17,条件未取；继续执行目标PC
+MoreFunQuicksandMod/main/MFQM#SpawnMudTentacles(Lnet/minecraft/world/World;Lnet/minecraft/entity/Entity;IIILnet/minecraft/block/Block;III)V,14,taken,192,目标 null→返回
+MoreFunQuicksandMod/main/MFQM#SpawnMudTentacles(Lnet/minecraft/world/World;Lnet/minecraft/entity/Entity;IIILnet/minecraft/block/Block;III)V,21,fallthrough,24,条件未取；继续执行目标PC
+MoreFunQuicksandMod/main/MFQM#SpawnMudTentacles(Lnet/minecraft/world/World;Lnet/minecraft/entity/Entity;IIILnet/minecraft/block/Block;III)V,21,taken,192,非 EntityLivingBase→返回
+MoreFunQuicksandMod/main/MFQM#SpawnMudTentacles(Lnet/minecraft/world/World;Lnet/minecraft/entity/Entity;IIILnet/minecraft/block/Block;III)V,32,fallthrough,35,条件未取；继续执行目标PC
+MoreFunQuicksandMod/main/MFQM#SpawnMudTentacles(Lnet/minecraft/world/World;Lnet/minecraft/entity/Entity;IIILnet/minecraft/block/Block;III)V,32,taken,192,宽度不小于1.75或 NaN→返回
+MoreFunQuicksandMod/main/MFQM#SpawnMudTentacles(Lnet/minecraft/world/World;Lnet/minecraft/entity/Entity;IIILnet/minecraft/block/Block;III)V,39,fallthrough,42,条件未取；继续执行目标PC
+MoreFunQuicksandMod/main/MFQM#SpawnMudTentacles(Lnet/minecraft/world/World;Lnet/minecraft/entity/Entity;IIILnet/minecraft/block/Block;III)V,39,taken,192,垂直碰撞标志为真→返回
+MoreFunQuicksandMod/main/MFQM#SpawnMudTentacles(Lnet/minecraft/world/World;Lnet/minecraft/entity/Entity;IIILnet/minecraft/block/Block;III)V,52,fallthrough,55,条件未取；继续执行目标PC
+MoreFunQuicksandMod/main/MFQM#SpawnMudTentacles(Lnet/minecraft/world/World;Lnet/minecraft/entity/Entity;IIILnet/minecraft/block/Block;III)V,52,taken,192,世界总刻不能被槽7整除→返回
+MoreFunQuicksandMod/main/MFQM#SpawnMudTentacles(Lnet/minecraft/world/World;Lnet/minecraft/entity/Entity;IIILnet/minecraft/block/Block;III)V,64,fallthrough,67,条件未取；继续执行目标PC
+MoreFunQuicksandMod/main/MFQM#SpawnMudTentacles(Lnet/minecraft/world/World;Lnet/minecraft/entity/Entity;IIILnet/minecraft/block/Block;III)V,64,taken,192,世界 RNG nextInt(槽8) 非零→返回
+MoreFunQuicksandMod/main/MFQM#SpawnMudTentacles(Lnet/minecraft/world/World;Lnet/minecraft/entity/Entity;IIILnet/minecraft/block/Block;III)V,79,fallthrough,82,条件未取；继续执行目标PC
+MoreFunQuicksandMod/main/MFQM#SpawnMudTentacles(Lnet/minecraft/world/World;Lnet/minecraft/entity/Entity;IIILnet/minecraft/block/Block;III)V,79,taken,192,选址失败→返回
+MoreFunQuicksandMod/main/MFQM#SpawnMudTentacles(Lnet/minecraft/world/World;Lnet/minecraft/entity/Entity;IIILnet/minecraft/block/Block;III)V,114,fallthrough,117,条件未取；继续执行目标PC
+MoreFunQuicksandMod/main/MFQM#SpawnMudTentacles(Lnet/minecraft/world/World;Lnet/minecraft/entity/Entity;IIILnet/minecraft/block/Block;III)V,114,taken,124,没有虚弱→保留放大器 -1
+MoreFunQuicksandMod/main/MFQM#SpawnMudTentacles(Lnet/minecraft/world/World;Lnet/minecraft/entity/Entity;IIILnet/minecraft/block/Block;III)V,126,fallthrough,129,条件未取；继续执行目标PC
+MoreFunQuicksandMod/main/MFQM#SpawnMudTentacles(Lnet/minecraft/world/World;Lnet/minecraft/entity/Entity;IIILnet/minecraft/block/Block;III)V,126,taken,136,没有挖掘疲劳→保留放大器 -1
+MoreFunQuicksandMod/main/MFQM#SpawnMudTentacles(Lnet/minecraft/world/World;Lnet/minecraft/entity/Entity;IIILnet/minecraft/block/Block;III)V,139,fallthrough,142,条件未取；继续执行目标PC
+MoreFunQuicksandMod/main/MFQM#SpawnMudTentacles(Lnet/minecraft/world/World;Lnet/minecraft/entity/Entity;IIILnet/minecraft/block/Block;III)V,139,taken,148,虚弱放大器≤-1→直接进入生成
+MoreFunQuicksandMod/main/MFQM#SpawnMudTentacles(Lnet/minecraft/world/World;Lnet/minecraft/entity/Entity;IIILnet/minecraft/block/Block;III)V,145,fallthrough,148,条件未取；继续执行目标PC
+MoreFunQuicksandMod/main/MFQM#SpawnMudTentacles(Lnet/minecraft/world/World;Lnet/minecraft/entity/Entity;IIILnet/minecraft/block/Block;III)V,145,taken,192,已有虚弱且疲劳放大器>2→返回
+MoreFunQuicksandMod/main/MFQM#HandleMudTentacles(Lnet/minecraft/world/World;Lnet/minecraft/entity/Entity;IIILnet/minecraft/block/Block;I)V,3,fallthrough,6,条件未取；继续执行目标PC
+MoreFunQuicksandMod/main/MFQM#HandleMudTentacles(Lnet/minecraft/world/World;Lnet/minecraft/entity/Entity;IIILnet/minecraft/block/Block;I)V,3,taken,146,配置关闭→返回
+MoreFunQuicksandMod/main/MFQM#HandleMudTentacles(Lnet/minecraft/world/World;Lnet/minecraft/entity/Entity;IIILnet/minecraft/block/Block;I)V,10,fallthrough,13,条件未取；继续执行目标PC
+MoreFunQuicksandMod/main/MFQM#HandleMudTentacles(Lnet/minecraft/world/World;Lnet/minecraft/entity/Entity;IIILnet/minecraft/block/Block;I)V,10,taken,146,逻辑客户端→返回
+MoreFunQuicksandMod/main/MFQM#HandleMudTentacles(Lnet/minecraft/world/World;Lnet/minecraft/entity/Entity;IIILnet/minecraft/block/Block;I)V,14,fallthrough,17,条件未取；继续执行目标PC
+MoreFunQuicksandMod/main/MFQM#HandleMudTentacles(Lnet/minecraft/world/World;Lnet/minecraft/entity/Entity;IIILnet/minecraft/block/Block;I)V,14,taken,146,实体 null→返回
+MoreFunQuicksandMod/main/MFQM#HandleMudTentacles(Lnet/minecraft/world/World;Lnet/minecraft/entity/Entity;IIILnet/minecraft/block/Block;I)V,21,fallthrough,24,条件未取；继续执行目标PC
+MoreFunQuicksandMod/main/MFQM#HandleMudTentacles(Lnet/minecraft/world/World;Lnet/minecraft/entity/Entity;IIILnet/minecraft/block/Block;I)V,21,taken,146,非 EntityItem→返回
+MoreFunQuicksandMod/main/MFQM#HandleMudTentacles(Lnet/minecraft/world/World;Lnet/minecraft/entity/Entity;IIILnet/minecraft/block/Block;I)V,37,fallthrough,40,条件未取；继续执行目标PC
+MoreFunQuicksandMod/main/MFQM#HandleMudTentacles(Lnet/minecraft/world/World;Lnet/minecraft/entity/Entity;IIILnet/minecraft/block/Block;I)V,37,taken,146,物品非 ItemFood→返回
+MoreFunQuicksandMod/main/MFQM#HandleMudTentacles(Lnet/minecraft/world/World;Lnet/minecraft/entity/Entity;IIILnet/minecraft/block/Block;I)V,44,fallthrough,47,条件未取；继续执行目标PC
+MoreFunQuicksandMod/main/MFQM#HandleMudTentacles(Lnet/minecraft/world/World;Lnet/minecraft/entity/Entity;IIILnet/minecraft/block/Block;I)V,44,taken,146,垂直碰撞标志为真→返回
+MoreFunQuicksandMod/main/MFQM#HandleMudTentacles(Lnet/minecraft/world/World;Lnet/minecraft/entity/Entity;IIILnet/minecraft/block/Block;I)V,63,fallthrough,66,条件未取；继续执行目标PC
+MoreFunQuicksandMod/main/MFQM#HandleMudTentacles(Lnet/minecraft/world/World;Lnet/minecraft/entity/Entity;IIILnet/minecraft/block/Block;I)V,63,taken,146,isWolfsFavoriteMeat 返回假→返回
+MoreFunQuicksandMod/main/MFQM#HandleMudTentacles(Lnet/minecraft/world/World;Lnet/minecraft/entity/Entity;IIILnet/minecraft/block/Block;I)V,76,fallthrough,79,条件未取；继续执行目标PC
+MoreFunQuicksandMod/main/MFQM#HandleMudTentacles(Lnet/minecraft/world/World;Lnet/minecraft/entity/Entity;IIILnet/minecraft/block/Block;I)V,76,taken,146,总刻模64非零→返回
+MoreFunQuicksandMod/main/MFQM#HandleMudTentacles(Lnet/minecraft/world/World;Lnet/minecraft/entity/Entity;IIILnet/minecraft/block/Block;I)V,87,fallthrough,90,条件未取；继续执行目标PC
+MoreFunQuicksandMod/main/MFQM#HandleMudTentacles(Lnet/minecraft/world/World;Lnet/minecraft/entity/Entity;IIILnet/minecraft/block/Block;I)V,87,taken,146,世界 RNG nextInt(5) 非零→返回
+MoreFunQuicksandMod/main/MFQM#HandleMudTentacles(Lnet/minecraft/world/World;Lnet/minecraft/entity/Entity;IIILnet/minecraft/block/Block;I)V,102,fallthrough,105,条件未取；继续执行目标PC
+MoreFunQuicksandMod/main/MFQM#HandleMudTentacles(Lnet/minecraft/world/World;Lnet/minecraft/entity/Entity;IIILnet/minecraft/block/Block;I)V,102,taken,146,选址失败→返回；落空则伤害、提交实体

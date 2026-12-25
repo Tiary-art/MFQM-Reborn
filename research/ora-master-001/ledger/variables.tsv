@@ -1,0 +1,15 @@
+review	slot_or_constant	semantic_alias	proof
+A01	0/1/2/3/4/5	world,x,y,z,block,meta	静态方法无 this；5 未 load；中心格身份也未读取。
+A01	6/7	chunk,bound	区块来自方块坐标；7 初始10，按方块引用覆盖为10/40/20。
+A01	987654321L	区块盐	新建区块随机，不消耗共享 world.rand；先 nextInt，再按需查高度。
+A02	0..6	world,entity,x,y,z,block,meta	传递给 A01 的是参数 x/y/z/block/meta；实体坐标用于生成。
+A02	7/8	tickPeriod,worldRandBound	两个 int，非零时间周期与正数随机上界由实际调用者保障；方法没有参数校验。
+A02	9/10	weaknessEffect,digSlowdownEffect	原始局部名未认定；均从 EntityLivingBase.getActivePotionEffect 读。
+A02	11/12	weaknessAmplifier,fatigueAmplifier	缺失用 -1；原始放大器是零起算。
+A02	1.75f	严格宽度上限	fcmpg 接 ifge，等于或 NaN 均拒绝。
+A02	0.5D,1,0	spawnY,high,initialAnimation	Y=min(targetY+0.5,blockY+1)，high=blockY+1，构造末参为0。
+A03	0..6	world,droppedEntity,x,y,z,block,meta	非空 EntityItem；第二次从当前 ItemStack 取 ItemFood 调谓词。
+A03	64L,5	总刻周期及世界随机上界	通过前序门才分别执行模运算、nextInt。
+A03	1000f,null	damage,noTarget	调用 generic 伤害；不检查其布尔结果；创建 stick 时目标传 null。
+A04	0..3	x,y,z,world	传参顺序与 A01 不同；y 局部先加1。
+A04	4/5	15,scanIndex	i=0..14；遇材质不透明提前返回。

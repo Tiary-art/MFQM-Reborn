@@ -1,0 +1,543 @@
+2026-12-08 11:21:11,341 main WARN Advanced terminal features are not available in this environment
+[11:21:12] [main/INFO] [cp.mo.mo.Launcher/MODLAUNCHER]: ModLauncher running: args [--username, R2Audit, --version, 1.20.1, --gameDir, /workspace/p6-single, --assetsDir, /workspace/tools/production/assets, --assetIndex, 5, --uuid, df297916d3823c9a95fa6413cbc6999d, --accessToken, ❄❄❄❄❄❄❄❄, --userType, legacy, --versionType, release, --launchTarget, forgeclient, --fml.forgeVersion, 47.2.0, --fml.mcVersion, 1.20.1, --fml.forgeGroup, net.minecraftforge, --fml.mcpVersion, 20230612.114412, --quickPlaySingleplayer, R11Test]
+[11:21:12] [main/INFO] [cp.mo.mo.Launcher/MODLAUNCHER]: ModLauncher 10.0.9+10.0.9+main.dcd20f30 starting: java version 17.0.21.1 by Eclipse Adoptium; OS Linux arch amd64 version 6.18.64
+[11:21:13] [main/INFO] [ne.mi.fm.lo.ImmediateWindowHandler/]: ImmediateWindowProvider not loading because splash screen is disabled
+[11:21:14] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.5 Source=union:/workspace/tools/production/libraries/org/spongepowered/mixin/0.8.5/mixin-0.8.5.jar%23140!/ Service=ModLauncher Env=CLIENT
+[11:21:16] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file /workspace/tools/production/libraries/net/minecraftforge/fmlcore/1.20.1-47.2.0/fmlcore-1.20.1-47.2.0.jar is missing mods.toml file
+[11:21:16] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file /workspace/tools/production/libraries/net/minecraftforge/javafmllanguage/1.20.1-47.2.0/javafmllanguage-1.20.1-47.2.0.jar is missing mods.toml file
+[11:21:16] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file /workspace/tools/production/libraries/net/minecraftforge/lowcodelanguage/1.20.1-47.2.0/lowcodelanguage-1.20.1-47.2.0.jar is missing mods.toml file
+[11:21:16] [main/WARN] [ne.mi.fm.lo.mo.ModFileParser/LOADING]: Mod file /workspace/tools/production/libraries/net/minecraftforge/mclanguage/1.20.1-47.2.0/mclanguage-1.20.1-47.2.0.jar is missing mods.toml file
+[11:21:17] [main/INFO] [ne.mi.fm.lo.mo.JarInJarDependencyLocator/]: No dependencies to load found. Skipping!
+[11:21:23] [main/INFO] [mixin/]: Compatibility level set to JAVA_17
+[11:21:23] [main/INFO] [cp.mo.mo.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgeclient' with arguments [--version, 1.20.1, --gameDir, /workspace/p6-single, --assetsDir, /workspace/tools/production/assets, --uuid, df297916d3823c9a95fa6413cbc6999d, --username, R2Audit, --assetIndex, 5, --accessToken, ❄❄❄❄❄❄❄❄, --userType, legacy, --versionType, release, --quickPlaySingleplayer, R11Test]
+[11:21:54] [Datafixer Bootstrap/INFO] [mojang/DataFixerBuilder]: 188 Datafixer optimizations took 1300 milliseconds
+[11:22:05] [Render thread/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'union:/workspace/tools/production/libraries/net/minecraft/client/1.20.1-20230612.114412/client-1.20.1-20230612.114412-srg.jar%23150!/assets/.mcassetsroot' uses unexpected schema
+[11:22:05] [Render thread/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'union:/workspace/tools/production/libraries/net/minecraft/client/1.20.1-20230612.114412/client-1.20.1-20230612.114412-srg.jar%23150!/data/.mcassetsroot' uses unexpected schema
+[11:22:05] [Render thread/INFO] [mojang/YggdrasilAuthenticationService]: Environment: authHost='https://authserver.mojang.com', accountsHost='https://api.mojang.com', sessionHost='https://sessionserver.mojang.com', servicesHost='https://api.minecraftservices.com', name='PROD'
+[11:22:05] [Render thread/INFO] [minecraft/Minecraft]: Setting user: R2Audit
+[11:22:06] [Render thread/INFO] [minecraft/Minecraft]: Backend library: LWJGL version 3.3.1 build 7
+Failed to create /home/agent/.cache/mesa_shader_cache for shader cache (Read-only file system)---disabling.
+Failed to create /home/agent/.cache/mesa_shader_cache_db for shader cache (Read-only file system)---disabling.
+[11:22:09] [modloading-worker-0/INFO] [ne.mi.co.ForgeMod/FORGEMOD]: Forge mod loading, version 47.2.0, for MC 1.20.1 with MCP 20230612.114412
+[11:22:09] [modloading-worker-0/INFO] [ne.mi.co.MinecraftForge/FORGE]: MinecraftForge v47.2.0 Initialized
+[11:22:11] [Yggdrasil Key Fetcher/ERROR] [mojang/YggdrasilServicesKeyInfo]: Failed to request yggdrasil public key
+com.mojang.authlib.exceptions.AuthenticationUnavailableException: Cannot contact authentication server
+	at com.mojang.authlib.yggdrasil.YggdrasilAuthenticationService.makeRequest(YggdrasilAuthenticationService.java:119) ~[authlib-4.0.43.jar%2378!/:?] {}
+	at com.mojang.authlib.yggdrasil.YggdrasilAuthenticationService.makeRequest(YggdrasilAuthenticationService.java:91) ~[authlib-4.0.43.jar%2378!/:?] {}
+	at com.mojang.authlib.yggdrasil.YggdrasilServicesKeyInfo.fetch(YggdrasilServicesKeyInfo.java:94) ~[authlib-4.0.43.jar%2378!/:?] {}
+	at com.mojang.authlib.yggdrasil.YggdrasilServicesKeyInfo.lambda$get$1(YggdrasilServicesKeyInfo.java:81) ~[authlib-4.0.43.jar%2378!/:?] {}
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539) ~[?:?] {}
+	at java.util.concurrent.FutureTask.runAndReset(FutureTask.java:305) ~[?:?] {}
+	at java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:305) ~[?:?] {}
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136) ~[?:?] {}
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635) ~[?:?] {}
+	at java.lang.Thread.run(Thread.java:840) ~[?:?] {}
+Caused by: java.net.ConnectException: Connection refused
+	at sun.nio.ch.Net.pollConnect(Native Method) ~[?:?] {}
+	at sun.nio.ch.Net.pollConnectNow(Net.java:684) ~[?:?] {}
+	at sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:554) ~[?:?] {}
+	at sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:602) ~[?:?] {}
+	at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:351) ~[?:?] {}
+	at java.net.Socket.connect(Socket.java:633) ~[?:?] {}
+	at sun.security.ssl.SSLSocketImpl.connect(SSLSocketImpl.java:304) ~[?:?] {}
+	at sun.net.NetworkClient.doConnect(NetworkClient.java:178) ~[?:?] {}
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:541) ~[?:?] {}
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:646) ~[?:?] {}
+	at sun.net.www.protocol.https.HttpsClient.<init>(HttpsClient.java:267) ~[?:?] {}
+	at sun.net.www.protocol.https.HttpsClient.New(HttpsClient.java:381) ~[?:?] {}
+	at sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.getNewHttpClient(AbstractDelegateHttpsURLConnection.java:196) ~[?:?] {}
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1310) ~[?:?] {}
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1151) ~[?:?] {}
+	at sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:1080) ~[?:?] {}
+	at sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.connect(AbstractDelegateHttpsURLConnection.java:181) ~[?:?] {}
+	at sun.net.www.protocol.http.HttpURLConnection.getInputStream0(HttpURLConnection.java:1719) ~[?:?] {}
+	at sun.net.www.protocol.http.HttpURLConnection.getInputStream(HttpURLConnection.java:1644) ~[?:?] {}
+	at sun.net.www.protocol.https.HttpsURLConnectionImpl.getInputStream(HttpsURLConnectionImpl.java:224) ~[?:?] {}
+	at com.mojang.authlib.HttpAuthenticationService.performGetRequest(HttpAuthenticationService.java:140) ~[authlib-4.0.43.jar%2378!/:?] {}
+	at com.mojang.authlib.yggdrasil.YggdrasilAuthenticationService.makeRequest(YggdrasilAuthenticationService.java:96) ~[authlib-4.0.43.jar%2378!/:?] {}
+	... 9 more
+[ALSOFT] (EE) Failed to set real-time priority for thread: Operation not permitted (1)
+Failed to create secure directory (/home/agent/.config/pulse): Read-only file system
+[11:22:18] [Render thread/INFO] [minecraft/ReloadableResourceManager]: Reloading ResourceManager: vanilla, mod_resources
+[11:22:19] [Worker-Main-1/INFO] [ar.ti.mf.MfqmReborn/]: MFQM Task 003 initialized; three server-authoritative core materials, static-evidence approximation
+[11:22:19] [Forge Version Check/INFO] [ne.mi.fm.VersionChecker/]: [forge] Starting version check at https://files.minecraftforge.net/net/minecraftforge/forge/promotions_slim.json
+[11:22:21] [Worker-Main-1/INFO] [minecraft/UnihexProvider]: Found unifont_all_no_pua-15.0.06.hex, loading
+[11:22:24] [Forge Version Check/WARN] [ne.mi.fm.VersionChecker/]: Failed to process update information
+java.net.ConnectException: null
+	at jdk.internal.net.http.HttpClientImpl.send(HttpClientImpl.java:900) ~[java.net.http:?] {}
+	at jdk.internal.net.http.HttpClientFacade.send(HttpClientFacade.java:133) ~[java.net.http:?] {}
+	at net.minecraftforge.fml.VersionChecker$1.openUrlString(VersionChecker.java:139) ~[fmlcore-1.20.1-47.2.0.jar%23151!/:?] {}
+	at net.minecraftforge.fml.VersionChecker$1.process(VersionChecker.java:177) ~[fmlcore-1.20.1-47.2.0.jar%23151!/:?] {}
+	at java.lang.Iterable.forEach(Iterable.java:75) ~[?:?] {}
+	at net.minecraftforge.fml.VersionChecker$1.run(VersionChecker.java:114) ~[fmlcore-1.20.1-47.2.0.jar%23151!/:?] {}
+Caused by: java.net.ConnectException
+	at jdk.internal.net.http.common.Utils.toConnectException(Utils.java:1107) ~[java.net.http:?] {}
+	at jdk.internal.net.http.PlainHttpConnection.connectAsync(PlainHttpConnection.java:203) ~[java.net.http:?] {}
+	at jdk.internal.net.http.PlainHttpConnection.checkRetryConnect(PlainHttpConnection.java:238) ~[java.net.http:?] {}
+	at jdk.internal.net.http.PlainHttpConnection.lambda$connectAsync$1(PlainHttpConnection.java:214) ~[java.net.http:?] {}
+	at java.util.concurrent.CompletableFuture.uniHandle(CompletableFuture.java:934) ~[?:?] {}
+	at java.util.concurrent.CompletableFuture$UniHandle.tryFire(CompletableFuture.java:911) ~[?:?] {}
+	at java.util.concurrent.CompletableFuture.postComplete(CompletableFuture.java:510) ~[?:?] {}
+	at java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1773) ~[?:?] {}
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136) ~[?:?] {}
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635) ~[?:?] {}
+	at java.lang.Thread.run(Thread.java:840) ~[?:?] {}
+Caused by: java.nio.channels.ClosedChannelException
+	at sun.nio.ch.SocketChannelImpl.ensureOpen(SocketChannelImpl.java:195) ~[?:?] {}
+	at sun.nio.ch.SocketChannelImpl.beginConnect(SocketChannelImpl.java:760) ~[?:?] {}
+	at sun.nio.ch.SocketChannelImpl.connect(SocketChannelImpl.java:848) ~[?:?] {}
+	at jdk.internal.net.http.PlainHttpConnection.lambda$connectAsync$0(PlainHttpConnection.java:187) ~[java.net.http:?] {}
+	at java.security.AccessController.doPrivileged(AccessController.java:569) ~[?:?] {}
+	at jdk.internal.net.http.PlainHttpConnection.connectAsync(PlainHttpConnection.java:189) ~[java.net.http:?] {}
+	at jdk.internal.net.http.PlainHttpConnection.checkRetryConnect(PlainHttpConnection.java:238) ~[java.net.http:?] {}
+	at jdk.internal.net.http.PlainHttpConnection.lambda$connectAsync$1(PlainHttpConnection.java:214) ~[java.net.http:?] {}
+	at java.util.concurrent.CompletableFuture.uniHandle(CompletableFuture.java:934) ~[?:?] {}
+	at java.util.concurrent.CompletableFuture$UniHandle.tryFire(CompletableFuture.java:911) ~[?:?] {}
+	at java.util.concurrent.CompletableFuture.postComplete(CompletableFuture.java:510) ~[?:?] {}
+	at java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1773) ~[?:?] {}
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136) ~[?:?] {}
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635) ~[?:?] {}
+	at java.lang.Thread.run(Thread.java:840) ~[?:?] {}
+[11:22:36] [Worker-Main-1/INFO] [ar.ti.mf.MfqmReborn/]: MFQM client boundary initialized; using vanilla block models/textures
+[11:22:43] [Render thread/WARN] [minecraft/SoundEngine]: Missing sound for event: minecraft:item.goat_horn.play
+[11:22:43] [Render thread/WARN] [minecraft/SoundEngine]: Missing sound for event: minecraft:entity.goat.screaming.horn_break
+ALSA lib confmisc.c:855:(parse_card) cannot find card '0'
+ALSA lib conf.c:5205:(_snd_config_evaluate) function snd_func_card_inum returned error: No such file or directory
+ALSA lib confmisc.c:422:(snd_func_concat) error evaluating strings
+ALSA lib conf.c:5205:(_snd_config_evaluate) function snd_func_concat returned error: No such file or directory
+ALSA lib confmisc.c:1342:(snd_func_refer) error evaluating name
+ALSA lib conf.c:5205:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+ALSA lib conf.c:5728:(snd_config_expand) Evaluate error: No such file or directory
+ALSA lib pcm.c:2722:(snd_pcm_open_noupdate) Unknown PCM default
+ALSA lib confmisc.c:855:(parse_card) cannot find card '0'
+ALSA lib conf.c:5205:(_snd_config_evaluate) function snd_func_card_inum returned error: No such file or directory
+ALSA lib confmisc.c:422:(snd_func_concat) error evaluating strings
+ALSA lib conf.c:5205:(_snd_config_evaluate) function snd_func_concat returned error: No such file or directory
+ALSA lib confmisc.c:1342:(snd_func_refer) error evaluating name
+ALSA lib conf.c:5205:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+ALSA lib conf.c:5728:(snd_config_expand) Evaluate error: No such file or directory
+ALSA lib pcm.c:2722:(snd_pcm_open_noupdate) Unknown PCM default
+[11:22:43] [Render thread/ERROR] [minecraft/SoundEngine]: Error starting SoundSystem. Turning off sounds & music
+java.lang.IllegalStateException: Failed to open OpenAL device
+	at com.mojang.blaze3d.audio.Library.m_193472_(Library.java:283) ~[client-1.20.1-20230612.114412-srg.jar%23150!/:?] {re:classloading}
+	at com.mojang.blaze3d.audio.Library.m_231084_(Library.java:153) ~[client-1.20.1-20230612.114412-srg.jar%23150!/:?] {re:classloading}
+	at net.minecraft.client.sounds.SoundEngine.m_120323_(SoundEngine.java:104) ~[client-1.20.1-20230612.114412-srg.jar%23150!/:?] {re:classloading,pl:accesstransformer:B,pl:runtimedistcleaner:A}
+	at net.minecraft.client.sounds.SoundEngine.m_120239_(SoundEngine.java:96) ~[client-1.20.1-20230612.114412-srg.jar%23150!/:?] {re:classloading,pl:accesstransformer:B,pl:runtimedistcleaner:A}
+	at net.minecraft.client.sounds.SoundManager.m_5787_(SoundManager.java:125) ~[client-1.20.1-20230612.114412-srg.jar%23150!/:?] {re:classloading}
+	at net.minecraft.client.sounds.SoundManager.m_5787_(SoundManager.java:40) ~[client-1.20.1-20230612.114412-srg.jar%23150!/:?] {re:classloading}
+	at net.minecraft.server.packs.resources.SimplePreparableReloadListener.m_10789_(SimplePreparableReloadListener.java:13) ~[client-1.20.1-20230612.114412-srg.jar%23150!/:?] {re:classloading}
+	at java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:718) ~[?:?] {}
+	at java.util.concurrent.CompletableFuture$Completion.run(CompletableFuture.java:482) ~[?:?] {}
+	at net.minecraft.server.packs.resources.SimpleReloadInstance.m_143940_(SimpleReloadInstance.java:69) ~[client-1.20.1-20230612.114412-srg.jar%23150!/:?] {re:classloading}
+	at net.minecraft.util.thread.BlockableEventLoop.m_6367_(BlockableEventLoop.java:156) ~[client-1.20.1-20230612.114412-srg.jar%23150!/:?] {re:classloading,pl:accesstransformer:B}
+	at net.minecraft.util.thread.ReentrantBlockableEventLoop.m_6367_(ReentrantBlockableEventLoop.java:23) ~[client-1.20.1-20230612.114412-srg.jar%23150!/:?] {re:classloading}
+	at net.minecraft.util.thread.BlockableEventLoop.m_7245_(BlockableEventLoop.java:130) ~[client-1.20.1-20230612.114412-srg.jar%23150!/:?] {re:classloading,pl:accesstransformer:B}
+	at net.minecraft.util.thread.BlockableEventLoop.m_18699_(BlockableEventLoop.java:115) ~[client-1.20.1-20230612.114412-srg.jar%23150!/:?] {re:classloading,pl:accesstransformer:B}
+	at net.minecraft.client.Minecraft.m_91383_(Minecraft.java:1106) ~[client-1.20.1-20230612.114412-srg.jar%23150!/:?] {re:classloading,pl:accesstransformer:B,pl:runtimedistcleaner:A}
+	at net.minecraft.client.Minecraft.m_91374_(Minecraft.java:718) ~[client-1.20.1-20230612.114412-srg.jar%23150!/:?] {re:classloading,pl:accesstransformer:B,pl:runtimedistcleaner:A}
+	at net.minecraft.client.main.Main.main(Main.java:218) ~[1.20.1.jar:?] {re:classloading,pl:runtimedistcleaner:A}
+	at jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:?] {}
+	at jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[?:?] {}
+	at jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[?:?] {}
+	at java.lang.reflect.Method.invoke(Method.java:569) ~[?:?] {}
+	at net.minecraftforge.fml.loading.targets.CommonLaunchHandler.runTarget(CommonLaunchHandler.java:111) ~[fmlloader-1.20.1-47.2.0.jar:?] {}
+	at net.minecraftforge.fml.loading.targets.CommonLaunchHandler.clientService(CommonLaunchHandler.java:99) ~[fmlloader-1.20.1-47.2.0.jar:?] {}
+	at net.minecraftforge.fml.loading.targets.CommonClientLaunchHandler.lambda$makeService$0(CommonClientLaunchHandler.java:25) ~[fmlloader-1.20.1-47.2.0.jar:?] {}
+	at cpw.mods.modlauncher.LaunchServiceHandlerDecorator.launch(LaunchServiceHandlerDecorator.java:30) ~[modlauncher-10.0.9.jar:?] {}
+	at cpw.mods.modlauncher.LaunchServiceHandler.launch(LaunchServiceHandler.java:53) ~[modlauncher-10.0.9.jar:?] {}
+	at cpw.mods.modlauncher.LaunchServiceHandler.launch(LaunchServiceHandler.java:71) ~[modlauncher-10.0.9.jar:?] {}
+	at cpw.mods.modlauncher.Launcher.run(Launcher.java:108) ~[modlauncher-10.0.9.jar:?] {}
+	at cpw.mods.modlauncher.Launcher.main(Launcher.java:78) ~[modlauncher-10.0.9.jar:?] {}
+	at cpw.mods.modlauncher.BootstrapLaunchConsumer.accept(BootstrapLaunchConsumer.java:26) ~[modlauncher-10.0.9.jar:?] {}
+	at cpw.mods.modlauncher.BootstrapLaunchConsumer.accept(BootstrapLaunchConsumer.java:23) ~[modlauncher-10.0.9.jar:?] {}
+	at cpw.mods.bootstraplauncher.BootstrapLauncher.main(BootstrapLauncher.java:141) ~[bootstraplauncher-1.1.2.jar:?] {}
+[11:22:44] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 1024x512x4 minecraft:textures/atlas/blocks.png-atlas
+[11:22:44] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 256x256x4 minecraft:textures/atlas/signs.png-atlas
+[11:22:44] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x512x4 minecraft:textures/atlas/shield_patterns.png-atlas
+[11:22:44] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x512x4 minecraft:textures/atlas/banner_patterns.png-atlas
+[11:22:44] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 1024x1024x4 minecraft:textures/atlas/armor_trims.png-atlas
+[11:22:44] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 128x64x4 minecraft:textures/atlas/decorated_pot.png-atlas
+[11:22:44] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 256x256x4 minecraft:textures/atlas/chest.png-atlas
+[11:22:44] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x256x4 minecraft:textures/atlas/shulker_boxes.png-atlas
+[11:22:44] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x256x4 minecraft:textures/atlas/beds.png-atlas
+[11:22:46] [Render thread/WARN] [minecraft/ShaderInstance]: Shader rendertype_entity_translucent_emissive could not find sampler named Sampler2 in the specified shader program.
+[11:22:47] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 256x256x0 minecraft:textures/atlas/particles.png-atlas
+[11:22:47] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 256x256x0 minecraft:textures/atlas/paintings.png-atlas
+[11:22:47] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 128x128x0 minecraft:textures/atlas/mob_effects.png-atlas
+[11:22:57] [Render thread/INFO] [minecraft/RecipeManager]: Loaded 7 recipes
+[11:22:58] [Render thread/INFO] [minecraft/AdvancementList]: Loaded 1271 advancements
+[11:23:01] [Server thread/INFO] [minecraft/IntegratedServer]: Starting integrated minecraft server version 1.20.1
+[11:23:01] [Server thread/INFO] [minecraft/MinecraftServer]: Generating keypair
+[11:23:04] [Server thread/INFO] [minecraft/MinecraftServer]: Preparing start region for dimension minecraft:overworld
+[11:23:30] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[11:23:30] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[11:23:30] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[11:23:30] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[11:23:30] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[11:23:30] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[11:23:30] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[11:23:30] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[11:23:30] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[11:23:30] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[11:23:30] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[11:23:30] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[11:23:30] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[11:23:30] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[11:23:30] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[11:23:30] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[11:23:30] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[11:23:30] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[11:23:30] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[11:23:30] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[11:23:30] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[11:23:30] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[11:23:30] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[11:23:30] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[11:23:30] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[11:23:30] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[11:23:30] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[11:23:30] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[11:23:30] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[11:23:30] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[11:23:30] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[11:23:30] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[11:23:30] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[11:23:30] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[11:23:30] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[11:23:30] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[11:23:30] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[11:23:30] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[11:23:30] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[11:23:30] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[11:23:30] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[11:23:30] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[11:23:30] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[11:23:30] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[11:23:30] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[11:23:30] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[11:23:30] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[11:23:30] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[11:23:30] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[11:23:30] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[11:23:30] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[11:23:30] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[11:23:30] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[11:23:31] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[11:23:31] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[11:23:32] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[11:23:32] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[11:23:33] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[11:23:33] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[11:23:34] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[11:23:34] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[11:23:35] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[11:23:35] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[11:23:36] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[11:23:36] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[11:23:37] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[11:23:37] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[11:23:38] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[11:23:42] [Render thread/INFO] [minecraft/LoggerChunkProgressListener]: Time elapsed: 37896 ms
+[11:23:42] [Server thread/INFO] [ne.mi.se.pe.PermissionAPI/]: Successfully initialized permission handler forge:default_handler
+[11:23:42] [Server thread/INFO] [ar.ti.mf.MfqmReborn/]: Pixel coating V2: 31 families, 25 direct conditional calls; user fallback enabled=true list=[mfqm:soft_snow, mfqm:dry_quicksand, mfqm:tangle_root_moss, mfqm:corrupted_sand, mfqm:acid, mfqm:sinking_rug]
+[11:23:44] [Server thread/INFO] [minecraft/IntegratedServer]: Changing view distance to 4, from 10
+[11:23:44] [Server thread/INFO] [minecraft/IntegratedServer]: Changing simulation distance to 5, from 0
+[11:23:45] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 2443ms or 48 ticks behind
+[11:23:45] [Render thread/WARN] [io.ne.ut.in.SystemPropertyUtil/]: Unable to parse the boolean system property 'java.net.preferIPv6Addresses':system - using the default value: false
+[11:23:47] [Netty Local Client IO #0/INFO] [ne.mi.ne.NetworkHooks/]: Connected to a modded server.
+[11:23:48] [Server thread/INFO] [minecraft/PlayerList]: R2Audit[local:E:a109fe9d] logged in with entity id 14 at (20.5, 153.0, 18.69999998807907)
+[11:23:48] [Server thread/INFO] [minecraft/MinecraftServer]: R2Audit joined the game
+[11:23:52] [Render thread/WARN] [minecraft/ClientPacketListener]: Ignoring chat session from R2Audit due to missing Services public key
+[11:23:52] [Render thread/INFO] [minecraft/AdvancementList]: Loaded 13 advancements
+[11:23:55] [Worker-Main-1/WARN] [mojang/YggdrasilMinecraftSessionService]: Couldn't look up profile properties for com.mojang.authlib.GameProfile@3b3a7f4[id=df297916-d382-3c9a-95fa-6413cbc6999d,name=R2Audit,properties={},legacy=false]
+com.mojang.authlib.exceptions.AuthenticationUnavailableException: Cannot contact authentication server
+	at com.mojang.authlib.yggdrasil.YggdrasilAuthenticationService.makeRequest(YggdrasilAuthenticationService.java:119) ~[authlib-4.0.43.jar%2378!/:?] {}
+	at com.mojang.authlib.yggdrasil.YggdrasilAuthenticationService.makeRequest(YggdrasilAuthenticationService.java:91) ~[authlib-4.0.43.jar%2378!/:?] {}
+	at com.mojang.authlib.yggdrasil.YggdrasilMinecraftSessionService.fillGameProfile(YggdrasilMinecraftSessionService.java:175) ~[authlib-4.0.43.jar%2378!/:?] {}
+	at com.mojang.authlib.yggdrasil.YggdrasilMinecraftSessionService$1.load(YggdrasilMinecraftSessionService.java:51) ~[authlib-4.0.43.jar%2378!/:?] {}
+	at com.mojang.authlib.yggdrasil.YggdrasilMinecraftSessionService$1.load(YggdrasilMinecraftSessionService.java:48) ~[authlib-4.0.43.jar%2378!/:?] {}
+	at com.google.common.cache.LocalCache$LoadingValueReference.loadFuture(LocalCache.java:3533) ~[guava-31.1-jre.jar%2376!/:?] {}
+	at com.google.common.cache.LocalCache$Segment.loadSync(LocalCache.java:2282) ~[guava-31.1-jre.jar%2376!/:?] {}
+	at com.google.common.cache.LocalCache$Segment.lockedGetOrLoad(LocalCache.java:2159) ~[guava-31.1-jre.jar%2376!/:?] {}
+	at com.google.common.cache.LocalCache$Segment.get(LocalCache.java:2049) ~[guava-31.1-jre.jar%2376!/:?] {}
+	at com.google.common.cache.LocalCache.get(LocalCache.java:3966) ~[guava-31.1-jre.jar%2376!/:?] {}
+	at com.google.common.cache.LocalCache.getOrLoad(LocalCache.java:3989) ~[guava-31.1-jre.jar%2376!/:?] {}
+	at com.google.common.cache.LocalCache$LocalLoadingCache.get(LocalCache.java:4950) ~[guava-31.1-jre.jar%2376!/:?] {}
+	at com.google.common.cache.LocalCache$LocalLoadingCache.getUnchecked(LocalCache.java:4956) ~[guava-31.1-jre.jar%2376!/:?] {}
+	at com.mojang.authlib.yggdrasil.YggdrasilMinecraftSessionService.fillProfileProperties(YggdrasilMinecraftSessionService.java:149) ~[authlib-4.0.43.jar%2378!/:?] {}
+	at net.minecraft.client.Minecraft.m_91095_(Minecraft.java:2438) ~[client-1.20.1-20230612.114412-srg.jar%23150!/:?] {re:classloading,pl:accesstransformer:B,pl:runtimedistcleaner:A}
+	at net.minecraft.client.resources.SkinManager.m_118821_(SkinManager.java:107) ~[client-1.20.1-20230612.114412-srg.jar%23150!/:?] {re:classloading}
+	at java.util.concurrent.ForkJoinTask$RunnableExecuteAction.exec(ForkJoinTask.java:1395) ~[?:?] {}
+	at java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:373) ~[?:?] {}
+	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1182) ~[?:?] {}
+	at java.util.concurrent.ForkJoinPool.scan(ForkJoinPool.java:1655) ~[?:?] {}
+	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1622) ~[?:?] {}
+	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:165) ~[?:?] {}
+Caused by: java.net.ConnectException: Connection refused
+	at sun.nio.ch.Net.pollConnect(Native Method) ~[?:?] {}
+	at sun.nio.ch.Net.pollConnectNow(Net.java:684) ~[?:?] {}
+	at sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:554) ~[?:?] {}
+	at sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:602) ~[?:?] {}
+	at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:351) ~[?:?] {}
+	at java.net.Socket.connect(Socket.java:633) ~[?:?] {}
+	at sun.security.ssl.SSLSocketImpl.connect(SSLSocketImpl.java:304) ~[?:?] {}
+	at sun.net.NetworkClient.doConnect(NetworkClient.java:178) ~[?:?] {}
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:541) ~[?:?] {}
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:646) ~[?:?] {}
+	at sun.net.www.protocol.https.HttpsClient.<init>(HttpsClient.java:267) ~[?:?] {}
+	at sun.net.www.protocol.https.HttpsClient.New(HttpsClient.java:381) ~[?:?] {}
+	at sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.getNewHttpClient(AbstractDelegateHttpsURLConnection.java:196) ~[?:?] {}
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1310) ~[?:?] {}
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1151) ~[?:?] {}
+	at sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:1080) ~[?:?] {}
+	at sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.connect(AbstractDelegateHttpsURLConnection.java:181) ~[?:?] {}
+	at sun.net.www.protocol.http.HttpURLConnection.getInputStream0(HttpURLConnection.java:1719) ~[?:?] {}
+	at sun.net.www.protocol.http.HttpURLConnection.getInputStream(HttpURLConnection.java:1644) ~[?:?] {}
+	at sun.net.www.protocol.https.HttpsURLConnectionImpl.getInputStream(HttpsURLConnectionImpl.java:224) ~[?:?] {}
+	at com.mojang.authlib.HttpAuthenticationService.performGetRequest(HttpAuthenticationService.java:140) ~[authlib-4.0.43.jar%2378!/:?] {}
+	at com.mojang.authlib.yggdrasil.YggdrasilAuthenticationService.makeRequest(YggdrasilAuthenticationService.java:96) ~[authlib-4.0.43.jar%2378!/:?] {}
+	... 21 more
+[11:24:03] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 3333ms or 66 ticks behind
+[11:24:04] [Render thread/INFO] [ar.ti.r2.P6MiningClient/]: P6_AIM case=0 eye=(20.5, 154.62000000476837, 18.5) hit=MutableBlockPos{x=20, y=152, z=20} state=Block{mfqm:bog}[level=0] held=true
+[11:24:05] [Render thread/INFO] [ar.ti.r2.P6MiningClient/]: P6_CLIENT_REMOVED case=0 tick=33
+[11:24:05] [Server thread/INFO] [ar.ti.r2.P6MiningStation/]: P6_BREAK case=0 state=Block{mfqm:bog}[level=0] hand=0 air underwater=false ground=true
+[11:24:05] [Server thread/INFO] [ar.ti.r2.P6MiningStation/]: P6_VERIFIED case=0 events=1 later=Block{minecraft:air}
+[11:24:07] [Render thread/INFO] [ar.ti.r2.P6MiningClient/]: P6_AIM case=1 eye=(20.5, 154.62000000476837, 18.5) hit=MutableBlockPos{x=20, y=152, z=20} state=Block{mfqm:bog}[level=4] held=true
+[11:24:08] [Render thread/INFO] [ar.ti.r2.P6MiningClient/]: P6_CLIENT_REMOVED case=1 tick=38
+[11:24:08] [Server thread/INFO] [ar.ti.r2.P6MiningStation/]: P6_BREAK case=1 state=Block{mfqm:bog}[level=4] hand=0 air underwater=false ground=true
+[11:24:08] [Server thread/INFO] [ar.ti.r2.P6MiningStation/]: P6_VERIFIED case=1 events=1 later=Block{minecraft:air}
+[11:24:10] [Render thread/INFO] [ar.ti.r2.P6MiningClient/]: P6_AIM case=2 eye=(20.5, 154.62000000476837, 18.5) hit=MutableBlockPos{x=20, y=152, z=20} state=Block{mfqm:bog}[level=0] held=true
+[11:24:10] [Render thread/INFO] [ar.ti.r2.P6MiningClient/]: P6_CLIENT_REMOVED case=2 tick=26
+[11:24:10] [Server thread/INFO] [ar.ti.r2.P6MiningStation/]: P6_BREAK case=2 state=Block{mfqm:bog}[level=0] hand=1 iron_shovel underwater=false ground=true
+[11:24:11] [Server thread/INFO] [ar.ti.r2.P6MiningStation/]: P6_VERIFIED case=2 events=1 later=Block{minecraft:air}
+[11:24:12] [Render thread/INFO] [ar.ti.r2.P6MiningClient/]: P6_AIM case=3 eye=(20.5, 154.62000000476837, 18.5) hit=MutableBlockPos{x=20, y=152, z=20} state=Block{mfqm:bog}[level=4] held=true
+[11:24:13] [Render thread/INFO] [ar.ti.r2.P6MiningClient/]: P6_CLIENT_REMOVED case=3 tick=26
+[11:24:13] [Server thread/INFO] [ar.ti.r2.P6MiningStation/]: P6_BREAK case=3 state=Block{mfqm:bog}[level=4] hand=1 iron_shovel underwater=false ground=true
+[11:24:13] [Server thread/INFO] [ar.ti.r2.P6MiningStation/]: P6_VERIFIED case=3 events=1 later=Block{minecraft:air}
+[11:24:14] [Render thread/INFO] [ar.ti.r2.P6MiningClient/]: P6_AIM case=4 eye=(20.5, 154.62000000476837, 18.5) hit=MutableBlockPos{x=20, y=152, z=20} state=Block{mfqm:tar}[level=0] held=true
+[11:24:17] [Render thread/INFO] [ar.ti.r2.P6MiningClient/]: P6_AIM case=4 eye=(20.5, 154.62000000476837, 18.5) hit=MutableBlockPos{x=20, y=152, z=20} state=Block{mfqm:tar}[level=0] held=true
+[11:24:18] [Render thread/INFO] [ar.ti.r2.P6MiningClient/]: P6_CLIENT_REMOVED case=4 tick=99
+[11:24:18] [Server thread/INFO] [ar.ti.r2.P6MiningStation/]: P6_BREAK case=4 state=Block{mfqm:tar}[level=0] hand=0 air underwater=true ground=true
+[11:24:19] [Server thread/INFO] [ar.ti.r2.P6MiningStation/]: P6_VERIFIED case=4 events=1 later=Block{minecraft:air}
+[11:24:20] [Render thread/INFO] [ar.ti.r2.P6MiningClient/]: P6_AIM case=5 eye=(20.5, 154.62000000476837, 18.5) hit=MutableBlockPos{x=20, y=152, z=20} state=Block{mfqm:honey}[level=2] held=true
+[11:24:21] [Render thread/INFO] [ar.ti.r2.P6MiningClient/]: P6_CLIENT_REMOVED case=5 tick=36
+[11:24:21] [Server thread/INFO] [ar.ti.r2.P6MiningStation/]: P6_BREAK case=5 state=Block{mfqm:honey}[level=2] hand=1 iron_shovel underwater=true ground=true
+[11:24:21] [Server thread/INFO] [ar.ti.r2.P6MiningStation/]: P6_VERIFIED case=5 events=1 later=Block{mfqm:honey}[level=2]
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=4 face=1 uv=1227 xyz=(20.472605235874653, 153.70050922174704, 18.58832896500826) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=4 face=1 uv=1226 xyz=(20.41401296108961, 153.70080218561924, 18.588036000728607) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=4 face=1 uv=1225 xyz=(20.35542067885399, 153.70109514943323, 18.587743028998375) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=4 face=1 uv=1224 xyz=(20.296828418970108, 153.70138811324722, 18.587450064718723) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=4 face=1 uv=1163 xyz=(20.472898200154305, 153.70050773163092, 18.529735956341028) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=4 face=1 uv=1162 xyz=(20.414305925369263, 153.70080069550312, 18.529442988336086) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=4 face=1 uv=1161 xyz=(20.35571365058422, 153.7010936593171, 18.529150020331144) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=4 face=1 uv=1160 xyz=(20.29712137579918, 153.7013866231311, 18.528857052326202) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=4 face=1 uv=1099 xyz=(20.473191156983376, 153.70050630111945, 18.471142947673798) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=4 face=1 uv=1098 xyz=(20.414598882198334, 153.70079926499164, 18.470849979668856) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=4 face=1 uv=1097 xyz=(20.356006607413292, 153.70109222880563, 18.470557011663914) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=4 face=1 uv=1096 xyz=(20.29741433262825, 153.70138519261963, 18.470264043658972) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=4 face=1 uv=1035 xyz=(20.473484121263027, 153.70050481100333, 18.412549935281277) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=4 face=1 uv=1034 xyz=(20.414891846477985, 153.70079777487553, 18.412256971001625) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=4 face=1 uv=1033 xyz=(20.356299579143524, 153.70109073868952, 18.411963999271393) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=4 face=1 uv=1032 xyz=(20.29770728945732, 153.7013837025035, 18.41167103499174) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=4 face=2 uv=2755 xyz=(20.254129320383072, 153.96161456108092, 18.598216526210308) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=4 face=2 uv=2754 xyz=(20.254458904266357, 153.9616129517555, 18.532299391925335) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=4 face=2 uv=2753 xyz=(20.254788488149643, 153.96161128282546, 18.466382257640362) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=4 face=2 uv=2752 xyz=(20.25511807203293, 153.96160967350005, 18.40046512335539) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=4 face=2 uv=1795 xyz=(20.26855766773224, 153.9066101282835, 18.587303578853607) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=4 face=2 uv=1794 xyz=(20.26885062456131, 153.90660863816737, 18.528710570186377) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=4 face=2 uv=1793 xyz=(20.26914358139038, 153.9066072076559, 18.470117561519146) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=4 face=2 uv=1792 xyz=(20.269436538219452, 153.90660571753978, 18.411524549126625) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=4 face=2 uv=1859 xyz=(20.268264681100845, 153.84801712334155, 18.587303578853607) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=4 face=2 uv=1858 xyz=(20.268557652831078, 153.84801563322543, 18.528710570186377) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=4 face=2 uv=1857 xyz=(20.26885060966015, 153.84801420271396, 18.470117561519146) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=4 face=2 uv=1856 xyz=(20.26914358139038, 153.84801271259784, 18.411524549126625) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=4 face=2 uv=1923 xyz=(20.267971724271774, 153.78942414820193, 18.587303578853607) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=4 face=2 uv=1922 xyz=(20.268264681100845, 153.7894226580858, 18.528710570186377) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=4 face=2 uv=1921 xyz=(20.268557637929916, 153.78942122757434, 18.470117561519146) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=4 face=2 uv=1920 xyz=(20.26885060966015, 153.78941973745822, 18.411524549126625) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=4 face=2 uv=1987 xyz=(20.267678767442703, 153.73083111345767, 18.587303578853607) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=4 face=2 uv=1986 xyz=(20.267971724271774, 153.73082962334155, 18.528710570186377) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=4 face=2 uv=1985 xyz=(20.268264681100845, 153.73082819283007, 18.470117561519146) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=4 face=2 uv=1984 xyz=(20.268557637929916, 153.73082670271396, 18.411524549126625) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=4 face=3 uv=2759 xyz=(20.484671607613564, 153.9604618370533, 18.632328644394875) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=4 face=3 uv=2758 xyz=(20.418755292892456, 153.96079142093657, 18.63199906051159) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=4 face=3 uv=2757 xyz=(20.35283899307251, 153.96112103462218, 18.631669476628304) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=4 face=3 uv=2756 xyz=(20.286922678351402, 153.96145061850547, 18.631339892745018) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=4 face=3 uv=1799 xyz=(20.47348413616419, 153.90558546483516, 18.61762546747923) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=4 face=3 uv=1798 xyz=(20.414891861379147, 153.9058784365654, 18.617332503199577) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=4 face=3 uv=1797 xyz=(20.356299579143524, 153.90617139339446, 18.617039531469345) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=4 face=3 uv=1796 xyz=(20.297707319259644, 153.9064643651247, 18.616746567189693) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=4 face=3 uv=1863 xyz=(20.473191164433956, 153.84699245989322, 18.61762546747923) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=4 face=3 uv=1862 xyz=(20.414598889648914, 153.84728543162345, 18.617332503199577) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=4 face=3 uv=1861 xyz=(20.356006622314453, 153.84757838845252, 18.617039531469345) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=4 face=3 uv=1860 xyz=(20.29741433262825, 153.84787136018275, 18.616746567189693) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=4 face=3 uv=1927 xyz=(20.472898200154305, 153.78839949220418, 18.61762546747923) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=4 face=3 uv=1926 xyz=(20.414305925369263, 153.78869245648383, 18.617332503199577) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=4 face=3 uv=1925 xyz=(20.35571365058422, 153.7889854133129, 18.617039531469345) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=4 face=3 uv=1924 xyz=(20.29712137579918, 153.78927837759255, 18.616746567189693) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=4 face=3 uv=1991 xyz=(20.472605235874653, 153.72980645373462, 18.61762546747923) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=4 face=3 uv=1990 xyz=(20.41401296108961, 153.73009941801428, 18.617332503199577) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=4 face=3 uv=1989 xyz=(20.35542067885399, 153.73039238229393, 18.617039531469345) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=4 face=3 uv=1988 xyz=(20.296828418970108, 153.73068534657358, 18.616746567189693) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=4 face=4 uv=2763 xyz=(20.518783301115036, 153.9602913379669, 18.401783473789692) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=4 face=4 uv=2762 xyz=(20.51845371723175, 153.96029294729232, 18.467700608074665) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=4 face=4 uv=2761 xyz=(20.518124133348465, 153.96029461622237, 18.533617742359638) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=4 face=4 uv=2760 xyz=(20.51779454946518, 153.96029622554778, 18.59953487664461) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=4 face=4 uv=1803 xyz=(20.5038056448102, 153.90543386042117, 18.412696421146393) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=4 face=4 uv=1802 xyz=(20.503512680530548, 153.9054353505373, 18.471289429813623) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=4 face=4 uv=1801 xyz=(20.503219723701477, 153.90543678104876, 18.529882438480854) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=4 face=4 uv=1800 xyz=(20.502926759421825, 153.90543827116488, 18.588475450873375) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=4 face=4 uv=1867 xyz=(20.503512673079967, 153.84684085547923, 18.412696421146393) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=4 face=4 uv=1866 xyz=(20.503219708800316, 153.84684234559535, 18.471289429813623) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=4 face=4 uv=1865 xyz=(20.502926751971245, 153.84684377610682, 18.529882438480854) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=4 face=4 uv=1864 xyz=(20.502633787691593, 153.84684526622294, 18.588475450873375) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=4 face=4 uv=1931 xyz=(20.503219708800316, 153.7882478803396, 18.412696421146393) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=4 face=4 uv=1930 xyz=(20.502926744520664, 153.78824937045573, 18.471289429813623) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=4 face=4 uv=1929 xyz=(20.502633787691593, 153.7882508009672, 18.529882438480854) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=4 face=4 uv=1928 xyz=(20.50234082341194, 153.78825229108332, 18.588475450873375) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=4 face=4 uv=1995 xyz=(20.502926744520664, 153.72965484559535, 18.412696421146393) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=4 face=4 uv=1994 xyz=(20.502633780241013, 153.72965633571147, 18.471289429813623) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=4 face=4 uv=1993 xyz=(20.50234082341194, 153.72965776622294, 18.529882438480854) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=4 face=4 uv=1992 xyz=(20.50204785913229, 153.72965925633906, 18.588475450873375) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=4 face=5 uv=2767 xyz=(20.288241013884544, 153.96144406199454, 18.367671355605125) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=4 face=5 uv=2766 xyz=(20.354157328605652, 153.96111447811126, 18.36800093948841) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=4 face=5 uv=2765 xyz=(20.420073628425598, 153.96078486442565, 18.368330523371696) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=4 face=5 uv=2764 xyz=(20.485989943146706, 153.96045528054236, 18.368660107254982) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=4 face=5 uv=1807 xyz=(20.29887917637825, 153.9064585238695, 18.38237453252077) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=4 face=5 uv=1806 xyz=(20.35747143626213, 153.90616555213927, 18.382667496800423) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=4 face=5 uv=1805 xyz=(20.416063718497753, 153.9058725953102, 18.382960468530655) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=4 face=5 uv=1804 xyz=(20.474655993282795, 153.90557962357997, 18.383253432810307) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=4 face=5 uv=1871 xyz=(20.298586189746857, 153.84786551892756, 18.38237453252077) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=4 face=5 uv=1870 xyz=(20.35717847943306, 153.84757254719733, 18.382667496800423) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=4 face=5 uv=1869 xyz=(20.41577074676752, 153.84727959036826, 18.382960468530655) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=4 face=5 uv=1868 xyz=(20.474363021552563, 153.84698661863803, 18.383253432810307) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=4 face=5 uv=1935 xyz=(20.298293232917786, 153.78927253633736, 18.38237453252077) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=4 face=5 uv=1934 xyz=(20.356885507702827, 153.7889795720577, 18.382667496800423) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=4 face=5 uv=1933 xyz=(20.41547778248787, 153.78868661522864, 18.382960468530655) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=4 face=5 uv=1932 xyz=(20.47407005727291, 153.788393650949, 18.383253432810307) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=4 face=5 uv=1999 xyz=(20.298000276088715, 153.7306795053184, 18.38237453252077) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=4 face=5 uv=1998 xyz=(20.356592535972595, 153.73038654103874, 18.382667496800423) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=4 face=5 uv=1997 xyz=(20.415184818208218, 153.7300935767591, 18.382960468530655) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=4 face=5 uv=1996 xyz=(20.47377709299326, 153.72980061247944, 18.383253432810307) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=5 face=1 uv=3291 xyz=(20.703171581029892, 153.70138811324722, 18.587450064718723) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=5 face=1 uv=3290 xyz=(20.64457932114601, 153.70109514943323, 18.587743028998375) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=5 face=1 uv=3289 xyz=(20.58598703891039, 153.70080218561924, 18.588036000728607) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=5 face=1 uv=3288 xyz=(20.527394764125347, 153.70050922174704, 18.58832896500826) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=5 face=1 uv=3227 xyz=(20.70287862420082, 153.7013866231311, 18.528857052326202) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=5 face=1 uv=3226 xyz=(20.64428634941578, 153.7010936593171, 18.529150020331144) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=5 face=1 uv=3225 xyz=(20.585694074630737, 153.70080069550312, 18.529442988336086) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=5 face=1 uv=3224 xyz=(20.527101799845695, 153.70050773163092, 18.529735956341028) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=5 face=1 uv=3163 xyz=(20.70258566737175, 153.70138519261963, 18.470264043658972) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=5 face=1 uv=3162 xyz=(20.643993392586708, 153.70109222880563, 18.470557011663914) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=5 face=1 uv=3161 xyz=(20.585401117801666, 153.70079926499164, 18.470849979668856) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=5 face=1 uv=3160 xyz=(20.526808843016624, 153.70050630111945, 18.471142947673798) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=5 face=1 uv=3099 xyz=(20.70229271054268, 153.7013837025035, 18.41167103499174) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=5 face=1 uv=3098 xyz=(20.643700420856476, 153.70109073868952, 18.411963999271393) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=5 face=1 uv=3097 xyz=(20.585108153522015, 153.70079777487553, 18.412256971001625) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=5 face=1 uv=3096 xyz=(20.526515878736973, 153.70050481100333, 18.412549935281277) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=5 face=2 uv=3779 xyz=(20.48220545053482, 153.96029622554778, 18.59953487664461) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=5 face=2 uv=3778 xyz=(20.481875866651535, 153.96029461622237, 18.533617742359638) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=5 face=2 uv=3777 xyz=(20.48154628276825, 153.96029294729232, 18.467700608074665) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=5 face=2 uv=3776 xyz=(20.481216698884964, 153.9602913379669, 18.401783473789692) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=5 face=2 uv=3859 xyz=(20.497073240578175, 153.90543827116488, 18.588475450873375) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=5 face=2 uv=3858 xyz=(20.496780276298523, 153.90543678104876, 18.529882438480854) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=5 face=2 uv=3857 xyz=(20.496487319469452, 153.9054353505373, 18.471289429813623) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=5 face=2 uv=3856 xyz=(20.4961943551898, 153.90543386042117, 18.412696421146393) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=5 face=2 uv=3923 xyz=(20.497366212308407, 153.84684526622294, 18.588475450873375) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=5 face=2 uv=3922 xyz=(20.497073248028755, 153.84684377610682, 18.529882438480854) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=5 face=2 uv=3921 xyz=(20.496780291199684, 153.84684234559535, 18.471289429813623) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=5 face=2 uv=3920 xyz=(20.496487326920033, 153.84684085547923, 18.412696421146393) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=5 face=2 uv=3987 xyz=(20.49765917658806, 153.78825229108332, 18.588475450873375) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=5 face=2 uv=3986 xyz=(20.497366212308407, 153.7882508009672, 18.529882438480854) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=5 face=2 uv=3985 xyz=(20.497073255479336, 153.78824937045573, 18.471289429813623) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=5 face=2 uv=3984 xyz=(20.496780291199684, 153.7882478803396, 18.412696421146393) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=5 face=2 uv=4051 xyz=(20.49795214086771, 153.72965925633906, 18.588475450873375) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=5 face=2 uv=4050 xyz=(20.49765917658806, 153.72965776622294, 18.529882438480854) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=5 face=2 uv=4049 xyz=(20.497366219758987, 153.72965633571147, 18.471289429813623) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=5 face=2 uv=4048 xyz=(20.497073255479336, 153.72965484559535, 18.412696421146393) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=5 face=3 uv=3783 xyz=(20.713077321648598, 153.96145061850547, 18.631339892745018) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=5 face=3 uv=3782 xyz=(20.64716100692749, 153.96112103462218, 18.631669476628304) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=5 face=3 uv=3781 xyz=(20.581244707107544, 153.96079142093657, 18.63199906051159) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=5 face=3 uv=3780 xyz=(20.515328392386436, 153.9604618370533, 18.632328644394875) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=5 face=3 uv=3863 xyz=(20.702292680740356, 153.9064643651247, 18.616746567189693) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=5 face=3 uv=3862 xyz=(20.643700420856476, 153.90617139339446, 18.617039531469345) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=5 face=3 uv=3861 xyz=(20.585108138620853, 153.9058784365654, 18.617332503199577) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=5 face=3 uv=3860 xyz=(20.52651586383581, 153.90558546483516, 18.61762546747923) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=5 face=3 uv=3927 xyz=(20.70258566737175, 153.84787136018275, 18.616746567189693) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=5 face=3 uv=3926 xyz=(20.643993377685547, 153.84757838845252, 18.617039531469345) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=5 face=3 uv=3925 xyz=(20.585401110351086, 153.84728543162345, 18.617332503199577) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=5 face=3 uv=3924 xyz=(20.526808835566044, 153.84699245989322, 18.61762546747923) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=5 face=3 uv=3991 xyz=(20.70287862420082, 153.78927837759255, 18.616746567189693) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=5 face=3 uv=3990 xyz=(20.64428634941578, 153.7889854133129, 18.617039531469345) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=5 face=3 uv=3989 xyz=(20.585694074630737, 153.78869245648383, 18.617332503199577) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=5 face=3 uv=3988 xyz=(20.527101799845695, 153.78839949220418, 18.61762546747923) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=5 face=3 uv=4055 xyz=(20.703171581029892, 153.73068534657358, 18.616746567189693) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=5 face=3 uv=4054 xyz=(20.64457932114601, 153.73039238229393, 18.617039531469345) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=5 face=3 uv=4053 xyz=(20.58598703891039, 153.73009941801428, 18.617332503199577) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=5 face=3 uv=4052 xyz=(20.527394764125347, 153.72980645373462, 18.61762546747923) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=5 face=4 uv=3787 xyz=(20.74488192796707, 153.96160967350005, 18.40046512335539) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=5 face=4 uv=3786 xyz=(20.745211511850357, 153.96161128282546, 18.466382257640362) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=5 face=4 uv=3785 xyz=(20.745541095733643, 153.9616129517555, 18.532299391925335) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=5 face=4 uv=3784 xyz=(20.745870679616928, 153.96161456108092, 18.598216526210308) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=5 face=4 uv=3867 xyz=(20.730563461780548, 153.90660571753978, 18.411524549126625) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=5 face=4 uv=3866 xyz=(20.73085641860962, 153.9066072076559, 18.470117561519146) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=5 face=4 uv=3865 xyz=(20.73114937543869, 153.90660863816737, 18.528710570186377) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=5 face=4 uv=3864 xyz=(20.73144233226776, 153.9066101282835, 18.587303578853607) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=5 face=4 uv=3931 xyz=(20.73085641860962, 153.84801271259784, 18.411524549126625) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=5 face=4 uv=3930 xyz=(20.73114939033985, 153.84801420271396, 18.470117561519146) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=5 face=4 uv=3929 xyz=(20.731442347168922, 153.84801563322543, 18.528710570186377) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=5 face=4 uv=3928 xyz=(20.731735318899155, 153.84801712334155, 18.587303578853607) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=5 face=4 uv=3995 xyz=(20.73114939033985, 153.78941973745822, 18.411524549126625) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=5 face=4 uv=3994 xyz=(20.731442362070084, 153.78942122757434, 18.470117561519146) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=5 face=4 uv=3993 xyz=(20.731735318899155, 153.7894226580858, 18.528710570186377) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=5 face=4 uv=3992 xyz=(20.732028275728226, 153.78942414820193, 18.587303578853607) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=5 face=4 uv=4059 xyz=(20.731442362070084, 153.73082670271396, 18.411524549126625) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=5 face=4 uv=4058 xyz=(20.731735318899155, 153.73082819283007, 18.470117561519146) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=5 face=4 uv=4057 xyz=(20.732028275728226, 153.73082962334155, 18.528710570186377) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=5 face=4 uv=4056 xyz=(20.732321232557297, 153.73083111345767, 18.587303578853607) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=5 face=5 uv=3791 xyz=(20.514010056853294, 153.96045528054236, 18.368660107254982) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=5 face=5 uv=3790 xyz=(20.579926371574402, 153.96078486442565, 18.368330523371696) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=5 face=5 uv=3789 xyz=(20.645842671394348, 153.96111447811126, 18.36800093948841) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=5 face=5 uv=3788 xyz=(20.711758986115456, 153.96144406199454, 18.367671355605125) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=5 face=5 uv=3871 xyz=(20.525344006717205, 153.90557962357997, 18.383253432810307) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=5 face=5 uv=3870 xyz=(20.583936281502247, 153.9058725953102, 18.382960468530655) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=5 face=5 uv=3869 xyz=(20.64252856373787, 153.90616555213927, 18.382667496800423) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=5 face=5 uv=3868 xyz=(20.70112082362175, 153.9064585238695, 18.38237453252077) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=5 face=5 uv=3935 xyz=(20.525636978447437, 153.84698661863803, 18.383253432810307) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=5 face=5 uv=3934 xyz=(20.58422925323248, 153.84727959036826, 18.382960468530655) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=5 face=5 uv=3933 xyz=(20.64282152056694, 153.84757254719733, 18.382667496800423) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=5 face=5 uv=3932 xyz=(20.701413810253143, 153.84786551892756, 18.38237453252077) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=5 face=5 uv=3999 xyz=(20.52592994272709, 153.788393650949, 18.383253432810307) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=5 face=5 uv=3998 xyz=(20.58452221751213, 153.78868661522864, 18.382960468530655) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=5 face=5 uv=3997 xyz=(20.643114492297173, 153.7889795720577, 18.382667496800423) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=5 face=5 uv=3996 xyz=(20.701706767082214, 153.78927253633736, 18.38237453252077) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=5 face=5 uv=4063 xyz=(20.52622290700674, 153.72980061247944, 18.383253432810307) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=5 face=5 uv=4062 xyz=(20.584815181791782, 153.7300935767591, 18.382960468530655) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=5 face=5 uv=4061 xyz=(20.643407464027405, 153.73038654103874, 18.382667496800423) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Render thread/INFO] [ar.ti.mf.MfqmReborn/]: PIXEL_HIT tick=429 part=5 face=5 uv=4060 xyz=(20.701999723911285, 153.7306795053184, 18.38237453252077) pos=BlockPos{x=20, y=153, z=18} kind=1
+[11:24:22] [Server thread/WARN] [minecraft/MinecraftServer]: Can't keep up! Is the server overloaded? Running 2102ms or 42 ticks behind
+[11:24:23] [Render thread/INFO] [ar.ti.r2.P6MiningClient/]: P6_AIM case=6 eye=(20.5, 155.32000000476836, 18.5) hit=MutableBlockPos{x=20, y=152, z=20} state=Block{mfqm:acid}[level=0] held=true
+[11:24:24] [Render thread/INFO] [ar.ti.r2.P6MiningClient/]: P6_CLIENT_REMOVED case=6 tick=38
+[11:24:24] [Server thread/INFO] [ar.ti.r2.P6MiningStation/]: P6_BREAK case=6 state=Block{mfqm:acid}[level=0] hand=0 air underwater=false ground=true
+[11:24:24] [Server thread/INFO] [ar.ti.r2.P6MiningStation/]: P6_VERIFIED case=6 events=1 later=Block{minecraft:air}
+[11:24:25] [Server thread/INFO] [ar.ti.r2.P6MiningStation/]: P6_BREAK case=7 state=Block{mfqm:sinky_liquid}[level=2] hand=0 air underwater=false ground=true
+[11:24:25] [Render thread/INFO] [ar.ti.r2.P6MiningClient/]: P6_CLIENT_REMOVED case=7 tick=19
+[11:24:26] [Server thread/INFO] [ar.ti.r2.P6MiningStation/]: P6_VERIFIED case=7 events=1 later=Block{mfqm:sinky_liquid}[level=2]
+[11:24:26] [Render thread/INFO] [ar.ti.r2.P6MiningClient/]: P6_MINING_CLIENT_COMPLETE
+[11:24:26] [Render thread/INFO] [ar.ti.r2.P6MiningClient/]: P6_MINING_CLIENT_COMPLETE
+[11:24:26] [Render thread/INFO] [ar.ti.r2.P6MiningClient/]: P6_MINING_CLIENT_COMPLETE
+[11:24:26] [Render thread/INFO] [ar.ti.r2.P6MiningClient/]: P6_MINING_CLIENT_COMPLETE
+[11:24:27] [Render thread/INFO] [minecraft/Minecraft]: Stopping!
+[11:24:27] [Server thread/INFO] [minecraft/ServerGamePacketListenerImpl]: R2Audit lost connection: Disconnected
+[11:24:27] [Server thread/INFO] [minecraft/MinecraftServer]: R2Audit left the game
+[11:24:27] [Server thread/INFO] [minecraft/ServerGamePacketListenerImpl]: Stopping singleplayer server as player logged out
+[11:24:27] [Server thread/INFO] [minecraft/MinecraftServer]: Stopping server
+[11:24:27] [Server thread/INFO] [minecraft/MinecraftServer]: Saving players
+[11:24:27] [Server thread/INFO] [minecraft/MinecraftServer]: Saving worlds
+[11:24:35] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[R11Test]'/minecraft:overworld
+[11:24:35] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[R11Test]'/minecraft:the_end
+[11:24:35] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[R11Test]'/minecraft:the_nether
+[11:24:35] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (R11Test): All chunks are saved
+[11:24:35] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[11:24:35] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[11:24:35] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved

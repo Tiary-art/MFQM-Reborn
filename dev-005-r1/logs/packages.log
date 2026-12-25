@@ -1,0 +1,6 @@
+public 90bd5d7eb4a22cf565ebc212390941ea0567ef8048571b591c33081da05a48cd 188 classes
+exact private manifest files 377
+private 1605a1c5eb58b0b5f7b9363fc1df27a9694ab2b5e4f00aef73cbbb385b589fa0 188 classes
+PASS identical public/private class bytes
+DEV005 existing classes compared 184 different ['dev004/Client.class', 'dev004/Flow.class', 'dev004/Swim.class', 'dev004/Vertical.class']
+PASS stable registry, coating and coremod manifest resources

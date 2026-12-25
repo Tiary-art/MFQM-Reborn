@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="art.tiary.mfqm.physics.MotionMathTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-12-08T11:33:53" hostname="e99a885ece25" time="0.011">
+  <properties/>
+  <testcase name="materialDepthAndStruggleRemainDistinctAndBounded()" classname="art.tiary.mfqm.physics.MotionMathTest" time="0.003"/>
+  <testcase name="entryLimitsPenetrationButRetainsAirTravel()" classname="art.tiary.mfqm.physics.MotionMathTest" time="0.0"/>
+  <testcase name="outsideFastFallPassengersAndUpwardMotionRetainLandingHistory()" classname="art.tiary.mfqm.physics.MotionMathTest" time="0.0"/>
+  <testcase name="latencyWindowIsBoundedAndDoesNotGrowWithoutLimit()" classname="art.tiary.mfqm.physics.MotionMathTest" time="0.0"/>
+  <testcase name="invalidPoliciesRejectedAndExtremeInputFinite()" classname="art.tiary.mfqm.physics.MotionMathTest" time="0.003"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -26,6 +26,10 @@ def model(parent):
     return {"parent": parent}
 
 def private_overlay(output):
+    for stage in range(9):
+        source = "block/morass" if stage == 0 else f"item/morass_{stage}"
+        output[f"assets/mfqm/models/block/morass_surface_{stage}.json"] = json.dumps(
+            model("mfqm:"+source), indent=2).encode()
     # R1.1 has already bound the six faces of each inventory variant.
     for item in families()["blossom_slab"].values():
         path = f"assets/mfqm/models/item/{item}.json"
@@ -55,6 +59,17 @@ def states(family, variants):
             if family == "wax_wood" and value % 4: doc[key]["y"] = 90*(value%4)
         if damage and family != "sinking_rug":
             put(ASSETS/f"models/item/{item}.json", model("mfqm:block/"+family))
+    if family == "morass":
+        # Resource-pack and private builds can override each world surface without changing item models.
+        public_tops = ["moss_block","moss_block","rooted_dirt","rooted_dirt","podzol_top",
+                       "podzol_top","coarse_dirt","coarse_dirt","mud"]
+        for stage, top in enumerate(public_tops):
+            name = f"morass_surface_{stage}"
+            doc[f"variant={stage}"] = {"model":f"mfqm:block/{name}"}
+            put(ASSETS/f"models/block/{name}.json", {"parent":"minecraft:block/cube_bottom_top",
+                "textures":{"top":"minecraft:block/"+top,"side":"minecraft:block/dirt",
+                            "bottom":"minecraft:block/mud","particle":"minecraft:block/dirt"}})
+        doc["variant=9"] = {"model":"mfqm:block/morass_broken"}
     put(ASSETS/f"blockstates/{family}.json",{"variants":doc})
 
 SILK = {"condition":"minecraft:match_tool","predicate":{"enchantments":[{"enchantment":"minecraft:silk_touch","levels":{"min":1}}]}}
@@ -91,6 +106,9 @@ def loot(family, variants):
         elif family=="morass": add(v,False,"mfqm:peat_item")
         elif family=="meat_wall": add(v,False,"mfqm:meat_wall")
         elif family=="sinking_rug" or (family=="soft_snow" and not v): add(v,False,"mfqm:"+item)
+    if family == "morass":
+        add(9,True,"mfqm:"+variants[8])
+        add(9,False,"mfqm:peat_item")
     put(CAT/f"loot_tables/blocks/{family}.json",{"type":"minecraft:block","pools":pools})
 
 if __name__ == "__main__":

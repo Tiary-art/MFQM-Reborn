@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/tmp/p6read.py", line 30, in <module>
+    for idx in range(len(saved)):until(log,f'P6_RESUMED_{idx}_OK',p)
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/p6read.py", line 12, in until
+    time.sleep(.1)
+KeyboardInterrupt

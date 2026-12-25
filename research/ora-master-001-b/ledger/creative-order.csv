@@ -1,0 +1,285 @@
+run,tab,position,registry,damage,loc_key,display,count,nbt
+client-default,decorations,94,MFQM:CustomLilyPad,0,tile.CustomLilyPad,waterlily,1,null
+client-default,decorations,95,MFQM:MoorGrass,0,tile.MoorGrass0,Moor Grass,1,null
+client-default,misc,37,minecraft:spawn_egg,3,item.monsterPlacer,Spawn Vore Slime,1,null
+client-default,misc,38,minecraft:spawn_egg,4,item.monsterPlacer,Spawn Muddy Blob,1,null
+client-default,misc,39,minecraft:spawn_egg,5,item.monsterPlacer,Spawn Sandy Blob,1,null
+client-default,misc,40,minecraft:spawn_egg,6,item.monsterPlacer,Spawn Tar Slime,1,null
+client-default,misc,41,minecraft:spawn_egg,301,item.monsterPlacer,Spawn entity.MFQM.Bee.name,1,null
+client-default,food,29,MFQM:Cranberry,0,item.Cranberry,Cranberry,1,null
+client-default,food,30,MFQM:Donut0,0,item.Donut0,Donut,1,null
+client-default,food,31,MFQM:Donut1,0,item.Donut1,Glazed Donut,1,null
+client-default,food,32,MFQM:Donut2,0,item.Donut2,Glazed Donut With Sprinkles,1,null
+client-default,food,33,MFQM:Donut3,0,item.Donut3,Pink Donut With Sprinkles,1,null
+client-default,food,34,MFQM:Donut4,0,item.Donut4,Chocolate Donut,1,null
+client-default,food,35,MFQM:HoneycombItem,0,item.HoneycombItem,Filled Honeycomb,1,null
+client-default,tabMFQM,1,MFQM:Mud,0,tile.Mud0,Mud,1,null
+client-default,tabMFQM,2,MFQM:Mud,1,tile.Mud1,Mud,1,null
+client-default,tabMFQM,3,MFQM:Mud,2,tile.Mud2,Mud,1,null
+client-default,tabMFQM,4,MFQM:Mud,3,tile.Mud3,Mud,1,null
+client-default,tabMFQM,5,MFQM:Bog,0,tile.Bog,Bog,1,null
+client-default,tabMFQM,6,MFQM:SoftSnow,0,tile.SoftSnow0,Soft Snow,1,null
+client-default,tabMFQM,7,MFQM:SoftSnow,1,tile.SoftSnow1,Soft Ash,1,null
+client-default,tabMFQM,8,MFQM:DryQuicksand,0,tile.SoftSand,Dry Quicksand,1,null
+client-default,tabMFQM,9,MFQM:SoftQuicksand,0,tile.SoftQuicksand,Soft Quicksand,1,null
+client-default,tabMFQM,10,MFQM:Morass,0,tile.Morass0,Moor,1,null
+client-default,tabMFQM,11,MFQM:WetPeat,0,tile.WetPeat,Wet Peat,1,null
+client-default,tabMFQM,12,MFQM:HPeat,0,tile.HPeat,Peat,1,null
+client-default,tabMFQM,13,MFQM:BrownClay,0,tile.BrownClay0,Brown Clay,1,null
+client-default,tabMFQM,14,MFQM:BrownClay,4,tile.BrownClay4,Mineral Clay,1,null
+client-default,tabMFQM,15,MFQM:Wax,0,tile.Wax,Wax,1,null
+client-default,tabMFQM,16,MFQM:Quicksand,0,tile.Quicksand,Quicksand,1,null
+client-default,tabMFQM,17,MFQM:JungleQuicksand,0,tile.JungleQuicksand,Jungle Quicksand,1,null
+client-default,tabMFQM,18,MFQM:LiquidMire1,0,tile.SLiquidMire,Liquid Mire,1,null
+client-default,tabMFQM,19,MFQM:SinkingSlime,0,tile.SinkingSlime,Sinking Slime,1,null
+client-default,tabMFQM,20,MFQM:Mucus,0,tile.Mucus,Mucus,1,null
+client-default,tabMFQM,21,MFQM:Mire,0,tile.Mire,Mire,1,null
+client-default,tabMFQM,22,MFQM:Moor,0,tile.Moor,Temp Morass Converter,1,null
+client-default,tabMFQM,23,MFQM:HardenedClay,0,tile.HardenedClay,Hardened Clay,1,null
+client-default,tabMFQM,24,MFQM:SinkingClay,0,tile.SinkingClay,Sinking Clay,1,null
+client-default,tabMFQM,25,MFQM:TangleRootMoss,0,tile.TangleRootMoss,Tangleroot Moss,1,null
+client-default,tabMFQM,26,MFQM:DenseWebbing,0,tile.DenseWeb,Dense Webbing,1,null
+client-default,tabMFQM,27,MFQM:Tar,0,tile.Tar,Tar,1,null
+client-default,tabMFQM,28,MFQM:Larvae,0,tile.Larvae,Larvae,1,null
+client-default,tabMFQM,29,MFQM:CorruptedSand,0,tile.CorruptedSand,Corrupted Sand,1,null
+client-default,tabMFQM,30,MFQM:SwallowingFlesh,0,tile.SwallowingFlesh,Swallowing Flesh,1,null
+client-default,tabMFQM,31,MFQM:Acid,0,tile.Acid,Acid,1,null
+client-default,tabMFQM,32,MFQM:Slurry,0,tile.Slurry,Slurry,1,null
+client-default,tabMFQM,33,MFQM:Gas,0,tile.Gas,Poison Gas,1,null
+client-default,tabMFQM,34,MFQM:SoftGravel,0,tile.SoftGravel0,Soft Gravel,1,null
+client-default,tabMFQM,35,MFQM:SoftGravel,1,tile.SoftGravel1,Silt Sludge,1,null
+client-default,tabMFQM,36,MFQM:Honey,0,tile.Honey,Honey,1,null
+client-default,tabMFQM,37,MFQM:SolidHoney,0,tile.SolidHoney,Solid Honey,1,null
+client-default,tabMFQM,38,MFQM:Honeycomb,0,tile.Honeycomb0,Honeycomb,1,null
+client-default,tabMFQM,39,MFQM:Honeycomb,1,tile.Honeycomb1,Honeycomb Empty,1,null
+client-default,tabMFQM,40,MFQM:Honeycomb,2,tile.Honeycomb2,Honeycomb Filled,1,null
+client-default,tabMFQM,41,MFQM:LiquidChocolate,0,tile.LiquidChocolate,Liquid Chocolate,1,null
+client-default,tabMFQM,42,MFQM:ChocolateBlock,0,tile.ChocolateBlock,Chocolate,1,null
+client-default,tabMFQM,43,MFQM:SinkingRug,0,tile.Quick-Rug0,Sinking Rug,1,null
+client-default,tabMFQM,44,MFQM:SinkingRug,1,tile.Quick-Rug1,Sinking Rug,1,null
+client-default,tabMFQM,45,MFQM:SinkingRug,2,tile.Quick-Rug2,Sinking Rug,1,null
+client-default,tabMFQM,46,MFQM:SinkingRug,3,tile.Quick-Rug3,Sinking Rug,1,null
+client-default,tabMFQM,47,MFQM:SinkingRug,4,tile.Quick-Rug4,Sinking Rug,1,null
+client-default,tabMFQM,48,MFQM:SinkingRug,5,tile.Quick-Rug5,Sinking Rug,1,null
+client-default,tabMFQM,49,MFQM:SinkingRug,6,tile.Quick-Rug6,Sinking Rug,1,null
+client-default,tabMFQM,50,MFQM:SinkingRug,7,tile.Quick-Rug7,Sinking Rug,1,null
+client-default,tabMFQM,51,MFQM:SinkingRug,8,tile.Quick-Rug8,Sinking Rug,1,null
+client-default,tabMFQM,52,MFQM:SinkingRug,9,tile.Quick-Rug9,Sinking Rug,1,null
+client-default,tabMFQM,53,MFQM:SinkingRug,10,tile.Quick-Rug10,Sinking Rug,1,null
+client-default,tabMFQM,54,MFQM:SinkingRug,11,tile.Quick-Rug11,Sinking Rug,1,null
+client-default,tabMFQM,55,MFQM:SinkingRug,12,tile.Quick-Rug12,Sinking Rug,1,null
+client-default,tabMFQM,56,MFQM:SinkingRug,13,tile.Quick-Rug13,Sinking Rug,1,null
+client-default,tabMFQM,57,MFQM:SinkingRug,14,tile.Quick-Rug14,Sinking Rug,1,null
+client-default,tabMFQM,58,MFQM:SinkingRug,15,tile.Quick-Rug15,Sinking Rug,1,null
+client-default,tabMFQM,59,MFQM:LureBlock,0,tile.LureBlock,Smelling Blossom,1,null
+client-default,tabMFQM,60,MFQM:BlossomBlock,0,tile.BlossomBlock0,Plant Wall,1,null
+client-default,tabMFQM,61,MFQM:BlossomBlock,1,tile.BlossomBlock1,Plant Wall,1,null
+client-default,tabMFQM,62,MFQM:BlossomBlock,2,tile.BlossomBlock2,Plant Wall,1,null
+client-default,tabMFQM,63,MFQM:BlossomBlock,3,tile.BlossomBlock3,Plant Wall,1,null
+client-default,tabMFQM,64,MFQM:BlossomBlock,4,tile.BlossomBlock4,Plant Wall,1,null
+client-default,tabMFQM,65,MFQM:BlossomBlock,5,tile.BlossomBlock5,Plant Wall,1,null
+client-default,tabMFQM,66,MFQM:BlossomBlock,6,tile.BlossomBlock6,Plant Wall,1,null
+client-default,tabMFQM,67,MFQM:BlossomBlock,7,tile.BlossomBlock7,Plant Wall,1,null
+client-default,tabMFQM,68,MFQM:BlossomBlock,8,tile.BlossomBlock8,Plant Wall,1,null
+client-default,tabMFQM,69,MFQM:BlossomBlock,9,tile.BlossomBlock9,Plant Wall,1,null
+client-default,tabMFQM,70,MFQM:BlossomBlock,10,tile.BlossomBlock10,Plant Wall,1,null
+client-default,tabMFQM,71,MFQM:BlossomBlock,11,tile.BlossomBlock11,Plant Wall,1,null
+client-default,tabMFQM,72,MFQM:BlossomBlockSlab,0,tile.BlossomBlockSlab0,Plant Wall,1,null
+client-default,tabMFQM,73,MFQM:BlossomBlockSlab,1,tile.BlossomBlockSlab1,Plant Wall,1,null
+client-default,tabMFQM,74,MFQM:BlossomBlockSlab,2,tile.BlossomBlockSlab2,Plant Wall,1,null
+client-default,tabMFQM,75,MFQM:BlossomBlockSlab,3,tile.BlossomBlockSlab3,Plant Wall,1,null
+client-default,tabMFQM,76,MFQM:BlossomBlockSlab,4,tile.BlossomBlockSlab4,Plant Wall,1,null
+client-default,tabMFQM,77,MFQM:BlossomBlockSlab,5,tile.BlossomBlockSlab5,Plant Wall,1,null
+client-default,tabMFQM,78,MFQM:MeatWall,0,tile.MeatWall0,Flesh,1,null
+client-default,tabMFQM,79,MFQM:MeatWall,1,tile.MeatWall1,Meat Wall Bottom,1,null
+client-default,tabMFQM,80,MFQM:MeatWall,2,tile.MeatWall2,Meat Wall Conner,1,null
+client-default,tabMFQM,81,MFQM:MeatWall,3,tile.MeatWall3,Meat Wall Conner,1,null
+client-default,tabMFQM,82,MFQM:MeatWall,4,tile.MeatWall4,Meat Wall Conner,1,null
+client-default,tabMFQM,83,MFQM:MeatWall,5,tile.MeatWall5,Meat Wall Conner,1,null
+client-default,tabMFQM,84,MFQM:MeatWall,6,tile.MeatWall6,Meat Wall Side,1,null
+client-default,tabMFQM,85,MFQM:MeatWall,7,tile.MeatWall7,Meat Wall Side,1,null
+client-default,tabMFQM,86,MFQM:MeatWall,8,tile.MeatWall8,Meat Wall Side,1,null
+client-default,tabMFQM,87,MFQM:MeatWall,9,tile.MeatWall9,Meat Wall Side,1,null
+client-default,tabMFQM,88,MFQM:MeatWall,10,tile.MeatWall10,Meat Wall Gland,1,null
+client-default,tabMFQM,89,MFQM:WaxWood,0,tile.WaxWood0,Wax Jungle Log,1,null
+client-default,tabMFQM,90,MFQM:WaxWood,4,tile.WaxWood4,Wax Jungle Log,1,null
+client-default,tabMFQM,91,MFQM:Tendrils,0,tile.Tendrils0,Tendrils,1,null
+client-default,tabMFQM,92,MFQM:LeavesPile,0,tile.LeavesPile,Dead Leaves Pile,1,null
+client-default,tabMFQM,93,MFQM:BucketOfLiquidBog,0,item.BucketOfLiquidBog,Bucket of Liquid Bog,1,null
+client-default,tabMFQM,94,MFQM:Bucket of Clay,0,item.BucketOfClay.BucketofBrownClay,Bucket of Brown Clay,1,null
+client-default,tabMFQM,95,MFQM:Bucket of Clay,1,item.BucketOfClay.BucketofMineralClay,Bucket of Mineral Clay,1,null
+client-default,tabMFQM,96,MFQM:BucketOfQuicksand,0,item.BucketOfQuicksand,Bucket of Quicksand,1,null
+client-default,tabMFQM,97,MFQM:BucketOfSand,0,item.BucketOfSand,Bucket of Sand,1,null
+client-default,tabMFQM,98,MFQM:BucketOfMire,0,item.BucketOfMire,Bucket of Mire,1,null
+client-default,tabMFQM,99,MFQM:BucketOfSlime,0,item.BucketOfSlime,Bucket of Slime,1,null
+client-default,tabMFQM,100,MFQM:BucketOfMucus,0,item.BucketOfMucus,Bucket of Mucus,1,null
+client-default,tabMFQM,101,MFQM:BucketOfTar,0,item.BucketOfTar,Bucket of Tar,1,null
+client-default,tabMFQM,102,MFQM:BucketOfAcid,0,item.BucketOfAcid,Bucket of Acid,1,null
+client-default,tabMFQM,103,MFQM:BucketOfChocolate,0,item.BucketOfChocolate,Bucket of Chocolate,1,null
+client-default,tabMFQM,104,MFQM:BucketOfChocolatePowder,0,item.BucketOfChocolatePowder,Bucket of Chocolate Powder,1,null
+client-default,tabMFQM,105,MFQM:BucketOfHoney,0,item.BucketOfHoney,Bucket of Honey,1,null
+client-default,tabMFQM,106,MFQM:BucketOfSlurry,0,item.BucketOfSlurry,Bucket of Slurry,1,null
+client-default,tabMFQM,107,MFQM:Fertilizer,0,item.Fertilizer,Fertilizer,1,null
+client-default,tabMFQM,108,MFQM:LongStick,0,item.LongStick,Long Stick,1,null
+client-default,tabMFQM,109,MFQM:Rope,0,item.Rope,Rope,1,null
+client-default,tabMFQM,110,MFQM:Cable,0,item.Cable,Cable,1,null
+client-default,tabMFQM,111,MFQM:Coil,0,item.Coil,Coil,1,null
+client-default,tabMFQM,112,MFQM:Hook,0,item.Hook,Hook,1,null
+client-default,tabMFQM,113,MFQM:Filter,0,item.Filter,Filter,1,null
+client-default,tabMFQM,114,MFQM:GasMask,0,item.GasMask,Gas Mask,1,null
+client-default,tabMFQM,115,MFQM:GrapplingHook,0,item.GrapplingHook,Grappling Hook,1,null
+client-default,tabMFQM,116,MFQM:GrapplingHookBroken,0,item.GrapplingHookBRK,Grappling Hook Broken,1,null
+client-default,tabMFQM,117,MFQM:LiqGunItem,0,item.LiqGunItem,Liquid Gun,1,null
+client-default,tabMFQM,118,MFQM:WaxPiece,0,item.WaxPiece,Wax,1,null
+client-default,tabMFQM,119,MFQM:LifeJacket,0,item.LifeJacket,Life Jacket,1,null
+client-default,tabMFQM,120,MFQM:PeatItem,0,item.PeatItem,Peat,1,null
+client-default,tabMFQM,121,MFQM:LarvaRaw,0,item.LarvaRaw,Larva Raw,1,null
+client-default,tabMFQM,122,MFQM:LarvaCooked,0,item.LarvaCooked,Larva Cooked,1,null
+client-default,tabMFQM,123,MFQM:Potion,0,item.Potion.BottleofMire,Bottle of Mire,1,null
+client-default,tabMFQM,124,MFQM:Potion,1,item.Potion.SinkingPotion,Sinking Potion,1,null
+client-default,tabMFQM,125,MFQM:Potion,2,item.Potion.HotChocolate,Hot Chocolate,1,null
+client-default,tabMFQM,126,MFQM:SPotion,0,item.SPotion,Throwable Sinking Potion,1,null
+client-default,tabMFQM,127,MFQM:Emptycomb,0,item.Emptycomb,Empty Honeycomb,1,null
+client-default,tabMFQM,128,MFQM:wadingBoots,0,item.wadingBoots,Wading Boots,1,null
+client-default,tabMFQM,129,MFQM:preWadingBoots0,0,item.preWadingBoots0,Tall Leather Boots,1,null
+client-default,tabMFQM,130,MFQM:preWadingBoots1,0,item.preWadingBoots1,Slimy Tall Leather Boots,1,null
+client-off,decorations,94,MFQM:CustomLilyPad,0,tile.CustomLilyPad,waterlily,1,null
+client-off,decorations,95,MFQM:MoorGrass,0,tile.MoorGrass0,Moor Grass,1,null
+client-off,misc,37,minecraft:spawn_egg,301,item.monsterPlacer,Spawn entity.MFQM.Bee.name,1,null
+client-off,food,29,MFQM:Cranberry,0,item.Cranberry,Cranberry,1,null
+client-off,food,30,MFQM:Donut0,0,item.Donut0,Donut,1,null
+client-off,food,31,MFQM:Donut1,0,item.Donut1,Glazed Donut,1,null
+client-off,food,32,MFQM:Donut2,0,item.Donut2,Glazed Donut With Sprinkles,1,null
+client-off,food,33,MFQM:Donut3,0,item.Donut3,Pink Donut With Sprinkles,1,null
+client-off,food,34,MFQM:Donut4,0,item.Donut4,Chocolate Donut,1,null
+client-off,food,35,MFQM:HoneycombItem,0,item.HoneycombItem,Filled Honeycomb,1,null
+client-off,tabMFQM,1,MFQM:Mud,0,tile.Mud0,Mud,1,null
+client-off,tabMFQM,2,MFQM:Mud,1,tile.Mud1,Mud,1,null
+client-off,tabMFQM,3,MFQM:Mud,2,tile.Mud2,Mud,1,null
+client-off,tabMFQM,4,MFQM:Mud,3,tile.Mud3,Mud,1,null
+client-off,tabMFQM,5,MFQM:Bog,0,tile.Bog,Bog,1,null
+client-off,tabMFQM,6,MFQM:SoftSnow,0,tile.SoftSnow0,Soft Snow,1,null
+client-off,tabMFQM,7,MFQM:SoftSnow,1,tile.SoftSnow1,Soft Ash,1,null
+client-off,tabMFQM,8,MFQM:DryQuicksand,0,tile.SoftSand,Dry Quicksand,1,null
+client-off,tabMFQM,9,MFQM:SoftQuicksand,0,tile.SoftQuicksand,Soft Quicksand,1,null
+client-off,tabMFQM,10,MFQM:Morass,0,tile.Morass0,Moor,1,null
+client-off,tabMFQM,11,MFQM:WetPeat,0,tile.WetPeat,Wet Peat,1,null
+client-off,tabMFQM,12,MFQM:HPeat,0,tile.HPeat,Peat,1,null
+client-off,tabMFQM,13,MFQM:BrownClay,0,tile.BrownClay0,Brown Clay,1,null
+client-off,tabMFQM,14,MFQM:BrownClay,4,tile.BrownClay4,Mineral Clay,1,null
+client-off,tabMFQM,15,MFQM:Wax,0,tile.Wax,Wax,1,null
+client-off,tabMFQM,16,MFQM:Quicksand,0,tile.Quicksand,Quicksand,1,null
+client-off,tabMFQM,17,MFQM:JungleQuicksand,0,tile.JungleQuicksand,Jungle Quicksand,1,null
+client-off,tabMFQM,18,MFQM:LiquidMire1,0,tile.SLiquidMire,Liquid Mire,1,null
+client-off,tabMFQM,19,MFQM:SinkingSlime,0,tile.SinkingSlime,Sinking Slime,1,null
+client-off,tabMFQM,20,MFQM:Mucus,0,tile.Mucus,Mucus,1,null
+client-off,tabMFQM,21,MFQM:Mire,0,tile.Mire,Mire,1,null
+client-off,tabMFQM,22,MFQM:Moor,0,tile.Moor,Temp Morass Converter,1,null
+client-off,tabMFQM,23,MFQM:HardenedClay,0,tile.HardenedClay,Hardened Clay,1,null
+client-off,tabMFQM,24,MFQM:SinkingClay,0,tile.SinkingClay,Sinking Clay,1,null
+client-off,tabMFQM,25,MFQM:TangleRootMoss,0,tile.TangleRootMoss,Tangleroot Moss,1,null
+client-off,tabMFQM,26,MFQM:DenseWebbing,0,tile.DenseWeb,Dense Webbing,1,null
+client-off,tabMFQM,27,MFQM:Tar,0,tile.Tar,Tar,1,null
+client-off,tabMFQM,28,MFQM:Larvae,0,tile.Larvae,Larvae,1,null
+client-off,tabMFQM,29,MFQM:CorruptedSand,0,tile.CorruptedSand,Corrupted Sand,1,null
+client-off,tabMFQM,30,MFQM:SwallowingFlesh,0,tile.SwallowingFlesh,Swallowing Flesh,1,null
+client-off,tabMFQM,31,MFQM:Acid,0,tile.Acid,Acid,1,null
+client-off,tabMFQM,32,MFQM:Slurry,0,tile.Slurry,Slurry,1,null
+client-off,tabMFQM,33,MFQM:Gas,0,tile.Gas,Poison Gas,1,null
+client-off,tabMFQM,34,MFQM:SoftGravel,0,tile.SoftGravel0,Soft Gravel,1,null
+client-off,tabMFQM,35,MFQM:SoftGravel,1,tile.SoftGravel1,Silt Sludge,1,null
+client-off,tabMFQM,36,MFQM:Honey,0,tile.Honey,Honey,1,null
+client-off,tabMFQM,37,MFQM:SolidHoney,0,tile.SolidHoney,Solid Honey,1,null
+client-off,tabMFQM,38,MFQM:Honeycomb,0,tile.Honeycomb0,Honeycomb,1,null
+client-off,tabMFQM,39,MFQM:Honeycomb,1,tile.Honeycomb1,Honeycomb Empty,1,null
+client-off,tabMFQM,40,MFQM:Honeycomb,2,tile.Honeycomb2,Honeycomb Filled,1,null
+client-off,tabMFQM,41,MFQM:LiquidChocolate,0,tile.LiquidChocolate,Liquid Chocolate,1,null
+client-off,tabMFQM,42,MFQM:ChocolateBlock,0,tile.ChocolateBlock,Chocolate,1,null
+client-off,tabMFQM,43,MFQM:SinkingRug,0,tile.Quick-Rug0,Sinking Rug,1,null
+client-off,tabMFQM,44,MFQM:SinkingRug,1,tile.Quick-Rug1,Sinking Rug,1,null
+client-off,tabMFQM,45,MFQM:SinkingRug,2,tile.Quick-Rug2,Sinking Rug,1,null
+client-off,tabMFQM,46,MFQM:SinkingRug,3,tile.Quick-Rug3,Sinking Rug,1,null
+client-off,tabMFQM,47,MFQM:SinkingRug,4,tile.Quick-Rug4,Sinking Rug,1,null
+client-off,tabMFQM,48,MFQM:SinkingRug,5,tile.Quick-Rug5,Sinking Rug,1,null
+client-off,tabMFQM,49,MFQM:SinkingRug,6,tile.Quick-Rug6,Sinking Rug,1,null
+client-off,tabMFQM,50,MFQM:SinkingRug,7,tile.Quick-Rug7,Sinking Rug,1,null
+client-off,tabMFQM,51,MFQM:SinkingRug,8,tile.Quick-Rug8,Sinking Rug,1,null
+client-off,tabMFQM,52,MFQM:SinkingRug,9,tile.Quick-Rug9,Sinking Rug,1,null
+client-off,tabMFQM,53,MFQM:SinkingRug,10,tile.Quick-Rug10,Sinking Rug,1,null
+client-off,tabMFQM,54,MFQM:SinkingRug,11,tile.Quick-Rug11,Sinking Rug,1,null
+client-off,tabMFQM,55,MFQM:SinkingRug,12,tile.Quick-Rug12,Sinking Rug,1,null
+client-off,tabMFQM,56,MFQM:SinkingRug,13,tile.Quick-Rug13,Sinking Rug,1,null
+client-off,tabMFQM,57,MFQM:SinkingRug,14,tile.Quick-Rug14,Sinking Rug,1,null
+client-off,tabMFQM,58,MFQM:SinkingRug,15,tile.Quick-Rug15,Sinking Rug,1,null
+client-off,tabMFQM,59,MFQM:LureBlock,0,tile.LureBlock,Smelling Blossom,1,null
+client-off,tabMFQM,60,MFQM:BlossomBlock,0,tile.BlossomBlock0,Plant Wall,1,null
+client-off,tabMFQM,61,MFQM:BlossomBlock,1,tile.BlossomBlock1,Plant Wall,1,null
+client-off,tabMFQM,62,MFQM:BlossomBlock,2,tile.BlossomBlock2,Plant Wall,1,null
+client-off,tabMFQM,63,MFQM:BlossomBlock,3,tile.BlossomBlock3,Plant Wall,1,null
+client-off,tabMFQM,64,MFQM:BlossomBlock,4,tile.BlossomBlock4,Plant Wall,1,null
+client-off,tabMFQM,65,MFQM:BlossomBlock,5,tile.BlossomBlock5,Plant Wall,1,null
+client-off,tabMFQM,66,MFQM:BlossomBlock,6,tile.BlossomBlock6,Plant Wall,1,null
+client-off,tabMFQM,67,MFQM:BlossomBlock,7,tile.BlossomBlock7,Plant Wall,1,null
+client-off,tabMFQM,68,MFQM:BlossomBlock,8,tile.BlossomBlock8,Plant Wall,1,null
+client-off,tabMFQM,69,MFQM:BlossomBlock,9,tile.BlossomBlock9,Plant Wall,1,null
+client-off,tabMFQM,70,MFQM:BlossomBlock,10,tile.BlossomBlock10,Plant Wall,1,null
+client-off,tabMFQM,71,MFQM:BlossomBlock,11,tile.BlossomBlock11,Plant Wall,1,null
+client-off,tabMFQM,72,MFQM:BlossomBlockSlab,0,tile.BlossomBlockSlab0,Plant Wall,1,null
+client-off,tabMFQM,73,MFQM:BlossomBlockSlab,1,tile.BlossomBlockSlab1,Plant Wall,1,null
+client-off,tabMFQM,74,MFQM:BlossomBlockSlab,2,tile.BlossomBlockSlab2,Plant Wall,1,null
+client-off,tabMFQM,75,MFQM:BlossomBlockSlab,3,tile.BlossomBlockSlab3,Plant Wall,1,null
+client-off,tabMFQM,76,MFQM:BlossomBlockSlab,4,tile.BlossomBlockSlab4,Plant Wall,1,null
+client-off,tabMFQM,77,MFQM:BlossomBlockSlab,5,tile.BlossomBlockSlab5,Plant Wall,1,null
+client-off,tabMFQM,78,MFQM:MeatWall,0,tile.MeatWall0,Flesh,1,null
+client-off,tabMFQM,79,MFQM:MeatWall,1,tile.MeatWall1,Meat Wall Bottom,1,null
+client-off,tabMFQM,80,MFQM:MeatWall,2,tile.MeatWall2,Meat Wall Conner,1,null
+client-off,tabMFQM,81,MFQM:MeatWall,3,tile.MeatWall3,Meat Wall Conner,1,null
+client-off,tabMFQM,82,MFQM:MeatWall,4,tile.MeatWall4,Meat Wall Conner,1,null
+client-off,tabMFQM,83,MFQM:MeatWall,5,tile.MeatWall5,Meat Wall Conner,1,null
+client-off,tabMFQM,84,MFQM:MeatWall,6,tile.MeatWall6,Meat Wall Side,1,null
+client-off,tabMFQM,85,MFQM:MeatWall,7,tile.MeatWall7,Meat Wall Side,1,null
+client-off,tabMFQM,86,MFQM:MeatWall,8,tile.MeatWall8,Meat Wall Side,1,null
+client-off,tabMFQM,87,MFQM:MeatWall,9,tile.MeatWall9,Meat Wall Side,1,null
+client-off,tabMFQM,88,MFQM:MeatWall,10,tile.MeatWall10,Meat Wall Gland,1,null
+client-off,tabMFQM,89,MFQM:WaxWood,0,tile.WaxWood0,Wax Jungle Log,1,null
+client-off,tabMFQM,90,MFQM:WaxWood,4,tile.WaxWood4,Wax Jungle Log,1,null
+client-off,tabMFQM,91,MFQM:Tendrils,0,tile.Tendrils0,Tendrils,1,null
+client-off,tabMFQM,92,MFQM:LeavesPile,0,tile.LeavesPile,Dead Leaves Pile,1,null
+client-off,tabMFQM,93,MFQM:BucketOfLiquidBog,0,item.BucketOfLiquidBog,Bucket of Liquid Bog,1,null
+client-off,tabMFQM,94,MFQM:Bucket of Clay,0,item.BucketOfClay.BucketofBrownClay,Bucket of Brown Clay,1,null
+client-off,tabMFQM,95,MFQM:Bucket of Clay,1,item.BucketOfClay.BucketofMineralClay,Bucket of Mineral Clay,1,null
+client-off,tabMFQM,96,MFQM:BucketOfQuicksand,0,item.BucketOfQuicksand,Bucket of Quicksand,1,null
+client-off,tabMFQM,97,MFQM:BucketOfSand,0,item.BucketOfSand,Bucket of Sand,1,null
+client-off,tabMFQM,98,MFQM:BucketOfMire,0,item.BucketOfMire,Bucket of Mire,1,null
+client-off,tabMFQM,99,MFQM:BucketOfSlime,0,item.BucketOfSlime,Bucket of Slime,1,null
+client-off,tabMFQM,100,MFQM:BucketOfMucus,0,item.BucketOfMucus,Bucket of Mucus,1,null
+client-off,tabMFQM,101,MFQM:BucketOfTar,0,item.BucketOfTar,Bucket of Tar,1,null
+client-off,tabMFQM,102,MFQM:BucketOfAcid,0,item.BucketOfAcid,Bucket of Acid,1,null
+client-off,tabMFQM,103,MFQM:BucketOfChocolate,0,item.BucketOfChocolate,Bucket of Chocolate,1,null
+client-off,tabMFQM,104,MFQM:BucketOfChocolatePowder,0,item.BucketOfChocolatePowder,Bucket of Chocolate Powder,1,null
+client-off,tabMFQM,105,MFQM:BucketOfHoney,0,item.BucketOfHoney,Bucket of Honey,1,null
+client-off,tabMFQM,106,MFQM:BucketOfSlurry,0,item.BucketOfSlurry,Bucket of Slurry,1,null
+client-off,tabMFQM,107,MFQM:Fertilizer,0,item.Fertilizer,Fertilizer,1,null
+client-off,tabMFQM,108,MFQM:LongStick,0,item.LongStick,Long Stick,1,null
+client-off,tabMFQM,109,MFQM:Rope,0,item.Rope,Rope,1,null
+client-off,tabMFQM,110,MFQM:Cable,0,item.Cable,Cable,1,null
+client-off,tabMFQM,111,MFQM:Coil,0,item.Coil,Coil,1,null
+client-off,tabMFQM,112,MFQM:Hook,0,item.Hook,Hook,1,null
+client-off,tabMFQM,113,MFQM:Filter,0,item.Filter,Filter,1,null
+client-off,tabMFQM,114,MFQM:GasMask,0,item.GasMask,Gas Mask,1,null
+client-off,tabMFQM,115,MFQM:GrapplingHook,0,item.GrapplingHook,Grappling Hook,1,null
+client-off,tabMFQM,116,MFQM:GrapplingHookBroken,0,item.GrapplingHookBRK,Grappling Hook Broken,1,null
+client-off,tabMFQM,117,MFQM:LiqGunItem,0,item.LiqGunItem,Liquid Gun,1,null
+client-off,tabMFQM,118,MFQM:WaxPiece,0,item.WaxPiece,Wax,1,null
+client-off,tabMFQM,119,MFQM:LifeJacket,0,item.LifeJacket,Life Jacket,1,null
+client-off,tabMFQM,120,MFQM:PeatItem,0,item.PeatItem,Peat,1,null
+client-off,tabMFQM,121,MFQM:LarvaRaw,0,item.LarvaRaw,Larva Raw,1,null
+client-off,tabMFQM,122,MFQM:LarvaCooked,0,item.LarvaCooked,Larva Cooked,1,null
+client-off,tabMFQM,123,MFQM:Potion,0,item.Potion.BottleofMire,Bottle of Mire,1,null
+client-off,tabMFQM,124,MFQM:Potion,1,item.Potion.SinkingPotion,Sinking Potion,1,null
+client-off,tabMFQM,125,MFQM:Potion,2,item.Potion.HotChocolate,Hot Chocolate,1,null
+client-off,tabMFQM,126,MFQM:SPotion,0,item.SPotion,Throwable Sinking Potion,1,null
+client-off,tabMFQM,127,MFQM:Emptycomb,0,item.Emptycomb,Empty Honeycomb,1,null
+client-off,tabMFQM,128,MFQM:wadingBoots,0,item.wadingBoots,Wading Boots,1,null
+client-off,tabMFQM,129,MFQM:preWadingBoots0,0,item.preWadingBoots0,Tall Leather Boots,1,null
+client-off,tabMFQM,130,MFQM:preWadingBoots1,0,item.preWadingBoots1,Slimy Tall Leather Boots,1,null

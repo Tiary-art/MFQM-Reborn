@@ -1,0 +1,2 @@
+logs/*/game.log -text -whitespace
+logs/*/effective.cfg -text -whitespace

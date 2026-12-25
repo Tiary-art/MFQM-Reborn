@@ -1,0 +1,7 @@
+build/dev005src/Client.java:124:            "materials=" + Motion.allowed, Horizontal.status(m.player), Vertical.status(m.player), Transition.status(m.player), Effort.status(m.player),
+build/dev005src/Client.java:171:    return art.tiary.mfqm.registry.ModTabs.sand(s) || Additional.supported(s) || Motion.ids.stream()
+build/dev005src/Natural.java:34:    if(id.equals("quicksand"))return art.tiary.mfqm.registry.ModTabs.sand(s); return s.is(art.tiary.mfqm.registry.ModBlocks.LEGACY.get(id).get());
+build/dev005src/Swim.java:70:    if (c.depthBlocks() >= .5 || Effort.locked((Player)e)) {
+build/dev005src/Vertical.java:138:    boolean jump = !Effort.locked(p) && Minecraft.getInstance().options.keyJump.isDown();
+build/dev005src/Vertical.java:145:    boolean pushing = !Effort.locked(p) && own && steady && climb && cap > 0 && hard && wall(p);
+build/dev005src/Vertical.java:190:    Effort.rise(p, own && y > 0 && d.y <= 0 && (active || jump)); var result = new Vec3(d.x, y, d.z);

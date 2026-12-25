@@ -1,0 +1,4 @@
+PASS SQLite integrity, references, complete file/class/method indexes and coverage
+PASS archived evidence paths and descriptor lines for 1,955 methods; five complete bytecode excerpts
+PASS 7 real runs, 2,240 tick records, 70 shape queries, 3 repeated-run comparisons and 7 JDI edges
+PASS initial client timeout retained separately
