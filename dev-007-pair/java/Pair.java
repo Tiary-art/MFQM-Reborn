@@ -2,6 +2,7 @@ package pair;
 
 import art.tiary.mfqm.client.coating.MaterialBrush;
 import art.tiary.mfqm.coating.MudContact;
+import com.mojang.blaze3d.platform.GlStateManager;
 import com.mojang.blaze3d.platform.NativeImage;
 import java.io.ByteArrayInputStream;
 import java.lang.reflect.*;
@@ -19,6 +20,7 @@ import net.minecraftforge.event.TickEvent;
 import net.minecraftforge.eventbus.api.*;
 import net.minecraftforge.fml.ModList;
 import net.minecraftforge.fml.common.Mod;
+import org.lwjgl.opengl.GL11;
 
 @Mod.EventBusSubscriber(modid = "mfqm", value = Dist.CLIENT)
 public final class Pair {
@@ -31,6 +33,8 @@ public final class Pair {
   static boolean fileFailed;
   static int records;
   static final Path REPORT = Path.of("logs", "mfqm-pair.log");
+  static int retryTick;
+  static String waitKey;
   static String stage = "INIT";
   static Method player, model, cap, texture, override, skin, active, data, body, skins, first;
   static State state;
@@ -106,7 +110,7 @@ public final class Pair {
       attempted = true;
       var c = ModList.get().getModContainerById(ID);
       String info =
-          "build=pair45 coat="
+          "build=pair46 coat="
               + Boolean.getBoolean("dev004.coat")
               + " ysm="
               + Boolean.getBoolean("dev007.ysm")
@@ -207,19 +211,29 @@ public final class Pair {
     try {
       if (player.invoke(e) != mc.player) return;
       events++;
-      if (texture.invoke(e) != null) {
+      String key = String.valueOf(model.invoke(e)).replace('\\', '/');
+      ResourceLocation source = (ResourceLocation) texture.invoke(e);
+      if (source != null
+          && !SkinSource.accepts(
+              key, source.toString(), mc.player.getSkinTextureLocation().toString())) {
         reason = "OTHER_OVERRIDE";
         clear();
         return;
       }
-      String key = String.valueOf(model.invoke(e)).replace('\\', '/');
       var client = cap.invoke(e);
       if (!Boolean.TRUE.equals(active.invoke(client))) {
         reason = "INACTIVE";
         clear();
         return;
       }
-      String image = (String) skin.invoke(client);
+      String image = source == null ? (String) skin.invoke(client) : source.toString();
+      if (source != null
+          && key.equals(waitKey)
+          && mc.player.tickCount < retryTick
+          && retryTick - mc.player.tickCount <= 20) {
+        reason = "SKIN_PENDING";
+        return;
+      }
       if (key.equals(rejectedKey) && Objects.equals(image, rejectedSkin)) {
         reason = "UNSUPPORTED_PACK";
         return;
@@ -231,26 +245,42 @@ public final class Pair {
         clear();
         forgetRejected();
         try {
-          stage = "SKIN_TABLE";
-          var table = (Map<?, ?>) skins.invoke(body.invoke(data.invoke(client)));
-          int index = -1;
-          if (image != null && table.size() <= 256)
-            for (int i = 0; i < table.size(); i++)
-              if (image.equals(first.invoke(table, i))) {
-                index = i;
-                break;
-              }
-          stage = "SKIN_INDEX_" + table.size();
-          if (index < 0) throw new IllegalArgumentException();
+          int index = 0, count = 1;
+          if (source == null) {
+            stage = "SKIN_TABLE";
+            var table = (Map<?, ?>) skins.invoke(body.invoke(data.invoke(client)));
+            index = -1;
+            count = table.size();
+            if (image != null && table.size() <= 256)
+              for (int i = 0; i < table.size(); i++)
+                if (image.equals(first.invoke(table, i))) {
+                  index = i;
+                  break;
+                }
+            stage = "SKIN_INDEX_" + table.size();
+            if (index < 0) throw new IllegalArgumentException();
+          }
           stage = "BUILTIN_ROOT";
           var builtin =
               ModList.get().getModFileById(ID).getFile().findResource("assets", ID, "builtin");
           var custom =
               Path.of(System.getProperty("dev007.modelRoot", "config/yes_steve_model/custom"));
           stage = "PACK";
-          var pack = ModelPack.load(builtin, custom, key, index, table.size());
+          var pack = ModelPack.load(builtin, custom, key, index, count);
           stage = "TEXTURE";
-          state = new State(key, image, index, pack);
+          try (var pic =
+              source == null
+                  ? NativeImage.read(new ByteArrayInputStream(pack.png()))
+                  : readSkin(source)) {
+            if (pic == null) {
+              waitKey = key;
+              retryTick = mc.player.tickCount + 20;
+              reason = "SKIN_PENDING";
+              return;
+            }
+            waitKey = null;
+            state = new State(key, image, index, pack, pic, source != null);
+          }
         } catch (Exception | StackOverflowError bad) {
           reason = "UNSUPPORTED_PACK";
           rejectedKey = key;
@@ -277,6 +307,30 @@ public final class Pair {
     }
   }
 
+  // Read once on the render thread. Never modify or export the source texture.
+  static NativeImage readSkin(ResourceLocation source) {
+    var texture = Minecraft.getInstance().getTextureManager().getTexture(source);
+    int previous = GL11.glGetInteger(GL11.GL_TEXTURE_BINDING_2D);
+    int alignment = GL11.glGetInteger(GL11.GL_PACK_ALIGNMENT);
+    try {
+      GlStateManager._bindTexture(texture.getId());
+      int w = GL11.glGetTexLevelParameteri(GL11.GL_TEXTURE_2D, 0, GL11.GL_TEXTURE_WIDTH);
+      int h = GL11.glGetTexLevelParameteri(GL11.GL_TEXTURE_2D, 0, GL11.GL_TEXTURE_HEIGHT);
+      if (w != 64 || h != 64) return null;
+      var pic = new NativeImage(64, 64, false);
+      try {
+        pic.downloadTexture(0, false);
+        return pic;
+      } catch (RuntimeException ex) {
+        pic.close();
+        throw ex;
+      }
+    } finally {
+      GL11.glPixelStorei(GL11.GL_PACK_ALIGNMENT, alignment);
+      GlStateManager._bindTexture(previous);
+    }
+  }
+
   static final class State {
     final String key, image;
     final Object owner = Minecraft.getInstance().player;
@@ -288,22 +342,23 @@ public final class Pair {
 
     int cursor;
 
-    State(String key, String image, int index, ModelPack pack) throws Exception {
+    State(String key, String image, int index, ModelPack pack, NativeImage pic, boolean live)
+        throws Exception {
       this.image = image;
       this.key = key;
       atlas = pack.atlas();
       int n = pack.width(), h = pack.height();
       base = new int[n * h];
       mask = new int[n * h];
-      try (var pic = NativeImage.read(new ByteArrayInputStream(pack.png()))) {
-        if (pic.getWidth() != n || pic.getHeight() != h) throw new IllegalArgumentException();
-        for (int i = 0; i < base.length; i++) base[i] = pic.getPixelRGBA(i % n, i / n);
-        target = new DynamicTexture(n, h, false);
-        target.getPixels().copyFrom(pic);
-      }
+
+      if (pic.getWidth() != n || pic.getHeight() != h) throw new IllegalArgumentException();
+      for (int i = 0; i < base.length; i++) base[i] = pic.getPixelRGBA(i % n, i / n);
+      target = new DynamicTexture(n, h, false);
+      target.getPixels().copyFrom(pic);
       id = Minecraft.getInstance().getTextureManager().register("mfqm_pair", target);
       trace(
-          "profile=manifest skinIndex="
+          (live ? "profile=player_skin" : "profile=manifest")
+              + " skinIndex="
               + index
               + " scale="
               + pack.scale()
