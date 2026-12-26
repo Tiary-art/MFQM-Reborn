@@ -8,7 +8,8 @@ import net.minecraft.world.level.*;
 import net.minecraft.world.level.block.*;
 import net.minecraft.world.level.block.state.*;
 import net.minecraft.world.level.block.state.properties.BooleanProperty;
-import net.minecraft.world.level.material.Fluids;
+import art.tiary.mfqm.content.LoosePlacement;
+import art.tiary.mfqm.registry.ModBlocks;
 
 /** Evidence: BlockQuicksand 350ff / BlockSoftQuicksand updateTick; no FallingBlock entities. */
 public final class CoreSinkingBlock extends SinkingBlock {
@@ -26,32 +27,20 @@ public final class CoreSinkingBlock extends SinkingBlock {
     @Override public double surfaceHeight(BlockState s, BlockGetter l, BlockPos p) {
         return profile() == MaterialProfile.SOFT_QUICKSAND && s.getValue(FILLED) ? 1 : profile().surfaceHeight;
     }
-    @Override public void randomTick(BlockState state, ServerLevel l, BlockPos p, RandomSource random) {
-        // Legacy: liquids adjacent inhibit movement; lava hardens sand. Never load a new chunk.
-        for (Direction d : Direction.values()) {
-            BlockPos n=p.relative(d);
-            if (!l.hasChunkAt(n)) return;
-            var f=l.getFluidState(n);
-            if (f.is(net.minecraft.tags.FluidTags.LAVA)) {
-                var target=profile()==MaterialProfile.SOFT_QUICKSAND ? Blocks.SAND.defaultBlockState()
-                    : art.tiary.mfqm.registry.ModBlocks.LEGACY.get("dry_quicksand").get().defaultBlockState();
-                if (art.tiary.mfqm.content.SafeMaterialFluid.authorized(l,n,p,target) && l.getBlockState(p)==state)
-                    l.setBlockAndUpdate(p,target);
-                return;
-            }
-            if (f.is(net.minecraft.tags.FluidTags.WATER)) return;
-        }
-        if (random.nextInt(profile()==MaterialProfile.SOFT_QUICKSAND ? 2 : 5)!=0) return;
-        BlockPos below=p.below();
-        if (below.getY()<l.getMinBuildHeight() || !l.hasChunkAt(below)) return;
-        var destination=l.getBlockState(below);
-        if (!art.tiary.mfqm.content.SafeMaterialFluid.emptyCell(destination) || !destination.getFluidState().isEmpty() || l.getBlockEntity(below)!=null
-                || !destination.getCollisionShape(l,below).isEmpty()) return;
-        // Main-thread atomic relocation: one cell, no entity, no duplication, same stable registry ID.
-        var proposed = filled(state,l,below);
-        if (art.tiary.mfqm.content.SafeMaterialFluid.authorized(l,p,below,proposed)
-                && art.tiary.mfqm.content.SafeMaterialFluid.vacant(l,below) && l.getBlockState(p)==state
-                && l.setBlock(below,proposed,3) && l.getBlockState(p)==state)
-            l.removeBlock(p,false);
+    // DEV-006 concrete shares this class but must never turn into dry quicksand.
+    private boolean loose() { return this == ModBlocks.QUICKSAND.get() || this == ModBlocks.SOFT_QUICKSAND.get(); }
+    @Override public void onPlace(BlockState state, Level level, BlockPos pos, BlockState old, boolean moving) {
+        if (loose() && !old.is(this)) LoosePlacement.schedule(level,pos,this);
+    }
+    @Override public void neighborChanged(BlockState state, Level level, BlockPos pos, Block block, BlockPos from, boolean moving) {
+        if (loose()) LoosePlacement.schedule(level,pos,this);
+    }
+    @Override public void tick(BlockState state, ServerLevel level, BlockPos pos, RandomSource random) {
+        randomTick(state,level,pos,random);
+    }
+    @Override public void randomTick(BlockState state, ServerLevel level, BlockPos pos, RandomSource random) {
+        if (!loose()) return;
+        var rule = profile() == MaterialProfile.SOFT_QUICKSAND ? LoosePlacement.SOFT : LoosePlacement.SAND;
+        rule.update(state,level,pos,random);
     }
 }
