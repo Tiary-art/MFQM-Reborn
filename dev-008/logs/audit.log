@@ -1,0 +1,60 @@
+STAGED LegacyBlocks.java 9f71b97896ff28ea7b480f0c398bc1791b3b5d6529accef1e88f353bb5cc6fa1
+STAGED LegacySupport.java bf026764218cf0c337b02f5dfd497487cad34ddf938c5eddcdcf2d985c04edce
+STAGED LegacyVariants.java a85e0e71dbf567cf203942283bf8a543c8bf36dc0bcc210bf0777f6996d56c70
+STAGED MaterialView.java d4ee28224674dba1116147f0c42ba1bca5a445ce4c6795d3cbb33ae021873fc9
+STAGED ModBlocks.java c4918fa12a994a92fd7b2924151413fdd5160e68e4060f5434cacb39dd0f4cf5
+STAGED ModItems.java b9db0feb5c86ffbbacce59150e1ce71f2367dbc34a2fc58c514e083a3419cb43
+STAGED PixelSkin.java 678ea6a956d75e22f1e60bc37b745d61117e91e7ad4fec8879b96affccb7e07f
+STAGED Horizontal.java 764dd449c9781f5eed6ab5407934ea2b8fa29047b9e41bba5a980218f27a9b84
+PACKAGED move.js ea98b2224e56b2f0702925d515a8ac5023a362be772b1ab342f549acda7b5e62
+PACKAGED pose7.js 5e7ed9c0d0d8ea5d9f4cebd71c8081e57bb4fa4a3699ab22ad2bbaf7ba9cd183
+PACKAGED pair/Pair.class ce61c5cef7928b73f37e56e65dcd30aceb5c7098d5411ae16992d7cc6a163797
+PACKAGED dev007/MaidCoat.class 8b89ed2823776a4c6a05546f48b65b7ecd8815cdb578561f2adf9bc04ab935fe
+PACKAGED dev004/Horizontal.class 65c7cae7b89879de8ba1df3d29b0c554d105e47ab5d29adbd437cdb17ba0ccdd
+PACKAGED dev004/Vertical.class 291a21a85fbf8e3cc4115887d49ee8e38f87a68d5005bc4fcb0a5bee795db6b6
+PACKAGED dev004/Effort.class 880a02795e1cd49ab1d95a1e8f868ac39354d11407c286d49ba2309f5b88d928
+PACKAGED art/tiary/mfqm/registry/ModTabs.class 4215892ea404d944b3efc81b03d62f878d4b9bb86fd47bb357fe4b6029fbf53c
+PACKAGED art/tiary/mfqm/client/coating/PixelSkin.class fc0b9fe9eef77593ee1f6def14ddcad83c6f6115e8156a6bc5919bcc040df4c9
+PACKAGED art/tiary/mfqm/content/LoosePlacement.class 3c33fe0bc59676d4c08b198928fa7f1e77c72bffaa73deff03a7c7422bea97de
+PACKAGED art/tiary/mfqm/content/LegacySupport$Attached.class aa42dd406623db72484ba129af43821bf34485e69dc60dfa8b5e2005cc31eaf4
+PACKAGED art/tiary/mfqm/content/LegacySupport$Lily.class e1ea345ce2483cdfd0016285834e05182c34fef60d60691538f96fe8dbaf24ce
+PACKAGED art/tiary/mfqm/content/LegacySupport$Grass.class ea90c392aa7b54a2921a735704ee94a552e3f0380cfa5fcc9370b8dff25aa438
+PACKAGED data/mfqm/loot_tables/blocks/larvae.json cae8211635baa5c3eb107039b529c19d205337000ae22d7e856f9b259bc9b596
+item model + applicable blockstate JSON 137
+MODEL blossom_slab variant=0,type=top minecraft:block/slab_top 0
+MODEL blossom_slab variant=1,type=bottom minecraft:block/slab 0
+MODEL blossom_slab variant=2,type=bottom minecraft:block/slab 0
+MODEL blossom_slab variant=3,type=bottom minecraft:block/slab 0
+MODEL blossom_slab variant=4,type=bottom minecraft:block/slab 0
+MODEL blossom_slab variant=5,type=bottom minecraft:block/slab 0
+MODEL wax_wood variant=0 minecraft:block/jungle_log 0
+MODEL wax_wood variant=1 minecraft:block/jungle_log 90
+MODEL wax_wood variant=2 minecraft:block/jungle_log 180
+MODEL wax_wood variant=3 minecraft:block/jungle_log 270
+MODEL wax_wood variant=4 minecraft:block/jungle_log 0
+MODEL wax_wood variant=5 minecraft:block/jungle_log 90
+MODEL wax_wood variant=6 minecraft:block/jungle_log 180
+MODEL wax_wood variant=7 minecraft:block/jungle_log 270
+DELTA art/tiary/mfqm/content/LegacyBlocks$MaterialBlock.class
+DELTA art/tiary/mfqm/content/LegacyBlocks$Plant.class
+DELTA art/tiary/mfqm/content/LegacyBlocks$Solid.class
+DELTA art/tiary/mfqm/content/LegacyBlocks$Thin.class
+DELTA art/tiary/mfqm/content/LegacyBlocks$Trap.class
+DELTA art/tiary/mfqm/content/LegacyBlocks.class
+DELTA art/tiary/mfqm/content/LegacySupport$Attached.class
+DELTA art/tiary/mfqm/content/LegacySupport$Grass.class
+DELTA art/tiary/mfqm/content/LegacySupport$Lily.class
+DELTA art/tiary/mfqm/content/LegacySupport.class
+DELTA art/tiary/mfqm/content/LegacyVariants$1.class
+DELTA art/tiary/mfqm/content/LegacyVariants$2.class
+DELTA art/tiary/mfqm/content/LegacyVariants$3.class
+DELTA art/tiary/mfqm/content/LegacyVariants$4.class
+DELTA art/tiary/mfqm/content/LegacyVariants$Sample.class
+DELTA art/tiary/mfqm/content/LegacyVariants$SoftSnowBlock.class
+DELTA art/tiary/mfqm/content/LegacyVariants.class
+DELTA art/tiary/mfqm/content/LoosePlacement$1.class
+DELTA art/tiary/mfqm/content/LoosePlacement.class
+DELTA art/tiary/mfqm/physics/CoreSinkingBlock.class
+DELTA data/mfqm/loot_tables/blocks/larvae.json
+entries 643 changed or new 21 removed 0
+PUBLIC c4cd3a6799d232b994f936865f7605c2c6f952e84b25ce354c1bffde8663af56

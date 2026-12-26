@@ -1,6 +1,10 @@
 package art.tiary.mfqm.content;
 
 import java.util.Map;
+import net.minecraft.core.BlockPos;
+import net.minecraft.world.level.Level;
+import net.minecraft.server.level.ServerLevel;
+import net.minecraft.util.RandomSource;
 import net.minecraft.util.Mth;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
@@ -28,6 +32,27 @@ public final class LegacyVariants {
         var variant = PROPERTIES.get(spec.id());
         if (variant == null) return null;
         if (spec.id().equals("soft_snow")) return new SoftSnowBlock(spec, properties, variant);
+        if (spec.id().equals("soft_gravel") || spec.id().equals("sinking_rug")) {
+            var rule = spec.id().equals("soft_gravel") ? LoosePlacement.GRAVEL : LoosePlacement.RUG;
+            return new LegacyBlocks.MaterialBlock(spec, properties.randomTicks()) {
+                @Override protected void createBlockStateDefinition(StateDefinition.Builder<Block,BlockState> b) {
+                    super.createBlockStateDefinition(b);
+                    b.add(variant);
+                }
+                @Override public void onPlace(BlockState state, Level level, BlockPos pos, BlockState old, boolean moving) {
+                    if (!old.is(this)) LoosePlacement.schedule(level,pos,this);
+                }
+                @Override public void neighborChanged(BlockState state, Level level, BlockPos pos, Block block, BlockPos from, boolean moving) {
+                    LoosePlacement.schedule(level,pos,this);
+                }
+                @Override public void tick(BlockState state, ServerLevel level, BlockPos pos, RandomSource random) {
+                    randomTick(state,level,pos,random);
+                }
+                @Override public void randomTick(BlockState state, ServerLevel level, BlockPos pos, RandomSource random) {
+                    rule.update(state,level,pos,random);
+                }
+            };
+        }
         if (spec.kind() == LegacyCatalog.Kind.SINKING) return new LegacyBlocks.MaterialBlock(spec, properties) {
             @Override protected void createBlockStateDefinition(StateDefinition.Builder<Block,BlockState> b) {
                 super.createBlockStateDefinition(b);
@@ -44,7 +69,7 @@ public final class LegacyVariants {
                 return state == null || state.getValue(TYPE) == SlabType.DOUBLE ? state : state.setValue(TYPE, SlabType.TOP);
             }
             @Override public boolean canBeReplaced(BlockState state, BlockPlaceContext context) {
-                return state.getValue(variant) == 0 && super.canBeReplaced(state,context);
+                return false; // BlockBlossomSlab was a Block. Keep old DOUBLE saves readable.
             }
         };
         return new LegacyBlocks.Solid(spec, properties) {

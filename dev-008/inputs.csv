@@ -1,0 +1,138 @@
+批次,名称,创造栏栈键,方块族,旧方块类或桶注册入口
+A 支撑附着,卷须,tendrils,tendrils,BlockTent
+A 支撑附着,枯叶堆,leaves_pile,leaves_pile,BlockLeaves
+A 支撑附着,睡莲,custom_lily_pad,custom_lily_pad,BlockCustomLilyPad
+A 支撑附着,沼泽草,moor_grass,moor_grass,BlockMoorGrass
+B 方向与变体,泥浆,mud,mud,BlockMud
+B 方向与变体,泥浆 · 深度 1,mud:1,mud,BlockMud
+B 方向与变体,泥浆 · 深度 2,mud:2,mud,BlockMud
+B 方向与变体,泥浆 · 深度 3,mud:3,mud,BlockMud
+B 方向与变体,松软积雪,soft_snow,soft_snow,BlockSoftSnow
+B 方向与变体,松软火山灰,soft_ash,soft_snow,BlockSoftSnow
+B 方向与变体,泥沼（草面）,morass,morass,BlockMorass
+B 方向与变体,棕黏土,brown_clay,brown_clay,BlockBrownClay
+B 方向与变体,矿物黏土,mineral_clay,brown_clay,BlockBrownClay
+B 方向与变体,蜂巢,honeycomb,honeycomb,BlockHoneycomb
+B 方向与变体,空蜂巢方块,honeycomb_empty,honeycomb,BlockHoneycomb
+B 方向与变体,充满蜂蜜的蜂巢,honeycomb_filled,honeycomb,BlockHoneycomb
+B 方向与变体,植物墙,blossom,blossom,BlockBlossom
+B 方向与变体,植物墙1,blossom_1,blossom,BlockBlossom
+B 方向与变体,植物墙2,blossom_2,blossom,BlockBlossom
+B 方向与变体,植物墙3,blossom_3,blossom,BlockBlossom
+B 方向与变体,植物墙4,blossom_4,blossom,BlockBlossom
+B 方向与变体,植物墙5,blossom_5,blossom,BlockBlossom
+B 方向与变体,植物墙6,blossom_6,blossom,BlockBlossom
+B 方向与变体,植物墙7,blossom_7,blossom,BlockBlossom
+B 方向与变体,植物墙8,blossom_8,blossom,BlockBlossom
+B 方向与变体,植物墙9,blossom_9,blossom,BlockBlossom
+B 方向与变体,植物墙10,blossom_10,blossom,BlockBlossom
+B 方向与变体,植物墙11,blossom_11,blossom,BlockBlossom
+B 方向与变体,植物墙台阶,blossom_slab,blossom_slab,BlockBlossomSlab
+B 方向与变体,植物墙台阶 · 1,blossom_slab_1,blossom_slab,BlockBlossomSlab
+B 方向与变体,植物墙台阶 · 2,blossom_slab_2,blossom_slab,BlockBlossomSlab
+B 方向与变体,植物墙台阶 · 3,blossom_slab_3,blossom_slab,BlockBlossomSlab
+B 方向与变体,植物墙台阶 · 4,blossom_slab_4,blossom_slab,BlockBlossomSlab
+B 方向与变体,植物墙台阶 · 5,blossom_slab_5,blossom_slab,BlockBlossomSlab
+B 方向与变体,血肉,meat_wall,meat_wall,BlockMeat
+B 方向与变体,肉壁1,meat_wall_1,meat_wall,BlockMeat
+B 方向与变体,肉壁2,meat_wall_2,meat_wall,BlockMeat
+B 方向与变体,肉壁3,meat_wall_3,meat_wall,BlockMeat
+B 方向与变体,肉壁4,meat_wall_4,meat_wall,BlockMeat
+B 方向与变体,肉壁5,meat_wall_5,meat_wall,BlockMeat
+B 方向与变体,肉壁6,meat_wall_6,meat_wall,BlockMeat
+B 方向与变体,肉壁7,meat_wall_7,meat_wall,BlockMeat
+B 方向与变体,肉壁8,meat_wall_8,meat_wall,BlockMeat
+B 方向与变体,肉壁9,meat_wall_9,meat_wall,BlockMeat
+B 方向与变体,肉壁腺体,meat_wall_10,meat_wall,BlockMeat
+B 方向与变体,蜡丛林原木,wax_wood,wax_wood,BlockWaxWood
+B 方向与变体,蜡丛林原木 · 4,wax_wood_4,wax_wood,BlockWaxWood
+B 方向与变体,泥沼草面 · 1,morass_1,morass,BlockMorass
+B 方向与变体,泥沼草面 · 2,morass_2,morass,BlockMorass
+B 方向与变体,泥沼草面 · 3,morass_3,morass,BlockMorass
+B 方向与变体,泥沼草面 · 4,morass_4,morass,BlockMorass
+B 方向与变体,泥沼草面 · 5,morass_5,morass,BlockMorass
+B 方向与变体,泥沼草面 · 6,morass_6,morass,BlockMorass
+B 方向与变体,泥沼草面 · 7,morass_7,morass,BlockMorass
+B 方向与变体,泥沼草面 · 8,morass_8,morass,BlockMorass
+B 特殊依赖,幼虫,larvae,larvae,BlockLarvae
+B 特殊依赖,诱香花,lure_block,lure_block,BlockLure
+C 其他方块,湿泥炭,wet_peat,wet_peat,BlockWetPeat
+C 其他方块,泥炭,h_peat,h_peat,BlockPeat
+C 其他方块,蜡,wax,wax,BlockWax
+C 其他方块,泥潭,mire,mire,BlockMire
+C 其他方块,临时泥沼转换方块,moor,moor,BlockMoor
+C 其他方块,硬化黏土,hardened_clay,hardened_clay,BlockHardenedClay
+C 其他方块,下陷黏土,sinking_clay,sinking_clay,BlockSinkingClay
+C 其他方块,缠根苔藓,tangle_root_moss,tangle_root_moss,BlockMoss
+C 其他方块,密集蛛网,dense_webbing,dense_webbing,BlockDenseWeb
+C 其他方块,腐化沙,corrupted_sand,corrupted_sand,BlockCorruptedSand
+C 其他方块,吞噬血肉,swallowing_flesh,swallowing_flesh,BlockSwallowingFlesh
+C 其他方块,毒气,gas,gas,BlockGas
+C 其他方块,固态蜂蜜,solid_honey,solid_honey,BlockSolidHoney
+C 其他方块,巧克力,chocolate,chocolate,BlockChocolate
+C 支撑与环境,松软流沙,soft_quicksand,soft_quicksand,BlockSoftQuicksand
+C 支撑与环境,普通流沙,quicksand,quicksand,BlockQuicksand
+C 支撑与环境,松软砂砾,soft_gravel,soft_gravel,BlockSoftGravel
+C 支撑与环境,淤泥,soft_gravel_1,soft_gravel,BlockSoftGravel
+C 支撑与环境,白色沉陷地毯,sinking_rug,sinking_rug,BlockSinkingWool
+C 支撑与环境,橙色沉陷地毯,sinking_rug_orange,sinking_rug,BlockSinkingWool
+C 支撑与环境,品红色沉陷地毯,sinking_rug_magenta,sinking_rug,BlockSinkingWool
+C 支撑与环境,淡蓝色沉陷地毯,sinking_rug_light_blue,sinking_rug,BlockSinkingWool
+C 支撑与环境,黄色沉陷地毯,sinking_rug_yellow,sinking_rug,BlockSinkingWool
+C 支撑与环境,黄绿色沉陷地毯,sinking_rug_lime,sinking_rug,BlockSinkingWool
+C 支撑与环境,粉红色沉陷地毯,sinking_rug_pink,sinking_rug,BlockSinkingWool
+C 支撑与环境,灰色沉陷地毯,sinking_rug_gray,sinking_rug,BlockSinkingWool
+C 支撑与环境,淡灰色沉陷地毯,sinking_rug_light_gray,sinking_rug,BlockSinkingWool
+C 支撑与环境,青色沉陷地毯,sinking_rug_cyan,sinking_rug,BlockSinkingWool
+C 支撑与环境,紫色沉陷地毯,sinking_rug_purple,sinking_rug,BlockSinkingWool
+C 支撑与环境,蓝色沉陷地毯,sinking_rug_blue,sinking_rug,BlockSinkingWool
+C 支撑与环境,棕色沉陷地毯,sinking_rug_brown,sinking_rug,BlockSinkingWool
+C 支撑与环境,绿色沉陷地毯,sinking_rug_green,sinking_rug,BlockSinkingWool
+C 支撑与环境,红色沉陷地毯,sinking_rug_red,sinking_rug,BlockSinkingWool
+C 支撑与环境,黑色沉陷地毯,sinking_rug_black,sinking_rug,BlockSinkingWool
+C 新增回归,白色沉陷混凝土,white_sinking_concrete,white_sinking_concrete,DEV-006
+C 新增回归,橙色沉陷混凝土,orange_sinking_concrete,orange_sinking_concrete,DEV-006
+C 新增回归,品红色沉陷混凝土,magenta_sinking_concrete,magenta_sinking_concrete,DEV-006
+C 新增回归,淡蓝色沉陷混凝土,light_blue_sinking_concrete,light_blue_sinking_concrete,DEV-006
+C 新增回归,黄色沉陷混凝土,yellow_sinking_concrete,yellow_sinking_concrete,DEV-006
+C 新增回归,黄绿色沉陷混凝土,lime_sinking_concrete,lime_sinking_concrete,DEV-006
+C 新增回归,粉红色沉陷混凝土,pink_sinking_concrete,pink_sinking_concrete,DEV-006
+C 新增回归,灰色沉陷混凝土,gray_sinking_concrete,gray_sinking_concrete,DEV-006
+C 新增回归,淡灰色沉陷混凝土,light_gray_sinking_concrete,light_gray_sinking_concrete,DEV-006
+C 新增回归,青色沉陷混凝土,cyan_sinking_concrete,cyan_sinking_concrete,DEV-006
+C 新增回归,紫色沉陷混凝土,purple_sinking_concrete,purple_sinking_concrete,DEV-006
+C 新增回归,蓝色沉陷混凝土,blue_sinking_concrete,blue_sinking_concrete,DEV-006
+C 新增回归,棕色沉陷混凝土,brown_sinking_concrete,brown_sinking_concrete,DEV-006
+C 新增回归,绿色沉陷混凝土,green_sinking_concrete,green_sinking_concrete,DEV-006
+C 新增回归,红色沉陷混凝土,red_sinking_concrete,red_sinking_concrete,DEV-006
+C 新增回归,黑色沉陷混凝土,black_sinking_concrete,black_sinking_concrete,DEV-006
+C 桶,泥沼桶,bog_bucket,—,LegacyFluids
+C 桶,棕黏土桶,brown_clay_bucket,—,RestoredItems
+C 桶,矿物黏土桶,mineral_clay_bucket,—,RestoredItems
+C 桶,流沙桶,jungle_quicksand_bucket,—,LegacyFluids
+C 桶,沙桶,bucket_of_sand,—,RestoredItems
+C 桶,泥潭桶,stable_liquid_mire_bucket,—,LegacyFluids
+C 桶,黏液桶,sinking_slime_bucket,—,LegacyFluids
+C 桶,黏浆桶,mucus_bucket,—,LegacyFluids
+C 桶,焦油桶,tar_bucket,—,LegacyFluids
+C 桶,酸液桶,acid_bucket,—,LegacyFluids
+C 桶,巧克力桶,liquid_chocolate_bucket,—,LegacyFluids
+C 桶,蜂蜜桶,honey_bucket,—,LegacyFluids
+C 桶,稀泥浆桶,slurry_bucket,—,LegacyFluids
+C 桶,干流沙桶,dry_quicksand_bucket,—,LegacyFluids
+C 桶,液态泥潭桶,liquid_mire_bucket,—,LegacyFluids
+C 桶,下陷液桶,sinky_liquid_bucket,—,LegacyFluids
+C 桶用途待核,巧克力粉桶,bucket_of_chocolate_powder,—,RestoredItems
+C 流体方块,泥沼（流体）,bog,bog,BlockBog
+C 流体方块,干流沙,dry_quicksand,dry_quicksand,BlockSand
+C 流体方块,丛林流沙,jungle_quicksand,jungle_quicksand,BlockJungleQuicksand
+C 流体方块,稳定液态泥潭,stable_liquid_mire,stable_liquid_mire,BlockStableLiquidMire
+C 流体方块,下陷黏液,sinking_slime,sinking_slime,BlockSlime
+C 流体方块,黏浆,mucus,mucus,BlockMucus
+C 流体方块,焦油,tar,tar,BlockTar
+C 流体方块,酸液,acid,acid,BlockAcid
+C 流体方块,稀泥浆,slurry,slurry,BlockSlurry
+C 流体方块,蜂蜜,honey,honey,BlockHoney
+C 流体方块,液态泥潭,liquid_mire,liquid_mire,BlockLiquidMire
+C 流体方块,下陷液,sinky_liquid,sinky_liquid,BlockSinkyLiquid
+C 流体方块,液态巧克力,liquid_chocolate,liquid_chocolate,BlockLiquidChocolate
