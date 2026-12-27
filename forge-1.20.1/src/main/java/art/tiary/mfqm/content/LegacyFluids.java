@@ -60,6 +60,14 @@ public final class LegacyFluids {
         }
     }
     public static final class MaterialLiquid extends LiquidBlock implements SinkingMedium {
+        // Forge BushBlock.canSurvive delegates to the supporting block on placement and updates.
+        @Override public boolean canSustainPlant(BlockState state, BlockGetter level, BlockPos pos,
+                net.minecraft.core.Direction face, net.minecraftforge.common.IPlantable plant) {
+            if (plant == Blocks.LILY_PAD && face == net.minecraft.core.Direction.UP
+                    && state.is(this) && state.getValue(LEVEL) == 0 && state.getFluidState().isSource()
+                    && level.getFluidState(pos.above()).isEmpty()) return true;
+            return super.canSustainPlant(state, level, pos, face, plant);
+        }
         private final LegacyCatalog.Spec spec;
         private final MaterialDefinition definition;
         public MaterialLiquid(LegacyCatalog.Spec s,BlockBehaviour.Properties p) {

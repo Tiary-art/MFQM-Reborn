@@ -38,7 +38,7 @@ final class R11WorldProbe {
                 for (var state : entry.getValue().getStateDefinition().getPossibleStates()) {
                     int i = samples.size();
                     var pos = origin.offset(3 * (i % 17), 0, 3 * (i / 17));
-                    var support = entry.getKey().location().getPath().equals("custom_lily_pad") ? Blocks.WATER : Blocks.DIRT;
+                    var support = Blocks.DIRT;
                     level.setBlock(pos.below(), support.defaultBlockState(), flags);
                     if (!state.getFluidState().isEmpty()) {
                         for (Direction d : Direction.Plane.HORIZONTAL)

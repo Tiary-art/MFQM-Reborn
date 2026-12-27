@@ -32,7 +32,6 @@ public final class LegacyBlocks {
             case PLANT -> s.id().equals("tendrils")
                     ? new LegacySupport.Attached(p.noCollission().noOcclusion().instabreak(), false, s.height())
                     : new LegacySupport.Grass(p.noCollission().noOcclusion().instabreak());
-            case LILY -> new LegacySupport.Lily(p.noOcclusion().instabreak());
             case LEAVES -> new LegacySupport.Attached(p.noCollission().noOcclusion().instabreak(), true, s.height());
             case GAS -> new Thin(p.noCollission().noOcclusion().replaceable().instabreak(), 1);
             default -> new Solid(s, p);

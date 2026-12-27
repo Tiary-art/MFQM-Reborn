@@ -144,6 +144,7 @@ allprojects {
     def dest=destinationDir
     def fileAt={name-> new File(dest,name)}
     def write={name,obj-> def f=fileAt(name); f.parentFile.mkdirs();f.setText(groovy.json.JsonOutput.toJson(obj),'UTF-8')}
+    assert csv.readLines("UTF-8").size()==169 && !csv.text.contains("custom_lily_pad") // header + 168
     fileAt('data/mfqm/tabs006.csv').bytes=csv.bytes
     def colors=csv.readLines('UTF-8').findAll{it.endsWith(',MODERNIZED')}.collect{it.split(',')[1]}
     assert colors.size()==16

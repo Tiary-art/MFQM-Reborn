@@ -8,7 +8,7 @@ import java.util.*;
 
 /** Fixed registration evidence, loaded from this mod's JAR rather than a mutable datapack. */
 public final class LegacyCatalog {
-    public enum Kind { SOLID, SINKING, VISCOUS, TRAP, SLAB, PLANT, LILY, LEAVES, GAS, DEPENDENT }
+    public enum Kind { SOLID, SINKING, VISCOUS, TRAP, SLAB, PLANT, LEAVES, GAS, DEPENDENT }
     public record Spec(String id, String legacyId, String legacyClass, Kind kind, float hardness,
                        double height, MaterialProfile profile, double motionScale, boolean visible,
                        String fluid, String tileDependency, float damage, int emission, String drop) { }

@@ -23,9 +23,8 @@ public final class ModItems {
     static {
         LEGACY.put("quicksand",QUICKSAND); LEGACY.put("mud",MUD); LEGACY.put("soft_quicksand",SOFT_QUICKSAND);
         for (var spec : art.tiary.mfqm.content.LegacyCatalog.ALL) if (!LEGACY.containsKey(spec.id()))
-            LEGACY.put(spec.id(), ITEMS.register(spec.id(), () -> spec.kind() == art.tiary.mfqm.content.LegacyCatalog.Kind.LILY
-                ? new net.minecraft.world.item.PlaceOnWaterBlockItem(ModBlocks.LEGACY.get(spec.id()).get(),new Item.Properties())
-                : spec.kind() == art.tiary.mfqm.content.LegacyCatalog.Kind.VISCOUS
+            LEGACY.put(spec.id(), ITEMS.register(spec.id(), () ->
+                spec.kind() == art.tiary.mfqm.content.LegacyCatalog.Kind.VISCOUS
                 ? new art.tiary.mfqm.content.MaterialFluidItem(ModBlocks.LEGACY.get(spec.id()).get(),new Item.Properties())
                 : new BlockItem(ModBlocks.LEGACY.get(spec.id()).get(),new Item.Properties())));
     }
