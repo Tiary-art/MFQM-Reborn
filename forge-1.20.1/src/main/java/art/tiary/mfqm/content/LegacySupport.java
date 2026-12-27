@@ -30,21 +30,6 @@ final class LegacySupport {
                 || state.getBlock() instanceof art.tiary.mfqm.physics.SinkingBlock;
     }
 
-    static final class Lily extends WaterlilyBlock {
-        Lily(Properties p) { super(p.noLootTable()); }
-
-        // Forge also asks the substrate whether it can sustain ordinary plants.
-        // Do not let that fallback bypass these legacy host restrictions.
-        @Override public boolean canSurvive(BlockState state, LevelReader level, BlockPos pos) {
-            return !level.isOutsideBuildHeight(pos) && mayPlaceOn(level.getBlockState(pos.below()),level,pos.below());
-        }
-
-        @Override protected boolean mayPlaceOn(BlockState state, BlockGetter level, BlockPos pos) {
-            return (state.is(Blocks.WATER) || is(state,"bog") || is(state,"stable_liquid_mire"))
-                    && state.getFluidState().isSource() && state.getValue(LiquidBlock.LEVEL) == 0
-                    && level.getFluidState(pos.above()).isEmpty();
-        }
-    }
 
     static final class Attached extends BushBlock {
         private final boolean leaves;

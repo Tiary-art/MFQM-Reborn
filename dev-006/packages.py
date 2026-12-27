@@ -73,9 +73,9 @@ old = json.loads(
         base.parent / "forge-1.20.1/src/main/resources/data/mfqm/creative_order.json"
     ).read_text()
 )
-assert len(old) == 153 and len(rows) == len(set(r["stack"] for r in rows)) == 169
+assert len(old) == 152 and len(rows) == len(set(r["stack"] for r in rows)) == 168
 assert sorted(old) == sorted(r["stack"] for r in rows if r["legacyIndex"] != "-")
-for tab, count in zip(["materials", "artificial", "countermeasures"], [86, 56, 27]):
+for tab, count in zip(["materials", "artificial", "countermeasures"], [85, 56, 27]):
     keys = [r["stack"] for r in rows if r["tab"] == tab]
     assert len(keys) == count and [k for k in keys if k in old] == [
         k for k in old if k in keys
@@ -98,7 +98,14 @@ with zipfile.ZipFile(base.parent / "dev-005-r1/mfqm-dev005r1-public.jar") as r1:
                 "legacy_block_catalog",
             ]:
                 key = "data/mfqm/" + name + ".json"
-                assert z.read(key) == r1.read(key)
+                if name in ("creative_order", "legacy_block_catalog"):
+                    prior = json.loads(r1.read(key))
+                    assert json.loads(z.read(key)) == [
+                        row for row in prior
+                        if (row if isinstance(row, str) else row["id"]) != "custom_lily_pad"
+                    ]
+                else:
+                    assert z.read(key) == r1.read(key)
             assert not any(k.startswith(("trial/", "field/")) for k in z.namelist())
             for row in rows:
                 if row["source"] != "MODERNIZED":
@@ -128,4 +135,4 @@ with zipfile.ZipFile(base.parent / "dev-005-r1/mfqm-dev005r1-public.jar") as r1:
                 zh["itemGroup.mfqm." + i]
                 for i in ["materials", "artificial", "countermeasures"]
             ] == ["MFQM 自然", "MFQM 人造沉陷", "MFQM 应对措施"]
-            print("PASS old catalog, motion, 169 stacks, titles, models and loot")
+            print("PASS old catalog, motion, 168 stacks, titles, models and loot")

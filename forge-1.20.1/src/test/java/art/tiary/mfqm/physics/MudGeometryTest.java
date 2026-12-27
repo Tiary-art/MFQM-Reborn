@@ -73,4 +73,23 @@ final class MudGeometryTest {
         grid.upperState = 3;
         assertEquals(0, MudGeometry.collisionHeight(grid, 3));
     }
+
+    @Test void sideLiquidIsSafeUnlessCoveredAndUpperRawDepthControlsOnlyTheFloor() {
+        var g = new Grid();
+        g.square(3);
+        g.set(1,0,0,MudGeometry.Cell.LIQUID);
+        for (int meta=0;meta<4;meta++) {
+            assertEquals(0,MudGeometry.effectiveDepth(g,meta));
+            assertEquals(.7,MudGeometry.collisionHeight(g,meta));
+        }
+        g.set(0,1,0,MudGeometry.Cell.LIQUID);
+        assertEquals(0,MudGeometry.collisionHeight(g,0));
+        g.set(0,1,0,MudGeometry.Cell.MUD);
+        g.set(0,2,0,MudGeometry.Cell.LIQUID);
+        for(int upper=0;upper<4;upper++){
+            g.upperState=upper;
+            assertEquals(3,MudGeometry.effectiveDepth(g,0));
+            assertEquals(upper==3?0:.7,MudGeometry.collisionHeight(g,0));
+        }
+    }
 }

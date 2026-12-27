@@ -45,7 +45,7 @@ final class MoorBlocks {
     static final class Morass extends LegacyBlocks.MaterialBlock {
         private final MaterialDefinition[] stages = new MaterialDefinition[10];
         Morass(LegacyCatalog.Spec spec, BlockBehaviour.Properties p) {
-            super(spec, p);
+            super(spec, MoorSurface.ORIGINAL ? p.randomTicks() : p);
             registerDefaultState(defaultBlockState().setValue(GRASS, 0));
             var base = super.definition(defaultBlockState());
             for (int i = 0; i < stages.length; i++)
@@ -55,6 +55,16 @@ final class MoorBlocks {
         @Override protected void createBlockStateDefinition(StateDefinition.Builder<Block, BlockState> b) { b.add(GRASS); }
         @Override public MaterialDefinition definition(BlockState state) { return stages[state.getValue(GRASS)]; }
         @Override public VoxelShape getCollisionShape(BlockState s, BlockGetter l, BlockPos p, CollisionContext c) {
+            if (MoorSurface.ORIGINAL) {
+                if (s.getValue(GRASS)<9) for (var d:Direction.Plane.HORIZONTAL) {
+                    var q=p.relative(d);
+                    if (l instanceof LevelReader reader && !reader.hasChunkAt(q)) continue;
+                    var other=l.getBlockState(q);
+                    if (!other.isSolid() && !(other.getBlock() instanceof art.tiary.mfqm.physics.SinkingBlock))
+                        return Block.box(0,0,0,16,.51*16,16);
+                }
+                return Shapes.empty();
+            }
             return switch (s.getValue(GRASS)) {
                 case 0 -> Block.box(0, 0, 0, 16, 11.2, 16);
                 case 1 -> Block.box(0, 0, 0, 16, 8, 16);
@@ -64,6 +74,9 @@ final class MoorBlocks {
         }
         @Override public void tick(BlockState state, ServerLevel level, BlockPos pos, RandomSource random) {
             MoorSurface.tick(level, pos, state);
+        }
+        @Override public void randomTick(BlockState state, ServerLevel level, BlockPos pos, RandomSource random) {
+            if (MoorSurface.ORIGINAL) MoorSurface.environment(level,pos,state,random);
         }
         @Override public void onRemove(BlockState state, Level level, BlockPos pos, BlockState next, boolean moved) {
             if (level instanceof ServerLevel server && (!next.is(this) || !state.getValue(GRASS).equals(next.getValue(GRASS))))

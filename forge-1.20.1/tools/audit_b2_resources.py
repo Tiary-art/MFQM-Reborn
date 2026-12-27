@@ -3,7 +3,7 @@
 from pathlib import Path
 import json
 r=Path(__file__).resolve().parents[1];res=r/'src/main/resources';a=json.loads((res/'data/mfqm/legacy_block_catalog.json').read_text())
-assert len(a)==49 and len({s['id'] for s in a})==49
+assert len(a)==48 and len({s['id'] for s in a})==48
 assert sum(bool(s['fluid']) for s in a)==13
 langs=[json.loads((res/f'assets/mfqm/lang/{n}.json').read_text())for n in ['en_us','zh_cn']]
 for s in a:
@@ -18,4 +18,4 @@ for p in res.rglob('*'):
  if p.is_file():
   assert p.suffix.lower()not in ['.png','.ogg','.jar'],p
   if p.suffix=='.json':json.loads(p.read_text())
-print('PASS: 49 unique legacy Block IDs, 13 fluid bucket resource sets, block/item/model/lang/loot JSON coverage; no PNG/OGG/JAR in main resources.')
+print('PASS: 48 current Block IDs, 13 fluid bucket resource sets, block/item/model/lang/loot JSON coverage; no PNG/OGG/JAR in main resources.')
