@@ -223,8 +223,8 @@ freeze:3b5bbca9f2989199adf93105,forge-1.20.1/src/main/java/art/tiary/mfqm/regist
 freeze:5a42d856b06687fafc47354f,forge-1.20.1/src/main/java/art/tiary/mfqm/registry/ModItems.java,,ITEM mfqm:temp_meat,FROZEN_EXISTING_ID,Existing save compatibility
 freeze:fba3facaabbf6b03f19c9064,forge-1.20.1/src/main/java/art/tiary/mfqm/registry/ModBlocks.java,,BLOCK mfqm:wax_wood,FROZEN_EXISTING_ID,Existing save compatibility
 freeze:419aef05cc35cdc98d66d1c9,forge-1.20.1/src/main/java/art/tiary/mfqm/registry/ModItems.java,,ITEM mfqm:wax_wood,FROZEN_EXISTING_ID,Existing save compatibility
-freeze:c790b986f371806b96c25367,forge-1.20.1/src/main/java/art/tiary/mfqm/registry/ModBlocks.java,,BLOCK mfqm:custom_lily_pad,FROZEN_EXISTING_ID,Existing save compatibility
-freeze:6000bd91c752b0e0f0886665,forge-1.20.1/src/main/java/art/tiary/mfqm/registry/ModItems.java,,ITEM mfqm:custom_lily_pad,FROZEN_EXISTING_ID,Existing save compatibility
+freeze:c790b986f371806b96c25367,forge-1.20.1/src/main/java/art/tiary/mfqm/registry/LilyMigration.java,,BLOCK mfqm:custom_lily_pad,RETIRED_REMAP_ONLY,DEV009 -> minecraft:lily_pad. Restore backup to roll back.
+freeze:6000bd91c752b0e0f0886665,forge-1.20.1/src/main/java/art/tiary/mfqm/registry/LilyMigration.java,,ITEM mfqm:custom_lily_pad,RETIRED_REMAP_ONLY,DEV009 -> minecraft:lily_pad. Restore backup to roll back.
 freeze:b67b89f328493c0c9ca95783,forge-1.20.1/src/main/java/art/tiary/mfqm/registry/ModBlocks.java,,BLOCK mfqm:moor_grass,FROZEN_EXISTING_ID,Existing save compatibility
 freeze:f270ad9436bae5fdc5675703,forge-1.20.1/src/main/java/art/tiary/mfqm/registry/ModItems.java,,ITEM mfqm:moor_grass,FROZEN_EXISTING_ID,Existing save compatibility
 freeze:0b1de7498446621eac67ea8a,forge-1.20.1/src/main/java/art/tiary/mfqm/registry/ModBlocks.java,,BLOCK mfqm:tendrils,FROZEN_EXISTING_ID,Existing save compatibility

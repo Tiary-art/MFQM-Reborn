@@ -58,6 +58,73 @@ final class MoorSurface {
         return ModBlocks.LEGACY.get("mire").get().defaultBlockState().setValue(MoorBlocks.RUPTURED, true);
     }
 
+    // P6 remains the default. Outstanding P6 jobs finish even if the world is reopened in comparison mode.
+    static final boolean ORIGINAL = Boolean.getBoolean("dev009.originalSurface");
+
+    static boolean trigger(long time, int stage, double feet, double dx, double dy, double dz,
+                           double vy, boolean rotating, RandomSource random) {
+        if (stage == 0) return false;
+        boolean moving = rotating || Math.abs(dx) > .0015 || Math.abs(dz) > .0015;
+        double interval = Math.max(Math.min(32 / (1 + Math.sqrt(dx*dx + dz*dz)*10), 32), 16);
+        boolean splash = vy < -.1 / Math.max(1f, (1 + stage / 3) / 2f);
+        if (!(time % 128 == 0 || moving && time % (int)Math.floor(interval / 2) == 0
+                || dy > .2 && time % 8 == 0 || splash)) return false;
+        return feet + .5 < .9 || stage > 6 || stage > 4 && random.nextInt(20-stage) == 0;
+    }
+
+    static void originalContact(ServerLevel level, BlockPos pos, BlockState state, LivingEntity e, RandomSource random) {
+        int stage = state.getValue(MoorBlocks.GRASS);
+        if (level.getBlockState(pos) != state || !trigger(level.getGameTime(), stage,
+                e.getY()-pos.getY(), e.getX()-e.xo, e.getY()-e.yo, e.getZ()-e.zo, e.getDeltaMovement().y,
+                !(e instanceof net.minecraft.world.entity.player.Player) && e.yRotO != e.getYRot(), random)) return;
+        if (stage == 9) {
+            replace(level,pos,pos,state,mire());
+            return;
+        }
+        // BlockMorass 427–465 includes a second center draw. Fold it into a single authorized write.
+        int mask = 0;
+        for (int i=0;i<9;i++) if (random.nextInt(i%2==0 && i!=4 ? 6 : 4)==0) mask |= 1<<i;
+        if (!replace(level,pos,pos,state,(mask&16)!=0 ? mire() : state.setValue(MoorBlocks.GRASS,9))) return;
+        for (int i=0;i<9;i++) {
+            if (i==4 || (mask&(1<<i))==0) continue;
+            var q=pos.offset(i%3-1,0,i/3-1);
+            if (!available(level,q) || MoorRuptures.get(level).at(q)!=null) continue;
+            var target=level.getBlockState(q);
+            if (target.is(state.getBlock())) replace(level,pos,q,target,
+                    target.getValue(MoorBlocks.GRASS)==9 ? mire() : target.setValue(MoorBlocks.GRASS,9));
+        }
+    }
+
+    static void environment(ServerLevel level, BlockPos pos, BlockState state, RandomSource random) {
+        if (MoorRuptures.get(level).at(pos)!=null || !available(level,pos.above())) return;
+        for (var q : new BlockPos[]{pos.west(),pos.east(),pos.north(),pos.south(),pos.below(),pos.above()}) {
+            if (!available(level,q)) return;
+            var b=level.getBlockState(q);
+            if (b.is(net.minecraft.world.level.block.Blocks.WATER)) break;
+            if (b.is(net.minecraft.world.level.block.Blocks.LAVA)) {
+                replace(level,pos,pos,state,net.minecraft.world.level.block.Blocks.DIRT.defaultBlockState());
+                return;
+            }
+        }
+        var above=level.getBlockState(pos.above());
+        if (above.is(state.getBlock()) || above.is(ModBlocks.LEGACY.get("mire").get())) {
+            replace(level,pos,pos,state,mire());
+            return;
+        }
+        if (random.nextInt(5)==0) {
+            var below=pos.below();
+            if (SafeMaterialFluid.vacant(level,below) && SafeMaterialFluid.authorized(level,pos,pos,
+                    net.minecraft.world.level.block.Blocks.AIR.defaultBlockState())
+                    && level.getBlockState(pos)==state && SafeMaterialFluid.vacant(level,below)
+                    && replace(level,pos,below,level.getBlockState(below),state) && level.getBlockState(pos)==state)
+                level.removeBlock(pos,false);
+        } else if (state.getValue(MoorBlocks.GRASS)==9 && random.nextInt(10)==0
+                && !above.blocksMotion() && level.getMaxLocalRawBrightness(pos.above())>=4
+                && above.getLightBlock(level,pos.above())<=2) {
+            replace(level,pos,pos,state,state.setValue(MoorBlocks.GRASS,random.nextInt(9)));
+        }
+    }
+
     static void contact(ServerLevel level, BlockPos pos, BlockState state, LivingEntity entity, RandomSource random) {
         int stage = state.getValue(MoorBlocks.GRASS);
         if (stage == 0 || entity.getBoundingBox().minY >= pos.getY() + 1) return;
@@ -65,6 +132,10 @@ final class MoorSurface {
         var current = data.at(pos);
         if (current != null && current.variant() == stage) return;
         if (current != null) data.remove(pos);
+        if (ORIGINAL) {
+            originalContact(level,pos,state,entity,random);
+            return;
+        }
         if (stage == 9) {
             // Imported broken surface with no pending entry: resume without a second draw.
             data.schedule(level, pos, 9, MoorRuptures.Step.FINISH, 20, pos);

@@ -28,9 +28,11 @@ public final class MudBlock extends SinkingBlock {
         return new MudGeometry.Grid() {
             @Override public MudGeometry.Cell cell(int x, int y, int z) {
                 var pos = origin.offset(x, y, z);
+                if (level instanceof net.minecraft.world.level.LevelReader reader && !reader.hasChunkAt(pos))
+                    return MudGeometry.Cell.OPEN;
                 var state = level.getBlockState(pos);
                 if (state.getBlock() instanceof MudBlock) return MudGeometry.Cell.MUD;
-                if (!level.getFluidState(pos).isEmpty()) return MudGeometry.Cell.LIQUID;
+                if (state.liquid()) return MudGeometry.Cell.LIQUID;
                 return state.isSolid() ? MudGeometry.Cell.SOLID : MudGeometry.Cell.OPEN;
             }
             @Override public int depthState(int x, int y, int z) {

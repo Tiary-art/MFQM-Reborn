@@ -65,4 +65,80 @@ public final class SurfaceTests {
         player.getAbilities().instabuild=false;
         h.succeed();
     }
+
+    @GameTest(template="pool_test")
+    public static void mudContact(GameTestHelper h){
+        var l=h.getLevel();
+        var p=h.absolutePos(new BlockPos(5,4,5));
+        var pig=net.minecraft.world.entity.EntityType.PIG.create(l);
+        var mud=art.tiary.mfqm.registry.ModBlocks.MUD.get().defaultBlockState();
+        var depth=art.tiary.mfqm.physics.MudBlock.DEPTH;
+        for(int d=0;d<4;d++)for(int k=0;k<9;k++){
+            var s=mud.setValue(depth,d);
+            l.setBlock(p,s,18);
+            for(Direction dir:Direction.values())l.setBlock(p.relative(dir),Blocks.STONE.defaultBlockState(),18);
+            l.setBlock(p.above(2),Blocks.AIR.defaultBlockState(),18);
+            double expected=new double[]{.7,.5,.25,0}[d];
+            if(k==0)l.setBlock(p.above(),Blocks.AIR.defaultBlockState(),18);
+            if(k==1||k==2){
+                l.setBlock(p.east(),(k==1?Blocks.AIR:Blocks.WATER).defaultBlockState(),18);
+                expected=.7;
+            }
+            if(k>=3&&k<=6){
+                l.setBlock(p.above(),mud.setValue(depth,k-3),18);
+                if(k<6)expected=.7;
+            }
+            if(k==7){l.setBlock(p.above(),Blocks.WATER.defaultBlockState(),18);expected=0;}
+            if(k==8)l.setBlock(p.above(),Blocks.OAK_SLAB.defaultBlockState().setValue(SlabBlock.WATERLOGGED,true),18);
+            for(int phase=0;phase<3;phase++){
+                pig.setPos(p.getX()+.5,p.getY()+(phase==1?.8:3),p.getZ()+.5);
+                if(phase==1)s.entityInside(l,p,pig);
+                var box=s.getCollisionShape(l,p);
+                var top=box.isEmpty()?0:box.max(Direction.Axis.Y);
+                var outline=s.getShape(l,p).max(Direction.Axis.Y);
+                System.out.println("MUD009|"+d+"|"+k+"|"+phase+"|"+l.getBlockState(p)+"|"+top+"|"+outline);
+                h.assertTrue(l.getBlockState(p)==s && Math.abs(top-expected)<1e-6 && outline==1,"mud "+d+"/"+k);
+            }
+        }
+        h.succeed();
+    }
+
+    static final class Draw extends net.minecraft.world.level.levelgen.LegacyRandomSource {
+        final boolean hit;
+        Draw(boolean hit){super(5);this.hit=hit;}
+        @Override public int nextInt(int bound){return hit?0:bound-1;}
+    }
+
+    @GameTest(template="pool_test")
+    public static void grassContact(GameTestHelper h){
+        var l=h.getLevel();
+        var b=art.tiary.mfqm.registry.ModBlocks.LEGACY.get("morass").get();
+        var pig=net.minecraft.world.entity.EntityType.PIG.create(l);
+        for(int d=0;d<=8;d++){
+            var p=h.absolutePos(new BlockPos(2+d,4,4));
+            var s=b.defaultBlockState().setValue(MoorBlocks.GRASS,d);
+            l.setBlock(p,s,18);
+            pig.setPos(p.getX()+.5,p.getY()+.2,p.getZ()+.5);
+            pig.setDeltaMovement(0,-.5,0);
+            boolean hit=MoorSurface.trigger(128,d,.8,0,0,0,0,false,new Draw(true));
+            boolean miss=MoorSurface.trigger(128,d,.8,0,0,0,0,false,new Draw(false));
+            h.assertTrue(hit==(d>=5)&&miss==(d>=7),"conditional roll "+d);
+            h.assertTrue(!MoorSurface.trigger(1,d,.2,0,0,0,0,false,new Draw(true)),"time gate");
+            MoorSurface.originalContact(l,p,s,pig,new Draw(false));
+            var first=l.getBlockState(p);
+            h.assertTrue(first.getValue(MoorBlocks.GRASS)==(d==0?0:9),"break "+d);
+            MoorSurface.originalContact(l,p,first,pig,new Draw(true));
+            h.assertTrue(l.getBlockState(p)==first,"same tick");
+            System.out.println("GRASS009|"+d+"|"+hit+"|"+miss+"|"+l.getGameTime()+"|"+first);
+        }
+        var c=h.absolutePos(new BlockPos(6,4,10));
+        var grass=b.defaultBlockState().setValue(MoorBlocks.GRASS,7);
+        for(var q:BlockPos.betweenClosed(c.offset(-2,0,-2),c.offset(2,0,2)))l.setBlock(q,grass,18);
+        pig.setPos(c.getX()+.5,c.getY()+.1,c.getZ()+.5);
+        MoorSurface.originalContact(l,c,grass,pig,new Draw(true));
+        h.assertTrue(l.getBlockState(c).is(art.tiary.mfqm.registry.ModBlocks.LEGACY.get("mire").get()),"second center hit");
+        for(var q:BlockPos.betweenClosed(c.offset(-2,0,-2),c.offset(2,0,2)))if(!q.equals(c))
+            h.assertTrue(l.getBlockState(q).getValue(MoorBlocks.GRASS)==(q.closerThan(c,1.5)?9:7),"range "+q);
+        h.succeed();
+    }
 }
