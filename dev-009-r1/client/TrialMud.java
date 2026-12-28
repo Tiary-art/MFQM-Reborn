@@ -19,21 +19,40 @@ public final class TrialMud {
             || !p.server.isSingleplayer() || !p.server.getWorldPath(net.minecraft.world.level.storage.LevelResource.ROOT)
                .normalize().endsWith("TrialFour") || p.tickCount<45) return;
         int t=++time;
-        if (t==1 || t==80 || t==345) {
+        if (t==1 || t==160 || t==425) {
             var l=p.serverLevel();
             if(t==1) {
                 origin=p.blockPosition().atY(220);
                 p.setGameMode(GameType.SURVIVAL);
             }
-            var center=origin.east(t==1?0:t==80?6:12);
+            var center=origin.east(t==1?0:t==160?6:12);
             for(var q:BlockPos.betweenClosed(center.offset(-2,-1,-2),center.offset(2,2,2))) {
                 int y=q.getY()-center.getY();
                 var state=y<0 ? Blocks.STONE.defaultBlockState() : y>0 ? Blocks.AIR.defaultBlockState()
-                    : t==345 ? Blocks.WATER.defaultBlockState()
-                    : ModBlocks.MUD.get().defaultBlockState().setValue(MudBlock.DEPTH,t==80 && q.equals(center)?2:0);
+                    : t==425 ? Blocks.WATER.defaultBlockState()
+                    : ModBlocks.MUD.get().defaultBlockState().setValue(MudBlock.DEPTH,t==160 && q.equals(center)?2:0);
+                if (t==1 && y==0 && !q.equals(center)) state=Blocks.STONE.defaultBlockState();
                 l.setBlock(q,state,18);
             }
-            p.connection.teleport(center.getX()+.5,220+(t==80?.25:.7),center.getZ()+.5,0,0);
+            for (var q:BlockPos.betweenClosed(center.offset(-3,-1,-3),center.offset(3,-1,3)))
+                l.setBlock(q,Blocks.STONE.defaultBlockState(),18);
+            for (var q:BlockPos.betweenClosed(center.offset(-3,0,3),center.offset(3,2,3)))
+                l.setBlock(q,Blocks.STONE.defaultBlockState(),18);
+            p.connection.teleport(center.getX()+.5,220+(t==160?.25:.7),center.getZ()+.5,0,0);
+        }
+        if (t==1 || t==300) {
+            p.serverLevel().setWeatherParameters(t==1?0:1000,t==1?1000:0,t==1,false);
+            p.serverLevel().setRainLevel(t==1?1:0);
+        }
+        if (t==20 || t==315) {
+            var l=p.serverLevel();
+            var q=origin.north(4);
+            l.setBlockAndUpdate(q.below(),Blocks.STONE.defaultBlockState());
+            var mire=ModBlocks.LEGACY.get("mire").get();
+            if (t==20) l.setBlockAndUpdate(q,mire.defaultBlockState());
+            var before=l.getBlockState(q);
+            if (before.is(mire)) mire.randomTick(before,l,q,l.random);
+            System.out.println("WEATHER91|"+t+"|"+l.isRainingAt(q.above())+"|"+before+"|"+l.getBlockState(q));
         }
         if(t%10==0) System.out.println("SERVER91|"+t+"|"+p.getY()+"|"+(p.getZ()-origin.getZ()));
     }
