@@ -201,6 +201,70 @@ final class MoorSurface {
         return !above.blocksMotion() && l.getMaxLocalRawBrightness(top)>=4 && above.getLightBlock(l,top)<=2;
     }
 
+    // BlockMire.func_149670_a, server-side terrain branch only. Previous position, not input keys.
+    private static final boolean TRACE_MIRE = Boolean.getBoolean("dev009.mireTrace");
+    static void mireContact(ServerLevel level, BlockPos pos, BlockState state, LivingEntity e,
+                            long time, RandomSource random) {
+        if (!available(level,pos) || level.getBlockState(pos) != state) return;
+        int m = moisture(state);
+        boolean player = e instanceof net.minecraft.world.entity.player.Player;
+        double depth = -(pos.getY() - e.getY() + (player ? 1.0 : -.5));
+        boolean under = depth < 1.2 && depth > 0;
+        boolean rotate = under && !player && e.yRotO != e.getYRot();
+        double dx = e.xo - e.getX(), dz = e.zo - e.getZ();
+        boolean moving = rotate || Math.abs(dx) > .01 || Math.abs(dz) > .01;
+        boolean jump = e.getY() - e.yo > .2;
+        float factor = 1 + Math.min(m * 2, 12);
+        boolean splash = e.getDeltaMovement().y < -.1 / Math.max(1f, factor / 2f);
+        int interval = 16;
+        if (moving) {
+            double distance = Math.pow(Math.pow(dx,2) + Math.pow(dz,2),.5);
+            interval = (int)Math.floor(Math.max(Math.min(32 / (1 + distance * 10),32),16));
+        }
+        // PC 1135 lrem BEFORE 1139 lmul. Both legal boot factors (1,2) preserve the zero test.
+        boolean active = time % 128 == 0 || moving && time % interval == 0 || jump && time % 8 == 0 || splash;
+        int hits = 0, changes = 0;
+        if (active) {
+            if (time % 32 == 0 || under) {
+                int next = m;
+                if (m == 15) next = 13;
+                else if (random.nextInt(1 + m / 2) == 0 || m < 2 || !jump && !moving && !splash) next++;
+                if (next != m && replace(level,pos,pos,state,state.setValue(MoorBlocks.MOISTURE,next))) m = next;
+            }
+            // PC 1328..1632 snakes across the middle row. Center consumes a roll too.
+            for (int i=0; i<9; i++) {
+                int dzCell = i / 3 - 1;
+                int dxCell = (i % 3 - 1) * (dzCell == 0 ? -1 : 1);
+                int divisor = dxCell != 0 && dzCell != 0 ? 4 : 2;
+                if (random.nextInt(divisor) != 0) continue;
+                hits |= 1 << i;
+                if (mireBreaking(level,pos,pos.offset(dxCell,0,dzCell),m / divisor)) changes |= 1 << i;
+            }
+        }
+        if (TRACE_MIRE) com.mojang.logging.LogUtils.getLogger().info(
+                "MireContact tick={} entity={} box={} source={} moving={} interval={} jump={} splash={} under={} active={} moisture={} hits={} changes={}",
+                time,e.getId(),e.getBoundingBox(),pos,moving,interval,jump,splash,under,active,m,hits,changes);
+    }
+
+    private static int moisture(BlockState state) {
+        int value = state.getValue(MoorBlocks.MOISTURE);
+        return value == 0 && state.getValue(MoorBlocks.RUPTURED) ? 10 : value;
+    }
+
+    private static boolean mireBreaking(ServerLevel level, BlockPos source, BlockPos target, int incoming) {
+        if (!available(level,target)) return false;
+        var old = level.getBlockState(target);
+        BlockState next;
+        if (old.is(ModBlocks.LEGACY.get("mire").get())) {
+            if (incoming <= moisture(old)) return false;
+            next = old.setValue(MoorBlocks.MOISTURE,Math.min(15,incoming));
+        } else if (old.is(ModBlocks.LEGACY.get("morass").get())) {
+            if (MoorRuptures.get(level).at(target) != null) return false;
+            next = old.getValue(MoorBlocks.GRASS) < 9 ? old.setValue(MoorBlocks.GRASS,9) : mire();
+        } else return false;
+        return replace(level,source,target,old,next);
+    }
+
     static void weather(ServerLevel l, BlockPos p, BlockState s, RandomSource r) {
         if (!available(l,p.above()) || !available(l,p.below())) return;
         var top=p.above();
