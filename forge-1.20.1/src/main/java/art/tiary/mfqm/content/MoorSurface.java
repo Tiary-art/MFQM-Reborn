@@ -58,9 +58,6 @@ final class MoorSurface {
         return ModBlocks.LEGACY.get("mire").get().defaultBlockState().setValue(MoorBlocks.RUPTURED, true);
     }
 
-    // P6 remains the default. Outstanding P6 jobs finish even if the world is reopened in comparison mode.
-    static final boolean ORIGINAL = Boolean.getBoolean("dev009.originalSurface");
-
     static boolean trigger(long time, int stage, double feet, double dx, double dy, double dz,
                            double vy, boolean rotating, RandomSource random) {
         if (stage == 0) return false;
@@ -85,6 +82,8 @@ final class MoorSurface {
         int mask = 0;
         for (int i=0;i<9;i++) if (random.nextInt(i%2==0 && i!=4 ? 6 : 4)==0) mask |= 1<<i;
         if (!replace(level,pos,pos,state,(mask&16)!=0 ? mire() : state.setValue(MoorBlocks.GRASS,9))) return;
+        level.playSound(null,pos,net.minecraft.sounds.SoundEvents.PLAYER_SWIM,net.minecraft.sounds.SoundSource.BLOCKS,.15f,.1f+random.nextFloat()*.25f);
+        level.playSound(null,pos,net.minecraft.sounds.SoundEvents.GRASS_BREAK,net.minecraft.sounds.SoundSource.BLOCKS,.15f,.75f+random.nextFloat()*.25f);
         for (int i=0;i<9;i++) {
             if (i==4 || (mask&(1<<i))==0) continue;
             var q=pos.offset(i%3-1,0,i/3-1);
@@ -132,37 +131,7 @@ final class MoorSurface {
         var current = data.at(pos);
         if (current != null && current.variant() == stage) return;
         if (current != null) data.remove(pos);
-        if (ORIGINAL) {
-            originalContact(level,pos,state,entity,random);
-            return;
-        }
-        if (stage == 9) {
-            // Imported broken surface with no pending entry: resume without a second draw.
-            data.schedule(level, pos, 9, MoorRuptures.Step.FINISH, 20, pos);
-            return;
-        }
-        if (!attempt(level, pos, pos, state, random)) return;
-        for (int z = -1; z <= 1; z++) for (int x = -1; x <= 1; x++) {
-            if (x == 0 && z == 0) continue;
-            var neighbor = pos.offset(x, 0, z);
-            if (!available(level, neighbor)) continue;
-            var other = level.getBlockState(neighbor);
-            if (other.is(state.getBlock()) && other.getValue(MoorBlocks.GRASS) < 9 && random.nextInt(x == 0 || z == 0 ? 4 : 6) == 0)
-                attempt(level, pos, neighbor, other, random);
-        }
-    }
-
-    static boolean attempt(ServerLevel level, BlockPos from, BlockPos pos, BlockState state, RandomSource random) {
-        if (!available(level, pos) || level.getBlockState(pos) != state || state.getValue(MoorBlocks.GRASS) >= 9) return false;
-        var data = MoorRuptures.get(level);
-        if (data.at(pos) != null) return false;
-        var step = MoorRuptures.outcome(random.nextInt(100));
-        if (step != MoorRuptures.Step.COOLDOWN) {
-            var proposed = step == MoorRuptures.Step.BREAK ? state.setValue(MoorBlocks.GRASS, 9) : mire();
-            if (!SafeMaterialFluid.authorized(level, from, pos, proposed) || level.getBlockState(pos) != state) return false;
-        }
-        data.schedule(level, pos, state.getValue(MoorBlocks.GRASS), step, step == MoorRuptures.Step.BREAK ? 20 : 40, from);
-        return step != MoorRuptures.Step.COOLDOWN;
+        originalContact(level,pos,state,entity,random);
     }
 
     static void tick(ServerLevel level, BlockPos pos, BlockState state) {
