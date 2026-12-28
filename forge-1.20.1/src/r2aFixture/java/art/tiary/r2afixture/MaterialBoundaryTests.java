@@ -41,6 +41,13 @@ public class MaterialBoundaryTests {
                 for (var p : BlockPos.betweenClosed(pos.offset(-2,-1,-1),pos.offset(1,2,1)))
                     l.setBlock(p, Blocks.STONE.defaultBlockState(), 18);
                 l.setBlock(pos, state, 18);
+                // Placement rolls wet peat 0 -> 1..4 before water is applied.
+                var placed = l.getBlockState(pos);
+                if (state.is(art.tiary.mfqm.registry.ModBlocks.LEGACY.get("wet_peat").get())
+                        && state.getValue((net.minecraft.world.level.block.state.properties.IntegerProperty)
+                                state.getBlock().getStateDefinition().getProperty("stage"))==0)
+                    h.assertTrue(placed.is(state.getBlock()) && placed!=state,"wet peat initialized");
+                else h.assertTrue(placed==state,"unexpected placement change "+state);
                 var box = new AABB(pos).inflate(.1);
                 l.getEntitiesOfClass(ItemEntity.class,box).forEach(ItemEntity::discard);
                 if (attack.equals("bucket_twice")) {
@@ -55,8 +62,8 @@ public class MaterialBoundaryTests {
                 }
                 var after = l.getBlockState(pos);
                 int drops=l.getEntitiesOfClass(ItemEntity.class,box).stream().mapToInt(e->e.getItem().getCount()).sum();
-                LogUtils.getLogger().info("P11_WATER mode={} before={} after={} drops={} pos={}",attack,state,after,drops,pos);
-                if (after!=state || drops!=0) bad.add(attack+" "+state);
+                LogUtils.getLogger().info("P11_WATER mode={} before={} after={} drops={} pos={}",attack,placed,after,drops,pos);
+                if (after!=placed || drops!=0) bad.add(attack+" "+state);
             }
         }
         h.assertTrue(bad.isEmpty(),"water replaced "+bad.size()+" states/attacks "+bad.stream().limit(3).toList());

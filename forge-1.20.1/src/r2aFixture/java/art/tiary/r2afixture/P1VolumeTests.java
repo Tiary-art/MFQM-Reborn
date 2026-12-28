@@ -19,6 +19,8 @@ public class P1VolumeTests {
       if (!id.getNamespace().equals("mfqm")) continue;
       for (var state : entry.getValue().getStateDefinition().getPossibleStates()) {
         l.setBlock(pos, state, 2 | 16);
+        // Exercise even the transient wet peat 0, after onPlace has initialized it.
+        if (id.getPath().equals("wet_peat")) l.setBlock(pos, state, 18);
         var spec = CoatingPalette.forState(state);
         var query = pos;
         if (id.getPath().equals("tangle_root_moss")) {
@@ -35,7 +37,13 @@ public class P1VolumeTests {
         h.assertTrue((spec == null) == (cell == null), "eligibility " + state);
         if (cell != null) {
           int key = spec.key(state);
-          h.assertTrue(spec.state(key) == state, "state roundtrip " + state);
+          // Moisture and peat age are not texture variants. Keep the original wire slots.
+          var visual = state;
+          if (id.getPath().equals("mire") || id.getPath().equals("wet_peat")) {
+            var field = state.getBlock().getStateDefinition().getProperty(id.getPath().equals("mire") ? "moisture" : "stage");
+            visual = state.setValue((net.minecraft.world.level.block.state.properties.IntegerProperty)field,0);
+          }
+          h.assertTrue(spec.state(key) == visual && spec.key(visual)==key, "state roundtrip " + state);
           var center = Vec3.atLowerCornerOf(query).add(.5, cell.height() / 2, .5);
           int code = cell.at(center, query);
           h.assertTrue(CoatingPalette.valid(code) && code >>> 11 == key, "sample " + state);

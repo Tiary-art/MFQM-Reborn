@@ -6,6 +6,7 @@ import java.util.Map;
 import java.util.Set;
 import java.util.WeakHashMap;
 import net.minecraft.core.BlockPos;
+import net.minecraft.world.level.block.*;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.util.RandomSource;
 import net.minecraft.world.entity.LivingEntity;
@@ -51,11 +52,65 @@ final class MoorSurface {
         else if (random.nextInt(3 * difficulty) == 0) variant = 3 + random.nextInt(4);
         else if (random.nextInt(2 * difficulty) == 0) variant = 2;
         else variant = random.nextInt(3 * difficulty) == 0 ? 0 : 1;
-        replace(level, pos, pos, old, morass.defaultBlockState().setValue(MoorBlocks.GRASS, variant));
+        if (!replace(level,pos,pos,old,morass.defaultBlockState().setValue(MoorBlocks.GRASS,variant))) return;
+        if (substrate(level,pos,pos.below(),mire()))
+            substrate(level,pos,pos.below(2),Blocks.DIRT.defaultBlockState());
+        plant(level,pos,variant==0?3:variant>=2 && variant<=6?2:1,random);
+    }
+
+    // BlockMoor.SetBlockThere, restricted to natural substrates and empty space.
+    private static boolean substrate(ServerLevel l, BlockPos origin, BlockPos p, BlockState target) {
+        if (!available(l,p)) return false;
+        var old=l.getBlockState(p);
+        if (old.is(ModBlocks.LEGACY.get("mire").get())) return true;
+        if (!old.isAir() && !old.is(Blocks.WATER) && !old.is(Blocks.DIRT) && !old.is(Blocks.GRASS_BLOCK)
+                && !old.is(Blocks.MUD) && !old.is(Blocks.SAND)) return false;
+        return old==target || replace(l,origin,p,old,target);
+    }
+
+    private static void plant(ServerLevel l, BlockPos p, int weight, RandomSource r) {
+        if (r.nextInt(5)!=0) return;
+        if (r.nextInt(100*weight)==0) {
+            flowers(l,p,r);
+            return;
+        }
+        int stage=-1;
+        if (r.nextInt(4/weight)==0) stage=3;
+        if (r.nextInt(30*weight)==0) stage=2;
+        if (r.nextInt(40/(weight*weight))==0) stage=r.nextInt(10)==0?4:5;
+        var top=p.above();
+        if (stage>=0 && SafeMaterialFluid.vacant(l,top)) {
+            var grass=ModBlocks.LEGACY.get("moor_grass").get().defaultBlockState().setValue(LegacySupport.Grass.STAGE,stage);
+            if (grass.canSurvive(l,top)) replace(l,p,top,l.getBlockState(top),grass);
+        }
+    }
+
+    private static void flowers(ServerLevel l, BlockPos p, RandomSource r) {
+        attempts: for (int i=0;i<128;i++) {
+            var q=p.above();
+            for (int j=0;j<i/16;j++) {
+                q=q.offset(r.nextInt(3)-1,(r.nextInt(3)-1)*r.nextInt(3)/2,r.nextInt(3)-1);
+                if (!available(l,q) || !available(l,q.below())) continue attempts;
+                var soil=l.getBlockState(q.below());
+                if (!(soil.is(Blocks.GRASS_BLOCK) || soil.is(ModBlocks.LEGACY.get("morass").get()))
+                        || l.getBlockState(q).isSolidRender(l,q)) continue attempts;
+            }
+            if (!SafeMaterialFluid.vacant(l,q) || r.nextInt(8)!=0) continue;
+            // Prefer a local single-block flower from the biome. Never run a whole feature.
+            var choices=l.getBiome(q).value().getGenerationSettings().getFlowerFeatures();
+            if (choices.isEmpty()) continue;
+            var feature=choices.get(r.nextInt(choices.size()));
+            if (!(feature.config() instanceof net.minecraft.world.level.levelgen.feature.configurations.RandomPatchConfiguration patch)) continue;
+            var config=patch.feature().value().feature().value().config();
+            if (!(config instanceof net.minecraft.world.level.levelgen.feature.configurations.SimpleBlockConfiguration simple)) continue;
+            var flower=simple.toPlace().getState(r,q);
+            if (flower.getBlock() instanceof FlowerBlock && flower.canSurvive(l,q))
+                replace(l,p,q,l.getBlockState(q),flower);
+        }
     }
 
     private static BlockState mire() {
-        return ModBlocks.LEGACY.get("mire").get().defaultBlockState().setValue(MoorBlocks.RUPTURED, true);
+        return ModBlocks.LEGACY.get("mire").get().defaultBlockState().setValue(MoorBlocks.RUPTURED, true).setValue(MoorBlocks.MOISTURE,10);
     }
 
     static boolean trigger(long time, int stage, double feet, double dx, double dy, double dz,
@@ -96,32 +151,100 @@ final class MoorSurface {
 
     static void environment(ServerLevel level, BlockPos pos, BlockState state, RandomSource random) {
         if (MoorRuptures.get(level).at(pos)!=null || !available(level,pos.above())) return;
-        for (var q : new BlockPos[]{pos.west(),pos.east(),pos.north(),pos.south(),pos.below(),pos.above()}) {
-            if (!available(level,q)) return;
-            var b=level.getBlockState(q);
-            if (b.is(net.minecraft.world.level.block.Blocks.WATER)) break;
-            if (b.is(net.minecraft.world.level.block.Blocks.LAVA)) {
-                replace(level,pos,pos,state,net.minecraft.world.level.block.Blocks.DIRT.defaultBlockState());
-                return;
-            }
-        }
+        if (stop(level,pos,state,nearby(level,pos,false))) return;
         var above=level.getBlockState(pos.above());
         if (above.is(state.getBlock()) || above.is(ModBlocks.LEGACY.get("mire").get())) {
             replace(level,pos,pos,state,mire());
             return;
         }
         if (random.nextInt(5)==0) {
+            descend(level,pos,state);
+        } else if (state.getValue(MoorBlocks.GRASS)==9 && random.nextInt(10)==0
+                && bright(level,pos.above(),above)) {
+            replace(level,pos,pos,state,state.setValue(MoorBlocks.GRASS,random.nextInt(9)));
+        }
+    }
+
+    static void fill(ServerLevel l, BlockPos p, String id, int depth) {
+        if (SafeMaterialFluid.vacant(l,p))
+            replace(l,p,p,l.getBlockState(p),ModBlocks.LEGACY.get(id).get().defaultBlockState()
+                    .setValue(LiquidBlock.LEVEL,depth));
+    }
+
+    private enum Nearby { NONE, WATER, LAVA, GRASS, UNLOADED }
+
+    // Stop at the first match. Water blocks a later lava hit, even when it adds no moisture.
+    private static Nearby nearby(ServerLevel l, BlockPos p, boolean grass) {
+        for (var q : new BlockPos[]{p.west(),p.east(),p.north(),p.south(),p.below(),p.above()}) {
+            if (!available(l,q)) return Nearby.UNLOADED;
+            var b=l.getBlockState(q);
+            if (b.is(Blocks.LAVA)) return Nearby.LAVA;
+            if (b.is(Blocks.WATER)) return Nearby.WATER;
+            if (grass && b.is(ModBlocks.LEGACY.get("morass").get())) return Nearby.GRASS;
+        }
+        return Nearby.NONE;
+    }
+
+    private static boolean stop(ServerLevel l, BlockPos p, BlockState state, Nearby near) {
+        if (near==Nearby.UNLOADED) return true;
+        if (near!=Nearby.LAVA) return false;
+        if (replace(l,p,p,state,Blocks.DIRT.defaultBlockState())) {
+            l.playSound(null,p,net.minecraft.sounds.SoundEvents.LAVA_EXTINGUISH,
+                    net.minecraft.sounds.SoundSource.BLOCKS,.5f,2.6f+(l.random.nextFloat()-l.random.nextFloat())*.8f);
+            l.sendParticles(net.minecraft.core.particles.ParticleTypes.LARGE_SMOKE,
+                    p.getX()+.5,p.getY()+1.2,p.getZ()+.5,8,.25,0,.25,0);
+        }
+        return true;
+    }
+
+    private static boolean bright(ServerLevel l, BlockPos top, BlockState above) {
+        return !above.blocksMotion() && l.getMaxLocalRawBrightness(top)>=4 && above.getLightBlock(l,top)<=2;
+    }
+
+    static void weather(ServerLevel l, BlockPos p, BlockState s, RandomSource r) {
+        if (!available(l,p.above()) || !available(l,p.below())) return;
+        var top=p.above();
+        var above=l.getBlockState(top);
+        int m=s.getValue(MoorBlocks.MOISTURE);
+        // Old ruptures had no moisture property. The creation path was Mire metadata 10.
+        if (m==0 && s.getValue(MoorBlocks.RUPTURED)) m=10;
+        var grass=ModBlocks.LEGACY.get("morass").get();
+        if (l.isRaining()) {
+            if ((above.isAir() || above.is(Blocks.WATER) || above.is(Blocks.LAVA)) && l.isRainingAt(top))
+                m=10+r.nextInt(4);
+        } else {
+            var near=nearby(l,p,true);
+            if (stop(l,p,s,near)) return;
+            if (near==Nearby.GRASS && m==0 && r.nextInt(10)==0 && bright(l,top,above)) {
+                replace(l,p,p,s,grass.defaultBlockState().setValue(MoorBlocks.GRASS,9));
+                return;
+            }
+            if (above.is(Blocks.WATER) && m<10) m+=3;
+        }
+        if (l.getBlockState(p.below()).isAir()) {
+            replace(l,p,p,s,ModBlocks.LEGACY.get("liquid_mire").get().defaultBlockState());
+            return;
+        }
+        if (above.is(s.getBlock()) || above.is(grass)) {
+            if (m==0) m=3+r.nextInt(10);
+        } else if (m>0) m-=m>5?2:1;
+        var next=s.setValue(MoorBlocks.MOISTURE,m).setValue(MoorBlocks.RUPTURED,m>0 && s.getValue(MoorBlocks.RUPTURED));
+        if (next!=s) replace(l,p,p,s,next);
+    }
+
+    static void peat(ServerLevel l, BlockPos p, BlockState s, RandomSource r) {
+        if (stop(l,p,s,nearby(l,p,false))) return;
+        if (r.nextInt(2)==0) descend(l,p,s);
+        else l.scheduleTick(p,s.getBlock(),100);
+    }
+
+    private static void descend(ServerLevel level, BlockPos pos, BlockState state) {
             var below=pos.below();
             if (SafeMaterialFluid.vacant(level,below) && SafeMaterialFluid.authorized(level,pos,pos,
                     net.minecraft.world.level.block.Blocks.AIR.defaultBlockState())
                     && level.getBlockState(pos)==state && SafeMaterialFluid.vacant(level,below)
                     && replace(level,pos,below,level.getBlockState(below),state) && level.getBlockState(pos)==state)
                 level.removeBlock(pos,false);
-        } else if (state.getValue(MoorBlocks.GRASS)==9 && random.nextInt(10)==0
-                && !above.blocksMotion() && level.getMaxLocalRawBrightness(pos.above())>=4
-                && above.getLightBlock(level,pos.above())<=2) {
-            replace(level,pos,pos,state,state.setValue(MoorBlocks.GRASS,random.nextInt(9)));
-        }
     }
 
     static void contact(ServerLevel level, BlockPos pos, BlockState state, LivingEntity entity, RandomSource random) {
