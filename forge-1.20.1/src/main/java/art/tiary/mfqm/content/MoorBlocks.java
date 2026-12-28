@@ -108,6 +108,11 @@ final class MoorBlocks {
         @Override protected void createBlockStateDefinition(StateDefinition.Builder<Block, BlockState> b) {
             b.add(RUPTURED,MOISTURE);
         }
+        @Override public void entityInside(BlockState s, Level l, BlockPos p, Entity e) {
+            if (l instanceof ServerLevel server && e instanceof LivingEntity living)
+                MoorSurface.mireContact(server,p,s,living,server.getGameTime(),server.random);
+            super.entityInside(s,l,p,e);
+        }
         @Override public void randomTick(BlockState state, ServerLevel level, BlockPos pos, RandomSource random) {
             MoorSurface.weather(level,pos,state,random);
         }

@@ -1,0 +1,7 @@
+allprojects {
+ afterEvaluate { p ->
+  p.sourceSets.main.java.srcDir('../dev-009/fixture')
+  p.sourceSets.main.java.srcDir('../dev-009-r1/fixture')
+  p.sourceSets.main.java.srcDir('../dev-009-r2/fixture')
+ }
+}
