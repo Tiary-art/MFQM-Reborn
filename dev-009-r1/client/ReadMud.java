@@ -12,7 +12,7 @@ public final class ReadMud {
         int t=TrialMud.time;
         if(t<=0 || e.phase!=TickEvent.Phase.END || m.player==null) return;
         m.options.setCameraType(CameraType.THIRD_PERSON_BACK);
-        m.options.keyUp.setDown(t>=175 && t<405 && m.player.getZ()<TrialMud.origin.getZ()+1.5);
+        m.options.keyUp.setDown(t>=256 && t<405 && m.player.getZ()<TrialMud.origin.getZ()+2.12);
         var mask=art.tiary.mfqm.client.coating.PixelSkin.mask(m.player);
         long mud0=java.util.Arrays.stream(mask).filter(v->v>0 && (v>>>11)==0).count();
         long dirty=java.util.Arrays.stream(mask).filter(v->v>0).count();

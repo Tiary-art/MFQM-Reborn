@@ -13,7 +13,7 @@ import net.minecraftforge.fml.common.Mod;
 @Mod.EventBusSubscriber(modid="r2afixture")
 public final class TrialMud {
     static volatile int time;
-    static BlockPos origin;
+    static BlockPos origin, probe;
     @SubscribeEvent public static void server(TickEvent.PlayerTickEvent e) {
         if (!Boolean.getBoolean("trial91") || e.phase!=TickEvent.Phase.END || !(e.player instanceof ServerPlayer p)
             || !p.server.isSingleplayer() || !p.server.getWorldPath(net.minecraft.world.level.storage.LevelResource.ROOT)
@@ -46,11 +46,24 @@ public final class TrialMud {
         }
         if (t==20 || t==315) {
             var l=p.serverLevel();
-            var q=origin.north(4);
+            if(t==20) {
+                probe=origin.north(4);
+                search: for (int x=-32;x<=32;x+=4) for(int z=-32;z<=32;z+=4) {
+                    var base=origin.offset(x,0,z);
+                    if (!l.hasChunkAt(base)) continue;
+                    var sky=l.getHeightmapPos(net.minecraft.world.level.levelgen.Heightmap.Types.MOTION_BLOCKING,base).above(5);
+                    if (sky.getY()<200 && l.isRainingAt(sky.above()) && l.isEmptyBlock(sky) && l.isEmptyBlock(sky.below())) {
+                        probe=sky;
+                        break search;
+                    }
+                }
+            }
+            var q=probe;
             l.setBlockAndUpdate(q.below(),Blocks.STONE.defaultBlockState());
             var mire=ModBlocks.LEGACY.get("mire").get();
             if (t==20) l.setBlockAndUpdate(q,mire.defaultBlockState());
             var before=l.getBlockState(q);
+            System.out.println("SKY91|"+t+"|"+q.getY()+"|"+l.isRaining()+"|"+l.canSeeSky(q.above())+"|"+l.getBiome(q).value().getPrecipitationAt(q.above()));
             if (before.is(mire)) mire.randomTick(before,l,q,l.random);
             System.out.println("WEATHER91|"+t+"|"+l.isRainingAt(q.above())+"|"+before+"|"+l.getBlockState(q));
         }
