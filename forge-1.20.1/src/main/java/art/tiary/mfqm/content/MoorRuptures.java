@@ -26,11 +26,6 @@ final class MoorRuptures extends SavedData {
         level.scheduleTick(pos, level.getBlockState(pos).getBlock(), delay);
     }
 
-    static Step outcome(int draw) {
-        if (draw < 30) return Step.COOLDOWN;
-        return draw < 80 ? Step.BREAK : Step.FINISH;
-    }
-
     @Override public CompoundTag save(CompoundTag root) {
         var list = new ListTag();
         jobs.forEach((pos, job) -> {

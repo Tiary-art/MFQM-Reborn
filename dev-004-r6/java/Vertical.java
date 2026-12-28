@@ -78,7 +78,7 @@ public final class Vertical {
   }
 
   // Only a real shape face within numerical contact tolerance can support the player.
-  static boolean wall(Player p) {
+  static boolean wall(Player p, ContactSampler.Contact c) {
     var in = Minecraft.getInstance().player.input;
     var intent =
         new Vec3(in.leftImpulse, 0, in.forwardImpulse).yRot(-p.getYRot() * (float) Math.PI / 180);
@@ -92,7 +92,9 @@ public final class Vertical {
             BlockPos.containing(b.maxX + eps, b.maxY, b.maxZ + eps))) {
       if (!level.hasChunkAt(pos)) continue;
       var state = level.getBlockState(pos);
-      if (state.getBlock() instanceof SinkingMedium || state.isAir() || state.canBeReplaced())
+      // A shallower mud neighbour may have a real step face. Empty shapes still fail below.
+      boolean mudStep = state.getBlock() instanceof MudBlock && c.definition().id().equals("mud");
+      if (!mudStep && (state.getBlock() instanceof SinkingMedium || state.isAir() || state.canBeReplaced()))
         continue;
       for (var box : state.getCollisionShape(level, pos, CollisionContext.of(p)).toAabbs()) {
         var w = box.move(pos);
@@ -141,7 +143,7 @@ public final class Vertical {
             : d.y;
     double cap = rates.cap(Swim.limit, c.immersion());
     boolean hard = solid(p, c);
-    boolean pushing = own && steady && climb && cap > 0 && hard && wall(p);
+    boolean pushing = own && steady && climb && cap > 0 && hard && wall(p, c);
     double y = rates.choose(d.y, steady, assist, pushing ? cap : 0);
     if (!own) y = d.y;
     if (pushing && d.y <= 0) {

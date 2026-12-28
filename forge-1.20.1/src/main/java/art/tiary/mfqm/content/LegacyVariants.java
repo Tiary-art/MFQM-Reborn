@@ -27,6 +27,7 @@ public final class LegacyVariants {
         switch (spec.id()) {
             case "morass": return new MoorBlocks.Morass(spec, properties);
             case "mire": return new MoorBlocks.Mire(spec, properties);
+            case "wet_peat": return new MoorBlocks.WetPeat(spec, properties);
             case "moor": return new MoorBlocks.Moor(spec, properties);
         }
         var variant = PROPERTIES.get(spec.id());

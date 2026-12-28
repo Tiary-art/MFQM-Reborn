@@ -3,6 +3,10 @@ package art.tiary.mfqm.content;
 import art.tiary.mfqm.physics.MaterialCameraShape;
 import art.tiary.mfqm.physics.MaterialDefinition;
 import net.minecraft.core.*;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.enchantment.Enchantments;
+import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.util.RandomSource;
 import net.minecraft.world.entity.*;
@@ -42,10 +46,22 @@ final class MoorBlocks {
         @Override public boolean canBeReplaced(BlockState s, Fluid f) { return false; }
     }
 
-    static final class Morass extends LegacyBlocks.MaterialBlock {
+    // Existing loot tables choose the item. Only the successful player harvest leaves liquid.
+    abstract static class Harvestable extends LegacyBlocks.MaterialBlock {
+        Harvestable(LegacyCatalog.Spec spec, BlockBehaviour.Properties p) { super(spec,p); }
+        @Override public void playerDestroy(Level level, Player player, BlockPos pos, BlockState state,
+                                            BlockEntity tile, ItemStack tool) {
+            super.playerDestroy(level,player,pos,state,tile,tool);
+            if (level instanceof ServerLevel server && !player.isCreative()
+                    && tool.getEnchantmentLevel(Enchantments.SILK_TOUCH)==0)
+                MoorSurface.fill(server,pos,"liquid_mire",4);
+        }
+    }
+
+    static final class Morass extends Harvestable {
         private final MaterialDefinition[] stages = new MaterialDefinition[10];
         Morass(LegacyCatalog.Spec spec, BlockBehaviour.Properties p) {
-            super(spec, MoorSurface.ORIGINAL ? p.randomTicks() : p);
+            super(spec, p.randomTicks().dynamicShape());
             registerDefaultState(defaultBlockState().setValue(GRASS, 0));
             var base = super.definition(defaultBlockState());
             for (int i = 0; i < stages.length; i++)
@@ -55,28 +71,20 @@ final class MoorBlocks {
         @Override protected void createBlockStateDefinition(StateDefinition.Builder<Block, BlockState> b) { b.add(GRASS); }
         @Override public MaterialDefinition definition(BlockState state) { return stages[state.getValue(GRASS)]; }
         @Override public VoxelShape getCollisionShape(BlockState s, BlockGetter l, BlockPos p, CollisionContext c) {
-            if (MoorSurface.ORIGINAL) {
-                if (s.getValue(GRASS)<9) for (var d:Direction.Plane.HORIZONTAL) {
+            if (s.getValue(GRASS)<9) for (var d:Direction.Plane.HORIZONTAL) {
                     var q=p.relative(d);
                     if (l instanceof LevelReader reader && !reader.hasChunkAt(q)) continue;
                     var other=l.getBlockState(q);
                     if (!other.isSolid() && !(other.getBlock() instanceof art.tiary.mfqm.physics.SinkingBlock))
                         return Block.box(0,0,0,16,.51*16,16);
                 }
-                return Shapes.empty();
-            }
-            return switch (s.getValue(GRASS)) {
-                case 0 -> Block.box(0, 0, 0, 16, 11.2, 16);
-                case 1 -> Block.box(0, 0, 0, 16, 8, 16);
-                case 2 -> Block.box(0, 0, 0, 16, 4, 16);
-                default -> Shapes.empty();
-            };
+            return Shapes.empty();
         }
         @Override public void tick(BlockState state, ServerLevel level, BlockPos pos, RandomSource random) {
             MoorSurface.tick(level, pos, state);
         }
         @Override public void randomTick(BlockState state, ServerLevel level, BlockPos pos, RandomSource random) {
-            if (MoorSurface.ORIGINAL) MoorSurface.environment(level,pos,state,random);
+            MoorSurface.environment(level,pos,state,random);
         }
         @Override public void onRemove(BlockState state, Level level, BlockPos pos, BlockState next, boolean moved) {
             if (level instanceof ServerLevel server && (!next.is(this) || !state.getValue(GRASS).equals(next.getValue(GRASS))))
@@ -89,12 +97,51 @@ final class MoorBlocks {
         }
     }
 
-    static final class Mire extends LegacyBlocks.MaterialBlock {
+    static final IntegerProperty MOISTURE = IntegerProperty.create("moisture",0,15);
+    static final IntegerProperty PEAT = IntegerProperty.create("stage",0,4);
+
+    static final class Mire extends Harvestable {
         Mire(LegacyCatalog.Spec spec, BlockBehaviour.Properties p) {
-            super(spec, p);
-            registerDefaultState(defaultBlockState().setValue(RUPTURED, false));
+            super(spec, p.randomTicks());
+            registerDefaultState(defaultBlockState().setValue(RUPTURED,false).setValue(MOISTURE,0));
         }
-        @Override protected void createBlockStateDefinition(StateDefinition.Builder<Block, BlockState> b) { b.add(RUPTURED); }
+        @Override protected void createBlockStateDefinition(StateDefinition.Builder<Block, BlockState> b) {
+            b.add(RUPTURED,MOISTURE);
+        }
+        @Override public void randomTick(BlockState state, ServerLevel level, BlockPos pos, RandomSource random) {
+            MoorSurface.weather(level,pos,state,random);
+        }
+    }
+
+    static final class WetPeat extends LegacyBlocks.MaterialBlock {
+        WetPeat(LegacyCatalog.Spec spec, BlockBehaviour.Properties p) {
+            super(spec,p);
+            registerDefaultState(defaultBlockState().setValue(PEAT,0));
+        }
+        @Override protected void createBlockStateDefinition(StateDefinition.Builder<Block,BlockState> b) {
+            b.add(PEAT);
+        }
+        @Override public void onPlace(BlockState state, Level level, BlockPos pos, BlockState old, boolean moving) {
+            if (old.is(this) || !(level instanceof ServerLevel server)) return;
+            if (state.getValue(PEAT)==0) {
+                server.setBlockAndUpdate(pos,state.setValue(PEAT,1+server.random.nextInt(4)));
+                server.playSound(null,pos,net.minecraft.sounds.SoundEvents.SLIME_ATTACK,net.minecraft.sounds.SoundSource.BLOCKS,.25f,.5f+server.random.nextFloat()*.5f);
+                server.playSound(null,pos,net.minecraft.sounds.SoundEvents.PLAYER_SWIM,net.minecraft.sounds.SoundSource.BLOCKS,.15f,.6f+server.random.nextFloat()*.2f);
+            }
+            server.scheduleTick(pos,this,10);
+        }
+        @Override public void neighborChanged(BlockState state, Level level, BlockPos pos, Block block, BlockPos from, boolean moving) {
+            if (!level.isClientSide) level.scheduleTick(pos,this,10);
+        }
+        @Override public void tick(BlockState state, ServerLevel level, BlockPos pos, RandomSource random) {
+            MoorSurface.peat(level,pos,state,random);
+        }
+        @Override public void playerDestroy(Level level, Player player, BlockPos pos, BlockState state,
+                                            BlockEntity tile, ItemStack tool) {
+            super.playerDestroy(level,player,pos,state,tile,tool);
+            if (level instanceof ServerLevel server && !player.isCreative())
+                MoorSurface.fill(server,pos,"stable_liquid_mire",0);
+        }
     }
     private MoorBlocks() {}
 }

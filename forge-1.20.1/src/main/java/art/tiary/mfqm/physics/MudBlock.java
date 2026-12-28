@@ -24,6 +24,15 @@ public final class MudBlock extends SinkingBlock {
         builder.add(DEPTH);
     }
 
+    @Override public net.minecraft.world.item.ItemStack getCloneItemStack(BlockState state,
+            net.minecraft.world.phys.HitResult hit, BlockGetter level, BlockPos pos,
+            net.minecraft.world.entity.player.Player player) {
+        var stack = new net.minecraft.world.item.ItemStack(this);
+        int depth = state.getValue(DEPTH);
+        if (depth != 0) stack.getOrCreateTagElement("BlockStateTag").putString("depth", Integer.toString(depth));
+        return stack;
+    }
+
     public static MudGeometry.Grid grid(BlockGetter level, BlockPos origin) {
         return new MudGeometry.Grid() {
             @Override public MudGeometry.Cell cell(int x, int y, int z) {

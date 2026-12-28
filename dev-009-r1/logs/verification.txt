@@ -1,0 +1,16 @@
+mfqm-dev009r1-public.jar b2737f37ac8100906621499f2430214f6b1037680e40f496bb3dc44b5e87f903 214 classes
+private classes identical
+absent 67 GameTests 137 controlled rows
+true 67 GameTests 137 controlled rows
+false 67 GameTests 137 controlled rows
+[]
+public-client client samples 395 maximum mud0 320.0
+public-client active climb without jump 49
+['WEATHER91|20|false|Block{mfqm:mire}[moisture=0,ruptured=false]|Block{mfqm:mire}[moisture=0,ruptured=false]', 'WEATHER91|315|false|Block{mfqm:mire}[moisture=0,ruptured=false]|Block{mfqm:mire}[moisture=0,ruptured=false]']
+private-client client samples 560 maximum mud0 320.0
+private-client active climb without jump 0
+isolated depth=0 maximum 192.0
+water series [552, 504, 456, 408, 360, 312, 264, 216, 168, 120, 72, 24, 0]
+['WEATHER91|20|true|Block{mfqm:mire}[moisture=0,ruptured=false]|Block{mfqm:mire}[moisture=8,ruptured=false]', 'WEATHER91|315|false|Block{mfqm:mire}[moisture=8,ruptured=false]|Block{mfqm:mire}[moisture=6,ruptured=false]']
+private-wall client samples 562 maximum mud0 319.0
+private-wall active climb without jump 82

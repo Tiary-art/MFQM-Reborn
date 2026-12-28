@@ -24,10 +24,10 @@ allprojects {
     filter { line -> line.replace('Direction.values()[((value & 2047) - 1) >>> 8]', 'dev004.Motion.coat(player) ? Direction.DOWN : Direction.values()[((value & 2047) - 1) >>> 8]').replace('return 0xff000000 |','if (dev004.Motion.local() && Boolean.getBoolean("dev004.coat")) {r=r*3/4;g=g*3/4;b=b*3/4;} return 0xff000000 |') }
    }
    filesMatching('**/PixelSkin.java') {
-    filter { line -> line.replace('(value == 0) == (mask[q.uv()] == 0)', '(dev004.Motion.coat(player) ? value >>> 11 == mask[q.uv()] >>> 11 : (value == 0) == (mask[q.uv()] == 0))') }
+    filter { line -> line.replace('(value == 0) == (mask[q.uv()] == 0)', '(dev004.Motion.coat(player) ? MudContact.sameCoating(value, mask[q.uv()]) : (value == 0) == (mask[q.uv()] == 0))') }
    }
    filesMatching('**/PixelPackets.java') {
-    filter { line -> line.replace('value > 0 && data[t.index] != 0', '(dev004.Motion.coat(owner) ? (value == 0 ? delta.size() >= 48 : value >>> 11 == data[t.index] >>> 11) : value > 0 && data[t.index] != 0)') }
+    filter { line -> line.replace('value > 0 && data[t.index] != 0', '(dev004.Motion.coat(owner) ? (value == 0 ? delta.size() >= 48 : art.tiary.mfqm.coating.MudContact.sameCoating(value, data[t.index])) : value > 0 && data[t.index] != 0)') }
    }
    filesMatching('**/Vertical.java') {
     filter { line -> line.replace('boolean jump = Minecraft','boolean jump = !Effort.locked(p) && Minecraft').replace('boolean pushing = own','boolean pushing = !Effort.locked(p) && own').replace('var result = new Vec3(d.x, y, d.z);','Effort.rise(p, own && y > 0 && d.y <= 0 && (active || jump)); var result = new Vec3(d.x, y, d.z);') }

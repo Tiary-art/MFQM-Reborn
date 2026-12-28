@@ -33,22 +33,16 @@ public final class MoorSurfaceGameTests {
         var ref=h.absolutePos(new BlockPos(5,3,5));
         var data=MoorRuptures.get(level);
         var positions=new java.util.ArrayList<BlockPos>();
-        int[] seeds=new int[3];
-        for(int i=0;i<3;i++){
-            while(MoorRuptures.outcome(RandomSource.create(seeds[i]).nextInt(100)).ordinal()!=i) seeds[i]++;
-        }
         for(int stage=0;stage<=8;stage++) for(int outcome=0;outcome<3;outcome++){
             var pos=ref.offset(stage,0,outcome);
+            level.setBlockAndUpdate(pos.below(),Blocks.STONE.defaultBlockState());
             var grass=block.defaultBlockState().setValue(MoorBlocks.GRASS,stage);
             level.setBlockAndUpdate(pos,grass);
-            var shape=grass.getCollisionShape(level,pos);
-            double height=shape.isEmpty()?0:shape.max(net.minecraft.core.Direction.Axis.Y);
-            h.assertTrue(Math.abs(height-(stage==0?.7:stage==1?.5:stage==2?.25:0))<1e-6,"floor "+stage);
-            // Use the same candidate entry point as horizontal propagation, including variant zero.
-            MoorSurface.attempt(level,ref,pos,grass,RandomSource.create(seeds[outcome]));
+            var step=MoorRuptures.Step.values()[outcome];
+            data.schedule(level,pos,stage,step,step==MoorRuptures.Step.BREAK?20:40,ref);
             var job=data.at(pos);
             h.assertTrue(job!=null && job.step().ordinal()==outcome,"authoritative draw");
-            MoorSurface.attempt(level,ref,pos,grass,RandomSource.create(seeds[(outcome+1)%3]));
+            MoorSurface.contact(level,pos,grass,EntityType.PIG.create(level),level.random);
             h.assertTrue(data.at(pos)==job,"duplicate contact cannot redraw");
             positions.add(pos);
         }
@@ -85,18 +79,19 @@ public final class MoorSurfaceGameTests {
         level.setBlock(center.east(),Blocks.BARREL.defaultBlockState(),18);
         var entity=EntityType.PIG.create(level);
         entity.setPos(center.getX()+.5,center.getY()+.1,center.getZ()+.5);
+        entity.setDeltaMovement(0,-.5,0);
+        // Choose a roll that hits west (fourth draw).
         int seed=0;
         while(true) {
             var r=RandomSource.create(seed);
-            if(r.nextInt(100)>=30 && r.nextInt(4)==0)break;
+            r.nextInt(6); r.nextInt(4); r.nextInt(6);
+            if(r.nextInt(4)==0) break;
             seed++;
         }
         MoorSurface.contact(level,center,grass,entity,RandomSource.create(seed));
-        var data=MoorRuptures.get(level);
-        h.assertTrue(data.at(center)!=null && data.at(center.west())!=null,"variant zero eligible across chunk edge");
-        h.assertTrue(data.at(center.west(2))==null && data.at(center.south())==null && data.at(center.east())==null,"bounded spread");
-        var far=new BlockPos(25000000,150,0);
-        h.assertTrue(!level.hasChunkAt(far) && !MoorSurface.attempt(level,center,far,grass,level.random) && !level.hasChunkAt(far),"unloaded target");
+        h.assertTrue(level.getBlockState(center)!=grass && level.getBlockState(center.west()).getValue(MoorBlocks.GRASS)==9,"immediate spread");
+        h.assertTrue(level.getBlockState(center.west(2))==grass && level.getBlockState(center.east()).is(Blocks.BARREL),"bounded spread");
+        h.assertTrue(MoorRuptures.get(level).at(center)==null,"no new queue");
         h.succeed();
     }
 
@@ -111,15 +106,17 @@ public final class MoorSurfaceGameTests {
             boolean closed=(flags&1)!=0, bottom=(flags&2)!=0, stacked=(flags&4)!=0;
             for(var dir:net.minecraft.core.Direction.Plane.HORIZONTAL)
                 level.setBlock(pos.relative(dir),(closed?Blocks.STONE:Blocks.AIR).defaultBlockState(),18);
+            for(var dir:net.minecraft.core.Direction.Plane.HORIZONTAL)
+                level.setBlock(pos.below().relative(dir),Blocks.AIR.defaultBlockState(),18);
             level.setBlock(pos.below(2),(bottom?Blocks.STONE:Blocks.AIR).defaultBlockState(),18);
             level.setBlock(pos.below(),stacked?state:(bottom?Blocks.STONE:Blocks.AIR).defaultBlockState(),18);
             level.setBlock(pos,state,18);
             entity.setPos(pos.getX()+.5,pos.getY()+1.01,pos.getZ()+.5);
             entity.move(net.minecraft.world.entity.MoverType.SELF,new net.minecraft.world.phys.Vec3(0,-1.8,0));
             double feet=entity.getY()-pos.getY();
-            double expected=stage==0?.7:stage==1?.5:stage==2?.25:bottom&&!stacked?0:-.79;
+            double expected=!closed ? .51 : stacked ? -.49 : bottom ? 0 : -.79;
             h.assertTrue(Math.abs(feet-expected)<.0001,"actual feet stage="+stage+" flags="+flags+" feet="+feet);
-            if(stage<3){
+            if(!closed){
                 entity.setDeltaMovement(0,.42,0);
                 art.tiary.mfqm.physics.MotionRuntime.jump(new net.minecraftforge.event.entity.living.LivingEvent.LivingJumpEvent(entity));
                 h.assertTrue(entity.getDeltaMovement().y<=0,"supported jump");
@@ -130,13 +127,15 @@ public final class MoorSurfaceGameTests {
     }
 
     @GameTest(template="pool_test")
-    public static void weightedDraws(GameTestHelper h) {
-        int[] bins=new int[3];
-        var rng=RandomSource.create(1701);
-        for(int i=0;i<100000;i++) bins[MoorRuptures.outcome(rng.nextInt(100)).ordinal()]++;
-        int[] expected={30000,50000,20000};
-        for(int i=0;i<3;i++) h.assertTrue(Math.abs(bins[i]-expected[i])<800,"fixed seed distribution");
-        com.mojang.logging.LogUtils.getLogger().info("P6_OUTCOMES seed=1701 draws=100000 fail={} intermediate={} direct={}",bins[0],bins[1],bins[2]);
+    public static void mudSamples(GameTestHelper h) {
+        for(int d=0;d<4;d++){
+            var p=h.absolutePos(new BlockPos(5+d,3,5));
+            h.getLevel().setBlockAndUpdate(p,ModBlocks.MUD.get().defaultBlockState().setValue(art.tiary.mfqm.physics.MudBlock.DEPTH,d));
+            var cell=art.tiary.mfqm.coating.MudContact.cell(h.getLevel(),p);
+            int v=cell.at(net.minecraft.world.phys.Vec3.atBottomCenterOf(p).add(0,.9,0),p);
+            h.assertTrue(v>0 && !art.tiary.mfqm.coating.MudContact.sameCoating(v,0)
+                 && !art.tiary.mfqm.coating.MudContact.sameCoating(0,v),"mud coat/wash "+d);
+        }
         h.succeed();
     }
     private MoorSurfaceGameTests() {}

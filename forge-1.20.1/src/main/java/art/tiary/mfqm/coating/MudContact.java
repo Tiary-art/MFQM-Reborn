@@ -8,6 +8,11 @@ import net.minecraft.world.phys.Vec3;
 
 /** Occupied material volume and world-projected first-contact sample. */
 public final class MudContact {
+  // Clean and depth-zero mud share the high bits, but only clean has no sample.
+  public static boolean sameCoating(int a, int b) {
+    return (a == 0) == (b == 0) && (a >>> 11) == (b >>> 11);
+  }
+
   public static final int SIZE = 64 * 64;
   public static final int NO_CONTACT = -1;
   public static final int MUD = 1, WATER = 2;
