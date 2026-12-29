@@ -1,0 +1,8 @@
+scene,server_ticks,client_samples,server_final,client_last,server_min_last10,server_max_last10,last_state
+0,80,41,0.7,0.7,0.7,0.7,Block{mfqm:morass}[variant=0]
+1,80,73,0.5,0.5,0.5,0.50828,Block{mfqm:morass}[variant=1]
+2,80,80,0.250046,0.250046,0.250046,0.250046,Block{mfqm:morass}[variant=2]
+3,80,80,0.0,0.0,0.0,0.0,Block{mfqm:morass}[variant=3]
+9,80,87,0.000313,0.000313,0.000313,0.000313,"Block{mfqm:mire}[moisture=11,ruptured=true]"
+Mire,80,73,0.0,0.0,0.0,0.0,"Block{mfqm:mire}[moisture=1,ruptured=false]"
+edge0,80,80,0.51,0.51,0.51,0.51,Block{mfqm:morass}[variant=0]

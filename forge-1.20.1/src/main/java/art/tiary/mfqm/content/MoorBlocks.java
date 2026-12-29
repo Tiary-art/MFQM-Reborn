@@ -59,6 +59,13 @@ final class MoorBlocks {
     }
 
     static final class Morass extends Harvestable {
+        // Only the R4 test distribution carries this marker. A local single-player comparison
+        // can restore the original closed-ring behavior without changing block state or saves.
+        static final boolean GRADED_FLOOR = Morass.class.getResource("/mfqm-morass-floor-r4.txt") != null
+                && !"false".equalsIgnoreCase(System.getProperty("dev009.morassFloor"));
+        private static final VoxelShape[] INTERIOR = {
+            Block.box(0,0,0,16,11.2,16), Block.box(0,0,0,16,8,16), Block.box(0,0,0,16,4,16)
+        };
         private final MaterialDefinition[] stages = new MaterialDefinition[10];
         Morass(LegacyCatalog.Spec spec, BlockBehaviour.Properties p) {
             super(spec, p.randomTicks().dynamicShape());
@@ -71,14 +78,21 @@ final class MoorBlocks {
         @Override protected void createBlockStateDefinition(StateDefinition.Builder<Block, BlockState> b) { b.add(GRASS); }
         @Override public MaterialDefinition definition(BlockState state) { return stages[state.getValue(GRASS)]; }
         @Override public VoxelShape getCollisionShape(BlockState s, BlockGetter l, BlockPos p, CollisionContext c) {
-            if (s.getValue(GRASS)<9) for (var d:Direction.Plane.HORIZONTAL) {
-                    var q=p.relative(d);
-                    if (l instanceof LevelReader reader && !reader.hasChunkAt(q)) continue;
-                    var other=l.getBlockState(q);
-                    if (!other.isSolid() && !(other.getBlock() instanceof art.tiary.mfqm.physics.SinkingBlock))
-                        return Block.box(0,0,0,16,.51*16,16);
+            int variant=s.getValue(GRASS);
+            if (variant>=9) return Shapes.empty();
+            boolean complete=true;
+            for (var d:Direction.Plane.HORIZONTAL) {
+                var q=p.relative(d);
+                if (l instanceof LevelReader reader && !reader.hasChunkAt(q)) {
+                    complete=false;
+                    continue;
                 }
-            return Shapes.empty();
+                var other=l.getBlockState(q);
+                if (!other.isSolid() && !(other.getBlock() instanceof art.tiary.mfqm.physics.SinkingBlock))
+                    return Block.box(0,0,0,16,.51*16,16);
+            }
+            // P6 interior support only. The original exposed-edge box takes precedence.
+            return complete && GRADED_FLOOR && variant<INTERIOR.length ? INTERIOR[variant] : Shapes.empty();
         }
         @Override public void tick(BlockState state, ServerLevel level, BlockPos pos, RandomSource random) {
             MoorSurface.tick(level, pos, state);

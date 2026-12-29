@@ -110,7 +110,8 @@ public final class MoorSurfaceGameTests {
             entity.setPos(pos.getX()+.5,pos.getY()+1.01,pos.getZ()+.5);
             entity.move(net.minecraft.world.entity.MoverType.SELF,new net.minecraft.world.phys.Vec3(0,-1.8,0));
             double feet=entity.getY()-pos.getY();
-            double expected=!closed ? .51 : stacked ? -.49 : bottom ? 0 : -.79;
+            double expected=!closed ? .51 : MoorBlocks.Morass.GRADED_FLOOR && stage<3
+                    ? new double[]{.7,.5,.25}[stage] : stacked ? -.49 : bottom ? 0 : -.79;
             h.assertTrue(Math.abs(feet-expected)<.0001,"actual feet stage="+stage+" flags="+flags+" feet="+feet);
             if(!closed){
                 entity.setDeltaMovement(0,.42,0);
