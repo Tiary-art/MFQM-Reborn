@@ -1,0 +1,36 @@
+// R5 keeps the R4 floor marker. Apply rotations after private resources are overlaid.
+allprojects { afterEvaluate { p ->
+    p.sourceSets.main.java.srcDir('../dev-009-r5/java')
+    p.tasks.named('stage004').configure {
+        inputs.file(p.file('../dev-009-r5/init.gradle'))
+        filesMatching('**/LegacyFluids.java') {
+            filter { line -> line.contains('ResourceLocation getStillTexture()') ? line + '''
+                @Override public ResourceLocation getStillTexture(FluidState state, BlockAndTintGetter level, BlockPos pos) {
+                    return dev009r5.NatureSprites.still(spec.id(), getStillTexture(), pos);
+                }''' : line }
+        }
+    }
+    p.tasks.named('processResources').configure {
+        from(p.file('../dev-009-r4/marker'))
+        inputs.files(p.file('../dev-009-r5/init.gradle'),p.file('../dev-006/tabs.csv'))
+        doLast {
+            def names = p.file('../dev-006/tabs.csv').readLines('UTF-8')
+                .findAll { it.startsWith('materials,') }
+                .collect { it.split(',')[1].split(':')[0].replaceFirst(/_[0-9]+$/, '') }
+                .collect { [mineral_clay:'brown_clay',soft_ash:'soft_snow'].get(it) ?: it }
+                .findAll { it != 'larvae' && !it.startsWith('honeycomb') }.toSet()
+            names.each { id ->
+                def file = new File(destinationDir,"assets/mfqm/blockstates/${id}.json")
+                def obj = new groovy.json.JsonSlurper().parse(file,'UTF-8')
+                assert obj.variants
+                obj.variants.replaceAll { key, val ->
+                    (val instanceof List ? val : [val]).collectMany { model ->
+                        [0,90,180,270].collect { angle -> model + [y: ((model.y ?: 0) + angle) % 360] }
+                    }
+                }
+                file.setText(groovy.json.JsonOutput.toJson(obj),'UTF-8')
+            }
+            println "R95 nature rotations: ${names.size()} blocks"
+        }
+    }
+} }
