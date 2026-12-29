@@ -1,0 +1,43 @@
+DEV-009-R3｜先看完整 → 破面 9 → 泥潭。部分格会在等待后直接塌陷，部分格只进入冷却。岸边仍会被带破。
+
+01. 备份实例和存档。只在临时单人平坦世界测试。Java 17、Minecraft 1.20.1、Forge 47.2.0。移走旧 MFQM，只装 mfqm-dev009r3-public.jar 或以下构建的一份私有版。使用 R3 源码根目录 PowerShell。
+.\dev-009-r3\build-local.cmd "D:\MFQM\MoreFunQuicksandMod-1.1.1-1.7.10.jar"
+产物 local-original-assets\dev009r3\mfqm-dev009r3-private-local.jar 仅限本地。无参数构建公开包。
+
+02. 无需开关。原体验参数可沿用，修改后重启。可选模组不需要安装。不要用原先的 originalSurface 参数切换路径。
+-Ddev004.physics=legacy -Ddev004.swim=true -Ddev004.horizontal=temporary -Ddev004.drag=0.20 -Ddev004.up=0.25 -Ddev004.down=0.50 -Ddev004.climb=true -Ddev004.coat=true -Ddev004.bubbles=true -Ddev004.natural=true -Ddev005.entry=true -Ddev005.acceleration=B -Ddev005.end=5 -Ddev005.power=2 -Ddev005.walk=0.21585 -Ddev005.drag=soft -Ddev007.maid=true -Ddev007.skins=true -Ddev007.ysm=true
+仅诊断时另加 -Ddev009.mireTrace=true 并重启。logs/latest.log 搜 GrassContact、MireContact、RupturePlan 和 RuptureWrite。日志量大，验收完关掉。
+
+03. 临时世界允许命令，在同一维度选无建筑区域。下列命令使用绝对坐标，会覆盖指定区域。先记下 randomTickSpeed，暂时排除环境变化。每组重测前先传送回硬地，清空后重铺，以移除旧待办。用 F3 查看 variant。
+/gamerule randomTickSpeed
+/gamerule randomTickSpeed 0
+
+04. 甲组。从石地朝正 Z 走进 7 档，分别停步、连续前进。先观察 20 刻附近的裂面，再看 40 刻后泥潭。计时从成功排队开始，走进来时不保证立刻排队。改最后一条的 7 为 1、5、0 重试。0 不会自行踩破，但可被邻格带破。
+/fill -4 99 -4 4 99 7 stone
+/fill -4 100 -4 4 100 -1 stone
+/tp @s 0.5 101 -1.5 0 20
+/fill -4 100 0 4 100 7 air
+/fill -4 100 0 4 100 7 mfqm:morass[variant=7]
+
+05. 乙组。先在中心泥潭小幅移动，随后跨边，最后在四格交点重复。观察邻格从入队到破裂，联动不要求直接踩草。F3 的 source 方块以日志为准。
+/fill 16 99 -4 24 99 5 stone
+/setblock 20 100 -4 stone
+/tp @s 20.5 101 -3.5
+/fill 16 100 -3 24 100 5 air
+/fill 16 100 -3 24 100 5 mfqm:morass[variant=7]
+/setblock 20 100 0 mfqm:mire[moisture=10,ruptured=true]
+/tp @s 20.5 101 0.5
+/tp @s 20.9 101 0.5
+/tp @s 21 101 1
+
+06. 丙组。预破面 9，分别静止、按跳、从高处坠入。每轮只执行最后两条传送中的一条。改为 7 再对比。
+/fill 36 99 -4 44 99 5 stone
+/setblock 40 100 -4 stone
+/tp @s 40.5 101 -3.5
+/fill 36 100 -3 44 100 5 air
+/fill 36 100 -3 44 100 5 mfqm:morass[variant=7]
+/setblock 40 100 0 mfqm:morass[variant=9]
+/tp @s 40.5 101 0.5
+/tp @s 40.5 104 0.5
+
+07. 恢复最初的 randomTickSpeed。另放无人接触、无任务、光照充足的 9 档，观察随机恢复。退出后用原存档备份回退，不在重要存档试验。

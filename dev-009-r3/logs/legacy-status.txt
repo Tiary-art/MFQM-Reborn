@@ -1,0 +1,13 @@
+[10:57:54] [Server thread/INFO]: Changing view distance to 12, from 10
+	at net.minecraft.client.gui.GuiMainMenu.func_73968_a(GuiMainMenu.java:403)
+[10:59:53] [Client thread/INFO] [FML]: MinecraftForge v10.13.4.1614 Initialized
+[11:01:38] [Server thread/INFO]: Saving players
+[11:01:38] [Server thread/INFO]: Saving worlds
+[11:01:38] [Server thread/INFO]: Saving chunks for level 'R93World'/Overworld
+[11:01:38] [Server thread/INFO]: Saving chunks for level 'R93World'/Nether
+[11:01:38] [Server thread/INFO]: Saving chunks for level 'R93World'/The End
+[11:01:39] [Client thread/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:importantMessage:90]:     Author: Paul Lamb, www.paulscode.com
+[11:01:39] [Client thread/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]:
+[11:01:39] [Client Shutdown Thread/INFO]: Stopping server
+2026-12-29 11:01:39,075 ERROR Attempted to append to non-started appender ServerGuiConsole
+Exception in thread "Client Shutdown Thread"
