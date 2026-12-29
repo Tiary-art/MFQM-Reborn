@@ -1,0 +1,5 @@
+RupturePlan tick=164 entity=428 source=BlockPos{x=311, y=-56, z=137} target=BlockPos{x=312, y=-56, z=137} stage=0 draw=50 step=BREAK delay=20
+RuptureWrite tick=184 source=BlockPos{x=311, y=-56, z=137} target=BlockPos{x=312, y=-56, z=137} before=Block{mfqm:morass}[variant=0] after=Block{mfqm:morass}[variant=9] changed=true
+RuptureCancel tick=188 source=BlockPos{x=311, y=-56, z=137} target=BlockPos{x=312, y=-56, z=137} stage=9
+RupturePlan tick=209 entity=428 source=BlockPos{x=311, y=-56, z=137} target=BlockPos{x=312, y=-56, z=137} stage=9 draw=-1 step=FINISH delay=20
+RuptureWrite tick=229 source=BlockPos{x=311, y=-56, z=137} target=BlockPos{x=312, y=-56, z=137} before=Block{mfqm:morass}[variant=9] after=Block{mfqm:mire}[moisture=10,ruptured=true] changed=true

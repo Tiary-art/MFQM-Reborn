@@ -150,7 +150,7 @@ final class MoorSurface {
             if (!SafeMaterialFluid.authorized(l,from,p,next) || l.getBlockState(p)!=state || data.at(p)!=null) return false;
         }
         int delay=stage==9 || step==MoorRuptures.Step.BREAK ? 20 : 40;
-        data.schedule(l,p,stage,step,delay,from);
+        data.schedule(l,p,stage,step,delay,from,e.getUUID());
         if (TRACE_MIRE) com.mojang.logging.LogUtils.getLogger().info(
                 "RupturePlan tick={} entity={} source={} target={} stage={} draw={} step={} delay={}",
                 l.getGameTime(),e.getId(),from,p,stage,draw,step,delay);
@@ -357,9 +357,16 @@ final class MoorSurface {
         var job = data.at(pos);
         if (job == null) return;
         if (state.getValue(MoorBlocks.GRASS) != job.variant()) { data.remove(pos); return; }
+        // Leaving cancels the pending transition, including a cracked surface's final step.
+        if (!job.supported(level)) {
+            data.remove(pos);
+            if (TRACE_MIRE) com.mojang.logging.LogUtils.getLogger().info(
+                    "RuptureCancel tick={} source={} target={} stage={}",level.getGameTime(),job.origin(),pos,job.variant());
+            return;
+        }
         long remaining = job.due() - level.getGameTime();
         if (remaining > 0) {
-            level.scheduleTick(pos, state.getBlock(), (int)Math.min(40, remaining));
+            level.scheduleTick(pos, state.getBlock(), job.step()==MoorRuptures.Step.COOLDOWN ? (int)Math.min(40, remaining) : 1);
             return;
         }
         data.remove(pos);
@@ -371,7 +378,7 @@ final class MoorSurface {
                 level.getGameTime(),job.origin(),pos,state,level.getBlockState(pos),changed);
         if (!changed) return;
         if (job.step()==MoorRuptures.Step.BREAK)
-            data.schedule(level,pos,9,MoorRuptures.Step.FINISH,20,job.origin());
+            data.schedule(level,pos,9,MoorRuptures.Step.FINISH,20,job.origin(),job.actor());
         if (job.variant()!=9) {
             level.playSound(null,pos,net.minecraft.sounds.SoundEvents.PLAYER_SWIM,net.minecraft.sounds.SoundSource.BLOCKS,.15f,.1f+level.random.nextFloat()*.25f);
             level.playSound(null,pos,net.minecraft.sounds.SoundEvents.GRASS_BREAK,net.minecraft.sounds.SoundSource.BLOCKS,.15f,.75f+level.random.nextFloat()*.25f);

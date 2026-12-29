@@ -32,6 +32,11 @@ public final class MoorSurfaceGameTests {
         var block=(MoorBlocks.Morass) ModBlocks.LEGACY.get("morass").get();
         var ref=h.absolutePos(new BlockPos(5,3,5));
         var data=MoorRuptures.get(level);
+        var actor=EntityType.PIG.create(level);
+        actor.setNoAi(true);
+        actor.setNoGravity(true);
+        actor.setPos(ref.getX()+.5,ref.getY()+.8,ref.getZ()+.5);
+        level.addFreshEntity(actor);
         var positions=new java.util.ArrayList<BlockPos>();
         for(int stage=0;stage<=8;stage++) for(int outcome=0;outcome<3;outcome++){
             var pos=ref.offset(stage,0,outcome);
@@ -39,7 +44,7 @@ public final class MoorSurfaceGameTests {
             var grass=block.defaultBlockState().setValue(MoorBlocks.GRASS,stage);
             level.setBlockAndUpdate(pos,grass);
             var step=MoorRuptures.Step.values()[outcome];
-            data.schedule(level,pos,stage,step,step==MoorRuptures.Step.BREAK?20:40,ref);
+            data.schedule(level,pos,stage,step,step==MoorRuptures.Step.BREAK?20:40,ref,actor.getUUID());
             var job=data.at(pos);
             h.assertTrue(job!=null && job.step().ordinal()==outcome,"authoritative draw");
             MoorSurface.contact(level,pos,grass,EntityType.PIG.create(level),level.random);

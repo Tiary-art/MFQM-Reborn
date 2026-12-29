@@ -9,8 +9,8 @@ modern_registered_runtime,244,244,0,0,0,0,0,100.0
 creative_correct_on_identified_calls,210,0,0,0,0,210,0,0.0
 asset_binding_on_original_resources,300,0,0,0,0,300,0,0.0
 name_parity_on_identified_calls,210,0,0,0,0,210,0,0.0
-behavior_parity_on_catalogued_cases,82,0,0,0,0,82,0,0.0
-original_oracle_replay_r0_on_catalogued_cases,82,0,0,0,0,82,0,0.0
+behavior_parity_on_catalogued_cases,84,0,0,0,0,84,0,0.0
+original_oracle_replay_r0_on_catalogued_cases,84,0,0,0,0,84,0,0.0
 multiplayer_on_modern_registered_objects,244,0,0,0,0,244,0,0.0
 modern_static_inventory,476,476,0,0,0,0,0,100.0
 modern_full_semantic_review,476,0,476,0,0,0,0,0.0

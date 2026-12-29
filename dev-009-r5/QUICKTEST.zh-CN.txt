@@ -1,0 +1,7 @@
+1. Java 17、Forge 47.2.0。备份并移走旧 MFQM，只放一个 R5 包。保留 R4 参数，无需新增开关。新建临时单人世界。
+2. 源码根目录运行
+.\dev-009-r5\build-local.cmd "C:\Users\32133\Downloads\MFQM-Original\[更多流沙] MoreFunQuicksandMod-1.1.1-1.7.10.jar"
+取 local-original-assets\dev009r5\mfqm-dev009r5-private-local.jar。无参数生成公共包。
+3. 石底铺一格 Mire，旁边放默认 Morass，清走周围生物。可先 /gamerule randomTickSpeed 0 隔离自然变化。进入泥潭移动，看到 F3 的 variant=9 立即离开整个区域，等 3 秒，应保留裂面。重新进入并持续活动，应能再次触发。另测出现裂面前离开。
+4. 可加 -Ddev009.mireTrace=true 重启。latest.log 对同一 target 比较 RupturePlan、RuptureCancel、RuptureWrite。取消后新任务另算。测完恢复之前的随机刻设置。
+5. 连铺 8×8 草面、泥浆、静止 Bog。看纹理细节，再 F3+T 重载比较。同一格应稳定，邻格可随机同向。蜂巢与幼虫作对照。回退用旧包和原备份。
