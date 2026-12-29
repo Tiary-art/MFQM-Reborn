@@ -80,18 +80,14 @@ public final class MoorSurfaceGameTests {
         var entity=EntityType.PIG.create(level);
         entity.setPos(center.getX()+.5,center.getY()+.1,center.getZ()+.5);
         entity.setDeltaMovement(0,-.5,0);
-        // Choose a roll that hits west (fourth draw).
-        int seed=0;
-        while(true) {
-            var r=RandomSource.create(seed);
-            r.nextInt(6); r.nextInt(4); r.nextInt(6);
-            if(r.nextInt(4)==0) break;
-            seed++;
-        }
-        MoorSurface.contact(level,center,grass,entity,RandomSource.create(seed));
-        h.assertTrue(level.getBlockState(center)!=grass && level.getBlockState(center.west()).getValue(MoorBlocks.GRASS)==9,"immediate spread");
-        h.assertTrue(level.getBlockState(center.west(2))==grass && level.getBlockState(center.east()).is(Blocks.BARREL),"bounded spread");
-        h.assertTrue(MoorRuptures.get(level).at(center)==null,"no new queue");
+        var r=new net.minecraft.world.level.levelgen.LegacyRandomSource(93) {
+            @Override public int nextInt(int bound) { return bound==100 ? 50 : 0; }
+        };
+        MoorSurface.contact(level,center,grass,entity,r);
+        var jobs=MoorRuptures.get(level);
+        h.assertTrue(level.getBlockState(center)==grass && jobs.at(center).step()==MoorRuptures.Step.BREAK,"staged center");
+        h.assertTrue(jobs.at(center.west()).origin().equals(center) && jobs.at(center.south()).due()==level.getGameTime()+20,"neighbor origin");
+        h.assertTrue(jobs.at(center.west(2))==null && level.getBlockState(center.east()).is(Blocks.BARREL),"bounded spread");
         h.succeed();
     }
 

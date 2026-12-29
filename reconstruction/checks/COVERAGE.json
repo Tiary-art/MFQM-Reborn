@@ -113,23 +113,23 @@
     },
     {
       "metric": "behavior_parity_on_catalogued_cases",
-      "N_total": 79,
+      "N_total": 81,
       "N_verified": 0,
       "N_partial": 0,
       "N_unknown": 0,
       "N_blocked": 0,
-      "N_not_run": 79,
+      "N_not_run": 81,
       "N_not_applicable_with_proof": 0,
       "verified_percent": 0.0
     },
     {
       "metric": "original_oracle_replay_r0_on_catalogued_cases",
-      "N_total": 79,
+      "N_total": 81,
       "N_verified": 0,
       "N_partial": 0,
       "N_unknown": 0,
       "N_blocked": 0,
-      "N_not_run": 79,
+      "N_not_run": 81,
       "N_not_applicable_with_proof": 0,
       "verified_percent": 0.0
     },

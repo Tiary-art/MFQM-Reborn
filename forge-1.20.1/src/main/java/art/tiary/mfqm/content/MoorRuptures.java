@@ -18,6 +18,11 @@ final class MoorRuptures extends SavedData {
     static MoorRuptures get(ServerLevel level) {
         return level.getDataStorage().computeIfAbsent(MoorRuptures::load, MoorRuptures::new, "mfqm_moor_ruptures");
     }
+    static Step outcome(int draw) {
+        if (draw < 30) return Step.COOLDOWN;
+        return draw < 80 ? Step.BREAK : Step.FINISH;
+    }
+
     Pending at(BlockPos pos) { return jobs.get(pos); }
     void remove(BlockPos pos) { if (jobs.remove(pos) != null) setDirty(); }
     void schedule(ServerLevel level, BlockPos pos, int variant, Step step, int delay, BlockPos origin) {

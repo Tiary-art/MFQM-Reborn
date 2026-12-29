@@ -124,28 +124,54 @@ final class MoorSurface {
         return feet + .5 < .9 || stage > 6 || stage > 4 && random.nextInt(20-stage) == 0;
     }
 
-    static void originalContact(ServerLevel level, BlockPos pos, BlockState state, LivingEntity e, RandomSource random) {
-        int stage = state.getValue(MoorBlocks.GRASS);
-        if (level.getBlockState(pos) != state || !trigger(level.getGameTime(), stage,
-                e.getY()-pos.getY(), e.getX()-e.xo, e.getY()-e.yo, e.getZ()-e.zo, e.getDeltaMovement().y,
-                !(e instanceof net.minecraft.world.entity.player.Player) && e.yRotO != e.getYRot(), random)) return;
-        if (stage == 9) {
-            replace(level,pos,pos,state,mire());
-            return;
+    // Coalesce only eligible events, never a whole dimension or a whole entity.
+    private record Source(int entity, long cell) {}
+    private record Contacts(long tick, Set<Source> seen) {}
+    private static final Map<ServerLevel, Contacts> contacts = new WeakHashMap<>();
+
+    private static boolean first(ServerLevel l, LivingEntity e, BlockPos p) {
+        long tick = l.getGameTime();
+        var frame = contacts.compute(l, (world,prev) ->
+                prev != null && prev.tick()==tick ? prev : new Contacts(tick,new HashSet<>()));
+        return frame.seen().add(new Source(e.getId(),p.asLong()));
+    }
+
+    // One P6 outcome per target. A neighbor does not fan out a second ring.
+    private static boolean enqueue(ServerLevel l, BlockPos from, BlockPos p, BlockState state,
+                                   LivingEntity e, RandomSource random) {
+        if (!available(l,p) || l.getBlockState(p)!=state || l.getBlockEntity(p)!=null) return false;
+        var data=MoorRuptures.get(l);
+        if (data.at(p)!=null) return false;
+        int stage=state.getValue(MoorBlocks.GRASS);
+        int draw=stage==9 ? -1 : random.nextInt(100);
+        var step=stage==9 ? MoorRuptures.Step.FINISH : MoorRuptures.outcome(draw);
+        if (step!=MoorRuptures.Step.COOLDOWN) {
+            var next=step==MoorRuptures.Step.BREAK ? state.setValue(MoorBlocks.GRASS,9) : mire();
+            if (!SafeMaterialFluid.authorized(l,from,p,next) || l.getBlockState(p)!=state || data.at(p)!=null) return false;
         }
-        // BlockMorass 427–465 includes a second center draw. Fold it into a single authorized write.
-        int mask = 0;
-        for (int i=0;i<9;i++) if (random.nextInt(i%2==0 && i!=4 ? 6 : 4)==0) mask |= 1<<i;
-        if (!replace(level,pos,pos,state,(mask&16)!=0 ? mire() : state.setValue(MoorBlocks.GRASS,9))) return;
-        level.playSound(null,pos,net.minecraft.sounds.SoundEvents.PLAYER_SWIM,net.minecraft.sounds.SoundSource.BLOCKS,.15f,.1f+random.nextFloat()*.25f);
-        level.playSound(null,pos,net.minecraft.sounds.SoundEvents.GRASS_BREAK,net.minecraft.sounds.SoundSource.BLOCKS,.15f,.75f+random.nextFloat()*.25f);
+        int delay=stage==9 || step==MoorRuptures.Step.BREAK ? 20 : 40;
+        data.schedule(l,p,stage,step,delay,from);
+        if (TRACE_MIRE) com.mojang.logging.LogUtils.getLogger().info(
+                "RupturePlan tick={} entity={} source={} target={} stage={} draw={} step={} delay={}",
+                l.getGameTime(),e.getId(),from,p,stage,draw,step,delay);
+        return stage!=9 && step!=MoorRuptures.Step.COOLDOWN;
+    }
+
+    private static void grassContact(ServerLevel level, BlockPos pos, BlockState state, LivingEntity e, RandomSource random) {
+        int stage=state.getValue(MoorBlocks.GRASS);
+        if (level.getBlockState(pos)!=state || !trigger(level.getGameTime(),stage,
+                e.getY()-pos.getY(),e.getX()-e.xo,e.getY()-e.yo,e.getZ()-e.zo,e.getDeltaMovement().y,
+                !(e instanceof net.minecraft.world.entity.player.Player) && e.yRotO!=e.getYRot(),random)
+                || !first(level,e,pos) || !enqueue(level,pos,pos,state,e,random)) return;
+        // Original Morass order, omitting the second center hit superseded by P6.
         for (int i=0;i<9;i++) {
-            if (i==4 || (mask&(1<<i))==0) continue;
-            var q=pos.offset(i%3-1,0,i/3-1);
-            if (!available(level,q) || MoorRuptures.get(level).at(q)!=null) continue;
+            if (i==4) continue;
+            int dx=(i%3-1)*(i/3==1?-1:1), dz=i/3-1;
+            if (random.nextInt(dx*dz==0?4:6)!=0) continue;
+            var q=pos.offset(dx,0,dz);
+            if (!available(level,q)) continue;
             var target=level.getBlockState(q);
-            if (target.is(state.getBlock())) replace(level,pos,q,target,
-                    target.getValue(MoorBlocks.GRASS)==9 ? mire() : target.setValue(MoorBlocks.GRASS,9));
+            if (target.is(state.getBlock())) enqueue(level,pos,q,target,e,random);
         }
     }
 
@@ -224,7 +250,8 @@ final class MoorSurface {
         // PC 1135 lrem BEFORE 1139 lmul. Both legal boot factors (1,2) preserve the zero test.
         boolean active = time % 128 == 0 || moving && time % interval == 0 || jump && time % 8 == 0 || splash;
         int hits = 0, changes = 0;
-        if (active) {
+        boolean process = active && first(level,e,pos);
+        if (process) {
             if (time % 32 == 0 || under) {
                 int next = m;
                 if (m == 15) next = 13;
@@ -238,12 +265,12 @@ final class MoorSurface {
                 int divisor = dxCell != 0 && dzCell != 0 ? 4 : 2;
                 if (random.nextInt(divisor) != 0) continue;
                 hits |= 1 << i;
-                if (mireBreaking(level,pos,pos.offset(dxCell,0,dzCell),m / divisor)) changes |= 1 << i;
+                if (mireBreaking(level,pos,pos.offset(dxCell,0,dzCell),m / divisor,e,random)) changes |= 1 << i;
             }
         }
         if (TRACE_MIRE) com.mojang.logging.LogUtils.getLogger().info(
-                "MireContact tick={} entity={} box={} source={} moving={} interval={} jump={} splash={} under={} active={} moisture={} hits={} changes={}",
-                time,e.getId(),e.getBoundingBox(),pos,moving,interval,jump,splash,under,active,m,hits,changes);
+                "MireContact tick={} entity={} box={} source={} moving={} interval={} jump={} splash={} under={} active={} process={} vy={} moisture={} hits={} changes={}",
+                time,e.getId(),e.getBoundingBox(),pos,moving,interval,jump,splash,under,active,process,e.getDeltaMovement().y,m,hits,changes);
     }
 
     private static int moisture(BlockState state) {
@@ -251,7 +278,7 @@ final class MoorSurface {
         return value == 0 && state.getValue(MoorBlocks.RUPTURED) ? 10 : value;
     }
 
-    private static boolean mireBreaking(ServerLevel level, BlockPos source, BlockPos target, int incoming) {
+    private static boolean mireBreaking(ServerLevel level, BlockPos source, BlockPos target, int incoming, LivingEntity e, RandomSource random) {
         if (!available(level,target)) return false;
         var old = level.getBlockState(target);
         BlockState next;
@@ -259,8 +286,8 @@ final class MoorSurface {
             if (incoming <= moisture(old)) return false;
             next = old.setValue(MoorBlocks.MOISTURE,Math.min(15,incoming));
         } else if (old.is(ModBlocks.LEGACY.get("morass").get())) {
-            if (MoorRuptures.get(level).at(target) != null) return false;
-            next = old.getValue(MoorBlocks.GRASS) < 9 ? old.setValue(MoorBlocks.GRASS,9) : mire();
+            enqueue(level,source,target,old,e,random);
+            return false; // Scheduled, no immediate state write.
         } else return false;
         return replace(level,source,target,old,next);
     }
@@ -314,11 +341,15 @@ final class MoorSurface {
     static void contact(ServerLevel level, BlockPos pos, BlockState state, LivingEntity entity, RandomSource random) {
         int stage = state.getValue(MoorBlocks.GRASS);
         if (stage == 0 || entity.getBoundingBox().minY >= pos.getY() + 1) return;
+        if (TRACE_MIRE) com.mojang.logging.LogUtils.getLogger().info(
+                "GrassContact tick={} entity={} source={} stage={} vy={} feet={} dx={} dy={} dz={}",
+                level.getGameTime(),entity.getId(),pos,stage,entity.getDeltaMovement().y,entity.getY()-pos.getY(),
+                entity.getX()-entity.xo,entity.getY()-entity.yo,entity.getZ()-entity.zo);
         var data = MoorRuptures.get(level);
         var current = data.at(pos);
         if (current != null && current.variant() == stage) return;
         if (current != null) data.remove(pos);
-        originalContact(level,pos,state,entity,random);
+        grassContact(level,pos,state,entity,random);
     }
 
     static void tick(ServerLevel level, BlockPos pos, BlockState state) {
@@ -334,8 +365,17 @@ final class MoorSurface {
         data.remove(pos);
         if (job.step() == MoorRuptures.Step.COOLDOWN) return;
         var next = job.step() == MoorRuptures.Step.BREAK ? state.setValue(MoorBlocks.GRASS, 9) : mire();
-        if (replace(level, job.origin(), pos, state, next) && job.step() == MoorRuptures.Step.BREAK)
-            data.schedule(level, pos, 9, MoorRuptures.Step.FINISH, 20, job.origin());
+        boolean changed=replace(level,job.origin(),pos,state,next);
+        if (TRACE_MIRE) com.mojang.logging.LogUtils.getLogger().info(
+                "RuptureWrite tick={} source={} target={} before={} after={} changed={}",
+                level.getGameTime(),job.origin(),pos,state,level.getBlockState(pos),changed);
+        if (!changed) return;
+        if (job.step()==MoorRuptures.Step.BREAK)
+            data.schedule(level,pos,9,MoorRuptures.Step.FINISH,20,job.origin());
+        if (job.variant()!=9) {
+            level.playSound(null,pos,net.minecraft.sounds.SoundEvents.PLAYER_SWIM,net.minecraft.sounds.SoundSource.BLOCKS,.15f,.1f+level.random.nextFloat()*.25f);
+            level.playSound(null,pos,net.minecraft.sounds.SoundEvents.GRASS_BREAK,net.minecraft.sounds.SoundSource.BLOCKS,.15f,.75f+level.random.nextFloat()*.25f);
+        }
     }
     private MoorSurface() {}
 }
