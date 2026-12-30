@@ -122,6 +122,14 @@ final class MoorBlocks {
         @Override protected void createBlockStateDefinition(StateDefinition.Builder<Block, BlockState> b) {
             b.add(RUPTURED,MOISTURE);
         }
+        @Override public void tick(BlockState state, ServerLevel level, BlockPos pos, RandomSource random) {
+            MoorSurface.tick(level,pos,state);
+        }
+        @Override public void onRemove(BlockState state, Level l, BlockPos p, BlockState next, boolean moved) {
+            if (l instanceof ServerLevel server && (!next.is(this) || next.getValue(RUPTURED)))
+                MoorRuptures.get(server).remove(p);
+            super.onRemove(state,l,p,next,moved);
+        }
         @Override public void entityInside(BlockState s, Level l, BlockPos p, Entity e) {
             if (l instanceof ServerLevel server && e instanceof LivingEntity living)
                 MoorSurface.mireContact(server,p,s,living,server.getGameTime(),server.random);

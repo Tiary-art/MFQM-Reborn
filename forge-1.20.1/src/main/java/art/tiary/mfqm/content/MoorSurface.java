@@ -109,7 +109,7 @@ final class MoorSurface {
         }
     }
 
-    private static BlockState mire() {
+    static BlockState mire() {
         return ModBlocks.LEGACY.get("mire").get().defaultBlockState().setValue(MoorBlocks.RUPTURED, true).setValue(MoorBlocks.MOISTURE,10);
     }
 
@@ -136,25 +136,32 @@ final class MoorSurface {
         return frame.seen().add(new Source(e.getId(),p.asLong()));
     }
 
+    // Negative queue key is disjoint from grass metadata. Moisture can change while waiting.
+    private static final int PALE = -1;
+    private static boolean pale(BlockState s) {
+        return s.getBlock() instanceof MoorBlocks.Mire && !s.getValue(MoorBlocks.RUPTURED);
+    }
+
     // One P6 outcome per target. A neighbor does not fan out a second ring.
     private static boolean enqueue(ServerLevel l, BlockPos from, BlockPos p, BlockState state,
                                    LivingEntity e, RandomSource random) {
         if (!available(l,p) || l.getBlockState(p)!=state || l.getBlockEntity(p)!=null) return false;
         var data=MoorRuptures.get(l);
         if (data.at(p)!=null) return false;
-        int stage=state.getValue(MoorBlocks.GRASS);
-        int draw=stage==9 ? -1 : random.nextInt(100);
-        var step=stage==9 ? MoorRuptures.Step.FINISH : MoorRuptures.outcome(draw);
+        int stage=pale(state) ? PALE : state.getValue(MoorBlocks.GRASS);
+        boolean single=stage==9 || stage==PALE;
+        int draw=single ? -1 : random.nextInt(100);
+        var step=single ? MoorRuptures.Step.FINISH : MoorRuptures.outcome(draw);
         if (step!=MoorRuptures.Step.COOLDOWN) {
             var next=step==MoorRuptures.Step.BREAK ? state.setValue(MoorBlocks.GRASS,9) : mire();
             if (!SafeMaterialFluid.authorized(l,from,p,next) || l.getBlockState(p)!=state || data.at(p)!=null) return false;
         }
-        int delay=stage==9 || step==MoorRuptures.Step.BREAK ? 20 : 40;
+        int delay=single || step==MoorRuptures.Step.BREAK ? 20 : 40;
         data.schedule(l,p,stage,step,delay,from,e.getUUID());
         if (TRACE_MIRE) com.mojang.logging.LogUtils.getLogger().info(
                 "RupturePlan tick={} entity={} source={} target={} stage={} draw={} step={} delay={}",
                 l.getGameTime(),e.getId(),from,p,stage,draw,step,delay);
-        return stage!=9 && step!=MoorRuptures.Step.COOLDOWN;
+        return !single && step!=MoorRuptures.Step.COOLDOWN;
     }
 
     private static void grassContact(ServerLevel level, BlockPos pos, BlockState state, LivingEntity e, RandomSource random) {
@@ -171,7 +178,7 @@ final class MoorSurface {
             var q=pos.offset(dx,0,dz);
             if (!available(level,q)) continue;
             var target=level.getBlockState(q);
-            if (target.is(state.getBlock())) enqueue(level,pos,q,target,e,random);
+            if (target.is(state.getBlock()) || pale(target)) enqueue(level,pos,q,target,e,random);
         }
     }
 
@@ -283,6 +290,7 @@ final class MoorSurface {
         var old = level.getBlockState(target);
         BlockState next;
         if (old.is(ModBlocks.LEGACY.get("mire").get())) {
+            if (pale(old)) enqueue(level,source,target,old,e,random);
             if (incoming <= moisture(old)) return false;
             next = old.setValue(MoorBlocks.MOISTURE,Math.min(15,incoming));
         } else if (old.is(ModBlocks.LEGACY.get("morass").get())) {
@@ -356,7 +364,7 @@ final class MoorSurface {
         var data = MoorRuptures.get(level);
         var job = data.at(pos);
         if (job == null) return;
-        if (state.getValue(MoorBlocks.GRASS) != job.variant()) { data.remove(pos); return; }
+        if (job.variant()==PALE ? !pale(state) : !state.hasProperty(MoorBlocks.GRASS) || state.getValue(MoorBlocks.GRASS)!=job.variant()) { data.remove(pos); return; }
         // Leaving cancels the pending transition, including a cracked surface's final step.
         if (!job.supported(level)) {
             data.remove(pos);
@@ -379,7 +387,7 @@ final class MoorSurface {
         if (!changed) return;
         if (job.step()==MoorRuptures.Step.BREAK)
             data.schedule(level,pos,9,MoorRuptures.Step.FINISH,20,job.origin(),job.actor());
-        if (job.variant()!=9) {
+        if (job.variant()!=9 && job.variant()!=PALE) {
             level.playSound(null,pos,net.minecraft.sounds.SoundEvents.PLAYER_SWIM,net.minecraft.sounds.SoundSource.BLOCKS,.15f,.1f+level.random.nextFloat()*.25f);
             level.playSound(null,pos,net.minecraft.sounds.SoundEvents.GRASS_BREAK,net.minecraft.sounds.SoundSource.BLOCKS,.15f,.75f+level.random.nextFloat()*.25f);
         }

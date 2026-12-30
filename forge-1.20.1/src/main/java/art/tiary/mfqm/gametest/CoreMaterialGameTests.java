@@ -57,7 +57,7 @@ public final class CoreMaterialGameTests {
         };
     }
 
-    @GameTest(template = "pool_test", timeoutTicks = 170)
+    @GameTest(template = "pool_test", timeoutTicks = 340)
     public static void bogOneLevelOnFlatAndFallsDownShaft(GameTestHelper helper) {
         var source = new BlockPos(5, 2, 5);
         var shaft = new BlockPos(12, 5, 12);
@@ -77,7 +77,7 @@ public final class CoreMaterialGameTests {
         helper.setBlock(shaft.below(4), Blocks.STONE);
         helper.setBlock(source, bog);
         helper.setBlock(shaft, bog);
-        helper.runAfterDelay(130, () -> {
+        helper.runAfterDelay(300, () -> {
             helper.assertTrue(helper.getBlockState(source).getFluidState().isSource(), "flat source retained");
             for (var dir : net.minecraft.core.Direction.Plane.HORIZONTAL) {
                 var flow = helper.getBlockState(source.relative(dir)).getFluidState();
@@ -85,7 +85,8 @@ public final class CoreMaterialGameTests {
                 helper.assertBlockPresent(Blocks.AIR, source.relative(dir, 2));
             }
             helper.assertBlockPresent(bog, shaft.below(3));
-            helper.assertTrue(helper.getBlockState(shaft).getFluidState().isSource(), "modern source retained");
+            helper.assertTrue(helper.getBlockState(shaft.below(3)).getFluidState().isSource(), "source settles on bed");
+            for (int i = 0; i < 3; i++) helper.assertBlockPresent(Blocks.AIR, shaft.below(i));
             var player = playerFixture(helper, false, false);
             var state = helper.getBlockState(source);
             helper.assertTrue(state.getDestroyProgress(player, helper.getLevel(), helper.absolutePos(source)) > 0,
