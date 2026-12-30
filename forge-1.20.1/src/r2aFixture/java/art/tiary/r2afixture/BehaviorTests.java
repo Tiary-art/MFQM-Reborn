@@ -132,10 +132,11 @@ public final class BehaviorTests {
             h.assertTrue(!level.hasChunkAt(unloaded) && !SafeMaterialFluid.available(level,unloaded,source.getType())
                     && !level.hasChunkAt(unloaded),"unloaded chunk");
             String id=family.spec().id();
-            level.setBlock(src,source.createLegacyBlock(),2);
             var foreign=LegacyFluids.ALL.get(id.equals("bog")?"tar":"bog").source().get().defaultFluidState().createLegacyBlock();
             for(var target:java.util.stream.Stream.concat(java.util.Arrays.stream(protectedStates),java.util.stream.Stream.of(foreign)).toList()) {
                 level.setBlock(dst,target,2);
+                // Each target gets a fresh source. Water, lava or enclosure may transform the previous one.
+                level.setBlock(src,source.createLegacyBlock(),2);
                 var be=level.getBlockEntity(dst);
                 if (be instanceof Fixture.Memory memory) memory.marker=0xabcdef;
                 var tag=be==null?null:be.saveWithFullMetadata();
@@ -146,6 +147,7 @@ public final class BehaviorTests {
                 h.assertTrue(level.getEntitiesOfClass(ItemEntity.class,new AABB(dst).inflate(.49)).isEmpty(),"drop "+id);
             }
             level.setBlock(dst,Blocks.AIR.defaultBlockState(),2);
+            level.setBlock(src,source.createLegacyBlock(),2);
             Fixture.denied=dst;
             try {
                 int before=Fixture.denials;

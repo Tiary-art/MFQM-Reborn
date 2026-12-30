@@ -109,7 +109,7 @@ final class MoorSurface {
         }
     }
 
-    private static BlockState mire() {
+    static BlockState mire() {
         return ModBlocks.LEGACY.get("mire").get().defaultBlockState().setValue(MoorBlocks.RUPTURED, true).setValue(MoorBlocks.MOISTURE,10);
     }
 

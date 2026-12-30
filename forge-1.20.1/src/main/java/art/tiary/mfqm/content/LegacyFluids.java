@@ -35,9 +35,21 @@ public final class LegacyFluids {
     private static ForgeFlowingFluid.Properties properties(String id) {
         var f=ALL.get(id);
         // BlockBog uses two quanta. Forge 1.20.1 starts a source at eight.
-        int loss = id.equals("bog") ? 4 : 2;
+        int loss = switch(id) {
+            case "dry_quicksand","jungle_quicksand","bog" -> 4;
+            case "liquid_mire","stable_liquid_mire" -> 3;
+            default -> 2;
+        };
+        // Measured BlockFluidBase.tickRate, not the transient quanta used by updateTick.
+        int delay = switch(id) {
+            case "dry_quicksand" -> 5;
+            case "jungle_quicksand" -> 45;
+            case "bog" -> 42;
+            case "liquid_mire","stable_liquid_mire" -> 37;
+            default -> 20;
+        };
         return new ForgeFlowingFluid.Properties(f.type(),f.source(),f.flowing()).bucket(f.bucket())
-            .block(()->(LiquidBlock)ModBlocks.LEGACY.get(id).get()).tickRate(20).slopeFindDistance(2).levelDecreasePerBlock(loss).explosionResistance(100);
+            .block(()->(LiquidBlock)ModBlocks.LEGACY.get(id).get()).tickRate(delay).slopeFindDistance(2).levelDecreasePerBlock(loss).explosionResistance(100);
     }
     public static final class MaterialType extends FluidType {
         private final LegacyCatalog.Spec spec;
@@ -70,6 +82,21 @@ public final class LegacyFluids {
         }
         private final LegacyCatalog.Spec spec;
         private final MaterialDefinition definition;
+        String familyId() { return spec.id(); }
+        @Override public boolean isRandomlyTicking(BlockState s) {
+            return spec!=null && SafeMaterialFluid.firstBatch(spec.id()) || super.isRandomlyTicking(s);
+        }
+        @Override public void randomTick(BlockState s,net.minecraft.server.level.ServerLevel l,BlockPos p,net.minecraft.util.RandomSource r) {
+            if (SafeMaterialFluid.firstBatch(spec.id())) l.scheduleTick(p,s.getFluidState().getType(),1);
+            else super.randomTick(s,l,p,r);
+        }
+        @Override public void neighborChanged(BlockState s,Level l,BlockPos p,Block b,BlockPos from,boolean moving) {
+            super.neighborChanged(s,l,p,b,from,moving);
+            if (!l.isClientSide && SafeMaterialFluid.firstBatch(spec.id()) && l.getBlockState(p)==s) {
+                var fluid=s.getFluidState().getType();
+                l.scheduleTick(p,fluid,fluid.getTickDelay(l));
+            }
+        }
         public MaterialLiquid(LegacyCatalog.Spec s,BlockBehaviour.Properties p) {
             super(ALL.get(s.id()).source(),p.destroyTime(.5f).noCollission().noOcclusion().replaceable().liquid()
                 .isSuffocating((a,b,c)->false).isViewBlocking((a,b,c)->false)); spec=s;
