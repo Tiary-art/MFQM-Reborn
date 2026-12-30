@@ -33,7 +33,7 @@ public final class LegacyBlocks {
                     ? new LegacySupport.Attached(p.noCollission().noOcclusion().instabreak(), false, s.height())
                     : new LegacySupport.Grass(p.noCollission().noOcclusion().instabreak());
             case LEAVES -> new LegacySupport.Attached(p.noCollission().noOcclusion().instabreak(), true, s.height());
-            case GAS -> new Thin(p.noCollission().noOcclusion().replaceable().instabreak(), 1);
+            case GAS -> new Gas(p.noCollission().noOcclusion().replaceable().instabreak());
             default -> new Solid(s, p);
         };
     }
@@ -92,6 +92,42 @@ public final class LegacyBlocks {
         }
         @Override public void entityInside(BlockState s, Level l, BlockPos p, Entity e) {
             if (spec.id().equals("solid_honey")) e.makeStuckInBlock(s, new Vec3(.4,.7,.4));
+        }
+    }
+    /** Finite air-only gas. No damage or equipment logic. */
+    public static final class Gas extends Block {
+        static final net.minecraft.world.level.block.state.properties.IntegerProperty STRENGTH =
+                net.minecraft.world.level.block.state.properties.IntegerProperty.create("strength",0,15);
+        Gas(BlockBehaviour.Properties p) {
+            super(p);
+            registerDefaultState(defaultBlockState().setValue(STRENGTH,0));
+        }
+        @Override protected void createBlockStateDefinition(net.minecraft.world.level.block.state.StateDefinition.Builder<Block,BlockState> b) {
+            b.add(STRENGTH);
+        }
+        @Override public void onPlace(BlockState s,Level l,BlockPos p,BlockState old,boolean moving) {
+            if(!l.isClientSide) l.scheduleTick(p,this,10);
+        }
+        @Override public void tick(BlockState s,net.minecraft.server.level.ServerLevel l,BlockPos p,net.minecraft.util.RandomSource r) {
+            if(l.getBlockState(p)!=s) return;
+            int n=s.getValue(STRENGTH);
+            if(n==0) {
+                if(r.nextInt(500)==0 && SafeMaterialFluid.authorized(l,p,p,Blocks.AIR.defaultBlockState())
+                        && l.getBlockState(p)==s && l.setBlockAndUpdate(p,Blocks.AIR.defaultBlockState())) return;
+            } else if(r.nextInt(Math.max(48-5*n,1))==0) {
+                // Limit to one shuffled ring per tick. Spend one unit for each new cell.
+                for(var dir:net.minecraft.core.Direction.allShuffled(r)) {
+                    var q=p.relative(dir);
+                    if(SafeMaterialFluid.vacant(l,q) && SafeMaterialFluid.authorized(l,p,q,defaultBlockState())
+                            && SafeMaterialFluid.vacant(l,q) && l.getBlockState(p)==s
+                            && l.setBlock(q,defaultBlockState(),2) && --n==0) break;
+                }
+            } else if(r.nextInt(1000)==0) n--;
+            if(l.getBlockState(p)==s) {
+                if(n>0 && n==s.getValue(STRENGTH) && n>=10) n--;
+                if(n!=s.getValue(STRENGTH)) l.setBlock(p,s.setValue(STRENGTH,n),2);
+                l.scheduleTick(p,this,10);
+            }
         }
     }
     public static final class Thin extends Block {

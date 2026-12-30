@@ -1,0 +1,49 @@
+edition,material,step,firstSpread,furthest,beforeRemoval,firstEmpty,emptyAfterRemoval
+original,honey,0,119,1,"0,0:0 1,0:1",443,43
+original,liquid_chocolate,0,119,1,"0,0:0 1,0:1",443,43
+original,slurry,0,119,1,"0,0:0 1,0:1",440,40
+original,tar,0,120,1,"0,0:0 1,0:1",447,47
+original,mucus,0,128,1,"0,0:0 1,0:1",474,74
+original,sinking_slime,0,128,1,"0,0:0 1,0:1",474,74
+original,acid,0,118,3,"0,0:0 1,0:1 2,0:2 3,0:3",434,34
+original,sinky_liquid,0,-,0,,118,0
+original,honey,1,119,1,"0,0:0 1,0:1 1,-1:1",489,89
+original,liquid_chocolate,1,119,1,"0,0:0 1,0:1 1,-1:1",489,89
+original,slurry,1,119,1,"0,0:0 1,0:1 1,-1:1",482,82
+original,tar,1,120,1,"0,0:0 1,0:1 1,-1:1",499,99
+original,mucus,1,128,1,"0,0:0 1,0:1 1,-1:1",549,149
+original,sinking_slime,1,128,1,"0,0:0 1,0:1 1,-1:1",549,149
+original,acid,1,118,4,"0,0:0 1,0:1 1,-1:1 2,-1:1 3,-1:2 4,-1:3",458,58
+original,sinky_liquid,1,-,0,,118,0
+public,honey,0,45,1,"0,0:0 1,0:4",445,45
+public,liquid_chocolate,0,45,1,"0,0:0 1,0:4",445,45
+public,slurry,0,42,1,"0,0:0 1,0:4",442,42
+public,tar,0,50,1,"0,0:0 1,0:4",450,50
+public,mucus,0,75,1,"0,0:0 1,0:4",475,75
+public,sinking_slime,0,75,1,"0,0:0 1,0:4",475,75
+public,acid,0,12,3,"0,0:0 1,0:2 2,0:4 3,0:6",436,36
+public,sinky_liquid,0,-,0,,12,0
+public,honey,1,45,1,"0,0:0 1,0:4 1,-1:8",490,90
+public,liquid_chocolate,1,45,1,"0,0:0 1,0:4 1,-1:8",490,90
+public,slurry,1,42,1,"0,0:0 1,0:4 1,-1:8",484,84
+public,tar,1,50,1,"0,0:0 1,0:4 1,-1:8",500,100
+public,mucus,1,75,1,"0,0:0 1,0:4 1,-1:8",550,150
+public,sinking_slime,1,75,1,"0,0:0 1,0:4 1,-1:8",550,150
+public,acid,1,12,4,"0,0:0 1,0:2 1,-1:8 2,-1:2 3,-1:4 4,-1:6",460,60
+public,sinky_liquid,1,-,0,,12,0
+private,honey,0,45,1,"0,0:0 1,0:4",445,45
+private,liquid_chocolate,0,45,1,"0,0:0 1,0:4",445,45
+private,slurry,0,42,1,"0,0:0 1,0:4",442,42
+private,tar,0,50,1,"0,0:0 1,0:4",450,50
+private,mucus,0,75,1,"0,0:0 1,0:4",475,75
+private,sinking_slime,0,75,1,"0,0:0 1,0:4",475,75
+private,acid,0,12,3,"0,0:0 1,0:2 2,0:4 3,0:6",436,36
+private,sinky_liquid,0,-,0,,12,0
+private,honey,1,45,1,"0,0:0 1,0:4 1,-1:8",490,90
+private,liquid_chocolate,1,45,1,"0,0:0 1,0:4 1,-1:8",490,90
+private,slurry,1,42,1,"0,0:0 1,0:4 1,-1:8",484,84
+private,tar,1,50,1,"0,0:0 1,0:4 1,-1:8",500,100
+private,mucus,1,75,1,"0,0:0 1,0:4 1,-1:8",550,150
+private,sinking_slime,1,75,1,"0,0:0 1,0:4 1,-1:8",550,150
+private,acid,1,12,4,"0,0:0 1,0:2 1,-1:8 2,-1:2 3,-1:4 4,-1:6",460,60
+private,sinky_liquid,1,-,0,,12,0
