@@ -137,7 +137,34 @@ public final class LegacyFluids {
         @Override public MaterialProfile profile() { return spec.profile(); }
         @Override public double motionScale() { return spec.motionScale(); }
         @Override public double surfaceHeight(BlockState s,BlockGetter l,BlockPos p) { return s.getFluidState().getHeight(l,p); }
+        // Forge Classic quanta=4. A falling column was written with metadata 1.
+        static int acidMeta(int level) {
+            return level==0?0:level>=8?1:Math.max(1,level/2);
+        }
+
+        static float acidRequest(Entity e,int y,int mtd,long time,net.minecraft.util.RandomSource random) {
+            double feet=e.getY();
+            int height=mtd/5; // intentional legacy integer division
+            double k=-(y-feet+1.0-height);
+            boolean living=e instanceof LivingEntity;
+            if(living && !(e instanceof net.minecraft.world.entity.player.Player)) k=-(y-feet-.5+height);
+            if(living) {
+                if(k>=1.45) return 0;
+                if(y>feet+1.0) return Math.max(((LivingEntity)e).getMaxHealth()*.1f,2f);
+            } else if(k>=1.25 || !(e instanceof net.minecraft.world.entity.item.ItemEntity drop)
+                    || !drop.getItem().isEdible()) return 0;
+            if(time%Math.max(8+mtd,1)==0 && y>feet-.25 && random.nextInt(2+mtd)==0)
+                return living?1f:.1f;
+            return 0;
+        }
         @Override public void entityInside(BlockState s,Level l,BlockPos p,Entity e) {
+            if(spec.id().equals("acid")) {
+                if(!l.isClientSide && LegacyBlocks.Gas.first(e,l,p)) {
+                    float damage=acidRequest(e,p.getY(),acidMeta(s.getValue(LEVEL)),l.getGameTime(),l.random);
+                    if(damage>0) e.hurt(l.damageSources().generic(),damage);
+                }
+                return;
+            }
             if(!l.isClientSide && spec.damage()>0 && e instanceof LivingEntity living && living.tickCount%20==0)
                 living.hurt(l.damageSources().magic(),spec.damage());
         }

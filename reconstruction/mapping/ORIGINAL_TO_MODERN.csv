@@ -1295,3 +1295,7 @@ original-registration:a142f440e322a2bcdbbeee0c,registry:5f350573306f59837c7f8bfc
 original-registration:8102e032a31f43659461549a,registry:585e7d6374aa175dccf7310c,forge-1.20.1/src/main/java/art/tiary/mfqm/registry/RestoredItems.java,R1_STACK_IDENTITY,PARTIAL,reconstruction/mapping/CONTENT_PARITY_MATRIX.csv
 original-registration:e0a71ee551cf29e8082ec079,registry:8f5da37a26d910e90974fc34,forge-1.20.1/src/main/java/art/tiary/mfqm/registry/RestoredItems.java,R1_STACK_IDENTITY,PARTIAL,reconstruction/mapping/CONTENT_PARITY_MATRIX.csv
 original-registration:cc008d627d3b9e9c049d9910,registry:c43b5b489d6827504bb8bfe7,forge-1.20.1/src/main/java/art/tiary/mfqm/registry/RestoredItems.java,R1_STACK_IDENTITY,PARTIAL,reconstruction/mapping/CONTENT_PARITY_MATRIX.csv
+method:aa6ccc9a7dcd853b22916239,registry:1838fbed8084e8fe5d5323dd,forge-1.20.1/src/main/java/art/tiary/mfqm/content/LegacyBlocks.java,DEV011_BEHAVIOR,PARTIAL,dev-011/README.zh-CN.md
+method:aca5a11a29807bcbc4822d50,registry:1838fbed8084e8fe5d5323dd,forge-1.20.1/src/main/java/art/tiary/mfqm/content/LegacyBlocks.java,DEV011_BEHAVIOR,PARTIAL,dev-011/README.zh-CN.md
+method:4341dc81113d179ab14321c5,registry:4553e180f24c0a8eea7471b9,forge-1.20.1/src/main/java/art/tiary/mfqm/registry/RestoredItems.java,DEV011_BEHAVIOR,PARTIAL,dev-011/README.zh-CN.md
+method:34a6fde38d0c5afef5d0fa88,registry:a0e268f7fc3776f4d1b7a669,forge-1.20.1/src/main/java/art/tiary/mfqm/content/LegacyFluids.java,DEV011_BEHAVIOR,PARTIAL,dev-011/README.zh-CN.md

@@ -3,6 +3,8 @@ package art.tiary.mfqm.registry;
 import com.google.gson.JsonParser;
 import net.minecraft.network.chat.Component;
 import net.minecraft.world.food.FoodProperties;
+import net.minecraft.world.item.ArmorItem;
+import net.minecraft.world.item.ArmorMaterial;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.TooltipFlag;
@@ -18,6 +20,18 @@ import java.util.Objects;
 public final class RestoredItems {
     private RestoredItems() {}
 
+    // Legacy armorMaterialUnprotective, ItemGasMask max damage 0. Vanilla visual fallback.
+    private static final ArmorMaterial MASK = new ArmorMaterial() {
+        public int getDurabilityForType(ArmorItem.Type type) { return 0; }
+        public int getDefenseForType(ArmorItem.Type type) { return 0; }
+        public int getEnchantmentValue() { return 0; }
+        public net.minecraft.sounds.SoundEvent getEquipSound() { return net.minecraft.sounds.SoundEvents.ARMOR_EQUIP_LEATHER; }
+        public net.minecraft.world.item.crafting.Ingredient getRepairIngredient() { return net.minecraft.world.item.crafting.Ingredient.EMPTY; }
+        public String getName() { return "chainmail"; }
+        public float getToughness() { return 0; }
+        public float getKnockbackResistance() { return 0; }
+    };
+
     static List<RegistryObject<Item>> register() {
         var result = new ArrayList<RegistryObject<Item>>();
         var stream = RestoredItems.class.getResourceAsStream("/data/mfqm/r1_content.json");
@@ -29,6 +43,7 @@ public final class RestoredItems {
                 var id = row.get("id").getAsString();
                 result.add(ModItems.ITEMS.register(id, () -> {
                     var properties = new Item.Properties().stacksTo(row.get("stack").getAsInt());
+                    if (id.equals("gas_mask")) return new ArmorItem(MASK, ArmorItem.Type.HELMET, properties);
                     if (kind.equals("sample") && row.get("owner").getAsString().startsWith("Block")) {
                         var original = row.get("legacy").getAsString();
                         var family = art.tiary.mfqm.content.LegacyCatalog.ALL.stream()

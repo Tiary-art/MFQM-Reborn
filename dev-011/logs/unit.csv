@@ -1,0 +1,55 @@
+passedSuite,test,seconds
+art.tiary.mfqm.client.coating.PlayerSurfaceTest,allTwelveBakedPartsCoverPreciselyTheAllowedSkinNet(),0.899
+art.tiary.mfqm.client.coating.PlayerSurfaceTest,aQuarterTurnUsesTheArmPivotAndKeepsItsTexelAddress(),0.004
+art.tiary.mfqm.legacy.PureComponentsTest,originalEightCallbacks(),0.016
+art.tiary.mfqm.legacy.PureComponentsTest,generateSoftSand-r-1-s0,0.004
+art.tiary.mfqm.legacy.PureComponentsTest,generateSoftSand-r-1-s1,0.001
+art.tiary.mfqm.legacy.PureComponentsTest,generateSoftSand-r0-s0,0.001
+art.tiary.mfqm.legacy.PureComponentsTest,generateSoftSand-r0-s1,0.001
+art.tiary.mfqm.legacy.PureComponentsTest,generateSoftSand-r1-s0,0.018
+art.tiary.mfqm.legacy.PureComponentsTest,generateSoftSand-r1-s1,0.001
+art.tiary.mfqm.legacy.PureComponentsTest,generateSoftSand-r4-s0,0.02
+art.tiary.mfqm.legacy.PureComponentsTest,generateSoftSand-r4-s1,0.036
+art.tiary.mfqm.legacy.PureComponentsTest,generateSoftSand-r5-s0,0.013
+art.tiary.mfqm.legacy.PureComponentsTest,generateSoftSand-r5-s1,0.006
+art.tiary.mfqm.legacy.PureComponentsTest,generateSoftSand-r10-s0,0.099
+art.tiary.mfqm.legacy.PureComponentsTest,generateSoftSand-r10-s1,0.026
+art.tiary.mfqm.legacy.PureComponentsTest,generateSoftSand-r18-s0,0.097
+art.tiary.mfqm.legacy.PureComponentsTest,generateSoftSand-r18-s1,0.075
+art.tiary.mfqm.legacy.PureComponentsTest,dry-helper-air-boundary,0.012
+art.tiary.mfqm.legacy.PureComponentsTest,supplement-deny,0.004
+art.tiary.mfqm.legacy.PureComponentsTest,supplement-desert-refuse,0.003
+art.tiary.mfqm.legacy.PureComponentsTest,supplement-protected,0.002
+art.tiary.mfqm.legacy.PureComponentsTest,parent38,0.002
+art.tiary.mfqm.legacy.PureComponentsTest,cleanupIsolationAndNegativeLevels(),0.002
+art.tiary.mfqm.legacy.PureComponentsTest,all112MathVectors(),0.004
+art.tiary.mfqm.legacy.QuicksandContactsTest,allEvidenceDecisionVectors(),0.004
+art.tiary.mfqm.physics.MotionMathTest,materialDepthAndStruggleRemainDistinctAndBounded(),0.004
+art.tiary.mfqm.physics.MotionMathTest,entryLimitsPenetrationButRetainsAirTravel(),0.001
+art.tiary.mfqm.physics.MotionMathTest,outsideFastFallPassengersAndUpwardMotionRetainLandingHistory(),0.001
+art.tiary.mfqm.physics.MotionMathTest,latencyWindowIsBoundedAndDoesNotGrowWithoutLimit(),0.001
+art.tiary.mfqm.physics.MotionMathTest,invalidPoliciesRejectedAndExtremeInputFinite(),0.002
+art.tiary.mfqm.physics.MudGeometryTest,liquidAboveOverridesGeometryAndDisablesSafeEdge(),0.005
+art.tiary.mfqm.physics.MudGeometryTest,airEdgeDowngradesDepthButSolidBankDoesNot(),0.001
+art.tiary.mfqm.physics.MudGeometryTest,collisionHeightsAndStackedBranchMatchDiscreteEvidence(),0.001
+art.tiary.mfqm.physics.MudGeometryTest,sideLiquidIsSafeUnlessCoveredAndUpperRawDepthControlsOnlyTheFloor(),0.001
+art.tiary.mfqm.physics.MudGeometryTest,allEightNeighborsAndBothAxisRingsAreRequired(),0.001
+art.tiary.mfqm.physics.PaletteV2Test,allSurfacesRemainDistinctInSignedWireWords(),0.206
+art.tiary.mfqm.physics.PaletteV2Test,migrationCopiesBothDomainsOnceAndPreservesBackup(),0.006
+art.tiary.mfqm.physics.PaletteV2Test,legacyDepthEligibilityDoesNotChangeMudOrWater(),0.006
+art.tiary.mfqm.physics.PixelContactTest,localHeightAndProjectionUseFlooredWorldCell(),0.002
+art.tiary.mfqm.physics.PixelContactTest,vanillaSurfaceNetsHaveNoPadding(),0.002
+art.tiary.mfqm.physics.SinkMathTest,quicksandClearsHorizontalMomentumButSoftSandRetainsSurfaceMotion(),0.001
+art.tiary.mfqm.physics.SinkMathTest,deterministicPropertySweepCannotProduceNonFiniteMotion(),0.013
+art.tiary.mfqm.physics.SinkMathTest,[1] QUICKSAND,0.02
+art.tiary.mfqm.physics.SinkMathTest,[2] MUD,0.001
+art.tiary.mfqm.physics.SinkMathTest,[3] SOFT_QUICKSAND,0.001
+art.tiary.mfqm.physics.SinkMathTest,[1] QUICKSAND,0.001
+art.tiary.mfqm.physics.SinkMathTest,[2] MUD,0.001
+art.tiary.mfqm.physics.SinkMathTest,[3] SOFT_QUICKSAND,0.001
+art.tiary.mfqm.physics.SinkMathTest,[1] QUICKSAND,0.001
+art.tiary.mfqm.physics.SinkMathTest,[2] MUD,0.0
+art.tiary.mfqm.physics.SinkMathTest,[3] SOFT_QUICKSAND,0.001
+art.tiary.mfqm.physics.SinkMathTest,mudDampsFastFallsMoreStronglyAndGroundedHorizontalMotionSeparately(),0.001
+art.tiary.mfqm.physics.SinkMathTest,clientPositionBatchesCannotBypassServerMotionBudget(),0.0
+art.tiary.mfqm.physics.SinkMathTest,deepSoftSandPullsTowardCellCenterOnlyWithinTheRecoveredAnnulus(),0.0
