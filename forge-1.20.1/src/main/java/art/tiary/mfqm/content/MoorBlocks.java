@@ -59,6 +59,13 @@ final class MoorBlocks {
     }
 
     static final class Morass extends Harvestable {
+        @Override public boolean canSustainPlant(BlockState state, BlockGetter level, BlockPos pos,
+                Direction face, net.minecraftforge.common.IPlantable plant) {
+            if (face == Direction.UP && (plant instanceof FlowerBlock || plant instanceof TallFlowerBlock
+                    || plant == Blocks.GRASS || plant == Blocks.FERN || plant == Blocks.TALL_GRASS
+                    || plant == Blocks.LARGE_FERN)) return true;
+            return super.canSustainPlant(state, level, pos, face, plant);
+        }
         // Only the R4 test distribution carries this marker. A local single-player comparison
         // can restore the original closed-ring behavior without changing block state or saves.
         static final boolean GRADED_FLOOR = Morass.class.getResource("/mfqm-morass-floor-r4.txt") != null

@@ -18,7 +18,7 @@ public final class LegacyVariants {
     static final IntegerProperty CLAY = property(1);
     private static final Map<String, IntegerProperty> PROPERTIES = Map.of(
         "brown_clay", CLAY, "soft_snow", property(1), "soft_gravel", property(1),
-        "honeycomb", property(2), "blossom", property(11), "blossom_slab", property(5),
+        "honeycomb", property(3), "blossom", property(11), "blossom_slab", property(5),
         "meat_wall", property(10), "wax_wood", property(7), "sinking_rug", property(15), "morass", MoorBlocks.GRASS);
 
     private static IntegerProperty property(int maximum) { return IntegerProperty.create("variant",0,maximum); }
@@ -29,6 +29,10 @@ public final class LegacyVariants {
             case "mire": return new MoorBlocks.Mire(spec, properties);
             case "wet_peat": return new MoorBlocks.WetPeat(spec, properties);
             case "moor": return new MoorBlocks.Moor(spec, properties);
+            case "wax": return new LegacyBlocks.Wax(spec, properties);
+            case "honeycomb": return new Comb(spec, properties);
+            case "chocolate": return new Meltable(spec, properties);
+            case "solid_honey": return new Honey(spec, properties);
         }
         var variant = PROPERTIES.get(spec.id());
         if (variant == null) return null;
@@ -131,6 +135,100 @@ public final class LegacyVariants {
             state = state.setValue(PROPERTIES.get(family),value);
             if (family.equals("blossom_slab")) state = state.setValue(SlabBlock.TYPE,SlabType.BOTTOM);
             return canPlace(context,state) ? state : null;
+        }
+    }
+
+    static final IntegerProperty COMB = PROPERTIES.get("honeycomb");
+    static final IntegerProperty POWER = property(15);
+    static final net.minecraft.core.Direction[] SCAN = {
+        net.minecraft.core.Direction.WEST, net.minecraft.core.Direction.EAST, net.minecraft.core.Direction.NORTH,
+        net.minecraft.core.Direction.SOUTH, net.minecraft.core.Direction.DOWN, net.minecraft.core.Direction.UP,
+        net.minecraft.core.Direction.UP // old switch 6 retained the previous cell
+    };
+
+    private static final class Comb extends LegacyBlocks.Solid {
+        Comb(LegacyCatalog.Spec spec, BlockBehaviour.Properties p) { super(spec,p.randomTicks()); }
+        @Override protected void createBlockStateDefinition(StateDefinition.Builder<Block,BlockState> b) { b.add(COMB); }
+        @Override public void onPlace(BlockState s, Level l, BlockPos p, BlockState old, boolean moving) {
+            if (s.getValue(COMB)==3) l.scheduleTick(p,this,10);
+        }
+        @Override public void tick(BlockState s, ServerLevel l, BlockPos p, RandomSource r) {
+            if (s.getValue(COMB)==3) SafeMaterialFluid.change(l,p,p,s,Blocks.AIR.defaultBlockState());
+        }
+        @Override public void playerDestroy(Level l, net.minecraft.world.entity.player.Player player, BlockPos p,
+                BlockState s, net.minecraft.world.level.block.entity.BlockEntity be, net.minecraft.world.item.ItemStack tool) {
+            if (l instanceof ServerLevel server && !player.isCreative() && s.getValue(COMB)==2
+                    && tool.getEnchantmentLevel(net.minecraft.world.item.enchantment.Enchantments.SILK_TOUCH)==0) {
+                l.playSound(null,p,net.minecraft.sounds.SoundEvents.SILVERFISH_STEP,
+                        net.minecraft.sounds.SoundSource.BLOCKS,.15f,l.random.nextFloat()*.2f+.6f);
+                MoorSurface.fill(server,p,"honey",0);
+            }
+            super.playerDestroy(l,player,p,s,be,tool);
+        }
+    }
+
+    static int heat(Level l, BlockPos p) {
+        int hot=0;
+        for(var direction:SCAN) {
+            var q=p.relative(direction);
+            if(!l.hasChunkAt(q)) continue;
+            var b=l.getBlockState(q);
+            if(b.is(Blocks.LAVA)) return -1;
+            if(b.is(Blocks.FIRE)) hot++;
+        }
+        return hot;
+    }
+
+    static boolean melts(int hot,int meta,RandomSource r) {
+        return hot<0 || hot>0 && meta==0 && r.nextInt(Math.max(15-hot,1))==0;
+    }
+
+    private static class Meltable extends LegacyBlocks.Solid {
+        Meltable(LegacyCatalog.Spec spec, BlockBehaviour.Properties p) { super(spec,p); }
+        @Override public void onPlace(BlockState s, Level l, BlockPos p, BlockState old, boolean moving) {
+            if(!old.is(this)) l.scheduleTick(p,this,10);
+        }
+        @Override public void neighborChanged(BlockState s, Level l, BlockPos p, Block b, BlockPos from, boolean moving) {
+            l.scheduleTick(p,this,10);
+        }
+        @Override public void tick(BlockState s, ServerLevel l, BlockPos p, RandomSource r) {
+            int hot=heat(l,p);
+            if(!melts(hot,s.getValue(POWER),r)) return;
+            var liquid=art.tiary.mfqm.registry.ModBlocks.LEGACY.get(this instanceof Honey?"honey":"liquid_chocolate").get();
+            if(SafeMaterialFluid.change(l,p,p,s,liquid.defaultBlockState()) && hot<0)
+                l.playSound(null,p,net.minecraft.sounds.SoundEvents.SILVERFISH_STEP,
+                        net.minecraft.sounds.SoundSource.BLOCKS,.25f,l.random.nextFloat()*.15f+.1f);
+        }
+        @Override protected void createBlockStateDefinition(StateDefinition.Builder<Block,BlockState> b) { b.add(POWER); }
+    }
+
+    private static final class Honey extends Meltable {
+        Honey(LegacyCatalog.Spec spec, BlockBehaviour.Properties p) { super(spec,p); }
+        @Override public void onPlace(BlockState s, Level l, BlockPos p, BlockState old, boolean moving) {
+            int strength=s.getValue(POWER);
+            if(strength==0) { super.onPlace(s,l,p,old,moving); return; }
+            if(l.isClientSide || old.is(this)) return;
+            // Legacy hyperHoney only follows hidden comb markers, never intact hives.
+            if(strength>1) for(int i:new int[]{1,0,3,2,4}) for(int n=1;n<=(i==4?2:3);n++) {
+                var q=p.relative(SCAN[i],n);
+                if(!l.hasChunkAt(q)) continue;
+                var target=l.getBlockState(q);
+                if(target.getBlock() instanceof Comb && target.getValue(COMB)==3)
+                    SafeMaterialFluid.change(l,p,q,target,s.setValue(POWER,strength-1));
+            }
+            SafeMaterialFluid.change(l,p,p,s,art.tiary.mfqm.registry.ModBlocks.LEGACY.get("honey").get().defaultBlockState());
+        }
+        @Override public void entityInside(BlockState s, Level l, BlockPos p, net.minecraft.world.entity.Entity e) {
+            e.fallDistance=0;
+            double k=e.getY()-p.getY()+.5;
+            double vy=0;
+            if(e instanceof net.minecraft.world.entity.LivingEntity && !(e instanceof net.minecraft.world.entity.player.Player)
+                    && k<1.485) {
+                vy=.08+Math.min((.9-k)/100,.005);
+                e.setOnGround(true);
+            }
+            e.setDeltaMovement(0,vy,0);
+            if(!e.onGround() && vy<=0) e.makeStuckInBlock(s,new net.minecraft.world.phys.Vec3(.25,.05,.25));
         }
     }
 }

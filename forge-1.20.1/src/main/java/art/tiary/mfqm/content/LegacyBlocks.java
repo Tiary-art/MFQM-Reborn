@@ -1,5 +1,7 @@
 package art.tiary.mfqm.content;
 
+import net.minecraft.server.level.ServerLevel;
+import net.minecraft.util.RandomSource;
 import art.tiary.mfqm.physics.SinkingBlock;
 import art.tiary.mfqm.registry.ModBlocks;
 import java.util.ArrayDeque;
@@ -86,14 +88,106 @@ public final class LegacyBlocks {
                 living.hurt(level.damageSources().magic(), spec.damage());
         }
     }
+    static final class Wax extends MaterialBlock {
+        static final net.minecraft.world.level.block.state.properties.IntegerProperty SOFT =
+                net.minecraft.world.level.block.state.properties.IntegerProperty.create("variant",0,15);
+        private static final VoxelShape[] FLOOR={Block.box(0,0,0,16,15.84,16),
+                Block.box(0,0,0,16,14.4,16),Block.box(0,0,0,16,12,16)};
+        private static final int[] TARGET={0,0,1,5,10}, RISE={1,1,3,2,1}, FALL={1,2,3,4,5};
+        Wax(LegacyCatalog.Spec spec, BlockBehaviour.Properties p) { super(spec,p.randomTicks().explosionResistance(1000)); }
+        @Override protected void createBlockStateDefinition(net.minecraft.world.level.block.state.StateDefinition.Builder<Block,BlockState> b) {
+            b.add(SOFT);
+        }
+        @Override public VoxelShape getCollisionShape(BlockState s,BlockGetter l,BlockPos p,CollisionContext c) {
+            int m=s.getValue(SOFT);
+            return m<3?FLOOR[m]:Shapes.empty();
+        }
+        @Override public VoxelShape getBlockSupportShape(BlockState s,BlockGetter l,BlockPos p) {
+            return s.getValue(SOFT)==0?Shapes.block():Shapes.empty();
+        }
+        @Override public float getDestroyProgress(BlockState s,net.minecraft.world.entity.player.Player player,BlockGetter l,BlockPos p) {
+            int m=s.getValue(SOFT);
+            if(!player.onGround()) return m==0?1:.0002f/m;
+            return super.getDestroyProgress(s,player,l,p)/(m/4f+1);
+        }
+        @Override public boolean dropFromExplosion(net.minecraft.world.level.Explosion e) { return false; }
+        @Override public void onPlace(BlockState s,Level l,BlockPos p,BlockState old,boolean moving) {
+            if(!old.is(this)) l.scheduleTick(p,this,10);
+        }
+        @Override public void neighborChanged(BlockState s,Level l,BlockPos p,Block b,BlockPos from,boolean moving) {
+            l.scheduleTick(p,this,10);
+        }
+        static int climate(Level l,BlockPos p) {
+            float t=l.getBiome(p).value().getBaseTemperature();
+            if(l.getBrightness(net.minecraft.world.level.LightLayer.BLOCK,p)>11) t=Math.min(t+1,2);
+            return t<.1f?0:t<.3f?1:t<.85f?2:t<1.5f?3:t<3?4:2;
+        }
+        @Override public void tick(BlockState s,ServerLevel l,BlockPos p,RandomSource r) {
+            int m=s.getValue(SOFT);
+            if(r.nextInt(20-m)==0) {
+                var below=l.getBlockState(p.below());
+                if(below.getFluidState().isEmpty() && below.canBeReplaced() && !(below.getBlock() instanceof SinkingBlock)) {
+                    SafeMaterialFluid.descend(l,p,s,below,s);
+                    return;
+                }
+            } else l.scheduleTick(p,this,200);
+            int t=climate(l,p),heat=0;
+            if(l.dimensionType().ultraWarm()) heat=1;
+            else for(var direction:LegacyVariants.SCAN) {
+                var q=p.relative(direction);
+                if(!l.hasChunkAt(q)) continue;
+                var b=l.getBlockState(q);
+                if(b.is(Blocks.LAVA)) heat+=2;
+                if(b.is(Blocks.FIRE)) heat++;
+                if(b.is(Blocks.WATER)) t--;
+                if(b.is(Blocks.ICE)||b.is(Blocks.SNOW)) t-=2;
+            }
+            t=Math.max(0,t);
+            int next=m;
+            if(heat>0) next=Math.min(15,m+heat);
+            else if(m<TARGET[t] && r.nextInt(RISE[t])==0) next++;
+            else if(m>TARGET[t] && r.nextInt(FALL[t])==0) next--;
+            soften(l,p,p,s,next);
+        }
+        private void soften(Level l,BlockPos from,BlockPos p,BlockState s,int value) {
+            if(s.is(this) && value!=s.getValue(SOFT)) {
+                var next=s.setValue(SOFT,value);
+                if(l.getWorldBorder().isWithinBounds(p) && SafeMaterialFluid.authorized(l,from,p,next)
+                        && l.getBlockState(p)==s) l.setBlock(p,next,2);
+            }
+        }
+        @Override public void entityInside(BlockState s,Level l,BlockPos p,Entity e) {
+            int m=s.getValue(SOFT);
+            if(!(e instanceof LivingEntity)) {
+                if(m>0 && e.getY()-p.getY()+.5<1.45) e.makeStuckInBlock(s,new Vec3(.25,.05,.25));
+                return;
+            }
+            // Keep movement settlement in the existing controller. This block owns metadata only.
+            if(l.isClientSide || l.getBlockState(p)!=s) return;
+            double k=Math.max(e.getY()-p.getY()+.5,0);
+            if(l.getGameTime()%Math.max(1,(int)Math.floor((k*100+300)/(climate(l,p)+1)))!=0) return;
+            m=Math.min(15,m+1);
+            soften(l,p,p,s,m);
+            if(l.getBlockState(p)!=s.setValue(SOFT,m)) return;
+            var below=l.getBlockState(p.below());
+            if(below.is(this) && below.getValue(SOFT)<Math.floor(m/1.5))
+                soften(l,p,p.below(),below,below.getValue(SOFT)+1);
+            for(int z=-1;z<=1;z++) for(int i=-1;i<=1;i++) {
+                int x=z==0?-i:i;
+                boolean diagonal=x*z!=0;
+                if(l.random.nextInt(diagonal?3:2)!=0) continue;
+                var q=p.offset(x,0,z);
+                if(!l.hasChunkAt(q)) continue;
+                var b=l.getBlockState(q);
+                if(b.is(this)) soften(l,p,q,b,Math.max(b.getValue(SOFT),diagonal?m/2:m));
+            }
+        }
+    }
     public static class Solid extends Block {
         private final LegacyCatalog.Spec spec;
         Solid(LegacyCatalog.Spec spec, BlockBehaviour.Properties p) { super(p); this.spec = spec; }
         @Override public VoxelShape getCollisionShape(BlockState s, BlockGetter l, BlockPos p, CollisionContext c) {
             return spec.id().equals("solid_honey") ? Block.box(.4, .4, .4, 15.6, 15.6, 15.6) : super.getCollisionShape(s,l,p,c);
-        }
-        @Override public void entityInside(BlockState s, Level l, BlockPos p, Entity e) {
-            if (spec.id().equals("solid_honey")) e.makeStuckInBlock(s, new Vec3(.4,.7,.4));
         }
     }
     /** Finite air-only gas. No damage or equipment logic. */

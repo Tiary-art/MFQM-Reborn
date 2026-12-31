@@ -58,8 +58,8 @@
   {
     "slot": 8,
     "id": "mfqm:wax",
-    "property": "",
-    "states": 1,
+    "property": "variant",
+    "states": 16,
     "evidence": "DIRECT_CONFIRMED"
   },
   {
