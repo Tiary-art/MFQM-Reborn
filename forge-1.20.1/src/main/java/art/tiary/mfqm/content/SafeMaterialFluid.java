@@ -99,7 +99,7 @@ public abstract class SafeMaterialFluid extends ForgeFlowingFluid {
                 && level.getBlockState(p)==before && !before.hasBlockEntity() && level.getBlockEntity(p)==null;
     }
 
-    private static void descend(Level l,BlockPos p,BlockState source,BlockState below,BlockState result) {
+    static void descend(Level l,BlockPos p,BlockState source,BlockState below,BlockState result) {
         var q=p.below();
         // Authorize both changes before the first write. Do not delete a replacement made by a listener.
         if (!writable(l,q,below) || !authorized(l,p,q,result) || !authorized(l,p,p,Blocks.AIR.defaultBlockState())
@@ -132,7 +132,7 @@ public abstract class SafeMaterialFluid extends ForgeFlowingFluid {
         return Math.max(15-freeze,1);
     }
 
-    private static boolean change(Level l, BlockPos from, BlockPos to, BlockState old, BlockState next) {
+    static boolean change(Level l, BlockPos from, BlockPos to, BlockState old, BlockState next) {
         var origin=l.getBlockState(from);
         return old!=next && writable(l,to,old) && !old.is(RESISTS_SPREAD)
                 && authorized(l,from,to,next) && l.getBlockState(from)==origin && writable(l,to,old)

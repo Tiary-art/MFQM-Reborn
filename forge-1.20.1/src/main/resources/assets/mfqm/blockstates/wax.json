@@ -1,7 +1,52 @@
 {
   "variants": {
-    "": {
+    "variant=0": {
       "model": "mfqm:block/wax"
+    },
+    "variant=1": {
+      "model": "mfqm:block/wax"
+    },
+    "variant=2": {
+      "model": "mfqm:block/wax"
+    },
+    "variant=3": {
+      "model": "mfqm:block/wax1"
+    },
+    "variant=4": {
+      "model": "mfqm:block/wax1"
+    },
+    "variant=5": {
+      "model": "mfqm:block/wax1"
+    },
+    "variant=6": {
+      "model": "mfqm:block/wax2"
+    },
+    "variant=7": {
+      "model": "mfqm:block/wax2"
+    },
+    "variant=8": {
+      "model": "mfqm:block/wax2"
+    },
+    "variant=9": {
+      "model": "mfqm:block/wax3"
+    },
+    "variant=10": {
+      "model": "mfqm:block/wax3"
+    },
+    "variant=11": {
+      "model": "mfqm:block/wax3"
+    },
+    "variant=12": {
+      "model": "mfqm:block/wax4"
+    },
+    "variant=13": {
+      "model": "mfqm:block/wax4"
+    },
+    "variant=14": {
+      "model": "mfqm:block/wax4"
+    },
+    "variant=15": {
+      "model": "mfqm:block/wax4"
     }
   }
 }

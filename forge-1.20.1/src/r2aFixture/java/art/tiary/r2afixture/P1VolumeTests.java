@@ -18,10 +18,17 @@ public class P1VolumeTests {
       var id = entry.getKey().location();
       if (!id.getNamespace().equals("mfqm")) continue;
       for (var state : entry.getValue().getStateDefinition().getPossibleStates()) {
+        if (id.getPath().equals("solid_honey")) l.setBlock(pos, net.minecraft.world.level.block.Blocks.AIR.defaultBlockState(), 18);
         l.setBlock(pos, state, 2 | 16);
         // Exercise even the transient wet peat 0, after onPlace has initialized it.
         if (id.getPath().equals("wet_peat")) l.setBlock(pos, state, 18);
         var spec = CoatingPalette.forState(state);
+        // Nonzero solid honey is a one-shot spread command, not a persistent surface.
+        if (id.getPath().equals("solid_honey") && state != state.getBlock().defaultBlockState()) {
+          h.assertTrue(spec == null && l.getBlockState(pos).is(art.tiary.mfqm.registry.ModBlocks.LEGACY.get("honey").get())
+              && l.getFluidState(pos).isSource(), "transient honey converted " + state);
+          continue;
+        }
         var query = pos;
         if (id.getPath().equals("tangle_root_moss")) {
           l.setBlock(

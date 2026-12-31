@@ -21,6 +21,6 @@ public final class ReadMud {
                 m.gameMode.useItemOn(m.player,net.minecraft.world.InteractionHand.MAIN_HAND,hit));
             TrialMud.clicked=i;
         }
-        if(t>=201)m.stop();
+        if(t>=325)m.stop();
     }
 }
