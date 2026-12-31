@@ -120,6 +120,15 @@ public class MaterialBoundaryTests {
         for(int n=1;n<=room.layers;n++) {
             level.setBlock(c.above(n),room.state,18);
             level.setBlock(c.east(n),room.state,18);
+            // A temporary hole needs its host. Keep the original sky and lamp paths open.
+            boolean plant=room.state.is(ModBlocks.LEGACY.get("temp_vore").get());
+            if(plant || room.state.is(ModBlocks.LEGACY.get("temp_meat").get())) {
+                var wall=ModBlocks.LEGACY.get(plant?"blossom":"meat_wall").get();
+                var variant=(net.minecraft.world.level.block.state.properties.IntegerProperty)wall.getStateDefinition().getProperty("variant");
+                var host=wall.defaultBlockState().setValue(variant,6);
+                level.setBlock(c.above(n).south(),host,18);
+                level.setBlock(c.east(n).south(),host,18);
+            }
         }
         level.setBlock(c.east(room.layers+1),Blocks.SEA_LANTERN.defaultBlockState(),18);
     }

@@ -29,6 +29,9 @@ public final class LegacyVariants {
             case "mire": return new MoorBlocks.Mire(spec, properties);
             case "wet_peat": return new MoorBlocks.WetPeat(spec, properties);
             case "moor": return new MoorBlocks.Moor(spec, properties);
+            case "blossom","meat_wall": return FleshWalls.wall(spec,properties,PROPERTIES.get(spec.id()));
+            case "temp_meat","temp_vore": return new FleshWalls.Hole(spec,properties);
+            case "swallowing_flesh": return new FleshWalls.Flesh(spec,properties);
             case "wax": return new LegacyBlocks.Wax(spec, properties);
             case "honeycomb": return new Comb(spec, properties);
             case "chocolate": return new Meltable(spec, properties);
