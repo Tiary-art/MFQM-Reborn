@@ -6,6 +6,8 @@ import java.util.ArrayDeque;
 import java.util.HashSet;
 import net.minecraft.core.BlockPos;
 import net.minecraft.world.entity.Entity;
+import net.minecraft.world.effect.MobEffectInstance;
+import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.level.BlockGetter;
 import net.minecraft.world.level.Level;
@@ -96,6 +98,81 @@ public final class LegacyBlocks {
     }
     /** Finite air-only gas. No damage or equipment logic. */
     public static final class Gas extends Block {
+        // One exposure per touched block per server tick, including feet-only contacts.
+        private static final java.util.Map<Entity,Contacts> contacts = new java.util.WeakHashMap<>();
+        private static final class Contacts {
+            long tick;
+            final HashSet<Long> cells = new HashSet<>();
+        }
+        static boolean first(Entity e,Level level,BlockPos pos) {
+            Contacts c=contacts.computeIfAbsent(e,key->new Contacts());
+            if(c.tick!=level.getGameTime()) {
+                c.tick=level.getGameTime();
+                c.cells.clear();
+            }
+            return c.cells.add(pos.asLong());
+        }
+
+        static boolean protectedHead(LivingEntity target) {
+            if(!(target instanceof net.minecraft.world.entity.player.Player player)) return false;
+            var head=player.getItemBySlot(net.minecraft.world.entity.EquipmentSlot.HEAD);
+            if(head.isEmpty()) return false;
+            if(net.minecraft.world.item.enchantment.EnchantmentHelper.getRespiration(player)>0) return true;
+            String key=head.getItem().getDescriptionId();
+            String lower=key.toLowerCase(java.util.Locale.ROOT);
+            return lower.contains("gas") || lower.contains("oxygen") || lower.contains("poison")
+                    || key.contains("Hazmat") || key.contains("Nano") || key.contains("Quantum");
+        }
+
+        @Override public void entityInside(BlockState s,Level level,BlockPos pos,Entity e) {
+            if(!level.isClientSide && e instanceof LivingEntity living && first(e,level,pos))
+                expose(living,s.getValue(STRENGTH),level.getGameTime(),level.random);
+        }
+
+        private static void weaken(LivingEntity e,int amp) {
+            e.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN,200,amp));
+            e.addEffect(new MobEffectInstance(MobEffects.DIG_SLOWDOWN,200,amp));
+            e.addEffect(new MobEffectInstance(MobEffects.WEAKNESS,200,amp));
+        }
+
+        // BlockGas.func_149670_a, normal world. Separate rolls even at coincident phases.
+        static void expose(LivingEntity e,int n,long time,net.minecraft.util.RandomSource random) {
+            long phase=n*5L;
+            boolean open=!protectedHead(e);
+            if(time%80==phase && random.nextInt(5)==0 && open)
+                e.addEffect(new MobEffectInstance(MobEffects.HUNGER,200,0));
+            if(time%200==phase && random.nextInt(5)==0 && open)
+                e.addEffect(new MobEffectInstance(MobEffects.CONFUSION,200,0));
+            if(time%500==phase && random.nextInt(5)==0 && open) weaken(e,0);
+            if(n>2) {
+                if(time%80==phase && random.nextInt(5)==0 && open) {
+                    e.addEffect(new MobEffectInstance(MobEffects.CONFUSION,200,0));
+                    e.addEffect(new MobEffectInstance(MobEffects.HUNGER,600,1));
+                }
+                if(time%200==phase && random.nextInt(5)==0 && open)
+                    e.addEffect(new MobEffectInstance(MobEffects.POISON,200,0));
+            }
+            if(n>3) {
+                if(time%100==phase && random.nextInt(5)==0 && open) {
+                    weaken(e,1);
+                    e.addEffect(new MobEffectInstance(MobEffects.HUNGER,1200,2));
+                    e.addEffect(new MobEffectInstance(MobEffects.CONFUSION,600,0));
+                }
+                if(time%150==phase && random.nextInt(5)==0 && open)
+                    e.addEffect(new MobEffectInstance(MobEffects.POISON,200,0));
+            }
+            if(n>4) {
+                if(time%150==phase && random.nextInt(5)==0 && open) {
+                    e.addEffect(new MobEffectInstance(MobEffects.POISON,600,0));
+                    weaken(e,2);
+                    e.addEffect(new MobEffectInstance(MobEffects.HUNGER,2400,3));
+                    e.addEffect(new MobEffectInstance(MobEffects.BLINDNESS,100,100));
+                    e.addEffect(new MobEffectInstance(MobEffects.CONFUSION,1200,0));
+                }
+                if(time%500==phase && random.nextInt(5)==0 && open)
+                    e.addEffect(new MobEffectInstance(MobEffects.WITHER,200,0));
+            }
+        }
         static final net.minecraft.world.level.block.state.properties.IntegerProperty STRENGTH =
                 net.minecraft.world.level.block.state.properties.IntegerProperty.create("strength",0,15);
         Gas(BlockBehaviour.Properties p) {

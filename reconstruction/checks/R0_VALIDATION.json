@@ -24,6 +24,6 @@
   "matrix_rows": 3510,
   "unresolved_internal_edges": 3377,
   "unresolved_note": "inherited/virtual dispatch/reference closure unknown; not called dead code",
-  "unmapped_original": 2321,
+  "unmapped_original": 2320,
   "semantic_parity_verified": false
 }
