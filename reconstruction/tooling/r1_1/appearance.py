@@ -40,6 +40,12 @@ def overlay(archive, output):
     for spec in catalog:
         ident = spec["id"]
         row = oracle["MFQM:" + spec["legacy_id"] + "#0"]
+        if ident == "moor_grass":
+            # Keep the shipped 11-row vanilla grass UVs for both item and world.
+            for kind in ("block", "item"):
+                path = f"assets/mfqm/models/{kind}/moor_grass.json"
+                output[path] = (ROOT / "forge-1.20.1/src/main/resources" / path).read_bytes()
+            continue
         if ident in CUBES:
             model = faces(row)
             if ident == "gas":
@@ -49,8 +55,8 @@ def overlay(archive, output):
         if not row["inventory_3d"]:
             tex = bind(row["icon"])
             put("item/" + ident, {"parent": "minecraft:item/generated", "textures": {"layer0": tex}})
-            if ident in {"moor_grass", "tendrils"}:
-                parent = "tinted_cross" if ident == "moor_grass" else "cross"
+            if ident == "tendrils":
+                parent = "cross"
                 put("block/" + ident, {"parent": "minecraft:block/" + parent, "textures": {"cross": tex}, "render_type": "minecraft:cutout"})
             if ident in {"leaves_pile"}:
                 put("block/" + ident, {"parent": "minecraft:block/lily_pad", "textures": {"texture": tex, "particle": tex}, "render_type": "minecraft:cutout"})
