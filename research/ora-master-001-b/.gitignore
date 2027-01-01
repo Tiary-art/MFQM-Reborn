@@ -1,0 +1,7 @@
+private/
+__pycache__/
+*.sqlite*
+*.jar
+*.zip
+*.png
+*.class

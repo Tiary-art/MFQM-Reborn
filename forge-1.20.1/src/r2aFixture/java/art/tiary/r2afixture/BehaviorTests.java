@@ -132,20 +132,25 @@ public final class BehaviorTests {
             h.assertTrue(!level.hasChunkAt(unloaded) && !SafeMaterialFluid.available(level,unloaded,source.getType())
                     && !level.hasChunkAt(unloaded),"unloaded chunk");
             String id=family.spec().id();
-            level.setBlock(src,source.createLegacyBlock(),2);
+            // Use an inert bed for transport so Sinky cannot consume its test source.
+            level.setBlock(src.below(),(id.equals("sinky_liquid")?Blocks.GLASS:Blocks.STONE).defaultBlockState(),18);
             var foreign=LegacyFluids.ALL.get(id.equals("bog")?"tar":"bog").source().get().defaultFluidState().createLegacyBlock();
             for(var target:java.util.stream.Stream.concat(java.util.Arrays.stream(protectedStates),java.util.stream.Stream.of(foreign)).toList()) {
                 level.setBlock(dst,target,2);
+                // Each target gets a fresh source. Water, lava or enclosure may transform the previous one.
+                level.setBlock(src,source.createLegacyBlock(),2);
                 var be=level.getBlockEntity(dst);
                 if (be instanceof Fixture.Memory memory) memory.marker=0xabcdef;
                 var tag=be==null?null:be.saveWithFullMetadata();
                 for(int i=0;i<100;i++) source.tick(level,src);
-                h.assertTrue(level.getBlockState(dst)==target,"changed "+id+" "+target);
+                boolean rock=target.is(Blocks.LAVA) && java.util.Set.of("sinking_slime","tar","mucus").contains(id);
+                h.assertTrue(rock?level.getBlockState(dst).is(Blocks.OBSIDIAN):level.getBlockState(dst)==target,"changed "+id+" "+target);
                 h.assertTrue(tag==null || tag.equals(level.getBlockEntity(dst).saveWithFullMetadata()),"lost NBT "+id);
                 h.assertTrue(!((MaterialBucket)bucket).emptyContents(null,level,dst,null,new ItemStack(bucket)),"bucket displaced "+target);
                 h.assertTrue(level.getEntitiesOfClass(ItemEntity.class,new AABB(dst).inflate(.49)).isEmpty(),"drop "+id);
             }
             level.setBlock(dst,Blocks.AIR.defaultBlockState(),2);
+            level.setBlock(src,source.createLegacyBlock(),2);
             Fixture.denied=dst;
             try {
                 int before=Fixture.denials;

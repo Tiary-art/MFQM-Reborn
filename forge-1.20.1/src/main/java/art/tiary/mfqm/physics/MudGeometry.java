@@ -27,12 +27,16 @@ public final class MudGeometry {
 
     public static boolean safeEdge(Grid grid) {
         if (liquidAbove(grid)) return false;
-        for (var axis : AXES) if (grid.cell(axis[0], 0, axis[1]) == Cell.OPEN) return true;
+        for (var axis : AXES) {
+            // 1.7.10 MaterialLiquid.isSolid() is false. Only overhead liquid disables safety.
+            var neighbor = grid.cell(axis[0], 0, axis[1]);
+            if (neighbor == Cell.OPEN || neighbor == Cell.LIQUID) return true;
+        }
         return false;
     }
 
     public static int effectiveDepth(Grid grid, int stateDepth) {
-        int depth = Math.max(Math.max(0, Math.min(3, stateDepth)), poolDepth(grid));
+        int depth = stateDepth >= 3 ? 3 : Math.max(stateDepth, poolDepth(grid));
         return depth > 0 && safeEdge(grid) ? 0 : depth;
     }
 

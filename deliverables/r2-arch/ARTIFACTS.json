@@ -1,0 +1,98 @@
+{
+  "source_commit": "bdfe1506cc8a744229b52b12264646ab1b5753c9",
+  "minecraft": "1.20.1",
+  "forge": "47.2.0",
+  "java": 17,
+  "artifacts": {
+    "mfqm-reborn-r2-arch-public.jar": {
+      "sha256": "41156be1b2152563b9c93471c178bfbdaa15a756cbaf8344f137e1c13bf22484",
+      "bytes": 457905
+    },
+    "mfqm-r2-arch-test-only.jar": {
+      "sha256": "8bda641dad343b2d9e08bf15b6f3c148cdf27234d854442f4bd08da2a06e9f6f",
+      "bytes": 108080
+    },
+    "stages/mfqm-P1.jar": {
+      "sha256": "07cb8c493e961d0ed29ebfdbfc01cdf8d57fff702952cc0dd58449afb143ae85",
+      "bytes": 435564
+    },
+    "stages/mfqm-P2.jar": {
+      "sha256": "1f67182186649281738e9ff2fe96903ebb017a4da610fa0833db66d06a0f345a",
+      "bytes": 438318
+    },
+    "stages/mfqm-P3.jar": {
+      "sha256": "c404078dfb18056cdcd478bef8adfdda41e312660391798a890ac475bd859440",
+      "bytes": 439319
+    },
+    "stages/mfqm-P4.jar": {
+      "sha256": "1376a710ac1028876a1eb2c51cdff086e081c81625119413f8d1ccc26887aa2e",
+      "bytes": 455242
+    },
+    "stages/mfqm-P5.jar": {
+      "sha256": "41156be1b2152563b9c93471c178bfbdaa15a756cbaf8344f137e1c13bf22484",
+      "bytes": 457905
+    }
+  },
+  "stages": {
+    "baseline": {
+      "source": "28b1f1bd02f77b3acc2ae43417b03b3604cf22dd",
+      "game_tests": 54,
+      "attacks_on_media": 196,
+      "world_seed": -6866749216473046592
+    },
+    "P1": {
+      "source": "00c494b1477da9f0615a4fd217c8a838fba59841",
+      "game_tests": 54,
+      "attacks_on_media": 196,
+      "world_seed": 756401128006861198,
+      "path": "stages/mfqm-P1.jar",
+      "sha256": "07cb8c493e961d0ed29ebfdbfc01cdf8d57fff702952cc0dd58449afb143ae85"
+    },
+    "P2": {
+      "source": "7227c5d7be26687db5c5ec6377400962f13f8030",
+      "game_tests": 55,
+      "attacks_on_media": 196,
+      "world_seed": 2156084037215328767,
+      "path": "stages/mfqm-P2.jar",
+      "sha256": "1f67182186649281738e9ff2fe96903ebb017a4da610fa0833db66d06a0f345a"
+    },
+    "P3": {
+      "source": "64a9f24f83a86d91b463b280be6151dc2481d282",
+      "game_tests": 56,
+      "attacks_on_media": 196,
+      "world_seed": 1570953424513277831,
+      "path": "stages/mfqm-P3.jar",
+      "sha256": "c404078dfb18056cdcd478bef8adfdda41e312660391798a890ac475bd859440"
+    },
+    "P4": {
+      "source": "1f5921b1542e4a3a9be3a4fb80544084524ae05d",
+      "game_tests": 58,
+      "attacks_on_media": 204,
+      "world_seed": -5989398760004403826,
+      "path": "stages/mfqm-P4.jar",
+      "sha256": "1376a710ac1028876a1eb2c51cdff086e081c81625119413f8d1ccc26887aa2e"
+    },
+    "P5": {
+      "source": "bdfe1506cc8a744229b52b12264646ab1b5753c9",
+      "game_tests": 58,
+      "attacks_on_media": 204,
+      "world_seed": -6866749216473046592,
+      "path": "stages/mfqm-P5.jar",
+      "sha256": "41156be1b2152563b9c93471c178bfbdaa15a756cbaf8344f137e1c13bf22484"
+    }
+  },
+  "private_local": {
+    "sha256": "1c8154c3e05527ddd2b083b458accb515f2489dfcb59fe95249de387cbc977a6",
+    "same_class_files": 157,
+    "verified_entries": 377
+  },
+  "unit_tests": {
+    "tests": 53,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "registry_snapshot_equal": true,
+  "creative_stacks": 153,
+  "fixture_source": "373798a6f367c6d828edc47b666dfdc23468d358"
+}

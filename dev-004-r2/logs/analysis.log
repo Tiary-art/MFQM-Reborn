@@ -1,0 +1,13 @@
+public 120 drawn 120 popped 120 cancelled 0 peak 11 max Y error 2.384185791015625e-07
+ranges [(0.003567662570916341, 0.9825753184155301), (0.003022446501829923, 0.9944615422819193), (156.0, 156.0), (0.5719328, 355.20953), (0.7518755, 2.4904566)] Counter({'Block{mfqm:quicksand}[filled=false]': 120})
+private 24 drawn 24 popped 24 cancelled 0 peak 9 max Y error 2.384185791015625e-07
+ranges [(0.06273625086759738, 0.9952618151051352), (0.008154383341891003, 0.9600644449119168), (156.0, 156.0), (22.483906, 349.78006), (0.78932106, 2.4102707)] Counter({'Block{mfqm:quicksand}[filled=false]': 24})
+matrix 11 drawn 11 popped 8 cancelled 3 peak 4 max Y error 2.2554397105523094e-07
+ranges [(0.0049880723404119864, 0.8902380727124077), (0.06950264991071031, 0.9149096804869766), (149.999, 150.88788889551162), (39.05764, 358.5798), (0.903458, 2.4607472)] Counter({'Block{mfqm:bog}[level=0]': 7, 'Block{mfqm:bog}[level=7]': 3, 'Block{mfqm:soft_quicksand}[filled=false]': 1})
+steps 4104
+C medium 266 Counter({('false', 'false', 'STANDING'): 266})
+C water 45 Counter({('false', 'false', 'STANDING'): 35, ('true', 'true', 'SWIMMING'): 9, ('true', 'false', 'STANDING'): 1})
+C exit 19 Counter({('true', 'false', 'STANDING'): 19})
+S medium 270 Counter({('false', 'false', 'STANDING'): 270})
+S water 44 Counter({('false', 'false', 'STANDING'): 34, ('true', 'true', 'SWIMMING'): 9, ('true', 'false', 'STANDING'): 1})
+S exit 18 Counter({('true', 'false', 'STANDING'): 17, ('false', 'false', 'STANDING'): 1})

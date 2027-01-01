@@ -1,0 +1,586 @@
+[08:40:09] [main/INFO] [LaunchWrapper]: Loading tweak class name cpw.mods.fml.common.launcher.FMLTweaker
+[08:40:09] [main/INFO] [LaunchWrapper]: Using primary tweak class name cpw.mods.fml.common.launcher.FMLTweaker
+[08:40:09] [main/INFO] [LaunchWrapper]: Calling tweak class cpw.mods.fml.common.launcher.FMLTweaker
+[08:40:09] [main/INFO] [FML]: Forge Mod Loader version 7.99.40.1614 for Minecraft 1.7.10 loading
+[08:40:09] [main/INFO] [FML]: Java is OpenJDK 64-Bit Server VM, version 1.8.0_514, running on Linux:amd64:6.18.64, installed at /workspace/tools/jdk8u514-b01-jre
+[08:40:09] [main/INFO] [LaunchWrapper]: Loading tweak class name cpw.mods.fml.common.launcher.FMLInjectionAndSortingTweaker
+[08:40:09] [main/INFO] [LaunchWrapper]: Loading tweak class name cpw.mods.fml.common.launcher.FMLDeobfTweaker
+[08:40:09] [main/INFO] [LaunchWrapper]: Calling tweak class cpw.mods.fml.common.launcher.FMLInjectionAndSortingTweaker
+[08:40:09] [main/INFO] [LaunchWrapper]: Calling tweak class cpw.mods.fml.common.launcher.FMLInjectionAndSortingTweaker
+[08:40:09] [main/INFO] [LaunchWrapper]: Calling tweak class cpw.mods.fml.relauncher.CoreModManager$FMLPluginWrapper
+[08:40:12] [main/INFO] [FML]: Found valid fingerprint for Minecraft. Certificate fingerprint cd99959656f753dc28d863b46769f7f8fbaefcfc
+[08:40:12] [main/ERROR] [FML]: FML appears to be missing any signature data. This is not a good thing
+[08:40:12] [main/INFO] [LaunchWrapper]: Calling tweak class cpw.mods.fml.relauncher.CoreModManager$FMLPluginWrapper
+[08:40:12] [main/INFO] [LaunchWrapper]: Calling tweak class cpw.mods.fml.common.launcher.FMLDeobfTweaker
+[08:40:12] [main/INFO] [LaunchWrapper]: Loading tweak class name cpw.mods.fml.common.launcher.TerminalTweaker
+[08:40:12] [main/INFO] [LaunchWrapper]: Calling tweak class cpw.mods.fml.common.launcher.TerminalTweaker
+[08:40:12] [main/INFO] [LaunchWrapper]: Launching wrapped minecraft {net.minecraft.client.main.Main}
+[08:40:13] [main/INFO]: Setting user: OraLab
+[08:40:16] [Client thread/INFO]: LWJGL Version: 2.9.1
+Failed to create /home/agent/.cache/mesa_shader_cache for shader cache (Read-only file system)---disabling.
+Failed to create /home/agent/.cache/mesa_shader_cache_db for shader cache (Read-only file system)---disabling.
+[08:40:16] [Client thread/INFO] [STDOUT]: [tv.twitch.StandardCoreAPI:<init>:16]: If on Windows, make sure to provide all of the necessary dll's as specified in the twitchsdk README. Also, make sure to set the PATH environment variable to point to the directory containing the dll's.
+[08:40:16] [Client thread/ERROR]: Couldn't initialize twitch stream
+[08:40:17] [Client thread/INFO] [FML]: Could not load splash.properties, will create a default one
+[08:40:17] [Client thread/ERROR] [FML]: Could not save the splash.properties file
+java.io.FileNotFoundException: /tmp/ora-xzjinx16/config/splash.properties (No such file or directory)
+	at java.io.FileOutputStream.open0(Native Method) ~[?:1.8.0_514]
+	at java.io.FileOutputStream.open(FileOutputStream.java:270) ~[?:1.8.0_514]
+	at java.io.FileOutputStream.<init>(FileOutputStream.java:213) ~[?:1.8.0_514]
+	at java.io.FileOutputStream.<init>(FileOutputStream.java:162) ~[?:1.8.0_514]
+	at java.io.FileWriter.<init>(FileWriter.java:90) ~[?:1.8.0_514]
+	at cpw.mods.fml.client.SplashProgress.start(SplashProgress.java:151) [SplashProgress.class:?]
+	at cpw.mods.fml.client.FMLClientHandler.beginMinecraftLoading(FMLClientHandler.java:193) [FMLClientHandler.class:?]
+	at net.minecraft.client.Minecraft.func_71384_a(Minecraft.java:480) [bao.class:?]
+	at net.minecraft.client.Minecraft.func_99999_d(Minecraft.java:878) [bao.class:?]
+	at net.minecraft.client.main.Main.main(SourceFile:148) [Main.class:?]
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:1.8.0_514]
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62) ~[?:1.8.0_514]
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[?:1.8.0_514]
+	at java.lang.reflect.Method.invoke(Method.java:498) ~[?:1.8.0_514]
+	at net.minecraft.launchwrapper.Launch.launch(Launch.java:135) [launchwrapper-1.12.jar:?]
+	at net.minecraft.launchwrapper.Launch.main(Launch.java:28) [launchwrapper-1.12.jar:?]
+[08:40:17] [Client thread/INFO] [STDOUT]: [cpw.mods.fml.client.SplashProgress:start:188]: ---- Minecraft Crash Report ----
+// Ouch. That hurt :(
+
+Time: 12/9/26 8:40 AM
+Description: Loading screen debug info
+
+This is just a prompt for computer specs to be printed. THIS IS NOT A ERROR
+
+
+A detailed walkthrough of the error, its code path and all known details is as follows:
+---------------------------------------------------------------------------------------
+
+-- System Details --
+Details:
+	Minecraft Version: 1.7.10
+	Operating System: Linux (amd64) version 6.18.64
+	Java Version: 1.8.0_514, Temurin
+	Java VM Version: OpenJDK 64-Bit Server VM (mixed mode), Temurin
+	Memory: 119872920 bytes (114 MB) / 337641472 bytes (322 MB) up to 716177408 bytes (683 MB)
+	JVM Flags: 2 total; -Xmx768m -XX:ActiveProcessorCount=2
+	AABB Pool Size: 0 (0 bytes; 0 MB) allocated, 0 (0 bytes; 0 MB) used
+	IntCache: cache: 0, tcache: 0, allocated: 0, tallocated: 0
+	FML: 
+	GL info: ' Vendor: 'Mesa' Version: '4.5 (Compatibility Profile) Mesa 25.0.7-2+deb13u1' Renderer: 'llvmpipe (LLVM 19.1.7, 256 bits)'
+[08:40:17] [Client thread/INFO] [MinecraftForge]: Attempting early MinecraftForge initialization
+[08:40:17] [Client thread/INFO] [FML]: MinecraftForge v10.13.4.1614 Initialized
+[08:40:17] [Client thread/INFO] [FML]: Replaced 183 ore recipies
+[08:40:17] [Client thread/INFO] [MinecraftForge]: Completed early MinecraftForge initialization
+[08:40:17] [Client thread/INFO] [FML]: Config directory created successfully
+[08:40:18] [Client thread/INFO] [FML]: Found 0 mods from the command line. Injecting into mod discoverer
+[08:40:18] [Client thread/INFO] [FML]: Searching /tmp/ora-xzjinx16/mods for mods
+[08:40:25] [Client thread/INFO] [FML]: Forge Mod Loader has identified 5 mods to load
+[08:40:25] [Client thread/INFO] [FML]: Attempting connection with missing mods [mcp, FML, Forge, MFQM, oralab] at CLIENT
+[08:40:25] [Client thread/INFO] [FML]: Attempting connection with missing mods [mcp, FML, Forge, MFQM, oralab] at SERVER
+[08:40:26] [Client thread/INFO]: Reloading ResourceManager: Default, FMLFileResourcePack:Forge Mod Loader, FMLFileResourcePack:Minecraft Forge, FMLFileResourcePack:More Fun Quicksand Mod, FMLFileResourcePack:ORA original observation lab
+[08:40:26] [Client thread/INFO] [FML]: Processing ObjectHolder annotations
+[08:40:26] [Client thread/INFO] [FML]: Found 341 ObjectHolder annotations
+[08:40:26] [Client thread/INFO] [FML]: Identifying ItemStackHolder annotations
+[08:40:26] [Client thread/INFO] [FML]: Found 0 ItemStackHolder annotations
+[08:40:26] [Client thread/INFO] [FML]: Configured a dormant chunk cache size of 0
+[08:40:26] [Client thread/INFO] [STDOUT]: [MoreFunQuicksandMod.main.MFQM:preInit:903]: (MFQM)BiomesOPlenty not found
+[08:40:27] [Client thread/INFO] [FML]: Applying holder lookups
+[08:40:27] [Client thread/INFO] [FML]: Holder lookups applied
+[08:40:27] [Client thread/INFO] [FML]: Injecting itemstacks
+[08:40:27] [Client thread/INFO] [FML]: Itemstack injection complete
+[08:40:27] [Sound Library Loader/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]: 
+[08:40:27] [Sound Library Loader/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]: Starting up SoundSystem...
+[08:40:28] [Thread-6/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]: Initializing LWJGL OpenAL
+[08:40:28] [Thread-6/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]:     (The LWJGL binding of OpenAL.  For more information, see http://www.lwjgl.org)
+Failed to create secure directory (/home/agent/.config/pulse): Read-only file system
+ALSA lib confmisc.c:855:(parse_card) cannot find card '0'
+ALSA lib conf.c:5205:(_snd_config_evaluate) function snd_func_card_inum returned error: No such file or directory
+ALSA lib confmisc.c:422:(snd_func_concat) error evaluating strings
+ALSA lib conf.c:5205:(_snd_config_evaluate) function snd_func_concat returned error: No such file or directory
+ALSA lib confmisc.c:1342:(snd_func_refer) error evaluating name
+ALSA lib conf.c:5205:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+ALSA lib conf.c:5728:(snd_config_expand) Evaluate error: No such file or directory
+ALSA lib pcm.c:2722:(snd_pcm_open_noupdate) Unknown PCM default
+AL lib: (EE) alsa_open_playback: Could not open playback device 'default': No such file or directory
+[08:40:28] [Thread-6/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:errorMessage:131]: Error in class 'LibraryLWJGLOpenAL'
+[08:40:28] [Thread-6/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:errorMessage:132]:     Unable to initialize OpenAL.  Probable cause: OpenAL not supported.
+[08:40:28] [Thread-6/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:importantMessage:90]:     ERROR MESSAGE:
+[08:40:28] [Thread-6/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]:         Could not locate OpenAL library.
+[08:40:28] [Thread-6/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:importantMessage:90]:     STACK TRACE:
+[08:40:28] [Thread-6/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]:         org.lwjgl.openal.AL.create(AL.java:151)
+[08:40:28] [Thread-6/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]:         org.lwjgl.openal.AL.create(AL.java:102)
+[08:40:28] [Thread-6/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]:         org.lwjgl.openal.AL.create(AL.java:201)
+[08:40:28] [Thread-6/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]:         paulscode.sound.libraries.LibraryLWJGLOpenAL.init(LibraryLWJGLOpenAL.java:164)
+[08:40:28] [Thread-6/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]:         paulscode.sound.SoundSystem.CommandNewLibrary(SoundSystem.java:1576)
+[08:40:28] [Thread-6/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]:         paulscode.sound.SoundSystem.CommandQueue(SoundSystem.java:2572)
+[08:40:28] [Thread-6/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]:         paulscode.sound.CommandThread.run(CommandThread.java:121)
+[08:40:28] [Sound Library Loader/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:importantMessage:90]:     ERROR MESSAGE:
+[08:40:28] [Sound Library Loader/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]:         Could not locate OpenAL library.
+[08:40:28] [Sound Library Loader/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]: 
+[08:40:28] [Sound Library Loader/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]: Starting up SoundSystem...
+[08:40:28] [Thread-8/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]: Switching to No Sound
+[08:40:28] [Thread-8/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]:     (Silent Mode)
+[08:40:28] [Client thread/INFO]: Created: 16x16 textures/blocks-atlas
+[08:40:28] [Client thread/INFO]: Created: 16x16 textures/items-atlas
+[08:40:28] [Client thread/INFO] [FML]: Injecting itemstacks
+[08:40:28] [Client thread/INFO] [FML]: Itemstack injection complete
+[08:40:28] [Client thread/INFO] [STDOUT]: [MoreFunQuicksandMod.main.MFQM:postInit:2186]: (MFQM)Fertilizer not founded
+[08:40:28] [Client thread/INFO] [STDOUT]: [MoreFunQuicksandMod.main.MFQM:postInit:2431]: (MFQM)Customizning water color for swamps...
+[08:40:28] [Client thread/INFO] [STDOUT]: [MoreFunQuicksandMod.main.client.ClientProxy:registerRenderInformation:28]: (MFQM)Init rope render
+[08:40:28] [Client thread/INFO] [STDOUT]: [MoreFunQuicksandMod.main.client.ClientProxy:registerRenderInformation:31]: (MFQM)Init hook render
+[08:40:28] [Client thread/INFO] [STDOUT]: [MoreFunQuicksandMod.main.client.ClientProxy:registerRenderInformation:34]: (MFQM)Init long stick render
+[08:40:28] [Client thread/INFO] [STDOUT]: [MoreFunQuicksandMod.main.client.ClientProxy:registerRenderInformation:37]: (MFQM)Init slime hole render
+[08:40:28] [Client thread/INFO] [STDOUT]: [MoreFunQuicksandMod.main.client.ClientProxy:registerRenderInformation:40]: (MFQM)Init tentacles render
+[08:40:28] [Client thread/INFO] [STDOUT]: [MoreFunQuicksandMod.main.client.ClientProxy:registerRenderInformation:43]: (MFQM)Init mud tentacles render
+[08:40:28] [Client thread/INFO] [STDOUT]: [MoreFunQuicksandMod.main.client.ClientProxy:registerRenderInformation:46]: (MFQM)Init vore slime render
+[08:40:28] [Client thread/INFO] [STDOUT]: [MoreFunQuicksandMod.main.client.ClientProxy:registerRenderInformation:49]: (MFQM)Init muddy blob render
+[08:40:28] [Client thread/INFO] [STDOUT]: [MoreFunQuicksandMod.main.client.ClientProxy:registerRenderInformation:52]: (MFQM)Init tar slime render
+[08:40:28] [Client thread/INFO] [STDOUT]: [MoreFunQuicksandMod.main.client.ClientProxy:registerRenderInformation:55]: (MFQM)Init sandy blob render
+[08:40:29] [Client thread/INFO] [STDOUT]: [MoreFunQuicksandMod.main.client.ClientProxy:registerRenderInformation:58]: (MFQM)Init bee render
+[08:40:29] [Client thread/INFO] [STDOUT]: [MoreFunQuicksandMod.main.client.ClientProxy:registerRenderInformation:61]: (MFQM)Init Larvae render
+[08:40:29] [Client thread/INFO] [STDOUT]: [MoreFunQuicksandMod.main.client.ClientProxy:registerRenderInformation:64]: (MFQM)Init Meat wall render
+[08:40:29] [Client thread/INFO] [STDOUT]: [MoreFunQuicksandMod.main.client.ClientProxy:registerRenderInformation:67]: (MFQM)Init Plant wall render
+[08:40:29] [Client thread/INFO] [STDOUT]: [MoreFunQuicksandMod.main.client.ClientProxy:registerRenderInformation:70]: (MFQM)Init bubble render
+[08:40:29] [Client thread/INFO] [STDOUT]: [MoreFunQuicksandMod.main.client.ClientProxy:registerRenderInformation:73]: (MFQM)Init tar treads render
+[08:40:29] [Client thread/INFO] [STDOUT]: [MoreFunQuicksandMod.main.MFQM:postInit:2500]: (MFQM)Init complete
+[08:40:29] [Sound Library Loader/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]: 
+[08:40:29] [Sound Library Loader/INFO]: Sound engine started
+[08:40:29] [Client thread/INFO] [STDOUT]: [MoreFunQuicksandMod.main.MFQM:Init:1800]: (MFQM)Registered World Generation!
+[08:40:29] [Client thread/INFO] [FML]: Forge Mod Loader has successfully loaded 5 mods
+[08:40:29] [Client thread/INFO]: Reloading ResourceManager: Default, FMLFileResourcePack:Forge Mod Loader, FMLFileResourcePack:Minecraft Forge, FMLFileResourcePack:More Fun Quicksand Mod, FMLFileResourcePack:ORA original observation lab
+[08:40:29] [Client thread/INFO]: Created: 512x512 textures/blocks-atlas
+[08:40:30] [Client thread/INFO]: Created: 512x256 textures/items-atlas
+[08:40:30] [Client thread/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]: 
+[08:40:30] [Client thread/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]: SoundSystem shutting down...
+[08:40:30] [Client thread/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:importantMessage:90]:     Author: Paul Lamb, www.paulscode.com
+[08:40:30] [Client thread/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]: 
+[08:40:30] [Sound Library Loader/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]: 
+[08:40:30] [Sound Library Loader/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]: Starting up SoundSystem...
+[08:40:30] [Thread-10/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]: Initializing LWJGL OpenAL
+[08:40:30] [Thread-10/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]:     (The LWJGL binding of OpenAL.  For more information, see http://www.lwjgl.org)
+Failed to create secure directory (/home/agent/.config/pulse): Read-only file system
+ALSA lib confmisc.c:855:(parse_card) cannot find card '0'
+ALSA lib conf.c:5205:(_snd_config_evaluate) function snd_func_card_inum returned error: No such file or directory
+ALSA lib confmisc.c:422:(snd_func_concat) error evaluating strings
+ALSA lib conf.c:5205:(_snd_config_evaluate) function snd_func_concat returned error: No such file or directory
+ALSA lib confmisc.c:1342:(snd_func_refer) error evaluating name
+ALSA lib conf.c:5205:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+ALSA lib conf.c:5728:(snd_config_expand) Evaluate error: No such file or directory
+ALSA lib pcm.c:2722:(snd_pcm_open_noupdate) Unknown PCM default
+AL lib: (EE) alsa_open_playback: Could not open playback device 'default': No such file or directory
+[08:40:30] [Thread-10/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:errorMessage:131]: Error in class 'LibraryLWJGLOpenAL'
+[08:40:30] [Thread-10/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:errorMessage:132]:     Unable to initialize OpenAL.  Probable cause: OpenAL not supported.
+[08:40:30] [Thread-10/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:importantMessage:90]:     ERROR MESSAGE:
+[08:40:30] [Thread-10/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]:         Could not locate OpenAL library.
+[08:40:30] [Thread-10/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:importantMessage:90]:     STACK TRACE:
+[08:40:30] [Thread-10/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]:         org.lwjgl.openal.AL.create(AL.java:151)
+[08:40:30] [Thread-10/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]:         org.lwjgl.openal.AL.create(AL.java:102)
+[08:40:30] [Thread-10/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]:         org.lwjgl.openal.AL.create(AL.java:201)
+[08:40:30] [Thread-10/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]:         paulscode.sound.libraries.LibraryLWJGLOpenAL.init(LibraryLWJGLOpenAL.java:164)
+[08:40:30] [Thread-10/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]:         paulscode.sound.SoundSystem.CommandNewLibrary(SoundSystem.java:1576)
+[08:40:30] [Thread-10/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]:         paulscode.sound.SoundSystem.CommandQueue(SoundSystem.java:2572)
+[08:40:30] [Thread-10/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]:         paulscode.sound.CommandThread.run(CommandThread.java:121)
+[08:40:30] [Sound Library Loader/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:importantMessage:90]:     ERROR MESSAGE:
+[08:40:30] [Sound Library Loader/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]:         Could not locate OpenAL library.
+[08:40:30] [Sound Library Loader/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]: 
+[08:40:30] [Sound Library Loader/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]: Starting up SoundSystem...
+[08:40:31] [Thread-12/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]: Switching to No Sound
+[08:40:31] [Thread-12/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]:     (Silent Mode)
+[08:40:31] [Sound Library Loader/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]: 
+[08:40:31] [Sound Library Loader/INFO]: Sound engine started
+[08:40:32] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: java.net.ConnectException: Connection refused (Connection refused)
+[08:40:32] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at java.net.PlainSocketImpl.socketConnect(Native Method)
+[08:40:32] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at java.net.AbstractPlainSocketImpl.doConnect(AbstractPlainSocketImpl.java:350)
+[08:40:32] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at java.net.AbstractPlainSocketImpl.connectToAddress(AbstractPlainSocketImpl.java:206)
+[08:40:32] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at java.net.AbstractPlainSocketImpl.connect(AbstractPlainSocketImpl.java:188)
+[08:40:32] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:405)
+[08:40:32] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at java.net.Socket.connect(Socket.java:607)
+[08:40:32] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at java.net.Socket.connect(Socket.java:556)
+[08:40:32] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at sun.net.NetworkClient.doConnect(NetworkClient.java:180)
+[08:40:32] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at sun.net.www.http.HttpClient.openServer(HttpClient.java:473)
+[08:40:32] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at sun.net.www.http.HttpClient.openServer(HttpClient.java:568)
+[08:40:32] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at sun.net.www.http.HttpClient.<init>(HttpClient.java:254)
+[08:40:32] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at sun.net.www.http.HttpClient.New(HttpClient.java:349)
+[08:40:32] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at sun.net.www.http.HttpClient.New(HttpClient.java:367)
+[08:40:32] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(HttpURLConnection.java:1248)
+[08:40:32] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1182)
+[08:40:32] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at sun.net.www.protocol.http.HttpURLConnection$6.run(HttpURLConnection.java:1066)
+[08:40:32] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at sun.net.www.protocol.http.HttpURLConnection$6.run(HttpURLConnection.java:1064)
+[08:40:32] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at java.security.AccessController.doPrivileged(Native Method)
+[08:40:32] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at java.security.AccessController.doPrivilegedWithCombiner(AccessController.java:784)
+[08:40:32] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1063)
+[08:40:32] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:1010)
+[08:40:32] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at sun.net.www.protocol.http.HttpURLConnection.getInputStream0(HttpURLConnection.java:1591)
+[08:40:32] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at sun.net.www.protocol.http.HttpURLConnection.access$200(HttpURLConnection.java:94)
+[08:40:32] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at sun.net.www.protocol.http.HttpURLConnection$9.run(HttpURLConnection.java:1512)
+[08:40:32] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at sun.net.www.protocol.http.HttpURLConnection$9.run(HttpURLConnection.java:1510)
+[08:40:32] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at java.security.AccessController.doPrivileged(Native Method)
+[08:40:32] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at java.security.AccessController.doPrivilegedWithCombiner(AccessController.java:784)
+[08:40:32] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at sun.net.www.protocol.http.HttpURLConnection.getInputStream(HttpURLConnection.java:1509)
+[08:40:32] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at java.net.URL.openStream(URL.java:1093)
+[08:40:32] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at net.minecraftforge.common.ForgeVersion$1.run(ForgeVersion.java:90)
+[08:40:35] [Server thread/INFO]: Starting integrated minecraft server version 1.7.10
+[08:40:35] [Server thread/INFO]: Generating keypair
+[08:40:35] [Server thread/ERROR] [fml.ModTracker]: This world was saved with mod mfqmworldaudit which appears to be missing, things may not work well
+[08:40:35] [Server thread/INFO] [FML]: Injecting existing block and item data into this server instance
+[08:40:36] [Server thread/INFO] [FML]: Applying holder lookups
+[08:40:36] [Server thread/INFO] [FML]: Holder lookups applied
+[08:40:36] [Server thread/INFO] [FML]: Loading dimension 0 (ora-lab) (net.minecraft.server.integrated.IntegratedServer@4200aa41)
+[08:40:36] [Server thread/INFO] [FML]: Loading dimension 1 (ora-lab) (net.minecraft.server.integrated.IntegratedServer@4200aa41)
+[08:40:36] [Server thread/INFO] [FML]: Loading dimension -1 (ora-lab) (net.minecraft.server.integrated.IntegratedServer@4200aa41)
+[08:40:36] [Server thread/INFO]: Preparing start region for level 0
+[08:40:36] [Server thread/INFO]: Changing view distance to 4, from 10
+[08:40:38] [Netty Client IO #0/INFO] [FML]: Server protocol version 2
+[08:40:38] [Netty IO #1/INFO] [FML]: Client protocol version 2
+[08:40:38] [Netty IO #1/INFO] [FML]: Client attempting to join with 5 mods : MFQM@1.1.1,oralab@1,FML@7.10.99.99,Forge@10.13.4.1614,mcp@9.05
+[08:40:38] [Netty IO #1/INFO] [FML]: Attempting connection with missing mods [] at CLIENT
+[08:40:38] [Netty Client IO #0/INFO] [FML]: Attempting connection with missing mods [] at SERVER
+[08:40:38] [Server thread/INFO] [FML]: [Server thread] Server side modded connection established
+[08:40:38] [Client thread/INFO] [FML]: [Client thread] Client side modded connection established
+[08:40:38] [Server thread/INFO]: OraLab[local:E:b93a215e] logged in with entity id 15 at (1070.5, 4.0, 756.5)
+[08:40:38] [Server thread/INFO]: OraLab joined the game
+[08:40:38] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:79]: ORA_WORLD	42	false	1077	750
+[08:40:38] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:start:59]: ORA_BOX	Mud	func_149668_a	MoreFunQuicksandMod.main.blocks.BlockMud	1069.0,160.0,750.0,1070.0,160.6999969482422,751.0
+[08:40:38] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:start:59]: ORA_BOX	Mud	func_149633_g	net.minecraft.block.Block	1069.0,160.0,750.0,1070.0,161.0,751.0
+[08:40:38] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	1	Mud	2	1069	160	750	MFQM:Mud	2	1069.5	161.01	750.5	0.0	0.0	0.0	false	false
+[08:40:38] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:start:59]: ORA_BOX	SoftQuicksand	func_149668_a	MoreFunQuicksandMod.main.blocks.BlockSoftQuicksand	EMPTY
+[08:40:38] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:start:59]: ORA_BOX	SoftQuicksand	func_149633_g	net.minecraft.block.Block	1073.0,160.0,750.0,1074.0,160.85000002384186,751.0
+[08:40:38] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	1	SoftQuicksand	0	1073	160	750	MFQM:SoftQuicksand	0	1073.5	161.01	750.5	0.0	0.0	0.0	false	false
+[08:40:38] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:start:59]: ORA_BOX	Bog	func_149668_a	net.minecraftforge.fluids.BlockFluidBase	EMPTY
+[08:40:38] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:start:59]: ORA_BOX	Bog	func_149633_g	net.minecraft.block.Block	1077.0,160.0,750.0,1078.0,161.0,751.0
+[08:40:38] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	1	Bog	0	1077	160	750	MFQM:Bog	0	1077.5	161.01	750.5	0.0	0.0	0.0	false	false
+[08:40:38] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:start:59]: ORA_BOX	Morass	func_149668_a	MoreFunQuicksandMod.main.blocks.BlockMorass	1081.0,160.0,750.0,1082.0,160.51,751.0
+[08:40:38] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:start:59]: ORA_BOX	Morass	func_149633_g	net.minecraft.block.Block	1081.0,160.0,750.0,1082.0,161.0,751.0
+[08:40:38] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	1	Morass	7	1081	160	750	MFQM:Morass	7	1081.5	161.01	750.5	0.0	0.0	0.0	false	false
+[08:40:38] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:start:59]: ORA_BOX	Moor	func_149668_a	MoreFunQuicksandMod.main.blocks.BlockMoor	EMPTY
+[08:40:38] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:start:59]: ORA_BOX	Moor	func_149633_g	net.minecraft.block.Block	1085.0,160.0,750.0,1086.0,161.0,751.0
+[08:40:38] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	1	Moor	0	1085	160	750	MFQM:Moor	0	1085.5	161.01	750.5	0.0	0.0	0.0	false	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	2	Mud	2	1069	160	750	MFQM:Mud	2	1069.5	161.01	750.5	0.0	-0.0784000015258789	0.0	false	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	2	SoftQuicksand	0	1073	160	750	MFQM:SoftQuicksand	0	1073.5	161.01	750.5	0.0	-0.0784000015258789	0.0	false	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	2	Bog	0	1077	160	750	MFQM:Bog	0	1077.5	161.01	750.5	0.0	-0.0784000015258789	0.0	false	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	2	Morass	7	1081	160	750	MFQM:Morass	7	1081.5	161.01	750.5	0.0	-0.0784000015258789	0.0	false	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	2	Moor	0	1085	160	750	MFQM:Moor	0	1085.5	161.01	750.5	0.0	-0.0784000015258789	0.0	false	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	3	Mud	2	1069	160	750	MFQM:Mud	2	1069.5	160.9315999984741	750.5	0.0	-0.1552320045166016	0.0	false	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	3	SoftQuicksand	0	1073	160	750	MFQM:SoftQuicksand	0	1073.5	160.9315999984741	750.5	0.0	-0.0063700001239776665	0.0	true	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	3	Bog	0	1077	160	750	MFQM:Bog	0	1077.5	160.9315999984741	750.5	0.0	-0.0784000015258789	0.0	false	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	3	Morass	7	1081	160	750	MFQM:Morass	9	1081.5	160.9315999984741	750.5	0.0	-0.010596250206232087	0.0	true	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	3	Moor	0	1085	160	750	MFQM:Moor	0	1085.5	160.9315999984741	750.5	0.0	-0.1552320045166016	0.0	false	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	4	Mud	2	1069	160	750	MFQM:Mud	2	1069.5	160.7763679939575	750.5	0.0	-0.230527368912964	0.0	false	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	4	SoftQuicksand	0	1073	160	750	MFQM:SoftQuicksand	0	1073.5	160.92522999835012	750.5	0.0	-0.0063700001239776665	0.0	true	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	4	Bog	0	1077	160	750	MFQM:Bog	0	1077.5	160.8531999969482	750.5	0.0	-0.0784000015258789	0.0	false	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	4	Morass	7	1081	160	750	MFQM:Morass	9	1081.5	160.92100374826788	750.5	0.0	-0.010596250206232087	0.0	true	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	4	Moor	0	1085	160	750	MFQM:Moor	0	1085.5	160.9238383981326	750.5	0.0	-0.0784000015258789	0.0	false	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	5	Mud	2	1069	160	750	MFQM:Mud	2	1069.5	160.6999969482422	750.5	0.0	4.900299167638943E-4	0.0	true	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	5	SoftQuicksand	0	1073	160	750	MFQM:SoftQuicksand	0	1073.5	160.91885999822614	750.5	0.0	-0.0063700001239776665	0.0	true	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	5	Bog	0	1077	160	750	MFQM:Bog	0	1077.5	160.7747999954223	750.5	0.0	-0.00787326173652808	0.0	false	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	5	Morass	7	1081	160	750	MFQM:Morass	9	1081.5	160.92047393574967	750.5	0.0	-0.010596250206232087	0.0	true	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	5	Moor	0	1085	160	750	MFQM:Moor	0	1085.5	160.9199183979979	750.5	0.0	-0.0784000015258789	0.0	false	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	6	Mud	2	1069	160	750	MFQM:Mud	2	1069.5	160.6999969482422	750.5	0.0	4.900299167638943E-4	0.0	true	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	6	SoftQuicksand	0	1073	160	750	MFQM:SoftQuicksand	0	1073.5	160.91248999810216	750.5	0.0	-0.0063700001239776665	0.0	true	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	6	Bog	0	1077	160	750	MFQM:Bog	0	1077.5	160.76692673368578	750.5	0.0	-0.006850868979046451	0.0	false	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	6	Morass	7	1081	160	750	MFQM:Morass	9	1081.5	160.91994412323146	750.5	0.0	-0.010596250206232087	0.0	true	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	6	Moor	0	1085	160	750	MFQM:Moor	0	1085.5	160.91599839786318	750.5	0.0	-0.0784000015258789	0.0	false	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	7	Mud	2	1069	160	750	MFQM:Mud	2	1069.5	160.6999969482422	750.5	0.0	4.900299167638943E-4	0.0	true	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	7	SoftQuicksand	0	1073	160	750	MFQM:SoftQuicksand	0	1073.5	160.90611999797818	750.5	0.0	-0.0063700001239776665	0.0	true	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	7	Bog	0	1077	160	750	MFQM:Bog	0	1077.5	160.76007586470672	750.5	0.0	-0.006070747318276968	0.0	true	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	7	Morass	7	1081	160	750	MFQM:Morass	9	1081.5	160.91941431071325	750.5	0.0	-0.010596250206232087	0.0	true	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	7	Moor	0	1085	160	750	MFQM:Moor	0	1085.5	160.91207839772846	750.5	0.0	-0.0784000015258789	0.0	false	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	8	Mud	2	1069	160	750	MFQM:Mud	2	1069.5	160.6999969482422	750.5	0.0	4.900299167638943E-4	0.0	true	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	8	SoftQuicksand	0	1073	160	750	MFQM:SoftQuicksand	0	1073.5	160.8997499978542	750.5	0.0	-0.018375000357627885	0.0	true	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	8	Bog	0	1077	160	750	MFQM:Bog	0	1077.5	160.75400511738843	750.5	0.0	-0.005514810347948017	0.0	false	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	8	Morass	7	1081	160	750	MFQM:Morass	9	1081.5	160.91888449819504	750.5	0.0	-0.010596250206232087	0.0	true	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	8	Moor	0	1085	160	750	MFQM:Moor	0	1085.5	160.90815839759375	750.5	0.0	-0.0784000015258789	0.0	false	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	9	Mud	2	1069	160	750	MFQM:Mud	2	1069.5	160.6999969482422	750.5	0.0	4.900299167638943E-4	0.0	true	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	9	SoftQuicksand	0	1073	160	750	MFQM:SoftQuicksand	0	1073.5	160.88137499749658	750.5	0.0	-0.018375000357627885	0.0	true	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	9	Bog	0	1077	160	750	MFQM:Bog	0	1077.5	160.74849030704047	750.5	0.0	-0.004900000095367436	0.0	false	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	9	Morass	7	1081	160	750	MFQM:Morass	9	1081.5	160.91835468567683	750.5	0.0	-0.010596250206232087	0.0	true	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	9	Moor	0	1085	160	750	MFQM:Moor	0	1085.5	160.90423839745904	750.5	0.0	-0.0784000015258789	0.0	false	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	10	Mud	2	1069	160	750	MFQM:Mud	2	1069.5	160.6999969482422	750.5	0.0	4.900299167638943E-4	0.0	true	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	10	SoftQuicksand	0	1073	160	750	MFQM:SoftQuicksand	0	1073.5	160.86299999713896	750.5	0.0	-0.018375000357627885	0.0	true	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	10	Bog	0	1077	160	750	MFQM:Bog	0	1077.5	160.74849030704047	750.5	0.0	-0.004900000095367436	0.0	false	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	10	Morass	7	1081	160	750	MFQM:Morass	9	1081.5	160.91782487315862	750.5	0.0	-0.010596250206232087	0.0	true	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	10	Moor	0	1085	160	750	MFQM:Moor	0	1085.5	160.90031839732433	750.5	0.0	-0.0784000015258789	0.0	false	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	11	Mud	2	1069	160	750	MFQM:Mud	2	1069.5	160.6999969482422	750.5	0.0	4.900299167638943E-4	0.0	true	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	11	SoftQuicksand	0	1073	160	750	MFQM:SoftQuicksand	0	1073.5	160.84462499678133	750.5	0.0	-0.018375000357627885	0.0	true	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	11	Bog	0	1077	160	750	MFQM:Bog	0	1077.5	160.74849030704047	750.5	0.0	-0.005047000098228456	0.0	true	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	11	Morass	7	1081	160	750	MFQM:Morass	9	1081.5	160.9172950606404	750.5	0.0	-0.010596250206232087	0.0	true	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	11	Moor	0	1085	160	750	MFQM:Morass	1	1085.5	160.8963983971896	750.5	0.0	0.0	0.0	true	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	12	Mud	2	1069	160	750	MFQM:Mud	2	1069.5	160.6999969482422	750.5	0.0	4.900299167638943E-4	0.0	true	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	12	SoftQuicksand	0	1073	160	750	MFQM:SoftQuicksand	0	1073.5	160.8262499964237	750.5	0.0	-0.018375000357627885	0.0	true	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	12	Bog	0	1077	160	750	MFQM:Bog	0	1077.5	160.74344330694225	750.5	0.0	-0.004900000095367436	0.0	true	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	12	Morass	7	1081	160	750	MFQM:Morass	9	1081.5	160.9167652481222	750.5	0.0	-0.010596250206232087	0.0	true	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	12	Moor	0	1085	160	750	MFQM:Morass	1	1085.5	160.8963983971896	750.5	0.0	0.0	0.0	true	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	13	Mud	2	1069	160	750	MFQM:Mud	2	1069.5	160.6999969482422	750.5	0.0	4.900299167638943E-4	0.0	true	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	13	SoftQuicksand	0	1073	160	750	MFQM:SoftQuicksand	0	1073.5	160.8078749960661	750.5	0.0	-0.018375000357627885	0.0	true	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	13	Bog	0	1077	160	750	MFQM:Bog	0	1077.5	160.74344330694225	750.5	0.0	-0.004900000095367436	0.0	false	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	13	Morass	7	1081	160	750	MFQM:Morass	9	1081.5	160.916235435604	750.5	0.0	-0.010596250206232087	0.0	true	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	13	Moor	0	1085	160	750	MFQM:Morass	1	1085.5	160.8963983971896	750.5	0.0	0.0	0.0	true	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	14	Mud	2	1069	160	750	MFQM:Mud	2	1069.5	160.6999969482422	750.5	0.0	4.900299167638943E-4	0.0	true	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	14	SoftQuicksand	0	1073	160	750	MFQM:SoftQuicksand	0	1073.5	160.78949999570847	750.5	0.0	-0.018375000357627885	0.0	true	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	14	Bog	0	1077	160	750	MFQM:Bog	0	1077.5	160.74344330694225	750.5	0.0	-0.005047000098228456	0.0	false	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	14	Morass	7	1081	160	750	MFQM:Morass	9	1081.5	160.91570562308578	750.5	0.0	-0.010596250206232087	0.0	true	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	14	Moor	0	1085	160	750	MFQM:Morass	1	1085.5	160.8963983971896	750.5	0.0	0.0	0.0	true	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	15	Mud	2	1069	160	750	MFQM:Mud	2	1069.5	160.6999969482422	750.5	0.0	4.900299167638943E-4	0.0	true	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	15	SoftQuicksand	0	1073	160	750	MFQM:SoftQuicksand	0	1073.5	160.77112499535085	750.5	0.0	-0.018375000357627885	0.0	true	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	15	Bog	0	1077	160	750	MFQM:Bog	0	1077.5	160.73839630684404	750.5	0.0	-0.004900000095367436	0.0	false	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	15	Morass	7	1081	160	750	MFQM:Morass	9	1081.5	160.91517581056758	750.5	0.0	-0.010596250206232087	0.0	true	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	15	Moor	0	1085	160	750	MFQM:Morass	1	1085.5	160.8963983971896	750.5	0.0	0.0	0.0	true	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	16	Mud	2	1069	160	750	MFQM:Mud	2	1069.5	160.6999969482422	750.5	0.0	4.900299167638943E-4	0.0	true	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	16	SoftQuicksand	0	1073	160	750	MFQM:SoftQuicksand	0	1073.5	160.75274999499322	750.5	0.0	-0.018375000357627885	0.0	true	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	16	Bog	0	1077	160	750	MFQM:Bog	0	1077.5	160.73839630684404	750.5	0.0	-0.004900000095367436	0.0	false	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	16	Morass	7	1081	160	750	MFQM:Morass	9	1081.5	160.91464599804937	750.5	0.0	-0.010596250206232087	0.0	true	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	16	Moor	0	1085	160	750	MFQM:Morass	1	1085.5	160.8963983971896	750.5	0.0	0.0	0.0	true	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	17	Mud	2	1069	160	750	MFQM:Mud	2	1069.5	160.6999969482422	750.5	0.0	4.900299167638943E-4	0.0	true	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	17	SoftQuicksand	0	1073	160	750	MFQM:SoftQuicksand	0	1073.5	160.7343749946356	750.5	0.0	-0.018375000357627885	0.0	true	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	17	Bog	0	1077	160	750	MFQM:Bog	0	1077.5	160.73839630684404	750.5	0.0	-0.005047000098228456	0.0	true	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	17	Morass	7	1081	160	750	MFQM:Morass	9	1081.5	160.91411618553116	750.5	0.0	-0.010596250206232087	0.0	true	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	17	Moor	0	1085	160	750	MFQM:Morass	1	1085.5	160.8963983971896	750.5	0.0	0.0	0.0	true	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	18	Mud	2	1069	160	750	MFQM:Mud	2	1069.5	160.6999969482422	750.5	0.0	4.900299167638943E-4	0.0	true	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	18	SoftQuicksand	0	1073	160	750	MFQM:SoftQuicksand	0	1073.5	160.71599999427798	750.5	0.0	-0.018375000357627885	0.0	true	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	18	Bog	0	1077	160	750	MFQM:Bog	0	1077.5	160.73334930674582	750.5	0.0	-0.004900000095367436	0.0	true	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	18	Morass	7	1081	160	750	MFQM:Morass	9	1081.5	160.91358637301295	750.5	0.0	-0.010596250206232087	0.0	true	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	18	Moor	0	1085	160	750	MFQM:Morass	1	1085.5	160.8963983971896	750.5	0.0	0.0	0.0	true	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	19	Mud	2	1069	160	750	MFQM:Mud	2	1069.5	160.6999969482422	750.5	0.0	4.900299167638943E-4	0.0	true	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	19	SoftQuicksand	0	1073	160	750	MFQM:SoftQuicksand	0	1073.5	160.69762499392036	750.5	0.0	-0.018375000357627885	0.0	true	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	19	Bog	0	1077	160	750	MFQM:Bog	0	1077.5	160.73334930674582	750.5	0.0	-0.004900000095367436	0.0	false	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	19	Morass	7	1081	160	750	MFQM:Morass	9	1081.5	160.91305656049474	750.5	0.0	-0.010596250206232087	0.0	true	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	19	Moor	0	1085	160	750	MFQM:Morass	1	1085.5	160.8963983971896	750.5	0.0	0.0	0.0	true	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	20	Mud	2	1069	160	750	MFQM:Mud	2	1069.5	160.6999969482422	750.5	0.0	4.900299167638943E-4	0.0	true	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	20	SoftQuicksand	0	1073	160	750	MFQM:SoftQuicksand	0	1073.5	160.67924999356273	750.5	0.0	-0.018375000357627885	0.0	true	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	20	Bog	0	1077	160	750	MFQM:Bog	0	1077.5	160.73334930674582	750.5	0.0	-0.005047000098228456	0.0	false	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	20	Morass	7	1081	160	750	MFQM:Morass	9	1081.5	160.91252674797653	750.5	0.0	-0.010596250206232087	0.0	true	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	20	Moor	0	1085	160	750	MFQM:Morass	1	1085.5	160.8963983971896	750.5	0.0	0.0	0.0	true	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	21	Mud	2	1069	160	750	MFQM:Mud	2	1069.5	160.6999969482422	750.5	0.0	4.900299167638943E-4	0.0	true	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	21	SoftQuicksand	0	1073	160	750	MFQM:SoftQuicksand	0	1073.5	160.6608749932051	750.5	0.0	-0.018375000357627885	0.0	true	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	21	Bog	0	1077	160	750	MFQM:Bog	0	1077.5	160.7283023066476	750.5	0.0	-0.004900000095367436	0.0	true	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	21	Morass	7	1081	160	750	MFQM:Morass	9	1081.5	160.91199693545832	750.5	0.0	-0.010596250206232087	0.0	true	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	21	Moor	0	1085	160	750	MFQM:Morass	1	1085.5	160.8963983971896	750.5	0.0	0.0	0.0	true	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	22	Mud	2	1069	160	750	MFQM:Mud	2	1069.5	160.6999969482422	750.5	0.0	4.900299167638943E-4	0.0	true	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	22	SoftQuicksand	0	1073	160	750	MFQM:SoftQuicksand	0	1073.5	160.6424999928475	750.5	0.0	-0.018375000357627885	0.0	true	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	22	Bog	0	1077	160	750	MFQM:Bog	0	1077.5	160.7283023066476	750.5	0.0	-0.004900000095367436	0.0	false	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	22	Morass	7	1081	160	750	MFQM:Morass	9	1081.5	160.9114671229401	750.5	0.0	-0.010596250206232087	0.0	true	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	22	Moor	0	1085	160	750	MFQM:Morass	1	1085.5	160.8963983971896	750.5	0.0	0.0	0.0	true	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	23	Mud	2	1069	160	750	MFQM:Mud	2	1069.5	160.6999969482422	750.5	0.0	4.900299167638943E-4	0.0	true	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	23	SoftQuicksand	0	1073	160	750	MFQM:SoftQuicksand	0	1073.5	160.62412499248987	750.5	0.0	-0.018375000357627885	0.0	true	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	23	Bog	0	1077	160	750	MFQM:Bog	0	1077.5	160.7283023066476	750.5	0.0	-0.005047000098228456	0.0	false	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	23	Morass	7	1081	160	750	MFQM:Morass	9	1081.5	160.9109373104219	750.5	0.0	-0.010596250206232087	0.0	true	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	23	Moor	0	1085	160	750	MFQM:Morass	1	1085.5	160.8963983971896	750.5	0.0	0.0	0.0	true	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	24	Mud	2	1069	160	750	MFQM:Mud	2	1069.5	160.6999969482422	750.5	0.0	4.900299167638943E-4	0.0	true	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	24	SoftQuicksand	0	1073	160	750	MFQM:SoftQuicksand	0	1073.5	160.60574999213225	750.5	0.0	-0.018375000357627885	0.0	true	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	24	Bog	0	1077	160	750	MFQM:Bog	0	1077.5	160.7232553065494	750.5	0.0	-0.004900000095367436	0.0	false	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	24	Morass	7	1081	160	750	MFQM:Morass	9	1081.5	160.9104074979037	750.5	0.0	-0.010596250206232087	0.0	true	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	24	Moor	0	1085	160	750	MFQM:Morass	1	1085.5	160.8963983971896	750.5	0.0	0.0	0.0	true	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	25	Mud	2	1069	160	750	MFQM:Mud	2	1069.5	160.6999969482422	750.5	0.0	4.900299167638943E-4	0.0	true	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	25	SoftQuicksand	0	1073	160	750	MFQM:SoftQuicksand	0	1073.5	160.58737499177462	750.5	0.0	-0.003797500073909763	0.0	false	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	25	Bog	0	1077	160	750	MFQM:Bog	0	1077.5	160.7232553065494	750.5	0.0	-0.004900000095367436	0.0	false	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	25	Morass	7	1081	160	750	MFQM:Morass	9	1081.5	160.90987768538548	750.5	0.0	-0.010596250206232087	0.0	true	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	25	Moor	0	1085	160	750	MFQM:Morass	1	1085.5	160.8963983971896	750.5	0.0	0.0	0.0	true	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	26	Mud	2	1069	160	750	MFQM:Mud	2	1069.5	160.6999969482422	750.5	0.0	4.900299167638943E-4	0.0	true	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	26	SoftQuicksand	0	1073	160	750	MFQM:SoftQuicksand	0	1073.5	160.58737499177462	750.5	0.0	-0.006639500129222873	0.0	false	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	26	Bog	0	1077	160	750	MFQM:Bog	0	1077.5	160.7232553065494	750.5	0.0	-0.005047000098228456	0.0	true	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	26	Morass	7	1081	160	750	MFQM:Morass	9	1081.5	160.90934787286727	750.5	0.0	-0.010596250206232087	0.0	true	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	26	Moor	0	1085	160	750	MFQM:Morass	1	1085.4654264487326	160.8963983971896	750.55055918172	-0.009438580592312174	-0.07487043070300571	0.013802658212780039	true	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	27	Mud	2	1069	160	750	MFQM:Mud	2	1069.5	160.6999969482422	750.5	0.0	4.900299167638943E-4	0.0	true	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	27	SoftQuicksand	0	1073	160	750	MFQM:SoftQuicksand	0	1073.5	160.5870430167632	750.5	0.0	-0.003797500073909763	0.0	false	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	27	Bog	0	1077	160	750	MFQM:Bog	0	1077.5	160.71820830645117	750.5	0.0	-0.004900000095367436	0.0	false	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	27	Morass	7	1081	160	750	MFQM:Morass	9	1081.5	160.90881806034906	750.5	0.0	-0.010596250206232087	0.0	true	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	27	Moor	0	1085	160	750	MFQM:Morass	1	1085.4492617243106	160.89265487559868	750.5606349770458	0.0	-0.07120177947248833	0.0	true	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	28	Mud	2	1069	160	750	MFQM:Mud	2	1069.5	160.6999969482422	750.5	0.0	4.900299167638943E-4	0.0	true	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	28	SoftQuicksand	0	1073	160	750	MFQM:SoftQuicksand	0	1073.5	160.5870430167632	750.5	0.0	-0.006639500129222873	0.0	false	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	28	Bog	0	1077	160	750	MFQM:Bog	0	1077.5	160.71820830645117	750.5	0.0	-0.004900000095367436	0.0	false	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	28	Morass	7	1081	160	750	MFQM:Morass	9	1081.5	160.90828824783085	750.5	0.0	-0.010596250206232087	0.0	true	false
+[08:40:39] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	28	Moor	0	1085	160	750	MFQM:Morass	1	1085.388189113992	160.8214530961262	750.5559768973396	-0.016672824553586763	-0.0014240342313833088	-0.0012716559074803235	true	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	29	Mud	2	1069	160	750	MFQM:Mud	2	1069.5	160.6999969482422	750.5	0.0	4.900299167638943E-4	0.0	true	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	29	SoftQuicksand	0	1073	160	750	MFQM:SoftQuicksand	0	1073.5	160.58671104175178	750.5	0.0	-0.003797500073909763	0.0	false	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	29	Bog	0	1077	160	750	MFQM:Bog	0	1077.5	160.71820830645117	750.5	0.0	-0.005047000098228456	0.0	false	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	29	Morass	7	1081	160	750	MFQM:Morass	9	1081.5	160.90775843531264	750.5	0.0	-0.010596250206232087	0.0	true	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	29	Moor	0	1085	160	750	MFQM:Morass	1	1085.3209571077184	160.8214530961262	750.5214033460722	-0.018354339844599006	-0.0014240342313833088	-0.009438580592312174	true	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	30	Mud	2	1069	160	750	MFQM:Mud	2	1069.5	160.6999969482422	750.5	0.0	4.900299167638943E-4	0.0	true	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	30	SoftQuicksand	0	1073	160	750	MFQM:SoftQuicksand	0	1073.5	160.58671104175178	750.5	0.0	-0.006639500129222873	0.0	false	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	30	Bog	0	1077	160	750	MFQM:Bog	0	1077.5	160.71316130635296	750.5	0.0	-0.004900000095367436	0.0	false	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	30	Morass	7	1081	160	750	MFQM:Morass	9	1081.5	160.90722862279443	750.5	0.0	-0.010596250206232087	0.0	true	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	30	Moor	0	1085	160	750	MFQM:Morass	1	1085.2761022447835	160.8214530961262	750.4567444483844	-0.012245379003577452	-0.0014240342313833088	-0.01765188111909004	true	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	31	Mud	2	1069	160	750	MFQM:Mud	2	1069.5	160.6999969482422	750.5	0.0	4.900299167638943E-4	0.0	true	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	31	SoftQuicksand	0	1073	160	750	MFQM:SoftQuicksand	0	1073.5	160.58637906674036	750.5	0.0	-0.003797500073909763	0.0	false	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	31	Bog	0	1077	160	750	MFQM:Bog	0	1077.5	160.71316130635296	750.5	0.0	-0.004900000095367436	0.0	true	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	31	Morass	7	1081	160	750	MFQM:Morass	9	1081.5	160.90669881027623	750.5	0.0	-0.010596250206232087	0.0	true	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	31	Moor	0	1085	160	750	MFQM:Morass	1	1085.268514945486	160.8214530961262	750.3780199569467	-0.0020713329487932605	-0.0014240342313833088	-0.021491788658833687	true	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	32	Mud	2	1069	160	750	MFQM:Mud	2	1069.5	160.6999969482422	750.5	0.0	4.900299167638943E-4	0.0	true	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	32	SoftQuicksand	0	1073	160	750	MFQM:SoftQuicksand	0	1073.5	160.58637906674036	750.5	0.0	-0.006639500129222873	0.0	false	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	32	Bog	0	1077	160	750	MFQM:Bog	0	1077.5	160.71316130635296	750.5	0.0	-0.005047000098228456	0.0	false	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	32	Morass	7	1081	160	750	MFQM:Morass	9	1081.5	160.90616899775802	750.5	0.0	-0.010596250206232087	0.0	true	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	32	Moor	0	1085	160	750	MFQM:Morass	1	1085.28412546342	160.8214530961262	750.2973008693426	0.004261671890976759	-0.0014240342313833088	-0.022036313475473777	true	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	33	Mud	2	1069	160	750	MFQM:Mud	2	1069.5	160.6999969482422	750.5	0.0	4.900299167638943E-4	0.0	true	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	33	SoftQuicksand	0	1073	160	750	MFQM:SoftQuicksand	0	1073.5	160.58604709172894	750.5	0.0	-0.003797500073909763	0.0	false	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	33	Bog	0	1077	160	750	MFQM:Bog	0	1077.5	160.70811430625474	750.5	0.0	-0.004900000095367436	0.0	false	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	33	Morass	7	1081	160	750	MFQM:Morass	9	1081.5	160.9056391852398	750.5	0.0	-0.010596250206232087	0.0	true	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	33	Moor	0	1085	160	750	MFQM:Morass	1	1085.288125958608	160.8214530961262	750.2770111065995	0.0	-0.0014240342313833088	0.0	true	false
+[08:40:40] [Client thread/INFO] [STDOUT]: [MoreFunQuicksandMod.main.client.CustomRenderPlayerEvent:registerPlayerMuddyModel:105]: (MFQM)REGISTERED CUSTOM MODEL to PLAYER: EntityClientPlayerMP['OraLab'/15, l='MpServer', x=1070.50, y=5.62, z=756.50]
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	34	Mud	2	1069	160	750	MFQM:Mud	2	1069.5	160.6999969482422	750.5	0.0	4.900299167638943E-4	0.0	true	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	34	SoftQuicksand	0	1073	160	750	MFQM:SoftQuicksand	0	1073.5	160.58604709172894	750.5	0.0	-0.006639500129222873	0.0	false	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	34	Bog	0	1077	160	750	MFQM:Bog	0	1077.5	160.70811430625474	750.5	0.0	-0.004900000095367436	0.0	true	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	34	Morass	7	1081	160	750	MFQM:Morass	9	1081.5	160.9051093727216	750.5	0.0	-0.010596250206232087	0.0	true	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	34	Moor	0	1085	160	750	MFQM:Morass	1	1085.3042356095625	160.8214530961262	750.2179176163565	0.004397935221438665	-0.0014240342313833088	-0.016132524710162688	true	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	35	Mud	2	1069	160	750	MFQM:Mud	2	1069.5	160.6999969482422	750.5	0.0	4.900299167638943E-4	0.0	true	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	35	SoftQuicksand	0	1073	160	750	MFQM:SoftQuicksand	0	1073.5	160.58571511671752	750.5	0.0	-0.003797500073909763	0.0	false	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	35	Bog	0	1077	160	750	MFQM:Bog	0	1077.5	160.70811430625474	750.5	0.0	-0.005047000098228456	0.0	true	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	35	Morass	7	1081	160	750	MFQM:Morass	9	1081.5	160.9045795602034	750.5	0.0	-0.010596250206232087	0.0	true	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	35	Moor	0	1085	160	750	MFQM:Morass	1	1085.3203452605171	160.8214530961262	750.1426916014034	0.004397935221438665	-0.0014240342313833088	-0.020536704467594154	true	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	36	Mud	2	1069	160	750	MFQM:Mud	2	1069.5	160.6999969482422	750.5	0.0	4.900299167638943E-4	0.0	true	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	36	SoftQuicksand	0	1073	160	750	MFQM:SoftQuicksand	0	1073.5	160.58571511671752	750.5	0.0	-0.006639500129222873	0.0	false	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	36	Bog	0	1077	160	750	MFQM:Bog	0	1077.5	160.70306730615653	750.5	0.0	-0.004900000095367436	0.0	false	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	36	Morass	7	1081	160	750	MFQM:Morass	9	1081.5	160.90404974768518	750.5	0.0	-0.010596250206232087	0.0	true	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	36	Moor	0	1085	160	750	MFQM:Morass	1	1085.3368341665132	160.8214530961262	750.0631661059766	0.004501471859788775	-0.0014240342313833088	-0.021710462773220203	true	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	37	Mud	2	1069	160	750	MFQM:Mud	2	1069.5	160.6999969482422	750.5	0.0	4.900299167638943E-4	0.0	true	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	37	SoftQuicksand	0	1073	160	750	MFQM:SoftQuicksand	0	1073.5	160.5853831417061	750.5	0.0	-0.003797500073909763	0.0	false	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	37	Bog	0	1077	160	750	MFQM:Bog	0	1077.5	160.70306730615653	750.5	0.0	-0.004900000095367436	0.0	false	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	37	Morass	7	1081	160	750	MFQM:Morass	9	1081.5	160.90351993516697	750.5	0.0	-0.010596250206232087	0.0	true	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	37	Moor	0	1085	160	750	MFQM:Morass	1	1085.3538765742792	160.8214530961262	749.9826243761446	0.004652577860522922	-0.0014240342313833088	-0.021987894798106738	true	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	38	Mud	2	1069	160	750	MFQM:Mud	2	1069.5	160.6999969482422	750.5	0.0	4.900299167638943E-4	0.0	true	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	38	SoftQuicksand	0	1073	160	750	MFQM:SoftQuicksand	0	1073.5	160.5853831417061	750.5	0.0	-0.006639500129222873	0.0	false	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	38	Bog	0	1077	160	750	MFQM:Bog	0	1077.5	160.70306730615653	750.5	0.0	-0.005047000098228456	0.0	true	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	38	Morass	7	1081	160	750	MFQM:Morass	9	1081.5	160.90299012264876	750.5	0.0	-0.010596250206232087	0.0	true	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	38	Moor	0	1085	160	750	MFQM:Morass	1	1085.3716227881027	160.8214530961262	749.9020136740821	0.004844716936557636	-0.0014240342313833088	-0.022006724219183527	true	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	39	Mud	2	1069	160	750	MFQM:Mud	2	1069.5	160.6999969482422	750.5	0.0	4.900299167638943E-4	0.0	true	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	39	SoftQuicksand	0	1073	160	750	MFQM:SoftQuicksand	0	1073.5	160.58505116669468	750.5	0.0	-0.003797500073909763	0.0	false	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	39	Bog	0	1077	160	750	MFQM:Bog	0	1077.5	160.6980203060583	750.5	0.0	-0.004900000095367436	0.0	false	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	39	Morass	7	1081	160	750	MFQM:Morass	9	1081.5	160.90246031013055	750.5	0.0	-0.010596250206232087	0.0	true	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	39	Moor	0	1085	160	750	MFQM:Morass	1	1085.3762808296246	160.8214530961262	749.8819251764854	0.0	-0.0014240342313833088	0.0	true	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	40	Mud	2	1069	160	750	MFQM:Mud	2	1069.5	160.6999969482422	750.5	0.0	4.900299167638943E-4	0.0	true	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	40	SoftQuicksand	0	1073	160	750	MFQM:SoftQuicksand	0	1073.5	160.58505116669468	750.5	0.0	-0.006639500129222873	0.0	false	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	40	Bog	0	1077	160	750	MFQM:Bog	0	1077.5	160.6980203060583	750.5	0.0	-0.004900000095367436	0.0	false	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	40	Morass	7	1081	160	750	MFQM:Morass	9	1081.5	160.90193049761234	750.5	0.0	-0.010596250206232087	0.0	true	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	40	Moor	0	1085	160	750	MFQM:Morass	1	1085.3951533775194	160.8214530961262	749.823655213817	0.005152206173699825	-0.0014240342313833088	-0.015907701656199702	true	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	41	Mud	2	1069	160	750	MFQM:Mud	2	1069.5	160.6999969482422	750.5	0.0	4.900299167638943E-4	0.0	true	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	41	SoftQuicksand	0	1073	160	750	MFQM:SoftQuicksand	0	1073.5	160.58471919168326	750.5	0.0	-0.003797500073909763	0.0	false	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	41	Bog	0	1077	160	750	MFQM:Bog	0	1077.5	160.6980203060583	750.5	0.0	-0.005047000098228456	0.0	false	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	41	Morass	7	1081	160	750	MFQM:Morass	9	1081.5	160.90140068509413	750.5	0.0	-0.010596250206232087	0.0	true	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	41	Moor	0	1085	160	750	MFQM:Morass	1	1085.4191781315878	160.8214530961262	749.7494775494924	0.00655875862249464	-0.0014240342313833088	-0.020250504712770206	true	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	42	Mud	2	1069	160	750	MFQM:Mud	2	1069.5	160.6999969482422	750.5	0.0	4.900299167638943E-4	0.0	true	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	42	SoftQuicksand	0	1073	160	750	MFQM:SoftQuicksand	0	1073.5	160.58471919168326	750.5	0.0	-0.006639500129222873	0.0	false	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	42	Bog	0	1077	160	750	MFQM:Bog	0	1077.5	160.6929733059601	750.5	0.0	-0.004900000095367436	0.0	false	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	42	Morass	7	1081	160	750	MFQM:Morass	9	1081.5	160.90087087257592	750.5	0.0	-0.010596250206232087	0.0	true	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	42	Moor	0	1085	160	750	MFQM:Morass	1	1085.444609438105	160.8214530961262	749.6709570821113	0.00694274748561694	-0.0014240342313833088	-0.02143609008492281	true	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	43	Mud	2	1069	160	750	MFQM:Mud	2	1069.5	160.6999969482422	750.5	0.0	4.900299167638943E-4	0.0	true	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	43	SoftQuicksand	0	1073	160	750	MFQM:SoftQuicksand	0	1073.5	160.58438721667184	750.5	0.0	-0.003797500073909763	0.0	false	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	43	Bog	0	1077	160	750	MFQM:Bog	0	1077.5	160.6929733059601	750.5	0.0	-0.004900000095367436	0.0	false	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	43	Morass	7	1081	160	750	MFQM:Morass	9	1081.5	160.9003410600577	750.5	0.0	-0.010596250206232087	0.0	true	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	43	Moor	0	1085	160	750	MFQM:Morass	1	1085.4704303195583	160.8214530961262	749.5912528435744	0.007049101455477716	-0.0014240342313833088	-0.021759259647986993	true	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	44	Mud	2	1069	160	750	MFQM:Mud	2	1069.5	160.6999969482422	750.5	0.0	4.900299167638943E-4	0.0	true	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	44	SoftQuicksand	0	1073	160	750	MFQM:SoftQuicksand	0	1073.5	160.58438721667184	750.5	0.0	-0.006639500129222873	0.0	false	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	44	Bog	0	1077	160	750	MFQM:Bog	0	1077.5	160.6929733059601	750.5	0.0	-0.005047000098228456	0.0	true	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	44	Morass	7	1081	160	750	MFQM:Morass	9	1081.5	160.8998112475395	750.5	0.0	-0.010596250206232087	0.0	true	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	44	Moor	0	1085	160	750	MFQM:Morass	1	1085.4963575549814	160.8214530961262	749.5112254354743	0.014156272185244314	-0.0784000015258789	-0.04369496989790224	false	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	45	Mud	2	1069	160	750	MFQM:Mud	2	1069.5	160.6999969482422	750.5	0.0	4.900299167638943E-4	0.0	true	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	45	SoftQuicksand	0	1073	160	750	MFQM:SoftQuicksand	0	1073.5	160.58405524166042	750.5	0.0	-0.003797500073909763	0.0	false	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	45	Bog	0	1077	160	750	MFQM:Bog	0	1077.5	160.68792630586188	750.5	0.0	-0.004900000095367436	0.0	true	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	45	Morass	7	1081	160	750	MFQM:Morass	9	1081.5	160.8992814350213	750.5	0.0	-0.010596250206232087	0.0	true	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	45	Moor	0	1085	160	750	MFQM:Morass	1	1085.5120258656882	160.7430530946003	749.4628695923682	0.01425816315402659	-0.1552320045166016	-0.044003818494730916	false	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	46	Mud	2	1069	160	750	MFQM:Mud	2	1069.5	160.6999969482422	750.5	0.0	4.900299167638943E-4	0.0	true	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	46	SoftQuicksand	0	1073	160	750	MFQM:SoftQuicksand	0	1073.5	160.58405524166042	750.5	0.0	-0.006639500129222873	0.0	false	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	46	Bog	0	1077	160	750	MFQM:Bog	0	1077.5	160.68792630586188	750.5	0.0	-0.004900000095367436	0.0	false	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	46	Morass	7	1081	160	750	MFQM:Morass	9	1081.5	160.89875162250308	750.5	0.0	-0.010596250206232087	0.0	true	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	46	Moor	0	1085	160	750	MFQM:Morass	1	1085.5299238244268	160.5878210900837	749.4155852422584	0.016287142921546614	-0.230527368912964	-0.04302875983995372	false	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	47	Mud	2	1069	160	750	MFQM:Mud	2	1069.5	160.6999969482422	750.5	0.0	4.900299167638943E-4	0.0	true	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	47	SoftQuicksand	0	1073	160	750	MFQM:SoftQuicksand	0	1073.5	160.583723266649	750.5	0.0	-0.003797500073909763	0.0	false	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	47	Bog	0	1077	160	750	MFQM:Bog	0	1077.5	160.68792630586188	750.5	0.0	-0.005047000098228456	0.0	true	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	47	Morass	7	1081	160	750	MFQM:Morass	9	1081.5	160.89822180998488	750.5	0.0	-0.010596250206232087	0.0	true	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	47	Moor	0	1085	160	750	MFQM:Morass	1	1085.5510034536658	160.35729372117075	749.3715356626549	0.019182463160327446	-0.30431682745754424	-0.0400851185945283	false	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	48	Mud	2	1069	160	750	MFQM:Mud	2	1069.5	160.6999969482422	750.5	0.0	4.900299167638943E-4	0.0	true	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	48	SoftQuicksand	0	1073	160	750	MFQM:SoftQuicksand	0	1073.5	160.583723266649	750.5	0.0	-0.006639500129222873	0.0	false	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	48	Bog	0	1077	160	750	MFQM:Bog	0	1077.5	160.68287930576366	750.5	0.0	-0.004900000095367436	0.0	false	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	48	Morass	7	1081	160	750	MFQM:Morass	9	1081.5	160.89769199746667	750.5	0.0	-0.010596250206232087	0.0	true	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	48	Moor	0	1085	160	750	MFQM:Morass	1	1085.5748467900344	160.0529768937132	749.3329625825818	0.02169743672067178	-0.37663049823865513	-0.035101503878103575	false	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	49	Mud	2	1069	160	750	MFQM:Mud	2	1069.5	160.6999969482422	750.5	0.0	4.900299167638943E-4	0.0	true	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	49	SoftQuicksand	0	1073	160	750	MFQM:SoftQuicksand	0	1073.5	160.58339129163758	750.5	0.0	-0.003797500073909763	0.0	false	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	49	Bog	0	1077	160	750	MFQM:Bog	0	1077.5	160.68287930576366	750.5	0.0	-0.004900000095367436	0.0	false	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	49	Morass	7	1081	160	750	MFQM:Morass	9	1081.5	160.89716218494846	750.5	0.0	-0.010596250206232087	0.0	true	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	49	Moor	0	1085	160	750	MFQM:Morass	1	1085.5998244095897	160.0	749.3015011888425	0.022729634450465795	-0.0784000015258789	-0.028629869127870754	true	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	50	Mud	2	1069	160	750	MFQM:Mud	2	1069.5	160.6999969482422	750.5	0.0	4.900299167638943E-4	0.0	true	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	50	SoftQuicksand	0	1073	160	750	MFQM:SoftQuicksand	0	1073.5	160.58339129163758	750.5	0.0	-0.006639500129222873	0.0	false	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	50	Bog	0	1077	160	750	MFQM:Bog	0	1077.5	160.68287930576366	750.5	0.0	-0.005047000098228456	0.0	false	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	50	Morass	7	1081	160	750	MFQM:Morass	9	1081.5	160.89663237243025	750.5	0.0	-0.010596250206232087	0.0	true	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	50	Moor	0	1085	160	750	MFQM:Morass	1	1085.680814950528	160.0	749.2917717979734	0.04422084048860716	-0.0784000015258789	-0.005312248031582975	true	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	51	Mud	2	1069	160	750	MFQM:Mud	2	1069.5	160.6999969482422	750.5	0.0	4.900299167638943E-4	0.0	true	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	51	SoftQuicksand	0	1073	160	750	MFQM:SoftQuicksand	0	1073.5	160.58305931662616	750.5	0.0	-0.003797500073909763	0.0	false	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	51	Bog	0	1077	160	750	MFQM:Bog	0	1077.5	160.67783230566545	750.5	0.0	-0.004900000095367436	0.0	false	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	51	Morass	7	1081	160	750	MFQM:Morass	9	1081.5	160.89610255991204	750.5	0.0	-0.010596250206232087	0.0	true	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	51	Moor	0	1085	160	750	MFQM:Morass	1	1085.7250357910166	160.0	749.2864595499418	0.024144581711236117	-0.0784000015258789	-0.0029004877621435794	true	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	52	Mud	2	1069	160	750	MFQM:Mud	2	1069.5	160.6999969482422	750.5	0.0	4.900299167638943E-4	0.0	true	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	52	SoftQuicksand	0	1073	160	750	MFQM:SoftQuicksand	0	1073.5	160.58305931662616	750.5	0.0	-0.006639500129222873	0.0	false	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	52	Bog	0	1077	160	750	MFQM:Bog	0	1077.5	160.67783230566545	750.5	0.0	-0.004900000095367436	0.0	true	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	52	Morass	7	1081	160	750	MFQM:Morass	9	1081.5	160.89557274739383	750.5	0.0	-0.010596250206232087	0.0	true	false
+[08:40:40] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	52	Moor	0	1085	160	750	MFQM:Morass	1	1085.7491803727278	160.0	749.2864595499418	0.013182943145568405	-0.0784000015258789	0.0	true	false
+[08:40:41] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	53	Mud	2	1069	160	750	MFQM:Mud	2	1069.5	160.6999969482422	750.5	0.0	4.900299167638943E-4	0.0	true	false
+[08:40:41] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	53	SoftQuicksand	0	1073	160	750	MFQM:SoftQuicksand	0	1073.5	160.58272734161474	750.5	0.0	-0.003797500073909763	0.0	false	false
+[08:40:41] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	53	Bog	0	1077	160	750	MFQM:Bog	0	1077.5	160.67783230566545	750.5	0.0	-0.005047000098228456	0.0	false	false
+[08:40:41] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	53	Morass	7	1081	160	750	MFQM:Morass	9	1081.5	160.89504293487562	750.5	0.0	-0.010596250206232087	0.0	true	false
+[08:40:41] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	53	Moor	0	1085	160	750	MFQM:Morass	1	1085.7623633158732	160.0	749.2864595499418	0.00719788779353393	-0.0784000015258789	0.0	true	false
+[08:40:41] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	54	Mud	2	1069	160	750	MFQM:Mud	2	1069.5	160.6999969482422	750.5	0.0	4.900299167638943E-4	0.0	true	false
+[08:40:41] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	54	SoftQuicksand	0	1073	160	750	MFQM:SoftQuicksand	0	1073.5	160.58272734161474	750.5	0.0	-0.006639500129222873	0.0	false	false
+[08:40:41] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	54	Bog	0	1077	160	750	MFQM:Bog	0	1077.5	160.67278530556723	750.5	0.0	-0.004900000095367436	0.0	true	false
+[08:40:41] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	54	Morass	7	1081	160	750	MFQM:Morass	9	1081.5	160.8945131223574	750.5	0.0	-0.010596250206232087	0.0	true	false
+[08:40:41] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	54	Moor	0	1085	160	750	MFQM:Morass	1	1085.7695612036669	160.0	749.2864595499418	0.003930047191754833	-0.0784000015258789	0.0	true	false
+[08:40:41] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	55	Mud	2	1069	160	750	MFQM:Mud	2	1069.5	160.6999969482422	750.5	0.0	4.900299167638943E-4	0.0	true	false
+[08:40:41] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	55	SoftQuicksand	0	1073	160	750	MFQM:SoftQuicksand	0	1073.5	160.58239536660332	750.5	0.0	-0.003797500073909763	0.0	false	false
+[08:40:41] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	55	Bog	0	1077	160	750	MFQM:Bog	0	1077.5	160.67278530556723	750.5	0.0	-0.004900000095367436	0.0	true	false
+[08:40:41] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	55	Morass	7	1081	160	750	MFQM:Morass	9	1081.5	160.8939833098392	750.5	0.0	-0.010596250206232087	0.0	true	false
+[08:40:41] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	55	Moor	0	1085	160	750	MFQM:Morass	1	1085.7695612036669	160.0	749.2864595499418	0.0	-0.0784000015258789	0.0	true	false
+[08:40:41] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	56	Mud	2	1069	160	750	MFQM:Mud	2	1069.5	160.6999969482422	750.5	0.0	4.900299167638943E-4	0.0	true	false
+[08:40:41] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	56	SoftQuicksand	0	1073	160	750	MFQM:SoftQuicksand	0	1073.5	160.58239536660332	750.5	0.0	-0.006639500129222873	0.0	false	false
+[08:40:41] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	56	Bog	0	1077	160	750	MFQM:Bog	0	1077.5	160.67278530556723	750.5	0.0	-0.005047000098228456	0.0	false	false
+[08:40:41] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	56	Morass	7	1081	160	750	MFQM:Morass	9	1081.5	160.893453497321	750.5	0.0	-0.010596250206232087	0.0	true	false
+[08:40:41] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	56	Moor	0	1085	160	750	MFQM:Morass	1	1085.7695612036669	160.0	749.2864595499418	0.0	-0.0784000015258789	0.0	true	false
+[08:40:41] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	57	Mud	2	1069	160	750	MFQM:Mud	2	1069.5	160.6999969482422	750.5	0.0	4.900299167638943E-4	0.0	true	false
+[08:40:41] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	57	SoftQuicksand	0	1073	160	750	MFQM:SoftQuicksand	0	1073.5	160.5820633915919	750.5	0.0	-0.003797500073909763	0.0	false	false
+[08:40:41] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	57	Bog	0	1077	160	750	MFQM:Bog	0	1077.5	160.66773830546902	750.5	0.0	-0.004900000095367436	0.0	true	false
+[08:40:41] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	57	Morass	7	1081	160	750	MFQM:Morass	9	1081.5	160.89292368480278	750.5	0.0	-0.010596250206232087	0.0	true	false
+[08:40:41] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	57	Moor	0	1085	160	750	MFQM:Morass	1	1085.7695612036669	160.0	749.2864595499418	0.0	-0.0784000015258789	0.0	true	false
+[08:40:41] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	58	Mud	2	1069	160	750	MFQM:Mud	2	1069.5	160.6999969482422	750.5	0.0	4.900299167638943E-4	0.0	true	false
+[08:40:41] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	58	SoftQuicksand	0	1073	160	750	MFQM:SoftQuicksand	0	1073.5	160.5820633915919	750.5	0.0	-0.006639500129222873	0.0	false	false
+[08:40:41] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	58	Bog	0	1077	160	750	MFQM:Bog	0	1077.5	160.66773830546902	750.5	0.0	-0.004900000095367436	0.0	false	false
+[08:40:41] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	58	Morass	7	1081	160	750	MFQM:Morass	9	1081.5	160.89239387228457	750.5	0.0	-0.010596250206232087	0.0	true	false
+[08:40:41] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	58	Moor	0	1085	160	750	MFQM:Morass	1	1085.7695612036669	160.0	749.2864595499418	0.0	-0.0784000015258789	0.0	true	false
+[08:40:41] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	59	Mud	2	1069	160	750	MFQM:Mud	2	1069.5	160.6999969482422	750.5	0.0	4.900299167638943E-4	0.0	true	false
+[08:40:41] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	59	SoftQuicksand	0	1073	160	750	MFQM:SoftQuicksand	0	1073.5	160.58173141658048	750.5	0.0	-0.003797500073909763	0.0	false	false
+[08:40:41] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	59	Bog	0	1077	160	750	MFQM:Bog	0	1077.5	160.66773830546902	750.5	0.0	-0.005047000098228456	0.0	false	false
+[08:40:41] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	59	Morass	7	1081	160	750	MFQM:Morass	9	1081.5	160.89186405976636	750.5	0.0	-0.010596250206232087	0.0	true	false
+[08:40:41] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	59	Moor	0	1085	160	750	MFQM:Morass	1	1085.7695612036669	160.0	749.2864595499418	0.0	-0.0784000015258789	0.0	true	false
+[08:40:41] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	60	Mud	2	1069	160	750	MFQM:Mud	2	1069.5	160.6999969482422	750.5	0.0	4.900299167638943E-4	0.0	true	false
+[08:40:41] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	60	SoftQuicksand	0	1073	160	750	MFQM:SoftQuicksand	0	1073.5	160.58173141658048	750.5	0.0	-0.006639500129222873	0.0	false	false
+[08:40:41] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	60	Bog	0	1077	160	750	MFQM:Bog	0	1077.5	160.6626913053708	750.5	0.0	-0.004900000095367436	0.0	true	false
+[08:40:41] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	60	Morass	7	1081	160	750	MFQM:Morass	9	1081.5	160.89133424724815	750.5	0.0	-0.010596250206232087	0.0	true	false
+[08:40:41] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	60	Moor	0	1085	160	750	MFQM:Morass	1	1085.7695612036669	160.0	749.2864595499418	0.0	-0.0784000015258789	0.0	true	false
+[08:40:41] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	61	Mud	2	1069	160	750	MFQM:Mud	2	1069.5	160.6999969482422	750.5	0.0	4.900299167638943E-4	0.0	true	false
+[08:40:41] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	61	SoftQuicksand	0	1073	160	750	MFQM:SoftQuicksand	0	1073.5	160.58139944156906	750.5	0.0	-0.003797500073909763	0.0	false	false
+[08:40:41] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	61	Bog	0	1077	160	750	MFQM:Bog	0	1077.5	160.6626913053708	750.5	0.0	-0.004900000095367436	0.0	false	false
+[08:40:41] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	61	Morass	7	1081	160	750	MFQM:Morass	9	1081.5	160.89080443472994	750.5	0.0	-0.010596250206232087	0.0	true	false
+[08:40:41] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	61	Moor	0	1085	160	750	MFQM:Morass	1	1085.7695612036669	160.0	749.2864595499418	0.0	-0.0784000015258789	0.0	true	false
+[08:40:41] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	62	Mud	2	1069	160	750	MFQM:Mud	2	1069.5	160.6999969482422	750.5	0.0	4.900299167638943E-4	0.0	true	false
+[08:40:41] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	62	SoftQuicksand	0	1073	160	750	MFQM:SoftQuicksand	0	1073.5	160.58139944156906	750.5	0.0	-0.006639500129222873	0.0	false	false
+[08:40:41] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	62	Bog	0	1077	160	750	MFQM:Bog	0	1077.5	160.6626913053708	750.5	0.0	-0.005047000098228456	0.0	true	false
+[08:40:41] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	62	Morass	7	1081	160	750	MFQM:Morass	9	1081.5	160.89027462221173	750.5	0.0	-0.010596250206232087	0.0	true	false
+[08:40:41] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	62	Moor	0	1085	160	750	MFQM:Morass	1	1085.7695612036669	160.0	749.2864595499418	0.0	-0.0784000015258789	0.0	true	false
+[08:40:41] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	63	Mud	2	1069	160	750	MFQM:Mud	2	1069.5	160.6999969482422	750.5	0.0	4.900299167638943E-4	0.0	true	false
+[08:40:41] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	63	SoftQuicksand	0	1073	160	750	MFQM:SoftQuicksand	0	1073.5	160.58106746655764	750.5	0.0	-0.003797500073909763	0.0	false	false
+[08:40:41] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	63	Bog	0	1077	160	750	MFQM:Bog	0	1077.5	160.65764430527258	750.5	0.0	-0.004900000095367436	0.0	true	false
+[08:40:41] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	63	Morass	7	1081	160	750	MFQM:Morass	9	1081.5	160.88974480969352	750.5	0.0	-0.010596250206232087	0.0	true	false
+[08:40:41] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	63	Moor	0	1085	160	750	MFQM:Morass	1	1085.7695612036669	160.0	749.2864595499418	0.0	-0.0784000015258789	0.0	true	false
+[08:40:41] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	64	Mud	2	1069	160	750	MFQM:Mud	2	1069.5	160.6999969482422	750.5	0.0	4.900299167638943E-4	0.0	true	false
+[08:40:41] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	64	SoftQuicksand	0	1073	160	750	MFQM:SoftQuicksand	0	1073.5	160.58106746655764	750.5	0.0	-0.006639500129222873	0.0	false	false
+[08:40:41] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	64	Bog	0	1077	160	750	MFQM:Bog	0	1077.5	160.65764430527258	750.5	0.0	-0.004900000095367436	0.0	true	false
+[08:40:41] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	64	Morass	7	1081	160	750	MFQM:Morass	9	1081.5	160.88921499717532	750.5	0.0	-0.010596250206232087	0.0	true	false
+[08:40:41] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:88]: ORA_ROW	64	Moor	0	1085	160	750	MFQM:Morass	1	1085.7695612036669	160.0	749.2864595499418	0.0	-0.0784000015258789	0.0	true	false
+[08:40:41] [Server thread/INFO] [STDOUT]: [ora.lab.OraProbe:tick:91]: ORA_COMPLETE
+[08:40:42] [Client thread/INFO]: Warning: Clientside chunk ticking took 226 ms
+[08:40:42] [Client thread/INFO]: Stopping!
+[08:40:42] [Client thread/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]: 
+[08:40:42] [Client thread/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]: SoundSystem shutting down...
+[08:40:42] [Server thread/INFO]: Stopping server
+[08:40:42] [Server thread/INFO]: Saving players
+[08:40:42] [Server thread/INFO]: Saving worlds
+[08:40:42] [Server thread/INFO]: Saving chunks for level 'ora-lab'/Overworld
+[08:40:42] [Server thread/INFO]: Saving chunks for level 'ora-lab'/Nether
+[08:40:42] [Server thread/INFO]: Saving chunks for level 'ora-lab'/The End
+[08:40:42] [Client thread/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:importantMessage:90]:     Author: Paul Lamb, www.paulscode.com
+[08:40:42] [Client thread/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]: 
+[08:40:42] [Client Shutdown Thread/INFO]: Stopping server
+[08:40:42] [Client Shutdown Thread/INFO]: Saving players
+Exception in thread "Client Shutdown Thread" 

@@ -1,0 +1,707 @@
+T7 spawn c4ea9bf3-e437-45e0-aabf-e66d65386eb8
+T7 spawn 6361da02-4254-4ec2-a5a2-a767c521464c
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 1 151.0 246 0 0 0 4581520 2374
+HIT7 6361da02-4254-4ec2-a5a2-a767c521464c 1 (20.8, 151.0, 18.5) (20.579062628746033, 152.0001094341278, 19.083532214164734) 8 34 56 434410 (-5.475E-1  2.615E-1 -5.084E+0) 1 1
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 1 151.0 246 291 0 291 11522535 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 7 151.0 246 0 0 0 3587559 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 7 151.0 246 291 0 291 4761261 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 10 151.0 246 0 0 0 4526197 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 10 151.0 246 291 0 291 3244313 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 11 151.0 246 0 0 0 1152040 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 11 151.0 246 291 0 291 1802828 2374
+T7 pre 20 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 12 151.0 246 0 0 0 741344 2374
+T7 pre 20 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 12 151.0 246 291 0 291 1381665 2374
+T7 pre 20 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+T7 pre 20 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 13 151.0 246 0 0 0 627532 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 13 151.0 246 291 0 291 1217147 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 14 151.0 246 0 0 0 635985 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 14 151.0 246 291 0 291 1214965 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 15 151.0 246 0 0 0 548574 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 15 151.0 246 291 0 291 1283788 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 16 151.0 246 0 0 0 643667 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 16 151.0 246 291 0 291 1325530 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 17 151.0 246 0 0 0 395013 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 17 151.0 246 291 0 291 865089 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 18 151.0 246 0 0 0 439080 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 18 151.0 246 291 0 291 929596 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 19 151.0 246 0 0 0 361102 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 19 151.0 246 291 0 291 735304 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 20 151.0 246 0 0 0 348043 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 20 151.0 246 291 0 291 719170 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 21 151.0 246 0 0 0 574683 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 21 151.0 246 291 0 291 685009 2374
+T7 shot 29 30
+T7 pre 30 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 22 151.0 246 0 0 0 343966 2374
+T7 pre 30 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 22 151.0 246 291 0 291 777788 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 23 151.0 246 0 0 0 411348 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 23 151.0 246 291 0 291 1951832 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 24 151.0 246 0 0 0 272039 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 24 151.0 246 291 0 291 664137 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 25 151.0 246 0 0 0 1615687 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 25 151.0 246 291 0 291 2994087 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 26 151.0 246 0 0 0 1767725 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 26 151.0 246 291 0 291 3994269 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 27 151.0 246 0 0 0 489836 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 27 151.0 246 291 0 291 1199432 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 28 151.0 246 0 0 0 524678 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 28 151.0 246 291 0 291 967894 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 30 150.82666015625 246 0 0 0 569174 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 30 151.0 246 291 0 291 1046512 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 31 150.739990234375 246 0 0 0 531128 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 31 151.0 246 291 0 291 1023508 2374
+T7 pre 40 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 32 150.739990234375 246 0 0 0 352520 2374
+T7 pre 40 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 32 151.0 246 291 0 291 664328 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 33 150.739990234375 246 0 0 0 343456 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 33 151.0 246 291 0 291 629285 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 34 150.739990234375 246 0 0 0 337527 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 34 151.0 246 291 0 291 625489 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 35 150.739990234375 246 0 0 0 434503 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 35 151.0 246 291 0 291 706591 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 36 150.739990234375 246 0 0 0 362825 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 36 151.0 246 291 0 291 603696 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 37 150.739990234375 246 0 0 0 370256 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 37 151.0 246 291 0 291 809546 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 38 150.739990234375 246 0 0 0 586281 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 38 151.0 246 291 0 291 1063918 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 39 150.739990234375 246 0 0 0 564227 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 39 151.0 246 291 0 291 1009315 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 40 150.739990234375 246 0 0 0 6528284 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 40 151.0 246 291 0 291 2255638 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 41 150.739990234375 246 0 0 0 548003 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 41 151.0 246 291 0 291 1068675 2374
+T7 pre 50 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 42 150.739990234375 246 0 0 0 341623 2374
+T7 pre 50 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 42 151.0 246 291 0 291 1184068 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 43 150.739990234375 246 0 0 0 189014 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 43 151.0 246 291 0 291 464708 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 44 150.739990234375 246 0 0 0 190717 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 44 151.0 246 291 0 291 481433 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 45 150.739990234375 246 0 0 0 195073 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 45 151.0 246 291 0 291 539921 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 46 150.739990234375 246 0 0 0 197546 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 46 151.0 246 291 0 291 509365 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 47 150.739990234375 246 0 0 0 224897 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 47 151.0 252 291 0 181 6199010 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 48 150.739990234375 246 0 0 0 679371 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 48 151.0 252 291 0 181 915876 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 49 150.739990234375 246 0 0 0 644037 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 49 151.0 252 291 0 181 990417 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 50 150.739990234375 246 0 0 0 593922 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 50 151.0 252 291 0 181 1576287 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 51 150.739990234375 246 0 0 0 721944 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 51 151.0 252 291 0 181 2314476 2374
+T7 pre 60 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 52 150.739990234375 246 0 0 0 396014 2374
+T7 pre 60 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 52 151.0 246 291 0 291 664097 2374
+T7 pre 60 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+T7 pre 60 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+T7 pre 60 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+T7 pre 60 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+T7 shot 61 62
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 54 150.739990234375 246 0 0 0 572530 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 54 151.0 246 291 0 291 1949868 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 55 150.739990234375 252 0 0 0 2999105 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 55 151.0 246 291 0 291 2799254 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 56 150.739990234375 252 0 0 0 334162 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 56 151.0 246 291 0 291 870437 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 57 150.739990234375 252 0 0 0 353080 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 57 151.0 246 291 0 291 597868 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 58 150.739990234375 252 0 0 0 180912 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 58 151.0 246 291 0 291 440992 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 59 150.739990234375 252 0 0 0 528844 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 59 151.0 246 291 0 291 433752 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 60 150.739990234375 246 0 0 0 185739 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 60 151.0 246 291 0 291 457987 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 61 150.739990234375 246 0 0 0 160491 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 61 151.0 246 291 0 291 451999 2374
+T7 pre 70 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 62 150.739990234375 246 0 0 0 173050 2374
+T7 pre 70 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 62 151.0 246 291 0 291 474613 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 63 150.53995768229166 246 0 0 0 160300 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 63 151.0 246 291 0 291 450146 2374
+HIT7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 64 (19.2, 150.47994811697086, 18.5) (19.01062513589859, 150.97094805402836, 18.68937450647354) 236 29 47 295948 ( 1.021E+0 -8.152E-1 -4.873E+0) 3 3
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 64 150.33992513020831 246 18 0 18 789806 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 64 151.0 246 291 0 291 414102 2374
+HIT7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 65 (19.2, 150.19590190159698, 18.5) (18.915937435626983, 150.97096470105072, 18.436874702572823) 207 19 11 295279 ( 1.116E+0 -7.603E-1 -4.639E+0) 10 2
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 65 150.139892578125 246 178 0 178 1917189 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 65 151.0 246 291 0 291 3406686 2374
+HIT7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 66 (19.2, 150.139892578125, 18.5) (18.915937554836272, 150.97808021306992, 18.4368746727705) 207 19 10 295279 ( 1.116E+0 -8.154E-1 -4.649E+0) 10 2
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 66 150.139892578125 246 242 0 242 4516243 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 66 151.0 246 291 0 291 30688080 2374
+HIT7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 67 (19.2, 150.139892578125, 18.5) (18.915937554836272, 150.97808021306992, 18.4368746727705) 207 19 10 295279 ( 1.116E+0 -8.154E-1 -4.649E+0) 10 2
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 67 150.139892578125 246 242 0 242 3449170 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 67 151.0 246 291 0 291 1238410 2374
+HIT7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 68 (19.2, 150.139892578125, 18.5) (18.915937554836272, 150.97808021306992, 18.4368746727705) 207 19 10 295279 ( 1.116E+0 -8.154E-1 -4.649E+0) 10 2
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 68 150.139892578125 246 242 0 242 898890 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 68 151.0 246 291 0 291 638118 2374
+HIT7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 69 (19.2, 150.139892578125, 18.5) (18.915937554836272, 150.97808021306992, 18.4368746727705) 207 19 10 295279 ( 1.116E+0 -8.154E-1 -4.649E+0) 10 2
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 69 150.139892578125 246 242 0 242 883276 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 69 151.0 246 291 0 291 675805 2374
+HIT7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 70 (19.2, 150.139892578125, 18.5) (18.915937554836272, 150.97808021306992, 18.4368746727705) 207 19 10 295279 ( 1.116E+0 -8.154E-1 -4.649E+0) 10 2
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 70 150.139892578125 246 242 0 242 1435736 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 70 151.0 246 291 0 291 1572963 2374
+HIT7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 71 (19.2, 150.139892578125, 18.5) (18.915937554836272, 150.97808021306992, 18.4368746727705) 207 19 10 295279 ( 1.116E+0 -8.154E-1 -4.649E+0) 10 2
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 71 150.139892578125 246 242 0 242 4048020 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 71 151.0 246 291 0 291 1045440 2374
+HIT7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 72 (19.2, 150.139892578125, 18.5) (18.915937554836272, 150.97808021306992, 18.4368746727705) 207 19 10 295279 ( 1.116E+0 -8.154E-1 -4.649E+0) 10 2
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 72 150.139892578125 246 242 0 242 3797182 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 72 151.0 246 291 0 291 621183 2374
+T7 pre 80 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+HIT7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 73 (19.2, 150.139892578125, 18.5) (18.915937554836272, 150.97808021306992, 18.4368746727705) 207 19 10 295279 ( 1.116E+0 -8.154E-1 -4.649E+0) 10 2
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 73 150.139892578125 246 242 0 242 913251 2374
+T7 pre 80 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 73 151.0 246 291 0 291 682695 2374
+HIT7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 74 (19.2, 150.139892578125, 18.5) (18.915937554836272, 150.97808021306992, 18.4368746727705) 207 19 10 295279 ( 1.116E+0 -8.154E-1 -4.649E+0) 10 2
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 74 150.139892578125 246 242 0 242 913111 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 74 151.0 246 291 0 291 713382 2374
+HIT7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 75 (19.2, 150.139892578125, 18.5) (18.915937554836272, 150.97808021306992, 18.4368746727705) 207 19 10 295279 ( 1.116E+0 -8.154E-1 -4.649E+0) 10 2
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 75 150.139892578125 246 242 0 242 1297749 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 75 151.0 246 291 0 291 558128 2374
+HIT7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 76 (19.2, 150.139892578125, 18.5) (18.915937554836272, 150.97808021306992, 18.4368746727705) 207 19 10 295279 ( 1.116E+0 -8.154E-1 -4.649E+0) 10 2
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 76 150.139892578125 246 242 0 242 2686034 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 76 151.0 246 291 0 291 515975 2374
+HIT7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 77 (19.2, 150.139892578125, 18.5) (18.915937554836272, 150.97808021306992, 18.4368746727705) 207 19 10 295279 ( 1.116E+0 -8.154E-1 -4.649E+0) 10 2
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 77 150.139892578125 246 242 0 242 646822 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 77 151.0 246 291 0 291 408273 2374
+HIT7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 78 (19.2, 150.139892578125, 18.5) (18.915937554836272, 150.97808021306992, 18.4368746727705) 207 19 10 295279 ( 1.116E+0 -8.154E-1 -4.649E+0) 10 2
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 78 150.139892578125 246 242 0 242 621904 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 78 151.0 246 291 0 291 523306 2374
+HIT7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 79 (19.2, 150.139892578125, 18.5) (18.915937554836272, 150.97808021306992, 18.4368746727705) 207 19 10 295279 ( 1.116E+0 -8.154E-1 -4.649E+0) 10 2
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 79 150.139892578125 246 242 0 242 693561 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 79 151.0 246 291 0 291 427342 2374
+HIT7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 80 (19.2, 150.139892578125, 18.5) (18.915937554836272, 150.97808021306992, 18.4368746727705) 207 19 10 295279 ( 1.116E+0 -8.154E-1 -4.649E+0) 10 2
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 80 150.139892578125 246 242 0 242 650858 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 80 151.0 246 291 0 291 842696 2374
+HIT7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 81 (19.2, 150.139892578125, 18.5) (18.915937554836272, 150.97808021306992, 18.4368746727705) 207 19 10 295279 ( 1.116E+0 -8.154E-1 -4.649E+0) 10 2
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 81 150.139892578125 246 242 0 242 759581 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 81 151.0 246 291 0 291 403105 2374
+T7 pre 90 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+HIT7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 82 (19.2, 150.139892578125, 18.5) (18.915937554836272, 150.97808021306992, 18.4368746727705) 207 19 10 295279 ( 1.116E+0 -8.154E-1 -4.649E+0) 10 2
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 82 150.139892578125 246 242 0 242 667572 2374
+T7 pre 90 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 82 151.0 246 291 0 291 503496 2374
+T7 pre 90 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+T7 pre 90 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+HIT7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 83 (19.2, 150.139892578125, 18.5) (18.915937554836272, 150.97808021306992, 18.4368746727705) 207 19 10 295279 ( 1.116E+0 -8.154E-1 -4.649E+0) 10 2
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 83 150.139892578125 246 242 0 242 659240 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 83 151.0 246 291 0 291 1165511 2374
+HIT7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 84 (19.2, 150.139892578125, 18.5) (18.915937554836272, 150.97808021306992, 18.4368746727705) 207 19 10 295279 ( 1.116E+0 -8.154E-1 -4.649E+0) 10 2
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 84 150.139892578125 246 242 0 242 826812 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 84 151.0 246 291 0 291 440792 2374
+HIT7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 85 (19.2, 150.139892578125, 18.5) (18.915937554836272, 150.97808021306992, 18.4368746727705) 207 19 10 295279 ( 1.116E+0 -8.154E-1 -4.649E+0) 10 2
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 85 150.139892578125 246 242 0 242 693932 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 85 151.0 246 291 0 291 457447 2374
+HIT7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 86 (19.2, 150.139892578125, 18.5) (18.915937554836272, 150.97808021306992, 18.4368746727705) 207 19 10 295279 ( 1.116E+0 -8.154E-1 -4.649E+0) 10 2
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 86 150.139892578125 246 242 0 242 677697 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 86 151.0 246 291 0 291 491358 2374
+T7 shot 94 94
+HIT7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 87 (19.2, 150.139892578125, 18.5) (18.915937554836272, 150.97808021306992, 18.4368746727705) 207 19 10 295279 ( 1.116E+0 -8.154E-1 -4.649E+0) 10 2
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 87 150.139892578125 246 242 0 242 767552 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 87 151.0 246 291 0 291 417748 2374
+HIT7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 88 (19.2, 150.139892578125, 18.5) (18.915937554836272, 150.97808021306992, 18.4368746727705) 207 19 10 295279 ( 1.116E+0 -8.154E-1 -4.649E+0) 10 2
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 88 150.139892578125 246 242 0 242 1174644 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 88 151.0 246 291 0 291 463596 2374
+HIT7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 89 (19.2, 150.139892578125, 18.5) (18.915937554836272, 150.97808021306992, 18.4368746727705) 207 19 10 295279 ( 1.116E+0 -8.154E-1 -4.649E+0) 10 2
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 89 150.139892578125 246 242 0 242 655354 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 89 151.0 246 291 0 291 410897 2374
+HIT7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 90 (19.2, 150.139892578125, 18.5) (18.915937554836272, 150.97808021306992, 18.4368746727705) 207 19 10 295279 ( 1.116E+0 -8.154E-1 -4.649E+0) 10 2
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 90 150.139892578125 246 242 0 242 626551 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 90 151.0 246 291 0 291 414653 2374
+HIT7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 91 (19.2, 150.139892578125, 18.5) (18.915937554836272, 150.97808021306992, 18.4368746727705) 207 19 10 295279 ( 1.116E+0 -8.154E-1 -4.649E+0) 10 2
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 91 150.139892578125 246 242 0 242 725339 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 91 151.0 246 291 0 291 434583 2374
+T7 pre 100 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+HIT7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 92 (19.2, 150.139892578125, 18.5) (18.915937554836272, 150.97808021306992, 18.4368746727705) 207 19 10 295279 ( 1.116E+0 -8.154E-1 -4.649E+0) 10 2
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 92 150.139892578125 246 242 0 242 1433764 2374
+T7 pre 100 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 92 151.0 246 291 0 291 1715406 2374
+T7 pre 100 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+T7 pre 100 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 93 150.42659505208334 246 242 0 242 481423 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 93 151.0 246 291 0 291 427392 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 94 150.71329752604169 246 242 0 242 1086953 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 94 151.0 246 291 0 291 822675 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 95 151.0 246 242 0 242 474603 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 95 151.0 246 291 0 291 2362057 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 96 151.0 246 242 0 242 532120 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 96 151.0 246 291 0 291 467422 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 97 151.0 246 242 0 242 464868 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 97 151.0 246 291 0 291 406891 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 98 151.0 246 242 0 242 608774 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 98 151.0 246 291 0 291 419710 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 99 151.0 246 242 0 242 565319 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 99 151.0 246 291 0 291 418208 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 100 151.0 246 242 0 242 491908 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 100 151.0 246 291 0 291 2292082 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 101 151.0 246 242 0 242 1402346 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 101 151.0 246 291 0 291 744529 2374
+T7 pre 110 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 102 151.0 246 242 0 242 446591 2374
+T7 pre 110 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 102 151.0 246 291 0 291 398548 2374
+T7 pre 110 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+T7 pre 110 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 103 151.0 246 242 0 242 481453 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 103 151.0 246 291 0 291 1052341 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 104 151.0 246 242 0 242 496185 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 104 151.0 246 291 0 291 414974 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 105 151.0 246 242 0 242 479910 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 105 151.0 246 291 0 291 424698 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 106 151.0 246 242 0 242 476896 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 106 151.0 246 291 0 291 432660 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 107 151.0 246 242 0 242 445349 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 107 151.0 252 291 0 181 350557 2374
+T7 shot 115 115
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 108 151.0 246 242 0 242 468214 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 108 151.0 252 291 0 181 345940 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 109 151.0 246 242 0 242 649245 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 109 151.0 252 291 0 181 609665 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 110 151.0 246 242 0 242 524618 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 110 151.0 252 291 0 181 362083 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 111 151.0 246 242 0 242 442836 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 111 151.0 252 291 0 181 384628 2374
+T7 pre 120 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 112 151.0 246 242 0 242 519991 2374
+T7 pre 120 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 112 151.0 246 291 0 291 598419 2374
+T7 pre 120 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+T7 pre 120 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+T7 pre 120 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 113 151.0 246 242 0 242 507753 2374
+T7 pre 120 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 113 151.0 246 291 0 291 504898 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 114 151.0 246 242 0 242 429305 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 114 151.0 246 291 0 291 722955 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 115 151.0 252 242 0 81 401433 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 115 151.0 246 291 0 291 427843 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 116 151.0 252 242 0 81 398529 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 116 151.0 246 291 0 291 457427 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 117 151.0 252 242 0 81 404258 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 117 151.0 246 291 0 291 2088507 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 118 151.0 252 242 0 81 381753 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 118 151.0 246 291 0 291 495945 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 119 151.0 252 242 0 81 658589 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 119 151.0 246 291 0 291 384968 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 120 151.0 246 242 0 242 480061 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 120 151.0 246 291 0 291 502085 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 121 151.0 246 242 0 242 489375 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 121 151.0 246 291 0 291 859001 2374
+T7 pre 130 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 122 151.0 246 242 0 242 669796 2374
+T7 pre 130 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 122 151.0 246 291 0 291 598629 2374
+T7 pre 130 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+T7 pre 130 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+T7 pre 130 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+T7 pre 130 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 123 151.0 246 242 0 242 702495 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 123 151.0 246 291 0 291 3545835 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 124 151.0 246 242 0 242 487912 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 124 151.0 246 291 0 291 363947 2374
+T7 shot 132 132
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 125 151.0 246 242 0 242 476516 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 125 151.0 246 291 0 291 381273 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 126 151.0 246 242 0 242 506841 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 126 151.0 246 291 0 291 580021 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 127 151.0 246 242 0 242 821063 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 127 151.0 246 291 0 291 623266 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 128 151.0 246 242 0 242 727803 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 128 151.0 246 291 0 291 618639 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 129 151.0 246 242 0 242 496856 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 129 151.0 246 291 0 291 462474 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 130 151.0 246 242 0 242 655885 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 130 151.0 246 291 0 291 423065 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 131 151.0 246 242 0 242 669476 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 131 151.0 246 291 0 291 578829 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 132 151.0 246 242 0 242 650217 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 132 151.0 246 291 0 291 419841 2374
+T7 pre 140 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+T7 pre 140 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+T7 pre 140 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+T7 pre 140 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+T7 pre 140 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+T7 pre 140 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 133 151.0 246 242 0 242 477367 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 133 151.0 246 291 0 291 2188026 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 134 151.0 246 242 0 242 463216 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 134 151.0 246 291 0 291 358950 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 135 151.0 246 242 0 242 434743 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 135 151.0 246 291 0 291 352860 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 136 151.0 246 242 0 242 447742 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 136 151.0 246 291 0 291 355093 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 137 151.0 246 242 0 242 959171 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 137 151.0 246 291 0 291 564988 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 138 151.0 246 242 0 242 461543 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 138 151.0 246 291 0 291 595084 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 139 151.0 246 194 48 194 2356509 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 139 151.0 246 291 0 291 1244098 2374
+T7 shot 150 152
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 144 151.0 246 146 48 146 799201 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 144 151.0 246 291 0 291 705990 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 145 151.0 246 98 48 98 727392 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 145 151.0 246 291 0 291 548514 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 146 151.0 246 50 48 50 935095 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 146 151.0 246 291 0 291 587813 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 147 151.0 246 2 48 2 885280 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 147 151.0 246 291 0 291 542475 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 148 151.0 246 0 2 0 402896 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 148 151.0 246 291 0 291 576206 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 149 151.0 246 0 0 0 999481 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 149 151.0 246 291 0 291 912370 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 150 151.0 246 0 0 0 678088 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 150 151.0 246 291 0 291 959111 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 151 151.0 246 0 0 0 189354 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 151 151.0 246 291 0 291 705199 2374
+T7 pre 160 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 152 151.0 246 0 0 0 282975 2374
+T7 pre 160 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 152 151.0 246 291 0 291 600322 2374
+T7 pre 160 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+T7 pre 160 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+T7 pre 160 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+T7 pre 160 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 153 151.0 246 0 0 0 307462 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 154 151.0 246 0 0 0 289194 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 155 151.0 246 0 0 0 252489 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 156 151.0 246 0 0 0 179550 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 157 151.0 246 0 0 0 2344481 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 158 151.0 246 0 0 0 170246 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 159 151.0 246 0 0 0 170256 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 160 151.0 246 0 0 0 739921 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 161 151.0 246 0 0 0 193711 2374
+T7 pre 170 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 162 151.0 246 0 0 0 175654 2374
+T7 pre 170 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu_2.png
+T7 pre 170 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+T7 pre 170 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu_2.png
+T7 pre 170 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+T7 pre 170 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu_2.png
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 163 151.0 246 0 0 0 2654346 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 164 151.0 246 0 0 0 1498521 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 165 151.0 246 0 0 0 171838 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 166 151.0 246 0 0 0 248934 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 167 151.0 246 0 0 0 273851 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 168 151.0 246 0 0 0 285389 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 169 151.0 246 0 0 0 242935 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 170 151.0 246 0 0 0 168984 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 171 151.0 246 0 0 0 434543 2374
+T7 pre 180 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 172 151.0 246 0 0 0 230015 2374
+T7 pre 180 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu_2.png
+T7 pre 180 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+T7 pre 180 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu_2.png
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 173 151.0 246 0 0 0 877938 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 174 151.0 246 0 0 0 168293 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 175 151.0 252 0 0 0 422455 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 176 151.0 252 0 0 0 186279 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 177 151.0 252 0 0 0 177587 2374
+T7 shot 185 186
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 178 151.0 252 0 0 0 488955 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 179 151.0 252 0 0 0 265509 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 180 151.0 246 0 0 0 336135 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 181 151.0 246 0 0 0 866782 2374
+T7 pre 190 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 182 151.0 246 0 0 0 163155 2374
+T7 pre 190 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu_2.png
+T7 pre 190 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+T7 pre 190 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu_2.png
+T7 pre 190 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+T7 pre 190 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu_2.png
+T7 pre 190 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 183 151.0 246 0 0 0 165950 2374
+T7 pre 190 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu_2.png
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 184 151.0 246 0 0 0 287902 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 185 151.0 246 0 0 0 242765 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 186 151.0 246 0 0 0 554973 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 187 151.0 246 0 0 0 614583 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 188 151.0 246 0 0 0 1140362 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 189 151.0 246 0 0 0 164768 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 190 151.0 246 0 0 0 173350 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 191 151.0 246 0 0 0 165799 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 192 151.0 246 0 0 0 241102 2374
+T7 pre 200 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+T7 pre 200 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu_2.png
+T7 pre 200 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+T7 pre 200 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu_2.png
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 193 151.0 246 0 0 0 939921 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 194 151.0 246 0 0 0 250576 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 195 151.0 246 0 0 0 166761 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 195 151.0 246 0 0 0 154633 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 196 151.0 246 0 0 0 164607 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 196 151.0 246 0 0 0 128633 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 197 151.0 246 0 0 0 227813 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 197 151.0 246 0 0 0 127912 2374
+T7 shot 205 206
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 198 151.0 246 0 0 0 197767 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 198 151.0 246 0 0 0 132378 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 199 151.0 246 0 0 0 166370 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 199 151.0 246 0 0 0 133360 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 200 151.0 246 0 0 0 267542 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 200 151.0 246 0 0 0 224487 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 201 151.0 246 0 0 0 160982 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 201 151.0 246 0 0 0 128854 2374
+T7 pre 210 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 202 151.0 246 0 0 0 178188 2374
+T7 pre 210 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 202 151.0 246 0 0 0 129694 2374
+T7 pre 210 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+T7 pre 210 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+T7 pre 210 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+T7 pre 210 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 203 151.0 246 0 0 0 162695 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 203 151.0 246 0 0 0 137496 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 204 151.0 246 0 0 0 167532 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 204 151.0 246 0 0 0 140601 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 205 151.0 246 0 0 0 188754 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 205 151.0 246 0 0 0 126840 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 206 151.0 246 0 0 0 614693 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 206 151.0 246 0 0 0 206991 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 207 151.0 246 0 0 0 172128 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 207 151.0 246 0 0 0 173110 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 208 151.0 246 0 0 0 1138991 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 208 151.0 246 0 0 0 126710 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 209 151.0 246 0 0 0 168984 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 209 151.0 246 0 0 0 124788 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 210 151.0 246 0 0 0 182875 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 210 151.0 246 0 0 0 128533 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 211 151.0 246 0 0 0 167662 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 211 151.0 246 0 0 0 142313 2374
+T7 pre 220 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 212 151.0 246 0 0 0 398879 2374
+T7 pre 220 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 212 151.0 246 0 0 0 625049 2374
+T7 pre 220 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+T7 pre 220 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 213 151.0 246 0 0 0 161112 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 213 151.0 246 0 0 0 131177 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 214 151.0 246 0 0 0 162915 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 214 151.0 246 0 0 0 132619 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 215 151.0 246 0 0 0 162153 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 215 151.0 246 0 0 0 123456 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 216 151.0 246 0 0 0 183866 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 216 151.0 246 0 0 0 127242 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 217 151.0 246 0 0 0 196054 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 217 151.0 246 0 0 0 140141 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 218 151.0 246 0 0 0 160581 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 218 151.0 246 0 0 0 127221 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 219 151.0 246 0 0 0 187411 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 219 151.0 246 0 0 0 150005 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 220 151.0 246 0 0 0 153901 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 220 151.0 246 0 0 0 144748 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 221 151.0 246 0 0 0 140100 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 221 151.0 246 0 0 0 129705 2374
+T7 pre 230 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 222 151.0 246 0 0 0 251979 2374
+T7 pre 230 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 222 151.0 246 0 0 0 206940 2374
+T7 pre 230 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+T7 pre 230 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+T7 pre 230 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+T7 pre 230 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 223 151.0 246 0 0 0 151758 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 223 151.0 246 0 0 0 125759 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 224 151.0 246 0 0 0 140330 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 224 151.0 246 0 0 0 264057 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 225 151.0 246 0 0 0 137466 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 225 151.0 246 0 0 0 295705 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 226 151.0 246 0 0 0 165188 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 226 151.0 246 0 0 0 156435 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 227 151.0 246 0 0 0 140261 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 227 151.0 252 0 0 0 133971 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 228 151.0 246 0 0 0 140020 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 228 151.0 252 0 0 0 134602 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 229 151.0 246 0 0 0 143185 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 229 151.0 252 0 0 0 127452 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 230 151.0 246 0 0 0 158488 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 230 151.0 252 0 0 0 126059 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 231 151.0 246 0 0 0 146020 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 231 151.0 252 0 0 0 146840 2374
+T7 pre 240 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 232 151.0 246 0 0 0 160872 2374
+T7 pre 240 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 232 151.0 246 0 0 0 123155 2374
+T7 pre 240 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+T7 pre 240 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 233 151.0 246 0 0 0 145068 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 233 151.0 246 0 0 0 121923 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 234 151.0 246 0 0 0 145869 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 234 151.0 246 0 0 0 147581 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 235 151.0 252 0 0 0 145328 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 235 151.0 246 0 0 0 129184 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 236 151.0 252 0 0 0 143505 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 236 151.0 246 0 0 0 118117 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 237 151.0 252 0 0 0 169274 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 237 151.0 246 0 0 0 133350 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 238 151.0 252 0 0 0 146120 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 238 151.0 246 0 0 0 127261 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 239 151.0 252 0 0 0 143525 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 239 151.0 246 0 0 0 124727 2374
+T7 shot 248 248
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 240 151.0 246 0 0 0 175804 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 240 151.0 246 0 0 0 121122 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 241 151.0 246 0 0 0 214873 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 241 151.0 246 0 0 0 121883 2374
+T7 pre 250 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 242 151.0 246 0 0 0 144677 2374
+T7 pre 250 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 242 151.0 246 0 0 0 119499 2374
+T7 pre 250 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+T7 pre 250 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+T7 pre 250 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+T7 pre 250 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 243 151.0 246 0 0 0 142514 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 243 151.0 246 0 0 0 131888 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 244 151.0 246 0 0 0 187672 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 244 151.0 246 0 0 0 2124931 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 245 151.0 246 0 0 0 224608 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 245 151.0 246 0 0 0 220621 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 246 151.0 246 0 0 0 146931 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 246 151.0 246 0 0 0 149004 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 247 151.0 246 0 0 0 142064 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 247 151.0 246 0 0 0 130496 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 248 151.0 246 0 0 0 143576 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 248 151.0 246 0 0 0 138798 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 249 151.0 246 0 0 0 147872 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 249 151.0 246 0 0 0 123575 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 250 151.0 246 0 0 0 488975 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 250 151.0 246 0 0 0 194192 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 251 151.0 246 0 0 0 165308 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 251 151.0 246 0 0 0 134722 2374
+T7 pre 260 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 252 151.0 246 0 0 0 139249 2374
+T7 pre 260 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 252 151.0 246 0 0 0 121323 2374
+T7 pre 260 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+T7 pre 260 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+T7 pre 260 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+T7 pre 260 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+T7 pre 260 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 253 151.0 246 0 0 0 147111 2374
+T7 pre 260 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 253 151.0 246 0 0 0 150626 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 254 151.0 246 0 0 0 222374 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 254 151.0 246 0 0 0 119750 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 255 151.0 246 0 0 0 145689 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 255 151.0 246 0 0 0 121873 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 256 151.0 246 0 0 0 247061 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 256 151.0 246 0 0 0 124738 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 257 151.0 246 0 0 0 250636 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 257 151.0 246 0 0 0 579751 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 258 151.0 246 0 0 0 234082 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 258 151.0 246 0 0 0 396395 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 259 151.0 246 0 0 0 140380 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 259 151.0 246 0 0 0 225709 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 260 151.0 246 0 0 0 138588 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 260 151.0 246 0 0 0 125147 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 261 151.0 246 0 0 0 147551 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 261 151.0 246 0 0 0 2547857 2374
+T7 pre 270 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 262 151.0 246 0 0 0 171187 2374
+T7 pre 270 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 262 151.0 246 0 0 0 340341 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 263 151.0 246 0 0 0 185037 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 263 151.0 246 0 0 0 121643 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 264 151.0 246 0 0 0 141162 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 264 151.0 246 0 0 0 224387 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 265 151.0 246 0 0 0 253180 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 265 151.0 246 0 0 0 216696 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 266 151.0 246 0 0 0 218989 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 266 151.0 246 0 0 0 197897 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 267 151.0 246 0 0 0 144327 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 267 151.0 246 0 0 0 125218 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 268 151.0 246 0 0 0 394082 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 268 151.0 246 0 0 0 151918 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 269 151.0 246 0 0 0 400962 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 269 151.0 246 0 0 0 217987 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 270 151.0 246 0 0 0 141603 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 270 151.0 246 0 0 0 137026 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 271 151.0 246 0 0 0 146180 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 271 151.0 246 0 0 0 138678 2374
+T7 pre 280 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 272 151.0 246 0 0 0 225399 2374
+T7 pre 280 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 272 151.0 246 0 0 0 195554 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 273 151.0 246 0 0 0 364197 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 273 151.0 246 0 0 0 1655727 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 274 151.0 246 0 0 0 246310 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 274 151.0 246 0 0 0 197567 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 275 151.0 246 0 0 0 219771 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 275 151.0 246 0 0 0 225409 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 276 151.0 246 0 0 0 209975 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 276 151.0 246 0 0 0 191909 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 277 151.0 246 0 0 0 137627 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 277 151.0 246 0 0 0 123916 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 278 151.0 246 0 0 0 157256 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 278 151.0 246 0 0 0 127822 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 279 151.0 246 0 0 0 154863 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 279 151.0 246 0 0 0 122544 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 280 151.0 246 0 0 0 142184 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 280 151.0 246 0 0 0 357106 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 281 151.0 246 0 0 0 204267 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 281 151.0 246 0 0 0 181162 2374
+T7 pre 290 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 282 151.0 246 0 0 0 160121 2374
+T7 pre 290 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 282 151.0 246 0 0 0 165448 2374
+T7 pre 290 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+T7 pre 290 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 283 151.0 246 0 0 0 160511 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 283 151.0 246 0 0 0 250346 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 284 151.0 246 0 0 0 152900 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 284 151.0 246 0 0 0 170076 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 285 151.0 246 0 0 0 211538 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 285 151.0 246 0 0 0 177176 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 286 151.0 246 0 0 0 142334 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 286 151.0 246 0 0 0 148012 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 287 151.0 246 0 0 0 377477 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 287 151.0 252 0 0 0 326170 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 288 151.0 246 0 0 0 226220 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 288 151.0 252 0 0 0 203997 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 289 151.0 246 0 0 0 373891 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 289 151.0 252 0 0 0 191317 2374
+T7 shot 297 297
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 290 151.0 246 0 0 0 229865 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 290 151.0 252 0 0 0 135644 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 291 151.0 246 0 0 0 221162 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 291 151.0 252 0 0 0 199600 2374
+T7 pre 300 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 292 151.0 246 0 0 0 207942 2374
+T7 pre 300 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 292 151.0 246 0 0 0 122875 2374
+T7 pre 300 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+T7 pre 300 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 293 151.0 246 0 0 0 230115 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 293 151.0 246 0 0 0 209044 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 294 151.0 246 0 0 0 146180 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 294 151.0 246 0 0 0 131037 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 295 151.0 252 0 0 0 223105 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 295 151.0 246 0 0 0 133811 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 296 151.0 252 0 0 0 206510 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 296 151.0 246 0 0 0 183927 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 297 151.0 252 0 0 0 182224 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 297 151.0 246 0 0 0 123085 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 298 151.0 252 0 0 0 144737 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 298 151.0 246 0 0 0 240351 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 299 151.0 252 0 0 0 161413 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 299 151.0 246 0 0 0 120962 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 300 151.0 246 0 0 0 152359 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 300 151.0 246 0 0 0 121332 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 301 151.0 246 0 0 0 139249 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 301 151.0 246 0 0 0 134622 2374
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 302 151.0 246 0 0 0 513301 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 302 151.0 246 0 0 0 202033 2374
+T7 pre 310 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+T7 pre 310 class com.github.tartaricacid.touhoulittlemaid.client.renderer.entity.EntityMaidRenderer class com.github.tartaricacid.touhoulittlemaid.client.model.bedrock.BedrockModel touhou_little_maid:textures/entity/hakurei_reimu.png
+M7 c4ea9bf3-e437-45e0-aabf-e66d65386eb8 303 151.0 246 0 0 0 154482 2374
+M7 6361da02-4254-4ec2-a5a2-a767c521464c 303 151.0 246 0 0 0 125308 2374
+PLAYER_TOUCHES 1372

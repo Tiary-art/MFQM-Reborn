@@ -1,0 +1,128 @@
+--- a/lab/RegistryProbe.java
++++ b/lab/RegistryProbe.java
+@@ -128,8 +128,6 @@
+             get(e, "field_70173_aa")));
+   }
+ 
+-  Map<Object, Object> riders = new HashMap<>();
+-
+   void init() throws Exception {
+     world = mc("world.World");
+     entity = mc("entity.Entity");
+@@ -159,31 +157,11 @@
+         for (int layers : new int[] {1, 3}) {
+           int x = sx + (idx % 10 - 5) * 8, z = sz + (idx / 10 - 4) * 8;
+           idx++;
+-          for (int a = -2; a <= 2; a++)
+-            for (int b = -2; b <= 2; b++)
+-              call(
+-                  w,
+-                  "func_147465_d",
+-                  sig(int.class, int.class, int.class, block, int.class, int.class),
+-                  x + a,
+-                  y - layers,
+-                  z + b,
+-                  material("minecraft:stone"),
+-                  0,
+-                  2);
+           place(x, z, mat, layers, 0);
+           Object e = make(kind);
+           pos(e, x, z, y + 1.4, 0., -.12);
+           if (!(Boolean) call(w, "func_72838_d", sig(entity), e))
+             throw new IllegalStateException(kind);
+-          if (Boolean.getBoolean("ora.details") && kind.equals("item.EntityBoat") && layers == 3) {
+-            Object rider = make("passive.EntityPig");
+-            pos(rider, x, z, y + 2., 0., 0.);
+-            if (!(Boolean) call(w, "func_72838_d", sig(entity), rider))
+-              throw new IllegalStateException("rider");
+-            call(rider, "func_70078_a", sig(entity), e);
+-            riders.put(e, rider);
+-          }
+           active.put(e, mat + "/" + kind + "/" + layers);
+           cells.put(e, new int[] {x, z});
+         }
+@@ -191,41 +169,6 @@
+     }
+   }
+ 
+-  void tools() throws Exception {
+-    Class<?> living = mc("entity.EntityLivingBase");
+-    int x = 360;
+-    for (String key :
+-        new String[] {
+-          "minecraft:air",
+-          "MFQM:Mud",
+-          "MFQM:Quicksand",
+-          "MFQM:SoftQuicksand",
+-          "MFQM:Bog",
+-          "MFQM:Morass"
+-        }) {
+-      x += 8;
+-      place(x, 200, key, 3, 0);
+-      for (String name : new String[] {"EntityHook", "EntityRope", "EntityRescue"}) {
+-        Object tool =
+-            Class.forName("MoreFunQuicksandMod.main.entity." + name)
+-                .getConstructor(world)
+-                .newInstance(w);
+-        for (double depth : new double[] {.08, .45, .9, 1.3}) {
+-          Object e = make("passive.EntityPig");
+-          pos(e, x, 200, 151 - depth, 0, 0);
+-          int code = (Integer) call(tool, "isInsideOfQuicksand", sig(living), e);
+-          double factor = (Double) call(tool, "getMovFactor", sig(living, int.class), e, code);
+-          for (double speed : new double[] {-.2, .01, .2}) {
+-            Object capped = call(tool, "getMaxYSpeed", sig(double.class, int.class), speed, code);
+-            System.out.println(
+-                "TOOL_C " + key + " " + name + " " + depth + " " + code + " " + factor + " " + speed
+-                    + " " + capped);
+-          }
+-        }
+-      }
+-    }
+-  }
+-
+   void direct() throws Exception {
+     int i = 0;
+     for (String mat :
+@@ -251,8 +194,6 @@
+               for (double vx : new double[] {0., .12}) {
+                 Object e = make(kind);
+                 pos(e, x, z, y + 1 - depth, vx, vy);
+-                set(e, "field_70126_B", 0f);
+-                set(e, "field_70177_z", 0f);
+                 String id = mat + "/" + kind + "/" + meta + "/" + depth + "/" + vy + "/" + vx;
+                 sample(id, "before", e, x, z);
+                 call(
+@@ -286,32 +227,9 @@
+     for (Object e : active.keySet()) {
+       int[] c = cells.get(e);
+       sample(active.get(e), "world", e, c[0], c[1]);
+-      if (Boolean.getBoolean("ora.details") && active.get(e).contains("EntityBoat")) {
+-        Field web = entity.getDeclaredField("field_70134_J");
+-        web.setAccessible(true);
+-        Object rider = riders.get(e);
+-        System.out.println(
+-            "BOAT_C "
+-                + tick
+-                + " "
+-                + active.get(e)
+-                + " "
+-                + web.getBoolean(e)
+-                + " "
+-                + (rider != null && get(rider, "field_70154_o") == e)
+-                + " "
+-                + (rider == null ? "NA" : get(rider, "field_70163_u")));
+-      }
+-    }
+-    if (tick == 61) {
+-      for (Object e : active.keySet()) {
+-        int[] c = cells.get(e);
+-        if (active.get(e).endsWith("/3")) place(c[0], c[1], "minecraft:air", 3, 0);
+-      }
+     }
+-    if (tick == 80) {
++    if (tick == 33) {
+       direct();
+-      if (Boolean.getBoolean("ora.details")) tools();
+       Files.write(Paths.get("observation.json"), new Gson().toJson(rows).getBytes("UTF-8"));
+       System.out.println("ORA_C_COMPLETE " + rows.size());
+       System.out.println("ORA_B_COMPLETE server");

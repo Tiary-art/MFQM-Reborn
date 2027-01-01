@@ -1,0 +1,20 @@
+CLEAR7 0 0
+CLEAR7 0 0
+T7 shot 29 37
+T7 shot 48 54
+T7 shot 64 72
+T7 shot 94 102
+T7 shot 108 116
+T7 shot 120 132
+T7 shot 136 143
+T7 shot 150 154
+T7 shot 185 192
+T7 shot 205 209
+T7 shot 248 250
+T7 shot 29 294
+T7 shot 48 313
+T7 shot 64 326
+CLEAR7 0 0
+CLEAR7 0 0
+PLAYER_TOUCHES 764
+STOP True

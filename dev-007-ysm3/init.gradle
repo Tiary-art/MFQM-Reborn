@@ -1,0 +1,27 @@
+// Isolated build, invoke after dev-006/init.gradle
+allprojects { afterEvaluate { p ->
+ p.tasks.named('stage004').configure {
+ inputs.file(p.file('../dev-007-ysm3/init.gradle'))
+ filesMatching('**/PixelSkin.java') {
+  // A glint pass and base pass may never receive the same consumer.
+  filter { l -> l.replace('type -> DISCARD','type -> new SurfaceMap.Sink()') }
+ }
+ }
+ def snap = p.file(p.property("ysmJar"))
+ if(!snap.isFile() || java.security.MessageDigest.getInstance("SHA-256").digest(snap.bytes).encodeHex().toString()!="2e199bb92487acd217304613ce5841461c32dec52c9b8f71ed412adf22af277e") throw new GradleException("Expected official Forge 1.20.1 snap2")
+ p.dependencies.add("compileOnly",p.files(snap))
+ p.tasks.compileJava.options.compilerArgs += ["-proc:none"]
+ p.sourceSets.main.java.srcDir('../dev-007-ysm3/java')
+ p.sourceSets.main.java.srcDir("../dev-007-r2/java")
+ p.sourceSets.main.java.exclude { it.file.parentFile.parentFile.name == "dev-007-r2" && it.file.name in ["Meter.java","PlayerProbe.java"] }
+ p.tasks.jar.archiveClassifier.set("experiment007ysm3")
+}}
+allprojects { afterEvaluate { p ->
+ p.tasks.processResources {
+ from('../dev-007-r2/pose7.js')
+ doLast {
+ def file=new File(destinationDir,'META-INF/coremods.json')
+ file.text='{"lab004_move":"move.js","maid7":"pose7.js"}'
+ }
+ }
+}}

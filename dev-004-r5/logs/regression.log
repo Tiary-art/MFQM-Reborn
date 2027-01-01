@@ -1,0 +1,22 @@
+modern4 new input events 0 forward 0
+bubble events Counter({'GATE': 31, 'CREATE': 17, 'ATTEMPT': 17, 'VISIBLE': 17, 'DRAW': 17, 'POP': 14, 'CANCEL': 3})
+sources Counter({'idle': 14, 'move': 3})
+sprint frames 0 min health 20.0
+modern5 new input events 664 forward 569
+bubble events Counter({'GATE': 30, 'CREATE': 16, 'ATTEMPT': 16, 'VISIBLE': 16, 'DRAW': 16, 'POP': 16})
+sources Counter({'idle': 6, 'move': 4, 'entry': 3, 'jump': 3})
+sprint frames 0 min health 20.0
+short4 new input events 0 forward 0
+bubble events Counter({'GATE': 16, 'CREATE': 16, 'ATTEMPT': 16, 'VISIBLE': 15, 'DRAW': 15, 'POP': 14, 'CANCEL': 2})
+sources Counter({'idle': 9, 'entry': 3, 'jump': 3, 'move': 1})
+sprint frames 0 min health 20.0
+short5 new input events 1183 forward 518
+bubble events Counter({'GATE': 15, 'CREATE': 8, 'ATTEMPT': 8, 'VISIBLE': 8, 'DRAW': 8, 'POP': 7, 'CANCEL': 1})
+sources Counter({'idle': 5, 'move': 3})
+sprint frames 0 min health 20.0
+eye new input events 153 forward 0
+bubble events Counter({'GATE': 17, 'ATTEMPT': 17, 'CREATE': 11, 'VISIBLE': 10, 'DRAW': 10, 'POP': 9})
+sources Counter({'entry': 6, 'idle': 5})
+coverage Counter({('FIRST_PERSON', 'false'): 314, ('FIRST_PERSON', 'true'): 247, ('THIRD_PERSON_BACK', 'true'): 34, ('THIRD_PERSON_FRONT', 'true'): 24, ('THIRD_PERSON_BACK', 'false'): 21, ('THIRD_PERSON_FRONT', 'false'): 19})
+pixel mismatches 0
+swim 191 deep 0

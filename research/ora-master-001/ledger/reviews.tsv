@@ -1,0 +1,17 @@
+id	owner_suffix	name	pc_scope	semantic_status	dynamic_status	meaning	open	primary_evidence
+A01	MFQM	CanBeMudTentacles	0-215	STATIC_UNDERSTOOD	PARTIAL	返回本次几何、维度、配置及确定性区块筛选结果；第5槽 metadata 未读。	Gardencia 运行、可选模组注册环境待测。	S-T01;R-GEO;R-JDI;R-CLIENT
+A02	MFQM	SpawnMudTentacles	0-192	STATIC_UNDERSTOOD	PARTIAL	按顺序短路；通过时间、世界随机、选址和两种药效的组合条件后提交带目标的 EntityMudTentacles。	随机状态未冻结，未覆盖所有维度、浮点输入或世界拒绝生成。	S-T02;R-LIVE;R-JDI
+A03	MFQM	HandleMudTentacles	0-146	STATIC_UNDERSTOOD	PARTIAL	满足掉落物、狼喜爱的肉食、时间、随机和选址后，对物品施加 generic 伤害并提交 EntityLongStick。	特殊物品的伤害覆盖及世界拒绝生成待测。	S-T03;R-FOOD;R-JDI
+A04	CustomWorldGen	isAboveSky	0-45	STATIC_UNDERSTOOD	NOT_RUN	逐层检查 y+1 到 y+15 的材质 isOpaque；首次为真即失败，全部通过才返回真。	经 A01 间接对照。单独 descriptor 尚无动态采样。	S-T01;R-GEO
+A05	blocks/BlockTent	func_149670_a	0-5	STATIC_UNDERSTOOD	NOT_RUN	只向碰到装饰触须的实体调用 setInWeb；其速度效果由 Minecraft 实体更新解释。	未单独测此调用对各类实体的后续移动。	S-T05
+A06	entity/EntityMudTentacles	CheckInQSBlock	0-119	STATIC_UNDERSTOOD	NOT_RUN	同一 XZ 检查 floor(posY±0.5) 两格；两格都不属于 Mud、Jungle 或 Soft 时调用 setDead。	维持存在的检查与初次生成的邻块检查不同。尚无逐方法实测。	S-ENTITY
+A07	client/RenderTentacles	func_110775_a	0-57	STATIC_UNDERSTOOD	PARTIAL	根据 AnimLifeTime 从当前实例的三种阶段纹理中选择，回缩时使用反向计数。	实际查询了两类的16个状态。每帧绘制外观未逐像素验收。	R-CLIENT;S-ENTITY
+A08	blocks/BlockMud	func_149670_a	2073;3519	PARTIAL	NOT_RUN	生活实体可能先从有效泥深、免疫分支返回；活体生成调用传128与10，非活体交给食物处理。	全部运动与第三方免疫的实际行为未验收。	S-T04
+A09	blocks/BlockSoftQuicksand	func_149670_a	1047-1070;1215;2879	PARTIAL	PARTIAL	SandBlob 分支施加再生后走专用运动并返回；余下活体路径传64与10，非活体走食物处理。	仅 SandBlob 接触与药效直接实验；普通实体完整运动待核。	S-T04;R-BLOB
+A10	liquids/BlockJungleQuicksand	func_149670_a	1430;2502	PARTIAL	NOT_RUN	合格活体路径传64与10；非玩家免疫路径先返回；非活体走食物处理。	维度联动与完整流体速度待核。	S-T04
+A11	blocks/BlockSwallowingFlesh	func_149670_a	1363	PARTIAL	NOT_RUN	独立的 Flesh 触手路径；有配置、时刻、随机与药效条件，创建父类 EntityTentacles。	自然捕获和全部肉质材料分支待测。	S-ENTITY
+A12	entity/EntityTentacles	func_70071_h_	see calls and branches	PARTIAL	NOT_RUN	基类负责生命周期、目标约束、药效、声音与拉扯；调用可覆盖的地形和存活检查。	受困与释放全过程和两侧时序待验。	S-ENTITY
+A13	entity/EntityMudTentacles	ManipulateWithTerrain	0-223	PARTIAL	NOT_RUN	每32总刻沿水平3×3遍历并扫描竖列，将符合条件的 Mud metadata 升至3；内层对高度局部变量的回写影响之后的检查。	尚未穷尽有缺口、多层、跨列局部变量复用的布局。	S-ENTITY
+A14	entity/EntitySandBlob	func_70071_h_	176;224;378	PARTIAL	PARTIAL	自身发出沙块碎粒并进入 EntityLiving 更新链；客户端实测该实体调用栈发出再生色 mobSpell。	此证据限于松软流沙中的样本；未核全 AI、分裂和其他药效混色。	R-CLIENT;R-BLOB
+A15	blocks/BlockQuicksand	func_149670_a	1101-1124	PARTIAL	NOT_RUN	普通流沙也对 SandBlob 设置再生10、时长5、放大器1。	普通流沙的客户端颜色与实际恢复量未在本轮实测。	S-B01
+A16	liquids/BlockSinkyLiquid	func_149670_a	714-739	PARTIAL	NOT_RUN	此分支检查 MuddyBlob，并施加 ID10、时长5、放大器4的非环境药效。	该分支与 Sandy 的类身份不同，连续恢复量未测。	S-B01

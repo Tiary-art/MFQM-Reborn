@@ -1,0 +1,2 @@
+PASS baseline and SQLite integrity. 16 reviewed methods, 80 directed explanations, 30 new observed edges, 9 linked literature claims.
+PASS 8 dedicated runs (4 pilot, 3 Mud layout protocols, 1 Jungle geometry matrix) and 1 client run. Raw log comparisons and release metrics match.

@@ -1,0 +1,33 @@
+{
+  "left": "server-1",
+  "right": "server-2",
+  "same_initial_shapes": true,
+  "samples_per_material": 64,
+  "materials": {
+    "Bog": {
+      "different_block_ticks": 0,
+      "different_motion_ticks": 0,
+      "first_motion_difference": null
+    },
+    "Moor": {
+      "different_block_ticks": 54,
+      "different_motion_ticks": 0,
+      "first_motion_difference": null
+    },
+    "Morass": {
+      "different_block_ticks": 13,
+      "different_motion_ticks": 15,
+      "first_motion_difference": 50
+    },
+    "Mud": {
+      "different_block_ticks": 0,
+      "different_motion_ticks": 0,
+      "first_motion_difference": null
+    },
+    "SoftQuicksand": {
+      "different_block_ticks": 0,
+      "different_motion_ticks": 0,
+      "first_motion_difference": null
+    }
+  }
+}

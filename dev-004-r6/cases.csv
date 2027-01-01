@@ -1,0 +1,7 @@
+original_registration_suffix,original,modern,behavior_case,classification,cleanup
+65c0911d7a2c72d9b7e07f16,Quicksand,mfqm:quicksand,wall_and_input,MODERNIZED,KEEP_R5_XZ
+cbb4ea0ff2f8a5306471ab81,Bog,mfqm:bog,no_wall_and_swim,MODERNIZED,KEEP_R5_XZ
+67ad39f47fb8edd9ace0cbfa,DryQuicksand,mfqm:dry_quicksand,no_wall_lane,MODERNIZED,KEEP_R5_XZ
+62fefb4d399b0212e51e9a06,Mud,mfqm:mud,wall_sink,MODERNIZED,KEEP_R5_XZ
+5dea65867b928f6acaf9d5c2,SoftQuicksand,mfqm:soft_quicksand,wall_sink,MODERNIZED,KEEP_R5_XZ
+79688879341840bffa91e648,Morass,mfqm:morass,wall_sink,MODERNIZED,KEEP_R5_XZ

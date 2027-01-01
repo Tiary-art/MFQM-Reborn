@@ -1,0 +1,32 @@
+{
+  "mode": "PRIVATE_IMPORT",
+  "files": 377,
+  "pngs": 136,
+  "confirmed_registry_ids": 27,
+  "output": "/workspace/r2a/local-original-assets/r2-arch-p6/resources",
+  "private_artifact": "NOT_FOR_PUBLIC_DISTRIBUTION"
+}
+{"status": "VERIFIED_ORIGINAL_BYTES_AND_REFERENCES", "files": 377, "original_jar_unchanged": true}
+{
+  "source_commit": "bb251a397806987a3df8a95e433e1245f6ff6ae8",
+  "jar_sha256": "429383a6a34e55c7ddc1c44db39cc1b306b824a943c11509b8bc34861fdc081c",
+  "original_jar_sha256": "2a0809e13f2267b0eb981606164e863bc52bcdc326120b0ca27fd845a2f0db6b",
+  "mapped_catalog_rows": 110,
+  "original_pngs": 247,
+  "original_pngs_without_identical_overlay_payload": 111,
+  "model_check": "REGISTERED_MODEL_ROOTS_PARENTS_ALIASES_SPRITES_VERIFIED"
+}
+Verified 377 entries in /workspace/r2a/local-original-assets/r2-arch-p6/mfqm-reborn-r2-arch-p6-original-assets-local.jar
+SHA256 429383a6a34e55c7ddc1c44db39cc1b306b824a943c11509b8bc34861fdc081c
+{"status": "VERIFIED_ORIGINAL_BYTES_AND_REFERENCES", "files": 377, "original_jar_unchanged": true}
+{
+  "source_commit": "bb251a397806987a3df8a95e433e1245f6ff6ae8",
+  "jar_sha256": "429383a6a34e55c7ddc1c44db39cc1b306b824a943c11509b8bc34861fdc081c",
+  "original_jar_sha256": "2a0809e13f2267b0eb981606164e863bc52bcdc326120b0ca27fd845a2f0db6b",
+  "mapped_catalog_rows": 110,
+  "original_pngs": 247,
+  "original_pngs_without_identical_overlay_payload": 111,
+  "model_check": "REGISTERED_MODEL_ROOTS_PARENTS_ALIASES_SPRITES_VERIFIED"
+}
+Verified 377 entries in /workspace/r2a/local-original-assets/r2-arch-p6/mfqm-reborn-r2-arch-p6-original-assets-local.jar
+SHA256 429383a6a34e55c7ddc1c44db39cc1b306b824a943c11509b8bc34861fdc081c

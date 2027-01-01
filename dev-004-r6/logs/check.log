@@ -1,0 +1,8 @@
+r6.wall6 991 climb 340
+sources Counter({'idle': 6, 'jump': 3, 'move': 1, 'entry': 1})
+r5.lane6 2167 climb 0
+sources Counter({'idle': 9, 'move': 4, 'entry': 3})
+eye 1057 climb 0
+sources Counter({'entry': 3, 'jump': 3, 'idle': 2})
+frames Counter({('FIRST_PERSON', 'false'): 179, ('FIRST_PERSON', 'true'): 45, ('THIRD_PERSON_FRONT', 'false'): 7, ('THIRD_PERSON_FRONT', 'true'): 7, ('THIRD_PERSON_BACK', 'false'): 6, ('THIRD_PERSON_BACK', 'true'): 5})
+pixel mismatches 0

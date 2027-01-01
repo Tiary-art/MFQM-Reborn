@@ -1,0 +1,7 @@
+[14:18:39] [Server thread/ERROR] [minecraft/BlockableEventLoop]: Error executing task on Chunk source main thread executor for minecraft:overworld
+java.util.concurrent.CompletionException: java.lang.NoClassDefFoundError: art/tiary/mfqm/state/SinkCapability$Provider
+	at java.util.concurrent.CompletableFuture.encodeThrowable(CompletableFuture.java:315) ~[?:?] {}
+	at java.util.concurrent.CompletableFuture.completeThrowable(CompletableFuture.java:320) ~[?:?] {}
+	at java.util.concurrent.CompletableFuture$UniCompose.tryFire(CompletableFuture.java:1159) ~[?:?] {}
+Caused by: java.lang.ClassNotFoundException: art.tiary.mfqm.state.SinkCapability$Provider
+art/tiary/mfqm/state/SinkCapability$Provider.class

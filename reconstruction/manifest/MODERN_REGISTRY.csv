@@ -141,8 +141,8 @@ registry:8d4f5f4378a3561b2cef848e,BLOCK,mfqm:temp_meat,forge-1.20.1/src/main/jav
 registry:c73fbea0bda51b9c4118444d,ITEM,mfqm:temp_meat,forge-1.20.1/src/main/java/art/tiary/mfqm/registry/ModItems.java,FORGE_RUNTIME_ENUMERATED
 registry:6a76af360595a4007ae952da,BLOCK,mfqm:wax_wood,forge-1.20.1/src/main/java/art/tiary/mfqm/registry/ModBlocks.java,FORGE_RUNTIME_ENUMERATED
 registry:1abb63791b69db8e515517d2,ITEM,mfqm:wax_wood,forge-1.20.1/src/main/java/art/tiary/mfqm/registry/ModItems.java,FORGE_RUNTIME_ENUMERATED
-registry:bfbc8619a4b9a47fdb177269,BLOCK,mfqm:custom_lily_pad,forge-1.20.1/src/main/java/art/tiary/mfqm/registry/ModBlocks.java,FORGE_RUNTIME_ENUMERATED
-registry:acf8ad7ad9d818db0d77bd2d,ITEM,mfqm:custom_lily_pad,forge-1.20.1/src/main/java/art/tiary/mfqm/registry/ModItems.java,FORGE_RUNTIME_ENUMERATED
+registry:bfbc8619a4b9a47fdb177269,BLOCK,mfqm:custom_lily_pad,forge-1.20.1/src/main/java/art/tiary/mfqm/registry/LilyMigration.java,RETIRED_REMAP_ONLY
+registry:acf8ad7ad9d818db0d77bd2d,ITEM,mfqm:custom_lily_pad,forge-1.20.1/src/main/java/art/tiary/mfqm/registry/LilyMigration.java,RETIRED_REMAP_ONLY
 registry:02f373403089f917b547718d,BLOCK,mfqm:moor_grass,forge-1.20.1/src/main/java/art/tiary/mfqm/registry/ModBlocks.java,FORGE_RUNTIME_ENUMERATED
 registry:f00fc6261613e7671ab37fd1,ITEM,mfqm:moor_grass,forge-1.20.1/src/main/java/art/tiary/mfqm/registry/ModItems.java,FORGE_RUNTIME_ENUMERATED
 registry:a2b766342672ce8c5d3d2bab,BLOCK,mfqm:tendrils,forge-1.20.1/src/main/java/art/tiary/mfqm/registry/ModBlocks.java,FORGE_RUNTIME_ENUMERATED

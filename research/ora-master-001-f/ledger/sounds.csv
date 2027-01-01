@@ -1,0 +1,484 @@
+caller,pc,call,cfrLine,event,volume_pitch_optionalDelay,alignment
+MoreFunQuicksandMod/main/MFQM#spawnQSBubble(Lnet/minecraft/world/World;DDDLnet/minecraft/block/Block;IF)V,193,func_72980_b,2466,liquid.lavapop,"vol + U * 0.25f, 0.25f + U * 0.5f, false",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockBlossom#func_149674_a(Lnet/minecraft/world/World;IIILjava/util/Random;)V,128,func_72908_a,226,mob.zombie.woodbreak,"0.5f, U * 0.1f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockBlossom#func_149674_a(Lnet/minecraft/world/World;IIILjava/util/Random;)V,156,func_72908_a,227,mob.zombie.woodbreak,"0.5f, U * 0.1f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockBrownClay#func_149674_a(Lnet/minecraft/world/World;IIILjava/util/Random;)V,330,func_72908_a,160,random.fizz,"0.5f, 2.6f + (U - U) * 0.8f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockBrownClay#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,721,func_72908_a,255,game.player.swim,"0.15f, U * 0.25f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockBrownClay#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,834,func_72908_a,265,mob.silverfish.step,"0.25f, U * 0.15f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockBrownClay#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,899,func_72908_a,272,mob.slime.attack,"0.25f, U * 0.25f + 0.25f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockBrownClay#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1027,func_72908_a,281,liquid.water,"0.5f, U * 0.15f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockBrownClay#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1067,func_72908_a,283,mob.silverfish.step,"0.25f, U * 0.15f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockBrownClay#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1363,func_72980_b,307,mob.magmacube.jump,"0.25f, 0.25f + (U - U) * 0.4f, false",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockBrownClay#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1648,func_72980_b,326,mob.magmacube.jump,"0.25f, 0.25f + (U - U) * 0.4f, false",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockBrownClay#func_149636_a(Lnet/minecraft/world/World;Lnet/minecraft/entity/player/EntityPlayer;IIII)V,30,func_72908_a,418,mob.silverfish.step,"0.25f, U * 0.15f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockChocolate#func_149674_a(Lnet/minecraft/world/World;IIILjava/util/Random;)V,261,func_72908_a,95,mob.silverfish.step,"0.25f, U * 0.15f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockCorruptedSand#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,710,func_72908_a,140,step.sand,"0.15f, U * 0.5f + 0.5f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockCorruptedSand#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,764,func_72908_a,143,step.grass,"0.25f, U * 0.5f + 0.5f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockCorruptedSand#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,802,func_72908_a,146,dig.sand,"0.15f, U * 0.5f + 0.5f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockCorruptedSand#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,862,func_72908_a,149,step.grass,"0.15f, U * 0.5f + 0.5f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockCorruptedSand#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1125,func_72908_a,172,dig.sand,"0.15f, U * 0.5f + 0.5f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockCorruptedSand#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1184,func_72980_b,176,dig.sand,"0.15f, U * 0.5f + 0.5f, false",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockCorruptedSand#func_149674_a(Lnet/minecraft/world/World;IIILjava/util/Random;)V,286,func_72908_a,379,random.fizz,"0.5f, 2.6f + (U - U) * 0.8f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockCorruptedSand#func_149636_a(Lnet/minecraft/world/World;Lnet/minecraft/entity/player/EntityPlayer;IIII)V,104,func_72908_a,535,mob.blaze.death,"0.25f, U * 0.25f + 0.15f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockCorruptedSand#func_149734_b(Lnet/minecraft/world/World;IIILjava/util/Random;)V,153,func_72980_b,598,mob.blaze.breathe,"0.25f, par5Random.nextFloat() * 0.25f + 0.25f, false",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockDenseWeb#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,870,func_72908_a,207,mob.silverfish.step,"0.25f, U * 0.15f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockDenseWeb#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,938,func_72908_a,211,mob.silverfish.step,"0.15f, U * 0.15f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockDenseWeb#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,984,func_72908_a,213,mob.magmacube.jump,"0.25f, 0.25f + (U - U) * 0.4f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockDenseWeb#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1032,func_72908_a,217,mob.magmacube.jump,"0.25f, 0.25f + (U - U) * 0.4f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockDenseWeb#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1093,func_72908_a,220,mob.silverfish.step,"0.25f, U * 0.15f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockDenseWeb#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1277,func_72980_b,233,mob.magmacube.jump,"0.25f, 0.25f + (U - U) * 0.4f, false",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockDenseWeb#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1392,func_72980_b,237,mob.magmacube.jump,"0.25f, 0.25f + (U - U) * 0.4f, false",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockDenseWeb#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1688,func_72980_b,256,mob.magmacube.jump,"0.25f, 0.25f + (U - U) * 0.4f, false",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockHoneycomb#func_149636_a(Lnet/minecraft/world/World;Lnet/minecraft/entity/player/EntityPlayer;IIII)V,134,func_72908_a,126,mob.silverfish.step,"0.15f, U * 0.2f + 0.6f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockLarvae#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,641,func_72908_a,183,mob.silverfish.step,"0.5f, U * 0.25f + 0.25f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockLarvae#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,695,func_72908_a,186,mob.silverfish.step,"0.25f, U * 0.15f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockLarvae#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,733,func_72908_a,189,mob.silverfish.step,"0.75f, U * 0.15f + 0.85f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockLarvae#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1713,func_72908_a,255,mob.silverfish.step,"0.25f, U * 0.15f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockLarvae#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1748,func_72908_a,256,mob.silverfish.hit,"0.25f, U * 0.25f + 1.75f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockLarvae#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1839,func_72908_a,261,mob.silverfish.step,"0.25f, U * 0.15f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockLarvae#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1874,func_72908_a,262,mob.silverfish.hit,"0.25f, U * 0.25f + 1.75f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockLarvae#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1960,func_72908_a,266,mob.silverfish.step,"0.25f, U * 0.15f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockLarvae#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1995,func_72908_a,267,mob.silverfish.hit,"0.25f, U * 0.25f + 1.75f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockLarvae#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,2055,func_72908_a,271,mob.silverfish.say,"0.25f, U * 0.25f + 1.75f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockLarvae#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,2230,func_72908_a,290,mob.silverfish.say,"0.25f, U * 0.25f + 1.75f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockLarvae#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,2296,func_72908_a,294,mob.silverfish.step,"0.25f, U * 0.15f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockLarvae#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,2331,func_72908_a,295,mob.silverfish.hit,"0.25f, U * 0.25f + 1.75f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockLarvae#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,2441,func_72908_a,304,mob.silverfish.say,"0.25f, U * 0.25f + 1.75f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockLarvae#checkLavaNear(Lnet/minecraft/world/World;III)V,302,func_72908_a,389,mob.silverfish.hit,"0.5f, U * 0.25f + 1.75f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockLarvae#checkLavaNear(Lnet/minecraft/world/World;III)V,379,func_72908_a,393,random.fizz,"0.5f, 2.6f + (U - U) * 0.8f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockLarvae#func_149749_a(Lnet/minecraft/world/World;IIILnet/minecraft/block/Block;I)V,73,func_72908_a,429,mob.spider.death,"0.75f, U * 0.25f + 1.75f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockLarvae#func_149734_b(Lnet/minecraft/world/World;IIILjava/util/Random;)V,71,func_72980_b,474,mob.spider.step,"0.125f + random.nextFloat() * 0.125f, 1.75f + random.nextFloat() * 0.15f, false",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockMeat#func_149674_a(Lnet/minecraft/world/World;IIILjava/util/Random;)V,161,func_72908_a,399,game.player.swim,"0.25f, rand.nextFloat() * 0.2f + 0.2f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockMeat#func_149674_a(Lnet/minecraft/world/World;IIILjava/util/Random;)V,209,func_72908_a,400,mob.silverfish.step,"0.5f, rand.nextFloat() * 0.2f + 0.2f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockMeat#func_149674_a(Lnet/minecraft/world/World;IIILjava/util/Random;)V,257,func_72908_a,401,mob.silverfish.step,"0.5f, rand.nextFloat() * 0.2f + 0.2f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockMeat#func_149674_a(Lnet/minecraft/world/World;IIILjava/util/Random;)V,305,func_72908_a,402,mob.slime.attack,"0.5f, rand.nextFloat() * 0.2f + 0.2f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockMeat#func_149674_a(Lnet/minecraft/world/World;IIILjava/util/Random;)V,353,func_72908_a,403,mob.slime.attack,"0.5f, rand.nextFloat() * 0.2f + 0.2f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockMeatHole#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,603,func_72908_a,132,mob.silverfish.step,"0.5f, U * 0.25f + 0.95f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockMeatHole#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,657,func_72908_a,135,mob.silverfish.step,"0.25f, U * 0.25f + 0.75f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockMeatHole#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,695,func_72908_a,138,mob.silverfish.step,"0.75f, U * 0.25f + 0.95f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockMeatHole#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1060,func_72980_b,172,mob.magmacube.jump,"0.25f, 0.25f + (U - U) * 0.4f, false",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockMeatHole#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1298,func_72980_b,188,mob.magmacube.jump,"0.25f, 0.25f + (U - U) * 0.4f, false",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockMeatHole#func_149734_b(Lnet/minecraft/world/World;IIILjava/util/Random;)V,65,func_72980_b,327,mob.silverfish.step,"0.125f + random.nextFloat() * 0.125f, 0.75f + random.nextFloat() * 0.5f, false",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockMire#func_149674_a(Lnet/minecraft/world/World;IIILjava/util/Random;)V,401,func_72908_a,177,random.fizz,"0.5f, 2.6f + (U - U) * 0.8f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockMire#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1684,func_72908_a,417,game.player.swim,"0.25f, U * 0.25f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockMire#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1797,func_72908_a,427,game.player.swim,"0.15f, U * 0.25f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockMire#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1862,func_72908_a,434,mob.slime.attack,"0.25f, U * 0.25f + 0.25f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockMire#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1995,func_72908_a,443,liquid.water,"0.5f, U * 0.15f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockMire#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,2035,func_72908_a,445,mob.silverfish.step,"0.25f, U * 0.15f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockMire#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,2342,func_72980_b,462,mob.magmacube.jump,"0.25f, 0.25f + (U - U) * 0.4f, false",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockMire#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,2478,func_72980_b,471,mob.magmacube.jump,"0.25f, 0.25f + (U - U) * 0.4f, false",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockMire#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,2676,func_72980_b,492,mob.magmacube.jump,"0.25f, 0.25f + (U - U) * 0.4f, false",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockMire#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,2926,func_72980_b,517,mob.magmacube.jump,"0.25f, 0.25f + (U - U) * 0.4f, false",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockMorass#func_149674_a(Lnet/minecraft/world/World;IIILjava/util/Random;)V,295,func_72908_a,163,random.fizz,"0.5f, 2.6f + (U - U) * 0.8f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockMorass#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1258,func_72908_a,404,game.player.swim,"0.25f, U * 0.25f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockMorass#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1316,func_72908_a,407,game.player.swim,"0.1f, U * 0.25f + 0.75f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockMorass#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1358,func_72908_a,410,mob.slime.attack,"0.25f, U * 0.25f + 0.25f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockMorass#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1431,func_72908_a,414,liquid.water,"0.5f, U * 0.15f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockMorass#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1471,func_72908_a,416,mob.silverfish.step,"0.25f, U * 0.15f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockMorass#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1574,func_72908_a,425,game.player.swim,"0.15f, U * 0.25f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockMorass#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1611,func_72908_a,426,dig.grass,"0.15f, U * 0.25f + 0.75f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockMorass#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,2099,func_72980_b,479,mob.magmacube.jump,"0.25f, 0.25f + (U - U) * 0.4f, false",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockMorass#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,2509,func_72980_b,504,mob.magmacube.jump,"0.25f, 0.25f + (U - U) * 0.4f, false",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockMorass#func_149734_b(Lnet/minecraft/world/World;IIILjava/util/Random;)V,95,func_72980_b,588,liquid.lavapop,"vol + random.nextFloat() * 0.25f, 0.25f + random.nextFloat() * 0.5f, false",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockMoss#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,850,func_72908_a,242,step.grass,"1.0f, U * 0.15f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockMoss#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,908,func_72908_a,245,step.grass,"0.75f, U * 0.15f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockMoss#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,953,func_72908_a,246,mob.magmacube.jump,"0.25f, 0.25f + (U - U) * 0.4f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockMoss#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1003,func_72908_a,249,dig.grass,"0.15f, 0.25f + (U - U) * 0.4f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockMoss#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1066,func_72908_a,252,step.grass,"0.75f, U * 0.15f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockMoss#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1291,func_72980_b,273,mob.magmacube.jump,"0.15f, 0.25f + (U - U) * 0.4f, false",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockMoss#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1337,func_72980_b,274,dig.grass,"0.1f, 0.25f + (U - U) * 0.4f, false",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockMoss#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1471,func_72980_b,280,mob.magmacube.jump,"0.15f, 0.25f + (U - U) * 0.4f, false",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockMoss#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1517,func_72980_b,281,dig.grass,"0.1f, 0.25f + (U - U) * 0.4f, false",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockMoss#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,2060,func_72980_b,319,mob.magmacube.jump,"0.15f, 0.25f + (U - U) * 0.4f, false",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockMoss#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,2106,func_72980_b,320,dig.grass,"0.1f, 0.25f + (U - U) * 0.4f, false",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockMoss#checkLavaNear(Lnet/minecraft/world/World;III)V,274,func_72908_a,590,random.fizz,"0.5f, 2.6f + (U - U) * 0.8f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockMud#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1431,func_72908_a,380,game.player.swim,"0.15f, U * 0.25f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockMud#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1532,func_72908_a,389,mob.silverfish.step,"0.25f, U * 0.15f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockMud#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1598,func_72908_a,396,mob.slime.attack,"0.25f, U * 0.25f + 0.25f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockMud#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1726,func_72908_a,405,liquid.water,"0.5f, U * 0.15f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockMud#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1766,func_72908_a,407,mob.silverfish.step,"0.25f, U * 0.15f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockMud#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,2265,func_72980_b,442,mob.magmacube.jump,"0.25f, 0.25f + (U - U) * 0.4f, false",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockMud#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,2716,func_72980_b,476,mob.magmacube.jump,"0.25f, 0.25f + (U - U) * 0.4f, false",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockQuicksand#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,721,func_72908_a,167,game.player.swim,"0.25f, U * 0.25f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockQuicksand#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,831,func_72908_a,177,game.player.swim,"0.15f, U * 0.25f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockQuicksand#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,893,func_72908_a,184,mob.slime.attack,"0.25f, U * 0.25f + 0.25f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockQuicksand#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1021,func_72908_a,193,liquid.water,"0.5f, U * 0.15f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockQuicksand#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1059,func_72908_a,195,mob.silverfish.step,"0.25f, U * 0.15f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockQuicksand#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1577,func_72980_b,259,mob.magmacube.jump,"0.25f, 0.25f + (U - U) * 0.4f, false",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockQuicksand#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1873,func_72980_b,280,mob.magmacube.jump,"0.25f, 0.25f + (U - U) * 0.4f, false",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockQuicksand#func_149674_a(Lnet/minecraft/world/World;IIILjava/util/Random;)V,302,func_72908_a,409,random.fizz,"0.5f, 2.6f + (U - U) * 0.8f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockSandstoneTrap#chainReaction(Lnet/minecraft/world/World;III)V,63,func_72908_a,51,mob.silverfish.step,"0.15f, U * 0.1f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockSinkingClay#func_149674_a(Lnet/minecraft/world/World;IIILjava/util/Random;)V,390,func_72908_a,164,random.fizz,"0.5f, 2.6f + (U - U) * 0.8f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockSinkingClay#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1787,func_72908_a,417,game.player.swim,"0.15f, U * 0.25f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockSinkingClay#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1903,func_72908_a,427,mob.silverfish.step,"0.25f, U * 0.15f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockSinkingClay#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1968,func_72908_a,434,mob.slime.attack,"0.25f, U * 0.25f + 0.25f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockSinkingClay#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,2105,func_72908_a,443,liquid.water,"0.5f, U * 0.15f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockSinkingClay#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,2145,func_72908_a,445,mob.silverfish.step,"0.25f, U * 0.15f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockSinkingClay#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,2687,func_72908_a,496,mob.silverfish.step,"0.25f, U * 0.25f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockSinkingClay#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,2380,func_72980_b,462,mob.magmacube.jump,"0.25f, 0.25f + (U - U) * 0.4f, false",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockSinkingClay#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,2895,func_72980_b,514,mob.magmacube.jump,"0.25f, 0.25f + (U - U) * 0.4f, false",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockSinkingClay#func_149636_a(Lnet/minecraft/world/World;Lnet/minecraft/entity/player/EntityPlayer;IIII)V,51,func_72908_a,612,mob.silverfish.step,"0.25f, U * 0.15f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockSinkingWool#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,709,func_72908_a,132,mob.silverfish.step,"0.5f, U * 0.25f + 0.25f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockSinkingWool#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,742,func_72908_a,133,dig.cloth,"0.55f, U * 0.5f + 0.5f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockSinkingWool#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,796,func_72908_a,136,mob.silverfish.step,"0.25f, U * 0.15f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockSinkingWool#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,829,func_72908_a,137,step.cloth,"0.55f, U * 0.15f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockSinkingWool#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,867,func_72908_a,140,mob.slime.attack,"0.25f, U * 0.25f + 0.25f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockSinkingWool#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,900,func_72908_a,141,dig.cloth,"0.55f, U * 0.15f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockSinkingWool#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,970,func_72908_a,145,liquid.water,"0.5f, U * 0.15f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockSinkingWool#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1006,func_72908_a,147,mob.silverfish.step,"0.25f, U * 0.15f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockSinkingWool#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1351,func_72980_b,184,mob.magmacube.jump,"0.25f, 0.25f + (U - U) * 0.4f, false",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockSinkingWool#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1386,func_72980_b,185,step.cloth,"0.35f, U * 0.15f + 0.1f, false",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockSinkingWool#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1481,func_72980_b,189,mob.magmacube.jump,"0.25f, 0.25f + (U - U) * 0.4f, false",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockSinkingWool#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1516,func_72980_b,190,step.cloth,"0.35f, U * 0.15f + 0.1f, false",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockSinkingWool#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1925,func_72980_b,217,mob.magmacube.jump,"0.25f, 0.25f + (U - U) * 0.4f, false",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockSinkingWool#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1960,func_72980_b,218,step.cloth,"0.35f, U * 0.15f + 0.1f, false",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockSinkingWool#func_149726_b(Lnet/minecraft/world/World;III)V,45,func_72908_a,304,mob.slime.attack,"0.45f, par1World.field_73012_v.nextFloat() * 0.5f + 0.5f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockSinkingWool#func_149664_b(Lnet/minecraft/world/World;IIII)V,38,func_72908_a,309,mob.slime.attack,"0.45f, par1World.field_73012_v.nextFloat() * 0.5f + 0.5f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockSoftGravel#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,717,func_72908_a,176,step.gravel,"0.5f, U * 0.25f + 0.85f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockSoftGravel#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1479,func_72908_a,261,game.player.swim,"0.5f, U * 0.25f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockSoftGravel#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1591,func_72908_a,271,mob.silverfish.step,"0.15f, U * 0.25f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockSoftGravel#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1653,func_72908_a,278,mob.slime.attack,"0.25f, U * 0.25f + 0.25f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockSoftGravel#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1781,func_72908_a,287,liquid.water,"0.5f, U * 0.15f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockSoftGravel#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1820,func_72908_a,289,mob.silverfish.step,"0.25f, U * 0.15f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockSoftGravel#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,2043,func_72980_b,306,mob.magmacube.jump,"0.25f, 0.25f + (U - U) * 0.4f, false",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockSoftGravel#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,2321,func_72980_b,324,mob.magmacube.jump,"0.25f, 0.25f + (U - U) * 0.4f, false",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockSoftGravel#func_149674_a(Lnet/minecraft/world/World;IIILjava/util/Random;)V,298,func_72908_a,446,random.fizz,"0.5f, 2.6f + (U - U) * 0.8f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockSoftGravel#func_149726_b(Lnet/minecraft/world/World;III)V,45,func_72908_a,467,dig.sand,"0.5f, par1World.field_73012_v.nextFloat() * 0.25f + 0.85f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockSoftQuicksand#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,718,func_72908_a,176,mob.silverfish.step,"0.25f, U * 0.25f + 0.25f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockSoftQuicksand#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,751,func_72908_a,177,step.sand,"0.25f, U * 0.5f + 0.5f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockSoftQuicksand#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,807,func_72908_a,180,mob.silverfish.step,"0.1f, U * 0.25f + 0.75f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockSoftQuicksand#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,843,func_72908_a,181,step.grass,"0.25f, U * 0.15f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockSoftQuicksand#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,883,func_72908_a,184,mob.slime.attack,"0.15f, U * 0.25f + 0.25f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockSoftQuicksand#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,917,func_72908_a,185,dig.sand,"0.25f, U * 0.5f + 0.5f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockSoftQuicksand#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,983,func_72908_a,189,step.grass,"0.25f, U * 0.15f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockSoftQuicksand#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1042,func_72908_a,192,mob.silverfish.step,"0.15f, U * 0.25f + 0.25f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockSoftQuicksand#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1400,func_72980_b,231,mob.magmacube.jump,"0.1f, 0.25f + (U - U) * 0.4f, false",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockSoftQuicksand#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1436,func_72980_b,232,dig.sand,"0.3f, U * 0.5f + 0.5f, false",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockSoftQuicksand#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1868,func_72980_b,260,mob.magmacube.jump,"0.1f, 0.25f + (U - U) * 0.4f, false",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockSoftQuicksand#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1904,func_72980_b,261,dig.sand,"0.3f, U * 0.5f + 0.5f, false",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockSoftQuicksand#func_149674_a(Lnet/minecraft/world/World;IIILjava/util/Random;)V,298,func_72908_a,413,random.fizz,"0.5f, 2.6f + (U - U) * 0.8f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockSoftSnow#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,659,func_72908_a,157,step.snow,"1.0f, U * 0.5f + 0.5f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockSoftSnow#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,712,func_72908_a,160,dig.snow,"1.0f, U * 0.5f + 0.5f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockSoftSnow#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,750,func_72908_a,163,dig.cloth,"0.75f, U * 0.5f + 0.5f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockSoftSnow#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1091,func_72980_b,190,dig.snow,"1.0f, U * 0.5f + 0.5f, false",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockSoftSnow#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1426,func_72980_b,221,dig.snow,"1.0f, U * 0.5f + 0.5f, false",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockSoftSnow#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1525,func_72980_b,226,dig.snow,"1.0f, U * 0.5f + 0.5f, false",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockSoftSnow#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1655,func_72980_b,240,dig.snow,"1.0f, U * 0.5f + 0.5f, false",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockSoftSnow#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1740,func_72980_b,245,dig.snow,"1.0f, U * 0.5f + 0.5f, false",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockSolidHoney#func_149674_a(Lnet/minecraft/world/World;IIILjava/util/Random;)V,267,func_72908_a,212,mob.silverfish.step,"0.25f, U * 0.15f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockSwallowingFlesh#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,747,func_72908_a,169,mob.silverfish.step,"0.25f, U * 0.25f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockSwallowingFlesh#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,801,func_72908_a,172,mob.silverfish.step,"0.15f, U * 0.25f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockSwallowingFlesh#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,840,func_72908_a,175,mob.slime.attack,"0.25f, U * 0.25f + 0.25f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockSwallowingFlesh#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,912,func_72908_a,179,liquid.water,"0.5f, U * 0.15f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockSwallowingFlesh#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,948,func_72908_a,181,mob.silverfish.step,"0.25f, U * 0.15f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockSwallowingFlesh#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1465,func_72980_b,233,mob.magmacube.jump,"0.25f, 0.25f + (U - U) * 0.4f, false",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockSwallowingFlesh#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1590,func_72980_b,237,mob.magmacube.jump,"0.25f, 0.25f + (U - U) * 0.4f, false",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockSwallowingFlesh#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1899,func_72980_b,258,mob.magmacube.jump,"0.25f, 0.25f + (U - U) * 0.4f, false",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockTent#func_149749_a(Lnet/minecraft/world/World;IIILnet/minecraft/block/Block;I)V,64,func_72908_a,156,mob.silverfish.kill,"0.75f, U * 0.25f + 1.75f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockVoreHole#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,681,func_72908_a,136,mob.silverfish.step,"0.5f, U * 0.25f + 0.95f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockVoreHole#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,735,func_72908_a,139,mob.silverfish.step,"0.25f, U * 0.25f + 0.75f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockVoreHole#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,773,func_72908_a,142,mob.silverfish.step,"0.75f, U * 0.25f + 0.95f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockVoreHole#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,248,func_72980_b,98,mob.silverfish.step,"0.125f + U * 0.125f, 0.75f + U * 0.5f, false",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockVoreHole#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1138,func_72980_b,176,mob.magmacube.jump,"0.25f, 0.25f + (U - U) * 0.4f, false",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockVoreHole#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1376,func_72980_b,192,mob.magmacube.jump,"0.25f, 0.25f + (U - U) * 0.4f, false",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockWax#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,744,func_72908_a,162,game.player.swim,"0.25f, U * 0.25f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockWax#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,853,func_72908_a,172,mob.silverfish.step,"0.25f, U * 0.15f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockWax#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,922,func_72908_a,179,mob.slime.attack,"0.25f, U * 0.25f + 0.25f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockWax#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1055,func_72908_a,188,liquid.water,"0.5f, U * 0.15f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockWax#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1091,func_72908_a,190,mob.silverfish.step,"0.25f, U * 0.15f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockWax#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,2127,func_72980_b,280,mob.magmacube.jump,"0.25f, 0.25f + (U - U) * 0.4f, false",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockWax#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,2696,func_72980_b,318,mob.magmacube.jump,"0.25f, 0.25f + (U - U) * 0.4f, false",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockWetPeat#func_149674_a(Lnet/minecraft/world/World;IIILjava/util/Random;)V,307,func_72908_a,143,random.fizz,"0.5f, 2.6f + (U - U) * 0.8f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockWetPeat#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,720,func_72908_a,237,game.player.swim,"0.15f, U * 0.25f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockWetPeat#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,778,func_72908_a,240,mob.silverfish.step,"0.25f, U * 0.15f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockWetPeat#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,820,func_72908_a,243,mob.slime.attack,"0.25f, U * 0.25f + 0.25f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockWetPeat#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,893,func_72908_a,247,liquid.water,"0.5f, U * 0.15f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockWetPeat#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,933,func_72908_a,249,mob.silverfish.step,"0.25f, U * 0.15f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockWetPeat#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1164,func_72980_b,266,mob.magmacube.jump,"0.25f, 0.25f + (U - U) * 0.4f, false",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockWetPeat#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1449,func_72980_b,285,mob.magmacube.jump,"0.25f, 0.25f + (U - U) * 0.4f, false",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockWetPeat#func_149726_b(Lnet/minecraft/world/World;III)V,64,func_72908_a,371,mob.slime.attack,"0.25f, par1World.field_73012_v.nextFloat() * 0.5f + 0.5f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockWetPeat#func_149726_b(Lnet/minecraft/world/World;III)V,108,func_72908_a,372,game.player.swim,"0.15f, par1World.field_73012_v.nextFloat() * 0.2f + 0.6f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockWetPeat#func_149664_b(Lnet/minecraft/world/World;IIII)V,39,func_72908_a,379,mob.slime.attack,"0.25f, par1World.field_73012_v.nextFloat() * 0.5f + 0.5f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockWetPeat#func_149664_b(Lnet/minecraft/world/World;IIII)V,83,func_72908_a,380,game.player.swim,"0.15f, par1World.field_73012_v.nextFloat() * 0.2f + 0.6f",CFR_ORDER
+MoreFunQuicksandMod/main/blocks/BlockWetPeat#func_149734_b(Lnet/minecraft/world/World;IIILjava/util/Random;)V,109,func_72980_b,423,liquid.lavapop,"vol + random.nextFloat() * 0.25f, 0.25f + random.nextFloat() * 0.5f, false",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityBubble#func_70071_h_()V,305,func_72980_b,100,liquid.lavapop,"0.5f + U * 0.25f, (0.5f + U * 0.5f) / this.size, false",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityBubble#func_70071_h_()V,350,func_72980_b,101,mob.slime.attack,"0.15f, (1.25f + U * 0.5f) / this.size, false",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityHook#updatePhysics()V,256,func_85030_a,507,random.fizz,"0.4f, 2.0f + this.field_70146_Z.nextFloat() * 0.4f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityHook#sandDigging()V,96,func_72908_a,1049,UNKNOWN,,CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityHook#breakSound()V,39,func_72908_a,1095,random.break,"0.35f, U * 0.25f + 0.8f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityHook#breakSound()V,89,func_72908_a,1096,random.break,"0.25f, U * 0.25f + 0.8f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityHook#GrabSound()V,47,func_72908_a,1101,mob.irongolem.hit,"0.5f, U * 0.15f + 1.75f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityHook#unGrabSound()V,88,func_72908_a,1108,UNKNOWN,,CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityHook#unGrabSound()V,133,func_72908_a,1109,UNKNOWN,,CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityHook#stretchSound()V,40,func_72908_a,1114,step.ladder,"0.5f, U * 0.5f + 1.5f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityHook#stretchSound()V,91,func_72908_a,1115,step.ladder,"0.25f, U * 0.5f + 1.5f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityLongStick#func_70071_h_()V,3366,func_72980_b,439,UNKNOWN,,CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityLongStick#func_70071_h_()V,432,playSound,119,mob.slime.attack,"0.25f, 0.25f, 0.25f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityLongStick#func_70071_h_()V,456,playSound,122,mob.slime.attack,"0.25f, 0.1f, 0.25f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityLongStick#func_70071_h_()V,534,playSound,129,dig.cloth,"0.75f, 0.5f, 0.5f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityLongStick#func_70071_h_()V,552,playSound,131,dig.cloth,"0.75f, 0.25f, 0.5f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityLongStick#func_70071_h_()V,598,playSound,136,dig.sand,"0.25f, 0.5f, 0.5f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityLongStick#func_70071_h_()V,616,playSound,138,dig.sand,"0.15f, 0.25f, 0.5f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityLongStick#func_70071_h_()V,665,playSound,143,mob.slime.attack,"0.25f, 0.25f, 0.25f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityLongStick#func_70071_h_()V,689,playSound,146,mob.slime.attack,"0.25f, 0.1f, 0.25f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityLongStick#func_70071_h_()V,735,playSound,151,mob.slime.attack,"0.25f, 0.25f, 0.25f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityLongStick#func_70071_h_()V,759,playSound,154,mob.slime.attack,"0.25f, 0.1f, 0.25f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityLongStick#func_70071_h_()V,837,playSound,161,mob.slime.attack,"0.25f, 0.25f, 0.25f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityLongStick#func_70071_h_()V,867,playSound,165,mob.slime.attack,"0.25f, 0.1f, 0.25f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityLongStick#func_70071_h_()V,945,playSound,172,mob.slime.attack,"0.25f, 0.25f, 0.25f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityLongStick#func_70071_h_()V,969,playSound,175,mob.slime.attack,"0.25f, 0.1f, 0.25f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityLongStick#func_70071_h_()V,1047,playSound,182,mob.slime.attack,"0.25f, 0.25f, 0.25f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityLongStick#func_70071_h_()V,1071,playSound,185,mob.slime.attack,"0.25f, 0.1f, 0.25f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityLongStick#func_70071_h_()V,1149,playSound,192,mob.slime.attack,"0.25f, 0.25f, 0.25f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityLongStick#func_70071_h_()V,1179,playSound,196,mob.slime.attack,"0.25f, 0.1f, 0.25f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityLongStick#func_70071_h_()V,1226,playSound,201,mob.slime.attack,"0.25f, 0.25f, 0.25f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityLongStick#func_70071_h_()V,1256,playSound,205,mob.slime.attack,"0.25f, 0.1f, 0.25f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityLongStick#func_70071_h_()V,1335,playSound,212,mob.slime.attack,"0.25f, 0.25f, 0.25f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityLongStick#func_70071_h_()V,1365,playSound,216,mob.slime.attack,"0.25f, 0.1f, 0.25f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityLongStick#func_70071_h_()V,1445,playSound,223,mob.slime.attack,"0.25f, 0.25f, 0.25f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityLongStick#func_70071_h_()V,1475,playSound,227,mob.slime.attack,"0.25f, 0.1f, 0.25f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityLongStick#func_70071_h_()V,1554,playSound,234,mob.slime.attack,"0.25f, 0.25f, 0.25f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityLongStick#func_70071_h_()V,1584,playSound,238,mob.slime.attack,"0.25f, 0.1f, 0.25f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityLongStick#func_70071_h_()V,1631,playSound,244,mob.silverfish.step,"0.55f, 0.85f, 0.15f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityLongStick#func_70071_h_()V,1643,playSound,245,mob.silverfish.hit,"0.15f, 1.75f, 0.25f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityLongStick#func_70071_h_()V,1661,playSound,247,mob.silverfish.step,"0.55f, 0.45f, 0.15f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityLongStick#func_70071_h_()V,1707,playSound,252,dig.sand,"0.25f, 0.5f, 0.5f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityLongStick#func_70071_h_()V,1725,playSound,254,dig.sand,"0.15f, 0.25f, 0.5f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityLongStick#func_70071_h_()V,1774,playSound,262,mob.slime.attack,"0.25f, 0.25f, 0.25f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityLongStick#func_70071_h_()V,1786,playSound,263,dig.cloth,"0.55f, 0.1f, 0.15f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityLongStick#func_70071_h_()V,1810,playSound,266,mob.slime.attack,"0.25f, 0.1f, 0.25f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityLongStick#func_70071_h_()V,1822,playSound,267,dig.cloth,"0.55f, 0.1f, 0.15f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityLongStick#func_70071_h_()V,1868,playSound,272,mob.slime.attack,"0.25f, 0.25f, 0.25f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityLongStick#func_70071_h_()V,1880,playSound,273,dig.sand,"0.25f, 0.5f, 0.5f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityLongStick#func_70071_h_()V,1910,playSound,277,mob.slime.attack,"0.25f, 0.1f, 0.25f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityLongStick#func_70071_h_()V,1922,playSound,278,dig.sand,"0.25f, 0.25f, 0.5f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityLongStick#func_70071_h_()V,1968,playSound,283,mob.magmacube.jump,"0.25f, 0.25f, 0.4f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityLongStick#func_70071_h_()V,1986,playSound,285,mob.magmacube.jump,"0.25f, 0.1f, 0.4f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityLongStick#func_70071_h_()V,2032,playSound,290,mob.slime.attack,"0.25f, 0.25f, 0.25f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityLongStick#func_70071_h_()V,2062,playSound,294,mob.slime.attack,"0.25f, 0.1f, 0.25f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityLongStick#func_70071_h_()V,2108,playSound,299,mob.slime.attack,"0.25f, 0.25f, 0.25f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityLongStick#func_70071_h_()V,2138,playSound,303,mob.slime.attack,"0.25f, 0.1f, 0.25f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityLongStick#func_70071_h_()V,2219,playSound,313,dig.grass,"0.15f, 0.25f, 0.4f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityLongStick#func_70071_h_()V,2243,playSound,316,dig.grass,"0.15f, 0.1f, 0.4f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityLongStick#func_70071_h_()V,2289,playSound,321,mob.slime.attack,"0.25f, 0.25f, 0.25f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityLongStick#func_70071_h_()V,2313,playSound,324,mob.slime.attack,"0.25f, 0.1f, 0.25f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityLongStick#func_70071_h_()V,2391,playSound,331,mob.slime.attack,"0.25f, 0.25f, 0.25f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityLongStick#func_70071_h_()V,2415,playSound,334,mob.slime.attack,"0.25f, 0.1f, 0.25f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityLongStick#func_70071_h_()V,2493,playSound,341,mob.slime.attack,"0.25f, 0.25f, 0.25f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityLongStick#func_70071_h_()V,2517,playSound,344,mob.slime.attack,"0.25f, 0.1f, 0.25f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityLongStick#func_70071_h_()V,2563,playSound,349,mob.slime.attack,"0.25f, 0.25f, 0.25f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityLongStick#func_70071_h_()V,2593,playSound,353,mob.slime.attack,"0.25f, 0.1f, 0.25f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityLongStick#func_70071_h_()V,2671,playSound,360,mob.slime.attack,"0.25f, 0.25f, 0.25f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityLongStick#func_70071_h_()V,2701,playSound,364,mob.slime.attack,"0.25f, 0.1f, 0.25f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityLongStick#func_70071_h_()V,2786,playSound,372,mob.slime.attack,"0.25f, 0.25f, 0.25f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityLongStick#func_70071_h_()V,2810,playSound,375,mob.slime.attack,"0.25f, 0.1f, 0.25f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityLongStick#func_70071_h_()V,2911,playSound,389,mob.slime.attack,"0.25f, 0.25f, 0.25f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityLongStick#func_70071_h_()V,2923,playSound,390,dig.sand,"0.25f, 0.5f, 0.5f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityLongStick#func_70071_h_()V,3023,playSound,402,mob.slime.attack,"0.25f, 0.25f, 0.25f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityLongStick#func_70071_h_()V,3047,playSound,405,mob.slime.attack,"0.25f, 0.1f, 0.25f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityLongStick#func_70071_h_()V,3132,playSound,413,mob.slime.attack,"0.25f, 0.25f, 0.25f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityLongStick#func_70071_h_()V,3156,playSound,416,mob.slime.attack,"0.25f, 0.1f, 0.25f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityLongStick#func_70071_h_()V,3259,playSound,426,mob.slime.attack,"0.25f, 0.25f, 0.25f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityLongStick#func_70071_h_()V,3283,playSound,429,mob.slime.attack,"0.25f, 0.1f, 0.25f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityLongStick#playSound(Ljava/lang/String;FFF)V,34,func_72980_b,451,UNKNOWN,,CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityLongStick#playBottom(Lnet/minecraft/block/Block;)V,45,func_72980_b,456,UNKNOWN,,CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityLongStick#playSuction(F)V,45,func_72980_b,461,mob.magmacube.jump,"vol / 2.5f, 0.25f + (this.field_70146_Z.nextFloat() - this.field_70146_Z.nextFloat()) * 0.4f, false",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityLongStick#playSuction(F)V,93,func_72980_b,462,mob.magmacube.jump,"vol / 2.5f, 0.25f + (this.field_70146_Z.nextFloat() - this.field_70146_Z.nextFloat()) * 0.4f, false",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityLongStick#playSuction(F)V,141,func_72980_b,463,mob.magmacube.jump,"vol / 2.5f, 0.25f + (this.field_70146_Z.nextFloat() - this.field_70146_Z.nextFloat()) * 0.4f, false",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityLongStick#playSuction(F)V,189,func_72980_b,464,mob.magmacube.jump,"vol / 2.5f, 0.25f + (this.field_70146_Z.nextFloat() - this.field_70146_Z.nextFloat()) * 0.4f, false",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityMuddyBlob#func_70071_h_()V,269,func_85030_a,215,UNKNOWN,,CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityMuddyBlob#func_70071_h_()V,601,func_85030_a,246,mob.silverfish.step,"0.4f, this.field_70146_Z.nextFloat() * 0.15f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityMuddyBlob#func_70071_h_()V,709,func_85030_a,256,mob.magmacube.jump,"0.25f, 0.25f + (this.field_70146_Z.nextFloat() - this.field_70146_Z.nextFloat()) * 0.4f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityMuddyBlob#func_70071_h_()V,742,func_85030_a,257,mob.magmacube.jump,"0.25f, 0.25f + (this.field_70146_Z.nextFloat() - this.field_70146_Z.nextFloat()) * 0.4f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityMuddyBlob#func_70071_h_()V,775,func_85030_a,258,mob.magmacube.jump,"0.25f, 0.25f + (this.field_70146_Z.nextFloat() - this.field_70146_Z.nextFloat()) * 0.4f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityMuddyBlob#func_70071_h_()V,808,func_85030_a,259,mob.magmacube.jump,"0.25f, 0.25f + (this.field_70146_Z.nextFloat() - this.field_70146_Z.nextFloat()) * 0.4f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityMuddyBlob#func_70626_be()V,136,func_85030_a,316,UNKNOWN,,CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityMuddyBlob#func_70100_b_(Lnet/minecraft/entity/player/EntityPlayer;)V,270,func_85030_a,359,mob.slime.attack,"0.55f, this.field_70146_Z.nextFloat() * 0.25f + 0.25f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityMuddyBlob#func_70100_b_(Lnet/minecraft/entity/player/EntityPlayer;)V,313,func_85030_a,364,mob.attack,"1.0f, (this.field_70146_Z.nextFloat() - this.field_70146_Z.nextFloat()) * 0.2f + 1.0f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityMuddyBlob#func_70097_a(Lnet/minecraft/util/DamageSource;F)Z,438,func_85030_a,434,mob.slime.attack,"0.35f, this.field_70146_Z.nextFloat() * 0.5f + 0.5f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityRescue#updatePhysics()V,256,func_85030_a,488,random.fizz,"0.4f, 2.0f + this.field_70146_Z.nextFloat() * 0.4f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityRescue#breakSound()V,37,func_72908_a,739,mob.wolf.step,"1.0f, U * 0.25f + 1.75f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityRescue#GrabSound()V,38,func_72908_a,743,mob.wolf.step,"1.0f, -U * 0.25f + 0.5f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityRope#updatePhysics()V,256,func_85030_a,523,random.fizz,"0.4f, 2.0f + this.field_70146_Z.nextFloat() * 0.4f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityRope#breakSound()V,39,func_72908_a,979,mob.zombie.woodbreak,"0.25f, U * 0.5f + 1.5f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityRope#breakSound()V,91,func_72908_a,980,mob.zombie.woodbreak,"0.15f, U * 0.5f + 1.5f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityRope#GrabSound()V,40,func_72908_a,984,step.snow,"0.5f, U * 0.5f + 0.5f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityRope#unGrabSound()V,39,func_72908_a,988,mob.bat.takeoff,"0.25f, U * 0.5f + 1.5f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityRope#unGrabSound()V,91,func_72908_a,989,mob.bat.takeoff,"0.15f, U * 0.5f + 1.5f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityRope#stretchSound()V,40,func_72908_a,993,step.ladder,"0.5f, U * 0.5f + 1.5f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityRope#stretchSound()V,91,func_72908_a,994,step.ladder,"0.25f, U * 0.5f + 1.5f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntitySandBlob#func_70071_h_()V,428,func_85030_a,186,UNKNOWN,,CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntitySandBlob#func_70071_h_()V,452,func_85030_a,187,step.grass,"0.5f, this.field_70146_Z.nextFloat() * 0.2f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntitySandBlob#func_70071_h_()V,476,func_85030_a,188,step.grass,"0.5f, this.field_70146_Z.nextFloat() * 0.2f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntitySandBlob#func_70071_h_()V,569,func_85030_a,196,step.grass,"0.5f, this.field_70146_Z.nextFloat() * 0.2f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntitySandBlob#func_70071_h_()V,709,func_85030_a,215,step.grass,"0.25f, this.field_70146_Z.nextFloat() * 0.5f + 0.5f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntitySandBlob#func_70071_h_()V,808,func_85030_a,225,step.sand,"0.25f, this.field_70146_Z.nextFloat() * 0.2f + 0.2f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntitySandBlob#func_70071_h_()V,839,func_85030_a,226,mob.magmacube.jump,"0.25f, 0.25f + (this.field_70146_Z.nextFloat() - this.field_70146_Z.nextFloat()) * 0.4f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntitySandBlob#func_70071_h_()V,870,func_85030_a,227,mob.magmacube.jump,"0.25f, 0.25f + (this.field_70146_Z.nextFloat() - this.field_70146_Z.nextFloat()) * 0.4f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntitySandBlob#func_70071_h_()V,901,func_85030_a,228,mob.magmacube.jump,"0.25f, 0.25f + (this.field_70146_Z.nextFloat() - this.field_70146_Z.nextFloat()) * 0.4f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntitySandBlob#func_70071_h_()V,923,func_85030_a,229,step.grass,"0.25f, this.field_70146_Z.nextFloat() * 0.5f + 0.5f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntitySandBlob#func_70626_be()V,136,func_85030_a,271,UNKNOWN,,CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntitySandBlob#func_70626_be()V,158,func_85030_a,272,dig.sand,"0.5f, this.field_70146_Z.nextFloat() * 0.5f + 0.5f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntitySandBlob#func_70100_b_(Lnet/minecraft/entity/player/EntityPlayer;)V,266,func_85030_a,315,mob.slime.attack,"0.25f, this.field_70146_Z.nextFloat() * 0.25f + 0.25f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntitySandBlob#func_70100_b_(Lnet/minecraft/entity/player/EntityPlayer;)V,310,func_85030_a,320,mob.attack,"0.25f, (this.field_70146_Z.nextFloat() - this.field_70146_Z.nextFloat()) * 0.2f + 1.0f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntitySandBlob#func_70100_b_(Lnet/minecraft/entity/player/EntityPlayer;)V,332,func_85030_a,321,step.sand,"0.25f, this.field_70146_Z.nextFloat() * 0.5f + 0.5f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntitySandBlob#func_70097_a(Lnet/minecraft/util/DamageSource;F)Z,264,func_85030_a,348,mob.slime.attack,"0.25f, this.field_70146_Z.nextFloat() * 0.25f + 0.25f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntitySandBlob#func_70097_a(Lnet/minecraft/util/DamageSource;F)Z,285,func_85030_a,349,step.sand,"1.0f, this.field_70146_Z.nextFloat() * 0.25f + 0.25f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntitySandBlob#func_70097_a(Lnet/minecraft/util/DamageSource;F)Z,306,func_85030_a,350,step.sand,"1.0f, this.field_70146_Z.nextFloat() * 0.25f + 0.25f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntitySandBlob#func_70097_a(Lnet/minecraft/util/DamageSource;F)Z,328,func_85030_a,351,step.grass,"0.25f, this.field_70146_Z.nextFloat() * 0.5f + 0.5f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntitySandBlob#func_70097_a(Lnet/minecraft/util/DamageSource;F)Z,404,func_85030_a,361,dig.sand,"0.5f, this.field_70146_Z.nextFloat() * 0.5f + 0.5f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityTarSlime#func_70071_h_()V,269,func_85030_a,213,UNKNOWN,,CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityTarSlime#func_70071_h_()V,608,func_85030_a,244,mob.silverfish.step,"0.4f, this.field_70146_Z.nextFloat() * 0.15f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityTarSlime#func_70071_h_()V,716,func_85030_a,254,mob.magmacube.jump,"0.25f, 0.25f + (this.field_70146_Z.nextFloat() - this.field_70146_Z.nextFloat()) * 0.4f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityTarSlime#func_70071_h_()V,749,func_85030_a,255,mob.magmacube.jump,"0.25f, 0.25f + (this.field_70146_Z.nextFloat() - this.field_70146_Z.nextFloat()) * 0.4f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityTarSlime#func_70071_h_()V,782,func_85030_a,256,mob.magmacube.jump,"0.25f, 0.25f + (this.field_70146_Z.nextFloat() - this.field_70146_Z.nextFloat()) * 0.4f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityTarSlime#func_70071_h_()V,815,func_85030_a,257,mob.magmacube.jump,"0.25f, 0.25f + (this.field_70146_Z.nextFloat() - this.field_70146_Z.nextFloat()) * 0.4f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityTarSlime#func_70626_be()V,136,func_85030_a,314,UNKNOWN,,CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityTarSlime#func_70100_b_(Lnet/minecraft/entity/player/EntityPlayer;)V,272,func_85030_a,357,mob.slime.attack,"0.55f, this.field_70146_Z.nextFloat() * 0.25f + 0.25f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityTarSlime#func_70100_b_(Lnet/minecraft/entity/player/EntityPlayer;)V,317,func_85030_a,362,mob.attack,"1.0f, (this.field_70146_Z.nextFloat() - this.field_70146_Z.nextFloat()) * 0.2f + 1.0f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityTarSlime#func_70097_a(Lnet/minecraft/util/DamageSource;F)Z,380,func_85030_a,412,mob.magmacube.jump,"0.25f, 0.25f + (this.field_70146_Z.nextFloat() - this.field_70146_Z.nextFloat()) * 0.4f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityTarSlime#func_70097_a(Lnet/minecraft/util/DamageSource;F)Z,413,func_85030_a,413,mob.magmacube.jump,"0.25f, 0.25f + (this.field_70146_Z.nextFloat() - this.field_70146_Z.nextFloat()) * 0.4f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityTarSlime#func_70097_a(Lnet/minecraft/util/DamageSource;F)Z,446,func_85030_a,414,mob.magmacube.jump,"0.25f, 0.25f + (this.field_70146_Z.nextFloat() - this.field_70146_Z.nextFloat()) * 0.4f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityTarSlime#func_70097_a(Lnet/minecraft/util/DamageSource;F)Z,479,func_85030_a,415,mob.magmacube.jump,"0.25f, 0.25f + (this.field_70146_Z.nextFloat() - this.field_70146_Z.nextFloat()) * 0.4f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityTarSlime#func_70097_a(Lnet/minecraft/util/DamageSource;F)Z,718,func_85030_a,448,mob.slime.attack,"0.35f, this.field_70146_Z.nextFloat() * 0.5f + 0.5f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityTentacles#func_70071_h_()V,579,func_72908_a,234,mob.magmacube.jump,"0.25f, 0.25f + (U - U) * 0.4f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityTentacles#func_70071_h_()V,637,func_72908_a,237,mob.silverfish.step,"0.25f, U * 0.25f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityTentacles#func_70071_h_()V,679,func_72908_a,238,mob.silverfish.step,"0.25f, U * 0.25f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityTentacles#func_70071_h_()V,740,func_72908_a,241,mob.silverfish.step,"0.15f, U * 0.25f + 0.5f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityTentacles#func_70071_h_()V,1116,func_72908_a,265,mob.silverfish.step,"0.25f, U * 0.25f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityTentacles#func_70097_a(Lnet/minecraft/util/DamageSource;F)Z,82,func_85030_a,326,game.neutral.die,"1.0f, (U - U) * 0.2f + 1.0f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityTentacles#func_70097_a(Lnet/minecraft/util/DamageSource;F)Z,119,func_85030_a,327,mob.silverfish.kill,"1.0f, (U - U) * 0.2f + 1.75f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityTentacles#func_70097_a(Lnet/minecraft/util/DamageSource;F)Z,145,func_85030_a,328,mob.silverfish.step,"0.5f, U * 0.25f + 0.5f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityTentacles#func_70097_a(Lnet/minecraft/util/DamageSource;F)Z,192,func_85030_a,332,game.neutral.hurt,"1.0f, (U - U) * 0.2f + 1.0f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityVoreSlime#func_70071_h_()V,235,func_85030_a,183,UNKNOWN,,CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityVoreSlime#func_70071_h_()V,498,func_85030_a,211,mob.silverfish.step,"0.4f, this.field_70146_Z.nextFloat() * 0.15f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityVoreSlime#func_70071_h_()V,606,func_85030_a,221,mob.magmacube.jump,"0.25f, 0.25f + (this.field_70146_Z.nextFloat() - this.field_70146_Z.nextFloat()) * 0.4f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityVoreSlime#func_70071_h_()V,639,func_85030_a,222,mob.magmacube.jump,"0.25f, 0.25f + (this.field_70146_Z.nextFloat() - this.field_70146_Z.nextFloat()) * 0.4f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityVoreSlime#func_70071_h_()V,672,func_85030_a,223,mob.magmacube.jump,"0.25f, 0.25f + (this.field_70146_Z.nextFloat() - this.field_70146_Z.nextFloat()) * 0.4f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityVoreSlime#func_70071_h_()V,705,func_85030_a,224,mob.magmacube.jump,"0.25f, 0.25f + (this.field_70146_Z.nextFloat() - this.field_70146_Z.nextFloat()) * 0.4f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityVoreSlime#func_70626_be()V,134,func_85030_a,281,UNKNOWN,,CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityVoreSlime#func_70100_b_(Lnet/minecraft/entity/player/EntityPlayer;)V,271,func_85030_a,324,mob.slime.attack,"0.55f, this.field_70146_Z.nextFloat() * 0.25f + 0.25f",CFR_ORDER
+MoreFunQuicksandMod/main/entity/EntityVoreSlime#func_70100_b_(Lnet/minecraft/entity/player/EntityPlayer;)V,313,func_85030_a,329,mob.attack,"1.0f, (this.field_70146_Z.nextFloat() - this.field_70146_Z.nextFloat()) * 0.2f + 1.0f",CFR_ORDER
+MoreFunQuicksandMod/main/items/ItemGrapplingHook#func_77659_a(Lnet/minecraft/item/ItemStack;Lnet/minecraft/world/World;Lnet/minecraft/entity/player/EntityPlayer;)Lnet/minecraft/item/ItemStack;,44,func_72956_a,94,random.bow,"0.5f, field_77697_d.nextFloat() * 0.25f + 0.5f",CFR_ORDER
+MoreFunQuicksandMod/main/items/ItemGrapplingHook#func_77659_a(Lnet/minecraft/item/ItemStack;Lnet/minecraft/world/World;Lnet/minecraft/entity/player/EntityPlayer;)Lnet/minecraft/item/ItemStack;,65,func_72956_a,95,mob.irongolem.death,"0.5f, field_77697_d.nextFloat() * 0.15f + 1.75f",CFR_ORDER
+MoreFunQuicksandMod/main/items/ItemGrapplingHook#func_77659_a(Lnet/minecraft/item/ItemStack;Lnet/minecraft/world/World;Lnet/minecraft/entity/player/EntityPlayer;)Lnet/minecraft/item/ItemStack;,256,func_72956_a,120,random.click,"0.5f, -field_77697_d.nextFloat() * 0.3f + 1.15f",CFR_ORDER
+MoreFunQuicksandMod/main/items/ItemLiqGun#func_77615_a(Lnet/minecraft/item/ItemStack;Lnet/minecraft/world/World;Lnet/minecraft/entity/player/EntityPlayer;I)V,117,func_72956_a,88,random.bow,"1.0f, 1.0f / (field_77697_d.nextFloat() * 0.4f + 1.2f) + 0.5f",CFR_ORDER
+MoreFunQuicksandMod/main/items/ItemMyPotion#spawnMucusBlossom(Lnet/minecraft/world/World;III)V,148,func_72908_a,160,dig.grass,"0.5f, U * 0.1f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/items/ItemMyPotion#spawnMucusBlossom(Lnet/minecraft/world/World;III)V,180,func_72908_a,161,dig.grass,"0.5f, U * 0.1f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/items/ItemMyPotion#spawnMucusBlossom(Lnet/minecraft/world/World;III)V,212,func_72908_a,162,step.grass,"0.25f, U * 0.1f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/items/ItemMyPotion#spawnMucusBlossom(Lnet/minecraft/world/World;III)V,244,func_72908_a,163,step.grass,"0.25f, U * 0.1f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/items/ItemMyPotion#spawnMucusBlossom(Lnet/minecraft/world/World;III)V,276,func_72908_a,164,step.grass,"0.25f, U * 0.1f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/items/ItemRope#func_77659_a(Lnet/minecraft/item/ItemStack;Lnet/minecraft/world/World;Lnet/minecraft/entity/player/EntityPlayer;)Lnet/minecraft/item/ItemStack;,47,func_72956_a,67,random.bow,"0.5f, 0.4f / (field_77697_d.nextFloat() * 0.4f + 0.8f)",CFR_ORDER
+MoreFunQuicksandMod/main/items/ItemSPotion#func_77659_a(Lnet/minecraft/item/ItemStack;Lnet/minecraft/world/World;Lnet/minecraft/entity/player/EntityPlayer;)Lnet/minecraft/item/ItemStack;,41,func_72956_a,51,random.bow,"0.5f, 0.4f / (field_77697_d.nextFloat() * 0.4f + 0.8f)",CFR_ORDER
+MoreFunQuicksandMod/main/items/ItemSlurryBucket#func_77648_a(Lnet/minecraft/item/ItemStack;Lnet/minecraft/entity/player/EntityPlayer;Lnet/minecraft/world/World;IIIIFFF)Z,152,func_72908_a,55,game.player.swim,"0.15f, U * 0.25f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/items/ItemSlurryBucket#func_77648_a(Lnet/minecraft/item/ItemStack;Lnet/minecraft/entity/player/EntityPlayer;Lnet/minecraft/world/World;IIIIFFF)Z,182,func_72908_a,56,mob.silverfish.step,"0.5f, U * 0.25f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockAcid#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,590,func_72908_a,164,game.player.swim,"0.15f, U * 0.25f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockAcid#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1042,func_72908_a,208,mob.magmacube.jump,"0.25f, 0.25f + (U - U) * 0.4f",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockAcid#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1299,func_72908_a,227,random.fizz,"0.25f, 1.75f - U * 0.25f",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockAcid#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1534,func_72908_a,249,random.fizz,"0.12f, 1.75f - U * 0.25f",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockAcid#func_149734_b(Lnet/minecraft/world/World;IIILjava/util/Random;)V,90,func_72980_b,311,random.fizz,"0.125f + random.nextFloat() * 0.125f, 0.5f - U * 0.25f, false",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockBog#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,799,func_72908_a,188,game.player.swim,"0.15f, U * 0.25f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockBog#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,912,func_72908_a,197,game.player.swim,"0.15f, U * 0.25f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockBog#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,977,func_72908_a,204,mob.slime.attack,"0.25f, U * 0.25f + 0.25f",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockBog#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1106,func_72908_a,213,liquid.water,"0.5f, U * 0.15f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockBog#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1146,func_72908_a,215,mob.silverfish.step,"0.25f, U * 0.15f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockBog#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1868,func_72980_b,265,mob.magmacube.jump,"0.25f, 0.25f + (U - U) * 0.4f, false",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockBog#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,2239,func_72980_b,289,mob.magmacube.jump,"0.25f, 0.25f + (U - U) * 0.4f, false",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockBog#checkFusion(Lnet/minecraft/world/World;IIILjava/util/Random;)I,294,func_72908_a,395,random.fizz,"0.5f, 2.6f + (U - U) * 0.8f",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockHoney#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,882,func_72908_a,208,game.player.swim,"0.1f, U * 0.25f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockHoney#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,919,func_72908_a,209,mob.silverfish.step,"0.5f, U * 0.25f + 0.25f",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockHoney#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1020,func_72908_a,217,game.player.swim,"0.1f, U * 0.25f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockHoney#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1057,func_72908_a,218,mob.silverfish.step,"0.25f, U * 0.15f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockHoney#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1123,func_72908_a,225,mob.slime.attack,"0.25f, U * 0.25f + 0.25f",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockHoney#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1240,func_72908_a,233,liquid.water,"0.5f, U * 0.15f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockHoney#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1280,func_72908_a,235,mob.silverfish.step,"0.25f, U * 0.15f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockHoney#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1618,func_72980_b,267,mob.magmacube.jump,"0.25f, 0.25f + (U - U) * 0.4f, false",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockHoney#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1985,func_72980_b,290,mob.magmacube.jump,"0.25f, 0.25f + (U - U) * 0.4f, false",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockHoney#checkFusion(Lnet/minecraft/world/World;IIILjava/util/Random;)I,286,func_72908_a,412,mob.silverfish.step,"0.25f, U * 0.15f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockHoney#eatMe(Lnet/minecraft/world/World;IIILnet/minecraft/entity/player/EntityPlayer;)V,82,func_72908_a,487,mob.silverfish.step,"0.25f, U * 0.15f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockJungleQuicksand#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,889,func_72908_a,196,game.player.swim,"0.25f, U * 0.25f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockJungleQuicksand#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1002,func_72908_a,206,game.player.swim,"0.15f, U * 0.25f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockJungleQuicksand#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1067,func_72908_a,213,mob.slime.attack,"0.25f, U * 0.25f + 0.25f",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockJungleQuicksand#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1196,func_72908_a,222,liquid.water,"0.5f, U * 0.15f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockJungleQuicksand#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1236,func_72908_a,224,mob.silverfish.step,"0.25f, U * 0.15f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockJungleQuicksand#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1616,func_72980_b,265,mob.magmacube.jump,"0.25f, 0.25f + (U - U) * 0.4f, false",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockJungleQuicksand#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1914,func_72980_b,286,mob.magmacube.jump,"0.25f, 0.25f + (U - U) * 0.4f, false",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockJungleQuicksand#checkFusion(Lnet/minecraft/world/World;IIILjava/util/Random;)I,294,func_72908_a,404,random.fizz,"0.5f, 2.6f + (U - U) * 0.8f",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockLiquidChocolate#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,713,func_72908_a,179,mob.silverfish.step,"0.5f, U * 0.25f + 0.25f",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockLiquidChocolate#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,771,func_72908_a,182,mob.silverfish.step,"0.25f, U * 0.15f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockLiquidChocolate#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,813,func_72908_a,185,mob.slime.attack,"0.25f, U * 0.25f + 0.25f",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockLiquidChocolate#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,887,func_72908_a,189,liquid.water,"0.5f, U * 0.15f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockLiquidChocolate#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,927,func_72908_a,191,mob.silverfish.step,"0.25f, U * 0.15f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockLiquidChocolate#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1149,func_72980_b,208,mob.magmacube.jump,"0.25f, 0.25f + (U - U) * 0.4f, false",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockLiquidChocolate#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1447,func_72980_b,229,mob.magmacube.jump,"0.25f, 0.25f + (U - U) * 0.4f, false",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockLiquidChocolate#checkFusion(Lnet/minecraft/world/World;IIILjava/util/Random;)I,320,func_72908_a,364,random.fizz,"0.5f, 2.6f + (U - U) * 0.8f",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockLiquidChocolate#eatMe(Lnet/minecraft/world/World;IIILnet/minecraft/entity/player/EntityPlayer;)V,82,func_72908_a,429,mob.silverfish.step,"0.25f, U * 0.15f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockLiquidMire#func_149674_a(Lnet/minecraft/world/World;IIILjava/util/Random;)V,279,func_72908_a,133,random.fizz,"0.5f, 2.6f + (U - U) * 0.8f",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockLiquidMire#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,693,func_72908_a,277,game.player.swim,"0.15f, U * 0.25f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockLiquidMire#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1336,func_72908_a,348,mob.magmacube.jump,"0.25f, 0.25f + (U - U) * 0.4f",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockLiquidMire#func_149734_b(Lnet/minecraft/world/World;IIILjava/util/Random;)V,139,func_72980_b,373,liquid.water,"0.75f, U * 0.45f + 0.1f, false",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockMucus#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,777,func_72908_a,190,mob.silverfish.step,"0.5f, U * 0.25f + 0.25f",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockMucus#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,890,func_72908_a,199,mob.silverfish.step,"0.25f, U * 0.15f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockMucus#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,955,func_72908_a,206,mob.slime.attack,"0.25f, U * 0.25f + 0.25f",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockMucus#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1084,func_72908_a,215,liquid.water,"0.5f, U * 0.15f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockMucus#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1124,func_72908_a,217,mob.silverfish.step,"0.25f, U * 0.15f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockMucus#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1495,func_72908_a,256,random.fizz,"0.25f, 1.75f - U * 0.25f",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockMucus#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,3029,func_72908_a,367,random.fizz,"0.12f, 1.75f - U * 0.25f",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockMucus#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1711,func_72980_b,272,mob.magmacube.jump,"0.25f, 0.25f + (U - U) * 0.4f, false",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockMucus#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1832,func_72980_b,276,mob.magmacube.jump,"0.25f, 0.25f + (U - U) * 0.4f, false",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockMucus#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,2275,func_72980_b,306,mob.magmacube.jump,"0.25f, 0.25f + (U - U) * 0.4f, false",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockMucus#func_149674_a(Lnet/minecraft/world/World;IIILjava/util/Random;)V,330,func_72908_a,444,random.fizz,"0.5f, 2.6f + (U - U) * 0.8f",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockSand#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,778,func_72908_a,180,step.sand,"0.15f, U * 0.5f + 0.5f",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockSand#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,836,func_72908_a,183,step.grass,"0.25f, U * 0.5f + 0.5f",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockSand#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,878,func_72908_a,186,dig.sand,"0.15f, U * 0.5f + 0.5f",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockSand#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,942,func_72908_a,189,step.grass,"0.15f, U * 0.5f + 0.5f",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockSand#checkFusion(Lnet/minecraft/world/World;IIILjava/util/Random;)I,333,func_72908_a,395,mob.silverfish.step,"0.25f, U * 0.2f + 0.2f",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockSinkyLiquid#Fusion(Lnet/minecraft/world/World;IIIZZ)Z,2682,func_72908_a,346,random.fizz,"0.25f, U * 0.5f + 1.0f",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockSinkyLiquid#Fusion(Lnet/minecraft/world/World;IIIZZ)Z,2772,func_72908_a,353,random.fizz,"0.15f, U * 0.5f + 1.0f",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockSinkyLiquid#func_149674_a(Lnet/minecraft/world/World;IIILjava/util/Random;)V,281,func_72908_a,532,random.fizz,"0.5f, 2.6f + (U - U) * 0.8f",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockSinkyLiquid#func_149674_a(Lnet/minecraft/world/World;IIILjava/util/Random;)V,539,func_72908_a,552,mob.slime.attack,"0.5f, U * 0.5f + 0.5f",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockSinkyLiquid#func_149674_a(Lnet/minecraft/world/World;IIILjava/util/Random;)V,604,func_72908_a,555,mob.slime.attack,"0.25f, U * 0.5f + 0.5f",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockSinkyLiquid#func_149674_a(Lnet/minecraft/world/World;IIILjava/util/Random;)V,669,func_72908_a,558,mob.slime.attack,"0.25f, U * 0.5f + 0.5f",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockSinkyLiquid#func_149674_a(Lnet/minecraft/world/World;IIILjava/util/Random;)V,734,func_72908_a,561,mob.slime.attack,"0.25f, U * 0.5f + 0.5f",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockSinkyLiquid#func_149674_a(Lnet/minecraft/world/World;IIILjava/util/Random;)V,799,func_72908_a,564,mob.slime.attack,"0.25f, U * 0.5f + 0.5f",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockSinkyLiquid#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,980,func_72908_a,686,game.player.swim,"0.15f, U * 0.25f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockSinkyLiquid#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1093,func_72908_a,695,game.player.swim,"0.15f, U * 0.25f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockSinkyLiquid#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1158,func_72908_a,702,mob.slime.attack,"0.25f, U * 0.25f + 0.25f",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockSinkyLiquid#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1287,func_72908_a,711,liquid.water,"0.5f, U * 0.15f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockSinkyLiquid#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1327,func_72908_a,713,mob.silverfish.step,"0.25f, U * 0.15f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockSinkyLiquid#func_149734_b(Lnet/minecraft/world/World;IIILjava/util/Random;)V,141,func_72980_b,744,liquid.water,"0.75f, U * 0.45f + 0.1f, false",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockSlime#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,911,func_72908_a,214,mob.silverfish.step,"0.5f, U * 0.25f + 0.25f",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockSlime#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,969,func_72908_a,217,mob.silverfish.step,"0.25f, U * 0.15f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockSlime#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1011,func_72908_a,220,mob.slime.attack,"0.25f, U * 0.25f + 0.25f",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockSlime#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1085,func_72908_a,224,liquid.water,"0.5f, U * 0.15f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockSlime#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1125,func_72908_a,226,mob.silverfish.step,"0.25f, U * 0.15f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockSlime#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1304,func_72980_b,240,mob.magmacube.jump,"0.25f, 0.25f + (U - U) * 0.4f, false",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockSlime#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1425,func_72980_b,244,mob.magmacube.jump,"0.25f, 0.25f + (U - U) * 0.4f, false",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockSlime#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,2071,func_72980_b,287,mob.magmacube.jump,"0.25f, 0.25f + (U - U) * 0.4f, false",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockSlime#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,2388,func_72980_b,310,mob.magmacube.jump,"0.25f, 0.25f + (U - U) * 0.4f, false",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockSlime#func_149674_a(Lnet/minecraft/world/World;IIILjava/util/Random;)V,330,func_72908_a,423,random.fizz,"0.5f, 2.6f + (U - U) * 0.8f",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockSlurry#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,785,func_72908_a,275,game.player.swim,"0.1f, U * 0.25f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockSlurry#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,822,func_72908_a,276,mob.silverfish.step,"0.5f, U * 0.25f + 0.25f",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockSlurry#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,935,func_72908_a,285,game.player.swim,"0.1f, U * 0.25f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockSlurry#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,972,func_72908_a,286,mob.silverfish.step,"0.25f, U * 0.15f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockSlurry#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1037,func_72908_a,293,mob.slime.attack,"0.25f, U * 0.25f + 0.25f",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockSlurry#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1166,func_72908_a,302,liquid.water,"0.5f, U * 0.15f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockSlurry#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1206,func_72908_a,304,mob.silverfish.step,"0.25f, U * 0.15f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockSlurry#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,2229,func_72980_b,405,mob.magmacube.jump,"0.25f, 0.25f + (U - U) * 0.4f, false",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockSlurry#checkFusion(Lnet/minecraft/world/World;IIILjava/util/Random;)I,294,func_72908_a,530,random.fizz,"0.5f, 2.6f + (U - U) * 0.8f",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockSlurry#func_149674_a(Lnet/minecraft/world/World;IIILjava/util/Random;)V,470,func_72908_a,597,liquid.lava,"1.0f, rand.nextFloat() * 0.5f + 1.0f",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockStableLiquidMire#func_149674_a(Lnet/minecraft/world/World;IIILjava/util/Random;)V,279,func_72908_a,136,random.fizz,"0.5f, 2.6f + (U - U) * 0.8f",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockStableLiquidMire#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,693,func_72908_a,244,game.player.swim,"0.15f, U * 0.25f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockStableLiquidMire#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1336,func_72908_a,315,mob.magmacube.jump,"0.25f, 0.25f + (U - U) * 0.4f",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockTar#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1303,func_72908_a,250,mob.silverfish.step,"0.25f, U * 0.25f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockTar#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1416,func_72908_a,259,mob.silverfish.step,"0.15f, U * 0.25f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockTar#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1481,func_72908_a,266,mob.slime.attack,"0.25f, U * 0.25f + 0.25f",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockTar#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1610,func_72908_a,275,mob.silverfish.step,"0.5f, U * 0.15f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockTar#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,1650,func_72908_a,277,mob.silverfish.step,"0.25f, U * 0.15f + 0.1f",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockTar#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,3421,func_72908_a,396,random.fizz,"0.25f, 0.25f + U * 0.5f",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockTar#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,2096,func_72980_b,304,mob.magmacube.jump,"0.25f, 0.25f + (U - U) * 0.4f, false",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockTar#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,2217,func_72980_b,308,mob.magmacube.jump,"0.25f, 0.25f + (U - U) * 0.4f, false",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockTar#func_149670_a(Lnet/minecraft/world/World;IIILnet/minecraft/entity/Entity;)V,2700,func_72980_b,342,mob.magmacube.jump,"0.25f, 0.25f + (U - U) * 0.4f, false",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockTar#func_149674_a(Lnet/minecraft/world/World;IIILjava/util/Random;)V,330,func_72908_a,506,random.fizz,"0.5f, 2.6f + (U - U) * 0.8f",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockTar#func_149674_a(Lnet/minecraft/world/World;IIILjava/util/Random;)V,811,func_72980_b,558,random.fizz,"0.25f, 0.25f + rand.nextFloat() * 0.5f, false",CFR_ORDER
+MoreFunQuicksandMod/main/liquids/BlockTar#func_149734_b(Lnet/minecraft/world/World;IIILjava/util/Random;)V,176,func_72980_b,581,random.fizz,"0.25f, 0.25f + random.nextFloat() * 0.5f, false",CFR_ORDER

@@ -1,0 +1,3 @@
+Original observation target set: isTrulySink, suctionWorldCheck, antiHoldJumpScript
+Server completed. Stage A tooling/trace.py line 67 assert a == b raised AssertionError.
+Normalized byte comparison failed. Individual method cause unknown. Whole batch excluded.

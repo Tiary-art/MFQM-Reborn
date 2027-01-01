@@ -1,0 +1,33 @@
+R 3 frames 596 server 1264
+3 quicksand 32 24 5 2 0 3 0
+3 soft_quicksand 27 14 8 3 0 5 0
+3 mud 70 44 23 2 0 3 0
+3 bog 108 57 34 22 0 17 0
+3 morass 73 32 34 5 0 7 0
+3 bog_flow 68 58 6 11 0 4 0
+3 mixed 101 44 43 8 0 14 0
+3 creative 117 61 41 9 0 15 0
+first, covered, open, early, missing, third 528 194 334 62 0 68
+crouch, submerged with effect, block ray under cover, jump input 32 61 193 161
+adjacent first-person exit pairs 14
+held 3 79 0 changed 0
+held 3 73 8 changed 8
+example E4 F 305 342 73 1.3140 149.57489 151.19489 150.88889 NaN false 269 STANDING Block{minecraft:air} 20.0 false FIRST_PERSON 151.19488889365726 151.19488877444797 255 5 MISS false
+R 4 frames 686 server 1264
+4 quicksand 30 15 13 0 0 2 0
+4 soft_quicksand 51 23 20 0 0 8 0
+4 mud 71 32 31 0 0 8 0
+4 bog 88 33 41 0 0 14 0
+4 morass 89 45 33 0 0 11 0
+4 bog_flow 84 46 27 0 0 11 0
+4 mixed 98 57 31 0 0 10 0
+4 creative 175 54 88 0 0 33 0
+first, covered, open, early, missing, third 589 284 305 0 0 97
+crouch, submerged with effect, block ray under cover, jump input 39 109 282 145
+adjacent first-person exit pairs 10
+held 4 79 1 changed 0
+example E4 F 7 89 79 1.4240 149.57600 151.19600 151.00000 NaN false 300 STANDING Block{minecraft:air} 20.0 false FIRST_PERSON 151.19600000476836 151.19599988555908 255 255 MISS false
+held 4 73 9 changed 0
+example E4 F 304 380 73 1.3140 149.57489 151.19489 150.88889 NaN false 270 STANDING Block{minecraft:air} 20.0 false FIRST_PERSON 151.19488889365726 151.19488877444797 255 255 MISS false
+Counter({'ATTEMPT': 18, 'GATE': 15, 'CREATE': 12, 'VISIBLE': 10, 'DRAW': 10, 'POP': 7, 'CANCEL': 2})
+repeat3 79 1 changed 1

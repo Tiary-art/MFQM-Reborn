@@ -1,0 +1,3 @@
+logs/*/game.log -text -whitespace
+logs/*/effective.cfg -text -whitespace
+logs/*/replay.patch -text -whitespace

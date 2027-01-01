@@ -1,0 +1,6 @@
+default samples=6057 shared=693 opaqueLowUnique=492 high=3468
+both legs depth .4 mapped=492
+one side=246 simulated full water ticks=11
+wine_fox/01_taisho_maid samples=12001 shared=2572 opaqueLowUnique=500 high=9345
+both legs depth .4 mapped=500
+one side=0 simulated full water ticks=11

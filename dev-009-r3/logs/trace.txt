@@ -1,0 +1,4 @@
+R2 max callbacks and processed rolls per tick/entity/cell 9 8
+outcomes {} successful writes by ticks past due {}
+R3 max callbacks and processed rolls per tick/entity/cell 15 1
+outcomes {'COOLDOWN': 13, 'BREAK': 32, 'FINISH': 17} successful writes by ticks past due {0: 81}

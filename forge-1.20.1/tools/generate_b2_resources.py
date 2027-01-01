@@ -14,7 +14,7 @@ for s in entries:
   langs['zh_cn'][key]=s['legacy_id']+'（暂用原版材质）'
   texture='minecraft:block/'+s['texture'];kind=s['kind']
   model={'parent':'minecraft:block/cube_all','textures':{'all':texture}}
-  if kind in ['PLANT','LILY']:model={'parent':'minecraft:block/cross','textures':{'cross':texture}}
+  if kind == 'PLANT':model={'parent':'minecraft:block/cross','textures':{'cross':texture}}
   if kind=='LEAVES':model={'textures':{'all':texture,'particle':texture},'elements':[{'from':[0,0,0],'to':[16,s['height']*16,16],'faces':{d:{'texture':'#all'} for d in ['down','up','north','south','west','east']}}]}
   variants={'':{'model':'mfqm:block/'+id}}
   if kind=='SLAB':

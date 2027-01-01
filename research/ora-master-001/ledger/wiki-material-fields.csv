@@ -1,0 +1,172 @@
+revision,source_csv,wiki_field,original_value
+417,MATERIAL_PROPERTIES.csv,danger_level,Extremely High
+417,MATERIAL_PROPERTIES.csv,thickness,Low / Very Low
+417,MATERIAL_PROPERTIES.csv,viscosity,High
+417,MATERIAL_PROPERTIES.csv,suction_power,Very High
+417,MATERIAL_PROPERTIES.csv,solidity,No
+417,MATERIAL_PROPERTIES.csv,floating,No
+417,MATERIAL_PROPERTIES.csv,dirty,No
+417,MATERIAL_PROPERTIES.csv,bubbling,No
+437,MATERIAL_PROPERTIES.csv,danger_level,High
+437,MATERIAL_PROPERTIES.csv,thickness,Low
+437,MATERIAL_PROPERTIES.csv,viscosity,Incredibly High
+437,MATERIAL_PROPERTIES.csv,suction_power,Very High
+437,MATERIAL_PROPERTIES.csv,solidity,No
+437,MATERIAL_PROPERTIES.csv,floating,No
+437,MATERIAL_PROPERTIES.csv,dirty,Yes
+437,MATERIAL_PROPERTIES.csv,bubbling,No
+503,MATERIAL_PROPERTIES.csv,danger_level,Average / High
+503,MATERIAL_PROPERTIES.csv,thickness,Low
+503,MATERIAL_PROPERTIES.csv,viscosity,Average
+503,MATERIAL_PROPERTIES.csv,suction_power,Very Low
+503,MATERIAL_PROPERTIES.csv,solidity,Partially
+503,MATERIAL_PROPERTIES.csv,floating,No
+503,MATERIAL_PROPERTIES.csv,dirty,No
+503,MATERIAL_PROPERTIES.csv,bubbling,No
+416,MATERIAL_PROPERTIES.csv,danger_level,High
+416,MATERIAL_PROPERTIES.csv,thickness,Low
+416,MATERIAL_PROPERTIES.csv,viscosity,High
+416,MATERIAL_PROPERTIES.csv,suction_power,Average
+416,MATERIAL_PROPERTIES.csv,solidity,No
+416,MATERIAL_PROPERTIES.csv,floating,No
+416,MATERIAL_PROPERTIES.csv,dirty,Yes
+416,MATERIAL_PROPERTIES.csv,bubbling,No
+552,MATERIAL_PROPERTIES.csv,danger_level,High
+552,MATERIAL_PROPERTIES.csv,thickness,Low / Very Low
+552,MATERIAL_PROPERTIES.csv,viscosity,Low
+552,MATERIAL_PROPERTIES.csv,suction_power,N/A
+552,MATERIAL_PROPERTIES.csv,solidity,No
+552,MATERIAL_PROPERTIES.csv,floating,No
+552,MATERIAL_PROPERTIES.csv,dirty,No
+552,MATERIAL_PROPERTIES.csv,bubbling,No
+465,MATERIAL_PROPERTIES.csv,danger_level,
+465,MATERIAL_PROPERTIES.csv,thickness,
+465,MATERIAL_PROPERTIES.csv,viscosity,
+465,MATERIAL_PROPERTIES.csv,suction_power,
+465,MATERIAL_PROPERTIES.csv,solidity,
+465,MATERIAL_PROPERTIES.csv,floating,
+465,MATERIAL_PROPERTIES.csv,dirty,
+465,MATERIAL_PROPERTIES.csv,bubbling,
+539,MATERIAL_PROPERTIES.csv,danger_level,Average
+539,MATERIAL_PROPERTIES.csv,thickness,High
+539,MATERIAL_PROPERTIES.csv,viscosity,Very high
+539,MATERIAL_PROPERTIES.csv,suction_power,High
+539,MATERIAL_PROPERTIES.csv,solidity,Partly
+539,MATERIAL_PROPERTIES.csv,floating,No
+539,MATERIAL_PROPERTIES.csv,dirty,Yes
+539,MATERIAL_PROPERTIES.csv,bubbling,Yes
+559,MATERIAL_PROPERTIES.csv,danger_level,Average/High
+559,MATERIAL_PROPERTIES.csv,thickness,Very High/High/Average/Low/Very Low
+559,MATERIAL_PROPERTIES.csv,viscosity,Average/High
+559,MATERIAL_PROPERTIES.csv,suction_power,Average/Very High
+559,MATERIAL_PROPERTIES.csv,solidity,Yes/Partially/No
+559,MATERIAL_PROPERTIES.csv,floating,No
+559,MATERIAL_PROPERTIES.csv,dirty,Yes
+559,MATERIAL_PROPERTIES.csv,bubbling,Yes and No
+542,MATERIAL_PROPERTIES.csv,danger_level,Average
+542,MATERIAL_PROPERTIES.csv,thickness,"*Blossum's Nodules: Low
+*Mucus: Average"
+542,MATERIAL_PROPERTIES.csv,viscosity,"*Blossum's Nodules: High
+*Mucus: Very High"
+542,MATERIAL_PROPERTIES.csv,suction_power,"*Blossum's Nodules: Average
+*Mucus: High"
+542,MATERIAL_PROPERTIES.csv,solidity,No
+542,MATERIAL_PROPERTIES.csv,floating,No
+542,MATERIAL_PROPERTIES.csv,dirty,Yes
+542,MATERIAL_PROPERTIES.csv,bubbling,Yes
+545,MATERIAL_PROPERTIES.csv,danger_level,None / Low / High
+545,MATERIAL_PROPERTIES.csv,thickness,Average
+545,MATERIAL_PROPERTIES.csv,viscosity,Average
+545,MATERIAL_PROPERTIES.csv,suction_power,Low to high
+545,MATERIAL_PROPERTIES.csv,solidity,Yes / No
+545,MATERIAL_PROPERTIES.csv,floating,Yes
+545,MATERIAL_PROPERTIES.csv,dirty,Yes
+545,MATERIAL_PROPERTIES.csv,bubbling,Yes
+403,MATERIAL_PROPERTIES.csv,danger_level,Average
+403,MATERIAL_PROPERTIES.csv,thickness,High
+403,MATERIAL_PROPERTIES.csv,viscosity,High
+403,MATERIAL_PROPERTIES.csv,suction_power,High
+403,MATERIAL_PROPERTIES.csv,solidity,No
+403,MATERIAL_PROPERTIES.csv,floating,No
+403,MATERIAL_PROPERTIES.csv,dirty,Yes
+403,MATERIAL_PROPERTIES.csv,bubbling,Yes
+557,MATERIAL_PROPERTIES.csv,danger_level,High
+557,MATERIAL_PROPERTIES.csv,thickness,Low
+557,MATERIAL_PROPERTIES.csv,viscosity,High
+557,MATERIAL_PROPERTIES.csv,suction_power,High
+557,MATERIAL_PROPERTIES.csv,solidity,Partially
+557,MATERIAL_PROPERTIES.csv,floating,No
+557,MATERIAL_PROPERTIES.csv,dirty,Yes
+557,MATERIAL_PROPERTIES.csv,bubbling,Yes
+502,MATERIAL_PROPERTIES.csv,danger_level,High
+502,MATERIAL_PROPERTIES.csv,thickness,Average / High
+502,MATERIAL_PROPERTIES.csv,viscosity,High
+502,MATERIAL_PROPERTIES.csv,suction_power,High
+502,MATERIAL_PROPERTIES.csv,solidity,Partially
+502,MATERIAL_PROPERTIES.csv,floating,No
+502,MATERIAL_PROPERTIES.csv,dirty,Yes
+502,MATERIAL_PROPERTIES.csv,bubbling,No
+543,MATERIAL_PROPERTIES.csv,danger_level,High / Very High
+543,MATERIAL_PROPERTIES.csv,thickness,High
+543,MATERIAL_PROPERTIES.csv,viscosity,Average
+543,MATERIAL_PROPERTIES.csv,suction_power,Average
+543,MATERIAL_PROPERTIES.csv,solidity,No
+543,MATERIAL_PROPERTIES.csv,floating,No
+543,MATERIAL_PROPERTIES.csv,dirty,Yes
+543,MATERIAL_PROPERTIES.csv,bubbling,Yes
+556,MATERIAL_PROPERTIES.csv,danger_level,Medium / High
+556,MATERIAL_PROPERTIES.csv,thickness,Average
+556,MATERIAL_PROPERTIES.csv,viscosity,Very High
+556,MATERIAL_PROPERTIES.csv,suction_power,High
+556,MATERIAL_PROPERTIES.csv,solidity,Partially
+556,MATERIAL_PROPERTIES.csv,floating,No
+556,MATERIAL_PROPERTIES.csv,dirty,Yes
+556,MATERIAL_PROPERTIES.csv,bubbling,No
+524,MATERIAL_PROPERTIES.csv,danger_level,Extremely High
+524,MATERIAL_PROPERTIES.csv,thickness,High
+524,MATERIAL_PROPERTIES.csv,viscosity,High
+524,MATERIAL_PROPERTIES.csv,suction_power,High
+524,MATERIAL_PROPERTIES.csv,solidity,No
+524,MATERIAL_PROPERTIES.csv,floating,No
+524,MATERIAL_PROPERTIES.csv,dirty,Yes
+524,MATERIAL_PROPERTIES.csv,bubbling,No
+460,MATERIAL_PROPERTIES.csv,danger_level,Extremely High
+460,MATERIAL_PROPERTIES.csv,thickness,Average
+460,MATERIAL_PROPERTIES.csv,viscosity,Incredibly High
+460,MATERIAL_PROPERTIES.csv,suction_power,Incredibily High
+460,MATERIAL_PROPERTIES.csv,solidity,No
+460,MATERIAL_PROPERTIES.csv,floating,Yes(If On Liquid)
+460,MATERIAL_PROPERTIES.csv,dirty,No
+460,MATERIAL_PROPERTIES.csv,bubbling,No
+558,MATERIAL_PROPERTIES.csv,danger_level,High
+558,MATERIAL_PROPERTIES.csv,thickness,Very High
+558,MATERIAL_PROPERTIES.csv,viscosity,Incredibly High
+558,MATERIAL_PROPERTIES.csv,suction_power,Average
+558,MATERIAL_PROPERTIES.csv,solidity,No
+558,MATERIAL_PROPERTIES.csv,floating,No
+558,MATERIAL_PROPERTIES.csv,dirty,Yes
+558,MATERIAL_PROPERTIES.csv,bubbling,Yes
+421,MATERIAL_PROPERTIES.csv,danger_level,
+421,MATERIAL_PROPERTIES.csv,thickness,
+421,MATERIAL_PROPERTIES.csv,viscosity,
+421,MATERIAL_PROPERTIES.csv,suction_power,
+421,MATERIAL_PROPERTIES.csv,solidity,
+421,MATERIAL_PROPERTIES.csv,floating,
+421,MATERIAL_PROPERTIES.csv,dirty,
+421,MATERIAL_PROPERTIES.csv,bubbling,
+504,MATERIAL_PROPERTIES.csv,danger_level,
+504,MATERIAL_PROPERTIES.csv,thickness,
+504,MATERIAL_PROPERTIES.csv,viscosity,
+504,MATERIAL_PROPERTIES.csv,suction_power,
+504,MATERIAL_PROPERTIES.csv,solidity,
+504,MATERIAL_PROPERTIES.csv,floating,
+504,MATERIAL_PROPERTIES.csv,dirty,
+504,MATERIAL_PROPERTIES.csv,bubbling,
+466,MATERIAL_PROPERTIES.csv,danger_level,
+466,MATERIAL_PROPERTIES.csv,thickness,
+466,MATERIAL_PROPERTIES.csv,viscosity,
+466,MATERIAL_PROPERTIES.csv,suction_power,
+466,MATERIAL_PROPERTIES.csv,solidity,
+466,MATERIAL_PROPERTIES.csv,floating,
+466,MATERIAL_PROPERTIES.csv,dirty,
+466,MATERIAL_PROPERTIES.csv,bubbling,

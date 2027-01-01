@@ -1,0 +1,14 @@
+fluid,survivalSource,survivalFlow,survivalChest,creativeSource,creativeFlow,creativeChest,savedSource,savedPad,supportRemovedOneDrop
+mfqm:bog,CONSUME/1,FAIL/2,FAIL/2,CONSUME/2,FAIL/2,FAIL/2,Block{mfqm:bog}[level=0],Block{minecraft:lily_pad},PASS
+mfqm:dry_quicksand,CONSUME/1,FAIL/2,FAIL/2,CONSUME/2,FAIL/2,FAIL/2,Block{mfqm:dry_quicksand}[level=0],Block{minecraft:lily_pad},PASS
+mfqm:jungle_quicksand,CONSUME/1,FAIL/2,FAIL/2,CONSUME/2,FAIL/2,FAIL/2,Block{mfqm:jungle_quicksand}[level=0],Block{minecraft:lily_pad},PASS
+mfqm:liquid_mire,CONSUME/1,FAIL/2,FAIL/2,CONSUME/2,FAIL/2,FAIL/2,Block{mfqm:liquid_mire}[level=0],Block{minecraft:lily_pad},PASS
+mfqm:stable_liquid_mire,CONSUME/1,FAIL/2,FAIL/2,CONSUME/2,FAIL/2,FAIL/2,Block{mfqm:stable_liquid_mire}[level=0],Block{minecraft:lily_pad},PASS
+mfqm:sinky_liquid,CONSUME/1,FAIL/2,FAIL/2,CONSUME/2,FAIL/2,FAIL/2,Block{mfqm:sinky_liquid}[level=0],Block{minecraft:lily_pad},PASS
+mfqm:sinking_slime,CONSUME/1,FAIL/2,FAIL/2,CONSUME/2,FAIL/2,FAIL/2,Block{mfqm:sinking_slime}[level=0],Block{minecraft:lily_pad},PASS
+mfqm:mucus,CONSUME/1,FAIL/2,FAIL/2,CONSUME/2,FAIL/2,FAIL/2,Block{mfqm:mucus}[level=0],Block{minecraft:lily_pad},PASS
+mfqm:tar,CONSUME/1,FAIL/2,FAIL/2,CONSUME/2,FAIL/2,FAIL/2,Block{mfqm:tar}[level=0],Block{minecraft:lily_pad},PASS
+mfqm:acid,CONSUME/1,FAIL/2,FAIL/2,CONSUME/2,FAIL/2,FAIL/2,Block{mfqm:acid}[level=0],Block{minecraft:lily_pad},PASS
+mfqm:slurry,CONSUME/1,FAIL/2,FAIL/2,CONSUME/2,FAIL/2,FAIL/2,Block{mfqm:slurry}[level=0],Block{minecraft:lily_pad},PASS
+mfqm:honey,CONSUME/1,FAIL/2,FAIL/2,CONSUME/2,FAIL/2,FAIL/2,Block{mfqm:honey}[level=0],Block{minecraft:lily_pad},PASS
+mfqm:liquid_chocolate,CONSUME/1,FAIL/2,FAIL/2,CONSUME/2,FAIL/2,FAIL/2,Block{mfqm:liquid_chocolate}[level=0],Block{minecraft:lily_pad},PASS

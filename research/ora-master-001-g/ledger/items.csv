@@ -1,0 +1,45 @@
+object,key,field,owner,guard,defaultSeen,recipeLineCandidates,action
+object:7d106701e20f95b535760739,MFQM:UNKNOWN,item,UNKNOWN,UNKNOWN enclosing branch,0,,UNKNOWN
+object:e323bd8fbb3d7ecbf999b1ab,MFQM:BucketOfLiquidBog,BogBucketItem,ItemBogBucket,no enclosing if in source,1,,UNKNOWN
+object:8baceabd9eeedbf760958030,MFQM:Bucket of Clay,ClayBucketItem,ItemClayBucket,no enclosing if in source,1,,UNKNOWN
+object:468c1763e5219f31d97526f9,MFQM:BucketOfQuicksand,QuicksandBucketItem,ItemQuicksandBucket,no enclosing if in source,1,1873,UNKNOWN
+object:4a77e1fc490f49596131e490,MFQM:BucketOfSand,SandBucketItem,ItemSandBucket,no enclosing if in source,1,1890|1891,UNKNOWN
+object:17ded43eea3348a146b25ca3,MFQM:BucketOfMire,MireBucketItem,ItemMireBucket,no enclosing if in source,1,1876|1883,UNKNOWN
+object:0a89550ea0f27c418eb3fc22,MFQM:BucketOfSlime,SlimeBucketItem,ItemSlimeBucket,no enclosing if in source,1,1358,UNKNOWN
+object:b8ee73bf7fd691d8a543b6c8,MFQM:BucketOfMucus,MucusBucketItem,ItemMucusBucket,no enclosing if in source,1,,UNKNOWN
+object:3c5828cc5c418fca608f46df,MFQM:BucketOfTar,TarBucketItem,ItemTarBucket,no enclosing if in source,1,,UNKNOWN
+object:1eda9373872f987e93d909aa,MFQM:BucketOfAcid,AcidBucketItem,ItemAcidBucket,no enclosing if in source,1,,UNKNOWN
+object:aeecf7cfbcdc76ae0ad9a8e6,MFQM:BucketOfChocolate,ChocolateBucketItem,ItemChocolateBucket,no enclosing if in source,1,1220|1325|1326|1327|1328|1329|1330|1331|1332|1357|1371,UNKNOWN
+object:ceb22c922cb4a7d73acfc053,MFQM:BucketOfChocolatePowder,ChocolatePowderBucketItem,ItemChocolatePowderBucket,no enclosing if in source,1,1218|1219|1220,UNKNOWN
+object:22f88f9ba00da300e9660c5b,MFQM:BucketOfHoney,HoneyBucketItem,ItemHoneyBucket,no enclosing if in source,1,,UNKNOWN
+object:d36c26b2c11b50266a732b55,MFQM:BucketOfSlurry,SlurryBucketItem,ItemSlurryBucket,no enclosing if in source,1,1230,UNKNOWN
+object:e3e0d8057a5629d1a08fcc86,MFQM:Fertilizer,FertilizerItem,ItemFertilizer,no enclosing if in source,1,1817|1230,UNKNOWN
+object:8ca7dd0f5977d1e8f7591909,MFQM:LongStick,LongStickItem,ItemLongStick,no enclosing if in source,1,1284,UNKNOWN
+object:a15744b7b47125028c518a78,MFQM:Rescuing,RescueItem,ItemRescue,no enclosing if in source,1,,UNKNOWN
+object:d1dd332ae9ab3bb008573dcf,MFQM:Rope,RopeItem,ItemRope,no enclosing if in source,1,1287|1288|1289,IMPROVE
+object:4312f0859aa591762fac996e,MFQM:Cable,CableItem,ItemCable,no enclosing if in source,1,1267|1270|1271,UNKNOWN
+object:b6ca32fca54581ca7624a412,MFQM:Coil,CoilItem,Item,no enclosing if in source,1,1268|1270,UNKNOWN
+object:528209395a1345debc5785f7,MFQM:Hook,HookItem,Item,no enclosing if in source,1,1269|1270|1271,IMPROVE
+object:e32225ae8ed16e706931632a,MFQM:Filter,FilterItem,Item,no enclosing if in source,1,1257|1258,UNKNOWN
+object:acc6137063294cf570c624e1,MFQM:GasMask,GasMaskItem,ItemGasMask,no enclosing if in source,1,1898|1258,UNKNOWN
+object:87a2a17655d5c12da8e02ca2,MFQM:GrapplingHook,GrapplingHookItem,ItemGrapplingHook,no enclosing if in source,1,1270|1271,IMPROVE
+object:8ecca815f319b3977a469c2b,MFQM:GrapplingHookBroken,GrapplingHookBRKItem,ItemGrapplingHookBRK,no enclosing if in source,1,1271,IMPROVE
+object:60cc4993f691e2fdb8948f89,MFQM:LiqGunItem,LiqGunItem,ItemLiqGun,no enclosing if in source,1,1277,UNKNOWN
+object:ca78214bf6435bab1208842f,MFQM:WaxPiece,WaxItem,ItemWaxPiece,no enclosing if in source,1,1842|1845|1848|1854|1858|1282|1291|1292|1293|1294|1295|1300,UNKNOWN
+object:4629e7f9a52eed66e7c3453c,MFQM:LifeJacket,LifeJacketItem,ItemLifeJacket,no enclosing if in source,1,1300,UNKNOWN
+object:2cb82ec01c5d9c0a93c7382c,MFQM:PeatItem,PeatItem,Item,no enclosing if in source,1,1305|1306,UNKNOWN
+object:3aeee85002b99c4af14d7e4b,MFQM:LarvaRaw,LarvaRawItem,ItemFood,no enclosing if in source,1,1314,UNKNOWN
+object:b2bb08c9b03ceb99be1ee826,MFQM:LarvaCooked,LarvaCookedItem,ItemFood,no enclosing if in source,1,1314,UNKNOWN
+object:1a9d1c9fa24c61d332162df5,MFQM:Cranberry,CberryItem,ItemCranberry,no enclosing if in source,1,1348|1349|1350|1351|1352|1353,UNKNOWN
+object:9da3b3a5d48c3fd8f18ab1f6,MFQM:Donut0,DonutItem0,ItemFood,no enclosing if in source,1,1321|1325|1326|1327|1328|1329|1330|1331|1332,UNKNOWN
+object:6c038f2b74249e6e632121a9,MFQM:Donut1,DonutItem1,ItemFood,no enclosing if in source,1,1325|1326|1327|1328|1329|1330|1331|1332|1336|1337|1338,UNKNOWN
+object:4346063f2df53822d293e74f,MFQM:Donut2,DonutItem2,ItemFood,no enclosing if in source,1,1336|1337|1338,UNKNOWN
+object:edfe3da0d44f864dac33c727,MFQM:Donut3,DonutItem3,ItemFood,no enclosing if in source,1,1342|1343|1344|1345|1346|1347|1348|1349|1350|1351|1352|1353,UNKNOWN
+object:3b1c4bbd512242630ff58307,MFQM:Donut4,DonutItem4,ItemFood,no enclosing if in source,1,1357,UNKNOWN
+object:244f1adaa1f81a95e0824683,MFQM:Potion,MyPotionItem,ItemMyPotion,no enclosing if in source,1,1889|1366|1367|1368|1371,UNKNOWN
+object:96fd360eaebb37f28ca95c8b,MFQM:SPotion,ThrPotionItem,ItemSPotion,no enclosing if in source,1,1368,UNKNOWN
+object:173958f94b3c2e4f0037c469,MFQM:Emptycomb,EmptycombItem,Item,!(BoP),1,1854,UNKNOWN
+object:26c24cc1f30ccdecab8a9d0b,MFQM:HoneycombItem,HoneycombItem,ItemFood,!(BoP),1,1858,UNKNOWN
+object:72a37056a8ced7d0758ef31d,MFQM:wadingBoots,WadingBoots,ItemWadingBoots,BootsID == 1,1,1895,UNKNOWN
+object:47b7f7db5daf8a27df963b55,MFQM:preWadingBoots0,PreWadingBoots0,ItemPreWadingBoots0,no enclosing if in source,1,1893|1894,UNKNOWN
+object:346acf35cee3adcc43883d58,MFQM:preWadingBoots1,PreWadingBoots1,ItemPreWadingBoots1,no enclosing if in source,1,1894|1895,UNKNOWN

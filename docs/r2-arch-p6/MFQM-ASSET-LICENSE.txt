@@ -1,0 +1,12 @@
+MFQM Reborn 0.2.7, Original-Assets Edition (reviewed subset)
+Original textures: MrBlackGoo and CrishNate, credited by the authors of
+More Fun Quicksand Mod 1.1.1 in mcmod.info.
+The official CurseForge project license states:
+"This work is dedicated to the public domain."
+https://www.curseforge.com/minecraft/mc-mods/more-fun-quicksand-mod/license
+Release file: https://www.curseforge.com/minecraft/mc-mods/more-fun-quicksand-mod/files/6307493
+Included original files: Moor0.png through Moor7.png, Moor_side1.png.
+Names are normalized for modern resource locations. All nine PNGs are byte-identical
+to their counterparts in the original release. See docs/r2-arch-p6/ASSET_RIGHTS.csv.
+Minecraft dirt is referenced by name and supplied by the installed game.
+Reborn code and tests retain their existing license. Independent reconstruction.

@@ -1,0 +1,2 @@
+PASS gates, UNKNOWN, recovery, fallback, duplicate, interval, NO_SCOPE, unpaired, NO_BUFFER, NO_GEOMETRY, cumulative after empty interval
+PASS same consumer, YSM stack rejection, finite XYZ/UV, bulk and scope close

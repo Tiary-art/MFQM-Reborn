@@ -1,0 +1,38 @@
+BUILD SUCCESSFUL in 1m 55s
+16 actionable tasks: 15 executed, 1 up-to-date
+53 tests
+BUILD SUCCESSFUL in 2m 13s
+9 actionable tasks: 8 executed, 1 up-to-date
+PASS public method names, no class loading 11
+PASS package 635 entries; compared existing assets, maid, dev004, mfqm classes
+PASS custom directory, nested ZIP, non-AllBody, 2 skins, rectangular 2x UV, invalid paths, skin count mismatch
+one side=67 simulated full water ticks=15
+static 44/44
+PASS custom directory, nested ZIP, non-AllBody, 2 skins, rectangular 2x UV, invalid paths, skin count mismatch
+one side=67 simulated full water ticks=15
+static 44/44
+PASS maid event references (static only)
+PASS public
+PASS duplicate MFQM rejected
+PASS snap adapter rejected
+PASS private
+PASS missing YSM rejected
+[15:03:47] [Yggdrasil Key Fetcher/ERROR] [mojang/YggdrasilServicesKeyInfo]: Failed to request yggdrasil public key
+[15:04:23] [Downloader 0/ERROR] [minecraft/HttpUtil]: Failed to download file
+[15:04:28] [Downloader 1/ERROR] [minecraft/HttpUtil]: Failed to download file
+[15:05:21] [Worker-Main-1/ERROR] [ne.mi.co.ForgeHooks/]: Couldn't parse element loot_tables:touhou_little_maid:grant_book_on_first_join
+com.google.gson.JsonSyntaxException: Expected name to be an item, was unknown string 'patchouli:guide_book'
+[MFQM-PAIR] absent or unsupported
+[15:06:03] [Server thread/INFO] [minecraft/PlayerList]: logged in (redacted)
+[MFQM-PAIR] events=0 status=NO_EVENT
+[MFQM-PAIR] events=0 status=NO_EVENT
+[MFQM-PAIR] events=0 status=NO_EVENT
+[MFQM-PAIR] events=0 status=NO_EVENT
+[MFQM-PAIR] events=0 status=NO_EVENT
+[15:06:41] [Render thread/INFO] [minecraft/Minecraft]: Stopping!
+[15:06:47] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
+[15:03:03] [main/ERROR] [minecraft/Settings]: Failed to load properties from file: server.properties
+[15:03:03] [Yggdrasil Key Fetcher/ERROR] [mojang/YggdrasilServicesKeyInfo]: Failed to request yggdrasil public key
+[15:07:39] [Server thread/INFO] [minecraft/GameTestServer]: All 62 required tests passed :)
+[15:07:45] [Server thread/ERROR] [ne.mi.fm.co.ConfigFileTypeHandler/]: Failed to remove config ./world/serverconfig/forge-server.toml from tracker!
+BUILD SUCCESSFUL in 7m 24s

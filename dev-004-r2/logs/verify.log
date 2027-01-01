@@ -1,0 +1,12 @@
+public draw height n 120 max 2.384185791015625e-07
+private draw height n 24 max 2.384185791015625e-07
+matrix draw height n 11 max 2.2554397105523094e-07
+requests by id/deep Counter({('quicksand', False): 161, ('soft_quicksand', False): 160, ('bog', False): 156, ('morass', False): 155, ('mud', False): 154, ('soft_quicksand', True): 78, ('bog', True): 78, ('morass', True): 78, ('quicksand', True): 77, ('mud', True): 77})
+quicksand active samples 225 deep 74 deep positive 0 above shallow bound 0 sprint or swim 0
+soft_quicksand active samples 226 deep 74 deep positive 0 above shallow bound 0 sprint or swim 0
+mud active samples 221 deep 73 deep positive 0 above shallow bound 0 sprint or swim 0
+bog active samples 222 deep 74 deep positive 0 above shallow bound 0 sprint or swim 0
+morass active samples 221 deep 74 deep positive 0 above shallow bound 0 sprint or swim 0
+C peak horizontal during sprint window 0.05492927950928106 water swim 0.12765901303948723
+S peak horizontal during sprint window 0.18667874720944155 water swim 0.12006557328744094
+PASS captured matrix only

@@ -1,0 +1,7 @@
+original_registration_suffix,original,modern,behavior_case,coverage,cleanup
+65c0911d7a2c72d9b7e07f16,Quicksand,mfqm:quicksand,entry+body+air+stick,PARTIAL,KEEP_R2
+cbb4ea0ff2f8a5306471ab81,Bog,mfqm:bog,entry+body+air+stick,PARTIAL,KEEP_R2
+62fefb4d399b0212e51e9a06,Mud,mfqm:mud,entry+body+air+stick_metadata,PARTIAL,KEEP_R2
+5dea65867b928f6acaf9d5c2,SoftQuicksand,mfqm:soft_quicksand,manual_only,UNKNOWN,KEEP_R2
+79688879341840bffa91e648,Morass,mfqm:morass,manual_only,UNKNOWN,KEEP_R2
+087c90971d7e02056ec1ff10,LongStick,mfqm:long_stick,main_hand_raycast,PARTIAL,KEEP_R2

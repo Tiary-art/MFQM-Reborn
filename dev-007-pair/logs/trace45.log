@@ -1,0 +1,40 @@
+BUILD SUCCESSFUL in 3m 9s
+16 actionable tasks: 15 executed, 1 up-to-date
+53 tests
+BUILD SUCCESSFUL in 2m 18s
+9 actionable tasks: 8 executed, 1 up-to-date
+PASS public method names, no class loading 11
+PASS package 635 entries; compared existing assets, maid, dev004, mfqm classes
+PASS custom directory, nested ZIP, non-AllBody, 2 skins, rectangular 2x UV, invalid paths, skin count mismatch
+one side=67 simulated full water ticks=15
+static 44/44
+PASS custom directory, nested ZIP, non-AllBody, 2 skins, rectangular 2x UV, invalid paths, skin count mismatch
+one side=67 simulated full water ticks=15
+static 44/44
+PASS maid event references (static only)
+PASS public
+PASS duplicate MFQM rejected
+PASS snap adapter rejected
+PASS private
+PASS missing YSM rejected
+build=pair45 coat=true ysm=true trace=true installed=false supported=false file=logs/mfqm-pair.log
+absent or unsupported
+callbacks=0 events=0 vanillaPost=0 local=true view=FIRST_PERSON gui=true status=NO_EVENT nearbyTicks=0 samples=0 hits=0 water=0 submitted=0
+callbacks=0 events=0 vanillaPost=3 local=true view=THIRD_PERSON_BACK gui=false status=NO_EVENT nearbyTicks=0 samples=0 hits=0 water=0 submitted=0
+callbacks=0 events=0 vanillaPost=23 local=true view=THIRD_PERSON_BACK gui=false status=NO_EVENT nearbyTicks=0 samples=0 hits=0 water=0 submitted=0
+callbacks=0 events=0 vanillaPost=15 local=true view=THIRD_PERSON_BACK gui=true status=NO_EVENT nearbyTicks=0 samples=0 hits=0 water=0 submitted=0
+callbacks=0 events=0 vanillaPost=15 local=true view=THIRD_PERSON_BACK gui=false status=NO_EVENT nearbyTicks=0 samples=0 hits=0 water=0 submitted=0
+callbacks=0 events=0 vanillaPost=29 local=true view=FIRST_PERSON gui=false status=NO_EVENT nearbyTicks=0 samples=0 hits=0 water=0 submitted=0
+callbacks=0 events=0 vanillaPost=6 local=true view=THIRD_PERSON_BACK gui=false status=NO_EVENT nearbyTicks=0 samples=0 hits=0 water=0 submitted=0
+callbacks=0 events=0 vanillaPost=39 local=true view=THIRD_PERSON_BACK gui=false status=NO_EVENT nearbyTicks=0 samples=0 hits=0 water=0 submitted=0
+callbacks=0 events=0 vanillaPost=17 local=false view=THIRD_PERSON_BACK gui=false status=NO_EVENT nearbyTicks=0 samples=0 hits=0 water=0 submitted=0
+[15:59:16] [Yggdrasil Key Fetcher/ERROR] [mojang/YggdrasilServicesKeyInfo]: Failed to request yggdrasil public key
+[15:59:53] [Downloader 0/ERROR] [minecraft/HttpUtil]: Failed to download file
+[15:59:53] [Downloader 1/ERROR] [minecraft/HttpUtil]: Failed to download file
+[16:00:45] [Worker-Main-1/ERROR] [ne.mi.co.ForgeHooks/]: Couldn't parse element loot_tables:touhou_little_maid:grant_book_on_first_join
+[16:01:59] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
+[15:58:16] [main/ERROR] [minecraft/Settings]: Failed to load properties from file: server.properties
+[15:58:17] [Yggdrasil Key Fetcher/ERROR] [mojang/YggdrasilServicesKeyInfo]: Failed to request yggdrasil public key
+[16:03:00] [Server thread/INFO] [minecraft/GameTestServer]: All 62 required tests passed :)
+[16:03:06] [Server thread/ERROR] [ne.mi.fm.co.ConfigFileTypeHandler/]: Failed to remove config ./world/serverconfig/forge-server.toml from tracker!
+BUILD SUCCESSFUL in 8m 26s

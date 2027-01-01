@@ -1,0 +1,15 @@
+Counter({'UNKNOWN_context': 1770, 'graphics': 867, 'sprite': 654, 'support_not_render_call': 628, 'sound': 537, 'bubble': 268, 'coating_context': 229, 'particle': 72, 'overlay_context': 24})
+sound 483 469
+player Counter({'server': 448, 'client': 260, 'pixel': 152, 'matrix': 151, 'sound': 17})
+[(182, 'step.grass'), (182, 'step.grass'), (201, 'music.game'), (318, 'liquid.lavapop'), (319, 'mob.slime.attack'), (361, 'game.player.swim.splash'), (416, 'game.player.swim.splash'), (416, 'liquid.water'), (421, 'liquid.water'), (424, 'liquid.water'), (426, 'liquid.water'), (435, 'liquid.water'), (436, 'liquid.water'), (440, 'liquid.water'), (441, 'liquid.water'), (444, 'liquid.water'), (448, 'liquid.water')]
+camera Counter({'before': 763, 'after': 763, 'pixel': 763, 'server': 448, 'client': 386, 'sound': 3})
+[(103, 'music.game'), (365, 'liquid.lavapop'), (365, 'mob.slime.attack')]
+optional Counter({'pixel': 838, 'before': 837, 'after': 837, 'server': 448, 'client': 395, 'sound': 1})
+[(95, 'music.game')]
+player RGBA RGB distinct 59
+camera RGBA RGB distinct 110
+optional RGBA RGB distinct 131
+camera wall and force checks PASS
+optional wall and force checks PASS
+bubble threshold PASS [['pre', 181, 0.4, 0, 31097414486540], ['post', 181, 0.4, 0, 31097415163980], ['pre', 181, 0.401, 0, 31097415166003], ['post', 181, 0.401, 1, 31097415957723]]
+bubble events [['sound', 94, 55, 'music.game'], ['sound', 181, 134, 'liquid.lavapop'], ['sound', 226, 176, 'liquid.lavapop'], ['sound', 226, 176, 'mob.slime.attack'], ['sound', 372, 319, 'mob.silverfish.step']]

@@ -1,0 +1,21 @@
+{
+  "unit_tests": {
+    "tests": 53,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "registry_match_to_r2b1": true,
+  "registries": {
+    "BLOCK": 50,
+    "CREATIVE_TAB": 1,
+    "FLUID": 26,
+    "FLUID_TYPE": 13,
+    "ITEM": 154
+  },
+  "creative_stacks": 153,
+  "public_contains_private_images_or_sounds": false,
+  "fixtures_in_production": false,
+  "public_private_identical_classes": 148,
+  "build_output_hash_equals_delivery": true
+}

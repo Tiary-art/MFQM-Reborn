@@ -1,0 +1,6 @@
+mud errorY=0.0 boat300=6.195775144189601E-18 crossings=0
+bog errorY=0.0 boat300=3.3638272084301256E-15 crossings=0
+soft_quicksand errorY=-3.316791286067655E-15 boat300=1.8924239775851272E-28 crossings=0
+morass errorY=-4.440892098500626E-15 boat300=3.155943155690006E-37 crossings=0
+quicksand errorY=0.0 boat300=4.124921475363382E-20 crossings=0
+PASS reference, domain, boat candidate, swept boxes, simulated forces, web, nonliving

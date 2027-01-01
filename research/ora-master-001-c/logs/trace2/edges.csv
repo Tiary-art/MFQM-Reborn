@@ -1,0 +1,5 @@
+method_id,pc,opcode,outcome,target
+MoreFunQuicksandMod/main/MFQM#isTrulySink(Lnet/minecraft/entity/Entity;D)Z,4,ifeq,taken,15
+MoreFunQuicksandMod/main/MFQM#setStuckEffect(Lnet/minecraft/entity/EntityLivingBase;I)V,4,ifnull,fallthrough,7
+MoreFunQuicksandMod/main/MFQM#suctionWorldCheck(Lnet/minecraft/entity/Entity;Lnet/minecraft/world/World;D)Z,17,ifeq,taken,67
+MoreFunQuicksandMod/main/MFQM#suctionWorldCheck(Lnet/minecraft/entity/Entity;Lnet/minecraft/world/World;D)Z,94,ifne,taken,110

@@ -1,0 +1,422 @@
+[08:34:43] [main/INFO] [LaunchWrapper]: Loading tweak class name cpw.mods.fml.common.launcher.FMLTweaker
+[08:34:43] [main/INFO] [LaunchWrapper]: Using primary tweak class name cpw.mods.fml.common.launcher.FMLTweaker
+[08:34:43] [main/INFO] [LaunchWrapper]: Calling tweak class cpw.mods.fml.common.launcher.FMLTweaker
+[08:34:43] [main/INFO] [FML]: Forge Mod Loader version 7.99.40.1614 for Minecraft 1.7.10 loading
+[08:34:43] [main/INFO] [FML]: Java is OpenJDK 64-Bit Server VM, version 1.8.0_514, running on Linux:amd64:6.18.64, installed at /workspace/tools/jdk8u514-b01-jre
+[08:34:44] [main/INFO] [LaunchWrapper]: Loading tweak class name cpw.mods.fml.common.launcher.FMLInjectionAndSortingTweaker
+[08:34:44] [main/INFO] [LaunchWrapper]: Loading tweak class name cpw.mods.fml.common.launcher.FMLDeobfTweaker
+[08:34:44] [main/INFO] [LaunchWrapper]: Calling tweak class cpw.mods.fml.common.launcher.FMLInjectionAndSortingTweaker
+[08:34:44] [main/INFO] [LaunchWrapper]: Calling tweak class cpw.mods.fml.common.launcher.FMLInjectionAndSortingTweaker
+[08:34:44] [main/INFO] [LaunchWrapper]: Calling tweak class cpw.mods.fml.relauncher.CoreModManager$FMLPluginWrapper
+[08:34:49] [main/INFO] [FML]: Found valid fingerprint for Minecraft. Certificate fingerprint cd99959656f753dc28d863b46769f7f8fbaefcfc
+[08:34:49] [main/ERROR] [FML]: FML appears to be missing any signature data. This is not a good thing
+[08:34:49] [main/INFO] [LaunchWrapper]: Calling tweak class cpw.mods.fml.relauncher.CoreModManager$FMLPluginWrapper
+[08:34:49] [main/INFO] [LaunchWrapper]: Calling tweak class cpw.mods.fml.common.launcher.FMLDeobfTweaker
+[08:34:52] [main/INFO] [LaunchWrapper]: Loading tweak class name cpw.mods.fml.common.launcher.TerminalTweaker
+[08:34:52] [main/INFO] [LaunchWrapper]: Calling tweak class cpw.mods.fml.common.launcher.TerminalTweaker
+[08:34:52] [main/INFO] [LaunchWrapper]: Launching wrapped minecraft {net.minecraft.client.main.Main}
+[08:34:55] [main/INFO]: Setting user: OraLab
+[08:34:59] [Client thread/INFO]: LWJGL Version: 2.9.1
+Failed to create /home/agent/.cache/mesa_shader_cache for shader cache (Read-only file system)---disabling.
+Failed to create /home/agent/.cache/mesa_shader_cache_db for shader cache (Read-only file system)---disabling.
+[08:35:00] [Client thread/INFO] [STDOUT]: [tv.twitch.StandardCoreAPI:<init>:16]: If on Windows, make sure to provide all of the necessary dll's as specified in the twitchsdk README. Also, make sure to set the PATH environment variable to point to the directory containing the dll's.
+[08:35:00] [Client thread/ERROR]: Couldn't initialize twitch stream
+[08:35:01] [Client thread/INFO] [FML]: Could not load splash.properties, will create a default one
+[08:35:01] [Client thread/ERROR] [FML]: Could not save the splash.properties file
+java.io.FileNotFoundException: /tmp/ora-d5o67niu/config/splash.properties (No such file or directory)
+	at java.io.FileOutputStream.open0(Native Method) ~[?:1.8.0_514]
+	at java.io.FileOutputStream.open(FileOutputStream.java:270) ~[?:1.8.0_514]
+	at java.io.FileOutputStream.<init>(FileOutputStream.java:213) ~[?:1.8.0_514]
+	at java.io.FileOutputStream.<init>(FileOutputStream.java:162) ~[?:1.8.0_514]
+	at java.io.FileWriter.<init>(FileWriter.java:90) ~[?:1.8.0_514]
+	at cpw.mods.fml.client.SplashProgress.start(SplashProgress.java:151) [SplashProgress.class:?]
+	at cpw.mods.fml.client.FMLClientHandler.beginMinecraftLoading(FMLClientHandler.java:193) [FMLClientHandler.class:?]
+	at net.minecraft.client.Minecraft.func_71384_a(Minecraft.java:480) [bao.class:?]
+	at net.minecraft.client.Minecraft.func_99999_d(Minecraft.java:878) [bao.class:?]
+	at net.minecraft.client.main.Main.main(SourceFile:148) [Main.class:?]
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:1.8.0_514]
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62) ~[?:1.8.0_514]
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[?:1.8.0_514]
+	at java.lang.reflect.Method.invoke(Method.java:498) ~[?:1.8.0_514]
+	at net.minecraft.launchwrapper.Launch.launch(Launch.java:135) [launchwrapper-1.12.jar:?]
+	at net.minecraft.launchwrapper.Launch.main(Launch.java:28) [launchwrapper-1.12.jar:?]
+[08:35:01] [Client thread/INFO] [STDOUT]: [cpw.mods.fml.client.SplashProgress:start:188]: ---- Minecraft Crash Report ----
+// But it works on my machine.
+
+Time: 12/9/26 8:35 AM
+Description: Loading screen debug info
+
+This is just a prompt for computer specs to be printed. THIS IS NOT A ERROR
+
+
+A detailed walkthrough of the error, its code path and all known details is as follows:
+---------------------------------------------------------------------------------------
+
+-- System Details --
+Details:
+	Minecraft Version: 1.7.10
+	Operating System: Linux (amd64) version 6.18.64
+	Java Version: 1.8.0_514, Temurin
+	Java VM Version: OpenJDK 64-Bit Server VM (mixed mode), Temurin
+	Memory: 119885536 bytes (114 MB) / 348651520 bytes (332 MB) up to 716177408 bytes (683 MB)
+	JVM Flags: 2 total; -Xmx768m -XX:ActiveProcessorCount=2
+	AABB Pool Size: 0 (0 bytes; 0 MB) allocated, 0 (0 bytes; 0 MB) used
+	IntCache: cache: 0, tcache: 0, allocated: 0, tallocated: 0
+	FML: 
+	GL info: ' Vendor: 'Mesa' Version: '4.5 (Compatibility Profile) Mesa 25.0.7-2+deb13u1' Renderer: 'llvmpipe (LLVM 19.1.7, 256 bits)'
+[08:35:01] [Client thread/INFO] [MinecraftForge]: Attempting early MinecraftForge initialization
+[08:35:01] [Client thread/INFO] [FML]: MinecraftForge v10.13.4.1614 Initialized
+[08:35:01] [Client thread/INFO] [FML]: Replaced 183 ore recipies
+[08:35:01] [Client thread/INFO] [MinecraftForge]: Completed early MinecraftForge initialization
+[08:35:01] [Client thread/INFO] [FML]: Config directory created successfully
+[08:35:02] [Client thread/INFO] [FML]: Found 0 mods from the command line. Injecting into mod discoverer
+[08:35:02] [Client thread/INFO] [FML]: Searching /tmp/ora-d5o67niu/mods for mods
+[08:35:23] [Client thread/INFO] [FML]: Forge Mod Loader has identified 5 mods to load
+[08:35:24] [Client thread/INFO] [FML]: Attempting connection with missing mods [mcp, FML, Forge, MFQM, oralab] at CLIENT
+[08:35:24] [Client thread/INFO] [FML]: Attempting connection with missing mods [mcp, FML, Forge, MFQM, oralab] at SERVER
+[08:35:26] [Client thread/INFO]: Reloading ResourceManager: Default, FMLFileResourcePack:Forge Mod Loader, FMLFileResourcePack:Minecraft Forge, FMLFileResourcePack:More Fun Quicksand Mod, FMLFileResourcePack:ORA original observation lab
+[08:35:26] [Client thread/INFO] [FML]: Processing ObjectHolder annotations
+[08:35:26] [Client thread/INFO] [FML]: Found 341 ObjectHolder annotations
+[08:35:26] [Client thread/INFO] [FML]: Identifying ItemStackHolder annotations
+[08:35:26] [Client thread/INFO] [FML]: Found 0 ItemStackHolder annotations
+[08:35:26] [Client thread/INFO] [FML]: Configured a dormant chunk cache size of 0
+[08:35:26] [Client thread/INFO] [STDOUT]: [MoreFunQuicksandMod.main.MFQM:preInit:903]: (MFQM)BiomesOPlenty not found
+[08:35:27] [Client thread/INFO] [FML]: Applying holder lookups
+[08:35:27] [Client thread/INFO] [FML]: Holder lookups applied
+[08:35:27] [Client thread/INFO] [FML]: Injecting itemstacks
+[08:35:27] [Client thread/INFO] [FML]: Itemstack injection complete
+[08:35:27] [Sound Library Loader/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]: 
+[08:35:27] [Sound Library Loader/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]: Starting up SoundSystem...
+[08:35:28] [Thread-6/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]: Initializing LWJGL OpenAL
+[08:35:28] [Thread-6/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]:     (The LWJGL binding of OpenAL.  For more information, see http://www.lwjgl.org)
+Failed to create secure directory (/home/agent/.config/pulse): Read-only file system
+ALSA lib confmisc.c:855:(parse_card) cannot find card '0'
+ALSA lib conf.c:5205:(_snd_config_evaluate) function snd_func_card_inum returned error: No such file or directory
+ALSA lib confmisc.c:422:(snd_func_concat) error evaluating strings
+ALSA lib conf.c:5205:(_snd_config_evaluate) function snd_func_concat returned error: No such file or directory
+ALSA lib confmisc.c:1342:(snd_func_refer) error evaluating name
+ALSA lib conf.c:5205:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+ALSA lib conf.c:5728:(snd_config_expand) Evaluate error: No such file or directory
+ALSA lib pcm.c:2722:(snd_pcm_open_noupdate) Unknown PCM default
+AL lib: (EE) alsa_open_playback: Could not open playback device 'default': No such file or directory
+[08:35:28] [Thread-6/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:errorMessage:131]: Error in class 'LibraryLWJGLOpenAL'
+[08:35:28] [Thread-6/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:errorMessage:132]:     Unable to initialize OpenAL.  Probable cause: OpenAL not supported.
+[08:35:28] [Thread-6/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:importantMessage:90]:     ERROR MESSAGE:
+[08:35:28] [Thread-6/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]:         Could not locate OpenAL library.
+[08:35:28] [Thread-6/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:importantMessage:90]:     STACK TRACE:
+[08:35:28] [Thread-6/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]:         org.lwjgl.openal.AL.create(AL.java:151)
+[08:35:28] [Thread-6/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]:         org.lwjgl.openal.AL.create(AL.java:102)
+[08:35:28] [Thread-6/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]:         org.lwjgl.openal.AL.create(AL.java:201)
+[08:35:28] [Thread-6/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]:         paulscode.sound.libraries.LibraryLWJGLOpenAL.init(LibraryLWJGLOpenAL.java:164)
+[08:35:28] [Thread-6/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]:         paulscode.sound.SoundSystem.CommandNewLibrary(SoundSystem.java:1576)
+[08:35:28] [Thread-6/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]:         paulscode.sound.SoundSystem.CommandQueue(SoundSystem.java:2572)
+[08:35:28] [Thread-6/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]:         paulscode.sound.CommandThread.run(CommandThread.java:121)
+[08:35:28] [Sound Library Loader/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:importantMessage:90]:     ERROR MESSAGE:
+[08:35:28] [Sound Library Loader/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]:         Could not locate OpenAL library.
+[08:35:28] [Sound Library Loader/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]: 
+[08:35:28] [Sound Library Loader/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]: Starting up SoundSystem...
+[08:35:28] [Thread-8/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]: Switching to No Sound
+[08:35:28] [Thread-8/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]:     (Silent Mode)
+[08:35:28] [Client thread/INFO]: Created: 16x16 textures/blocks-atlas
+[08:35:28] [Client thread/INFO]: Created: 16x16 textures/items-atlas
+[08:35:28] [Client thread/INFO] [FML]: Injecting itemstacks
+[08:35:28] [Client thread/INFO] [FML]: Itemstack injection complete
+[08:35:28] [Client thread/INFO] [STDOUT]: [MoreFunQuicksandMod.main.MFQM:postInit:2186]: (MFQM)Fertilizer not founded
+[08:35:28] [Client thread/INFO] [STDOUT]: [MoreFunQuicksandMod.main.MFQM:postInit:2431]: (MFQM)Customizning water color for swamps...
+[08:35:28] [Client thread/INFO] [STDOUT]: [MoreFunQuicksandMod.main.client.ClientProxy:registerRenderInformation:28]: (MFQM)Init rope render
+[08:35:28] [Client thread/INFO] [STDOUT]: [MoreFunQuicksandMod.main.client.ClientProxy:registerRenderInformation:31]: (MFQM)Init hook render
+[08:35:28] [Client thread/INFO] [STDOUT]: [MoreFunQuicksandMod.main.client.ClientProxy:registerRenderInformation:34]: (MFQM)Init long stick render
+[08:35:28] [Client thread/INFO] [STDOUT]: [MoreFunQuicksandMod.main.client.ClientProxy:registerRenderInformation:37]: (MFQM)Init slime hole render
+[08:35:28] [Client thread/INFO] [STDOUT]: [MoreFunQuicksandMod.main.client.ClientProxy:registerRenderInformation:40]: (MFQM)Init tentacles render
+[08:35:28] [Client thread/INFO] [STDOUT]: [MoreFunQuicksandMod.main.client.ClientProxy:registerRenderInformation:43]: (MFQM)Init mud tentacles render
+[08:35:28] [Client thread/INFO] [STDOUT]: [MoreFunQuicksandMod.main.client.ClientProxy:registerRenderInformation:46]: (MFQM)Init vore slime render
+[08:35:28] [Client thread/INFO] [STDOUT]: [MoreFunQuicksandMod.main.client.ClientProxy:registerRenderInformation:49]: (MFQM)Init muddy blob render
+[08:35:28] [Client thread/INFO] [STDOUT]: [MoreFunQuicksandMod.main.client.ClientProxy:registerRenderInformation:52]: (MFQM)Init tar slime render
+[08:35:28] [Client thread/INFO] [STDOUT]: [MoreFunQuicksandMod.main.client.ClientProxy:registerRenderInformation:55]: (MFQM)Init sandy blob render
+[08:35:28] [Client thread/INFO] [STDOUT]: [MoreFunQuicksandMod.main.client.ClientProxy:registerRenderInformation:58]: (MFQM)Init bee render
+[08:35:28] [Client thread/INFO] [STDOUT]: [MoreFunQuicksandMod.main.client.ClientProxy:registerRenderInformation:61]: (MFQM)Init Larvae render
+[08:35:28] [Client thread/INFO] [STDOUT]: [MoreFunQuicksandMod.main.client.ClientProxy:registerRenderInformation:64]: (MFQM)Init Meat wall render
+[08:35:28] [Client thread/INFO] [STDOUT]: [MoreFunQuicksandMod.main.client.ClientProxy:registerRenderInformation:67]: (MFQM)Init Plant wall render
+[08:35:28] [Client thread/INFO] [STDOUT]: [MoreFunQuicksandMod.main.client.ClientProxy:registerRenderInformation:70]: (MFQM)Init bubble render
+[08:35:28] [Client thread/INFO] [STDOUT]: [MoreFunQuicksandMod.main.client.ClientProxy:registerRenderInformation:73]: (MFQM)Init tar treads render
+[08:35:28] [Client thread/INFO] [STDOUT]: [MoreFunQuicksandMod.main.MFQM:postInit:2500]: (MFQM)Init complete
+[08:35:28] [Sound Library Loader/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]: 
+[08:35:29] [Sound Library Loader/INFO]: Sound engine started
+[08:35:29] [Client thread/INFO] [STDOUT]: [MoreFunQuicksandMod.main.MFQM:Init:1800]: (MFQM)Registered World Generation!
+[08:35:29] [Client thread/INFO] [FML]: Forge Mod Loader has successfully loaded 5 mods
+[08:35:29] [Client thread/INFO]: Reloading ResourceManager: Default, FMLFileResourcePack:Forge Mod Loader, FMLFileResourcePack:Minecraft Forge, FMLFileResourcePack:More Fun Quicksand Mod, FMLFileResourcePack:ORA original observation lab
+[08:35:30] [Client thread/INFO]: Created: 512x512 textures/blocks-atlas
+[08:35:30] [Client thread/INFO]: Created: 512x256 textures/items-atlas
+[08:35:30] [Client thread/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]: 
+[08:35:30] [Client thread/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]: SoundSystem shutting down...
+[08:35:31] [Client thread/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:importantMessage:90]:     Author: Paul Lamb, www.paulscode.com
+[08:35:31] [Client thread/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]: 
+[08:35:31] [Sound Library Loader/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]: 
+[08:35:31] [Sound Library Loader/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]: Starting up SoundSystem...
+[08:35:31] [Thread-10/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]: Initializing LWJGL OpenAL
+[08:35:31] [Thread-10/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]:     (The LWJGL binding of OpenAL.  For more information, see http://www.lwjgl.org)
+Failed to create secure directory (/home/agent/.config/pulse): Read-only file system
+ALSA lib confmisc.c:855:(parse_card) cannot find card '0'
+ALSA lib conf.c:5205:(_snd_config_evaluate) function snd_func_card_inum returned error: No such file or directory
+ALSA lib confmisc.c:422:(snd_func_concat) error evaluating strings
+ALSA lib conf.c:5205:(_snd_config_evaluate) function snd_func_concat returned error: No such file or directory
+ALSA lib confmisc.c:1342:(snd_func_refer) error evaluating name
+ALSA lib conf.c:5205:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+ALSA lib conf.c:5728:(snd_config_expand) Evaluate error: No such file or directory
+ALSA lib pcm.c:2722:(snd_pcm_open_noupdate) Unknown PCM default
+AL lib: (EE) alsa_open_playback: Could not open playback device 'default': No such file or directory
+[08:35:31] [Thread-10/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:errorMessage:131]: Error in class 'LibraryLWJGLOpenAL'
+[08:35:31] [Thread-10/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:errorMessage:132]:     Unable to initialize OpenAL.  Probable cause: OpenAL not supported.
+[08:35:31] [Thread-10/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:importantMessage:90]:     ERROR MESSAGE:
+[08:35:31] [Thread-10/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]:         Could not locate OpenAL library.
+[08:35:31] [Thread-10/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:importantMessage:90]:     STACK TRACE:
+[08:35:31] [Thread-10/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]:         org.lwjgl.openal.AL.create(AL.java:151)
+[08:35:31] [Thread-10/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]:         org.lwjgl.openal.AL.create(AL.java:102)
+[08:35:31] [Thread-10/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]:         org.lwjgl.openal.AL.create(AL.java:201)
+[08:35:31] [Thread-10/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]:         paulscode.sound.libraries.LibraryLWJGLOpenAL.init(LibraryLWJGLOpenAL.java:164)
+[08:35:31] [Thread-10/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]:         paulscode.sound.SoundSystem.CommandNewLibrary(SoundSystem.java:1576)
+[08:35:31] [Thread-10/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]:         paulscode.sound.SoundSystem.CommandQueue(SoundSystem.java:2572)
+[08:35:31] [Thread-10/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]:         paulscode.sound.CommandThread.run(CommandThread.java:121)
+[08:35:31] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: java.net.ConnectException: Connection refused (Connection refused)
+[08:35:31] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at java.net.PlainSocketImpl.socketConnect(Native Method)
+[08:35:31] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at java.net.AbstractPlainSocketImpl.doConnect(AbstractPlainSocketImpl.java:350)
+[08:35:31] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at java.net.AbstractPlainSocketImpl.connectToAddress(AbstractPlainSocketImpl.java:206)
+[08:35:31] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at java.net.AbstractPlainSocketImpl.connect(AbstractPlainSocketImpl.java:188)
+[08:35:31] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:405)
+[08:35:31] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at java.net.Socket.connect(Socket.java:607)
+[08:35:31] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at java.net.Socket.connect(Socket.java:556)
+[08:35:31] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at sun.net.NetworkClient.doConnect(NetworkClient.java:180)
+[08:35:31] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at sun.net.www.http.HttpClient.openServer(HttpClient.java:473)
+[08:35:31] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at sun.net.www.http.HttpClient.openServer(HttpClient.java:568)
+[08:35:31] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at sun.net.www.http.HttpClient.<init>(HttpClient.java:254)
+[08:35:31] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at sun.net.www.http.HttpClient.New(HttpClient.java:349)
+[08:35:31] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at sun.net.www.http.HttpClient.New(HttpClient.java:367)
+[08:35:31] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(HttpURLConnection.java:1248)
+[08:35:31] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1182)
+[08:35:31] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at sun.net.www.protocol.http.HttpURLConnection$6.run(HttpURLConnection.java:1066)
+[08:35:31] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at sun.net.www.protocol.http.HttpURLConnection$6.run(HttpURLConnection.java:1064)
+[08:35:31] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at java.security.AccessController.doPrivileged(Native Method)
+[08:35:31] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at java.security.AccessController.doPrivilegedWithCombiner(AccessController.java:784)
+[08:35:31] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1063)
+[08:35:31] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:1010)
+[08:35:31] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at sun.net.www.protocol.http.HttpURLConnection.getInputStream0(HttpURLConnection.java:1591)
+[08:35:31] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at sun.net.www.protocol.http.HttpURLConnection.access$200(HttpURLConnection.java:94)
+[08:35:31] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at sun.net.www.protocol.http.HttpURLConnection$9.run(HttpURLConnection.java:1512)
+[08:35:31] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at sun.net.www.protocol.http.HttpURLConnection$9.run(HttpURLConnection.java:1510)
+[08:35:31] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at java.security.AccessController.doPrivileged(Native Method)
+[08:35:31] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at java.security.AccessController.doPrivilegedWithCombiner(AccessController.java:784)
+[08:35:31] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at sun.net.www.protocol.http.HttpURLConnection.getInputStream(HttpURLConnection.java:1509)
+[08:35:31] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at java.net.URL.openStream(URL.java:1093)
+[08:35:31] [Forge Version Check/INFO] [STDERR]: [java.lang.Throwable$WrappedPrintStream:println:749]: 	at net.minecraftforge.common.ForgeVersion$1.run(ForgeVersion.java:90)
+[08:35:31] [Sound Library Loader/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:importantMessage:90]:     ERROR MESSAGE:
+[08:35:31] [Sound Library Loader/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]:         Could not locate OpenAL library.
+[08:35:31] [Sound Library Loader/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]: 
+[08:35:31] [Sound Library Loader/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]: Starting up SoundSystem...
+[08:35:31] [Thread-12/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]: Switching to No Sound
+[08:35:31] [Thread-12/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]:     (Silent Mode)
+[08:35:32] [Sound Library Loader/INFO] [STDOUT]: [paulscode.sound.SoundSystemLogger:message:69]: 
+[08:35:32] [Sound Library Loader/INFO]: Sound engine started
+[08:35:37] [Server thread/INFO]: Starting integrated minecraft server version 1.7.10
+[08:35:37] [Server thread/INFO]: Generating keypair
+[08:35:37] [Server thread/INFO]: Converting map!
+[08:35:37] [Server thread/INFO]: Scanning folders...
+[08:35:37] [Server thread/INFO]: Total conversion count is 0
+[08:35:37] [Server thread/INFO] [FML]: Injecting existing block and item data into this server instance
+[08:35:37] [Server thread/INFO] [FML]: Applying holder lookups
+[08:35:37] [Server thread/INFO] [FML]: Holder lookups applied
+[08:35:39] [Server thread/INFO] [FML]: Loading dimension 0 (ora-lab) (net.minecraft.server.integrated.IntegratedServer@785dcd1f)
+[08:35:39] [Server thread/INFO] [FML]: Loading dimension 1 (ora-lab) (net.minecraft.server.integrated.IntegratedServer@785dcd1f)
+[08:35:39] [Server thread/INFO] [FML]: Loading dimension -1 (ora-lab) (net.minecraft.server.integrated.IntegratedServer@785dcd1f)
+[08:35:39] [Server thread/INFO]: Preparing start region for level 0
+[08:35:40] [Server thread/INFO]: Changing view distance to 12, from 10
+2026-12-09 08:39:32
+Full thread dump OpenJDK 64-Bit Server VM (25.514-b01 mixed mode):
+
+"File IO Thread" #42 prio=1 os_prio=0 tid=0x00007f0994034000 nid=0x4142 waiting on condition [0x00007f09519fe000]
+   java.lang.Thread.State: TIMED_WAITING (sleeping)
+	at java.lang.Thread.sleep(Native Method)
+	at net.minecraft.world.storage.ThreadedFileIOBase.func_75736_b(SourceFile:44)
+	at net.minecraft.world.storage.ThreadedFileIOBase.run(SourceFile:23)
+	at java.lang.Thread.run(Thread.java:750)
+
+"Netty IO #1" #34 daemon prio=5 os_prio=0 tid=0x00007f0990004000 nid=0x4107 runnable [0x00007f0951afe000]
+   java.lang.Thread.State: RUNNABLE
+	at sun.nio.ch.EPollArrayWrapper.epollWait(Native Method)
+	at sun.nio.ch.EPollArrayWrapper.poll(EPollArrayWrapper.java:269)
+	at sun.nio.ch.EPollSelectorImpl.doSelect(EPollSelectorImpl.java:93)
+	at sun.nio.ch.SelectorImpl.lockAndDoSelect(SelectorImpl.java:86)
+	- locked <0x00000000fdfb89c8> (a io.netty.channel.nio.SelectedSelectionKeySet)
+	- locked <0x00000000fdfbaa48> (a java.util.Collections$UnmodifiableSet)
+	- locked <0x00000000fdfb8930> (a sun.nio.ch.EPollSelectorImpl)
+	at sun.nio.ch.SelectorImpl.select(SelectorImpl.java:97)
+	at io.netty.channel.nio.NioEventLoop.select(NioEventLoop.java:591)
+	at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:301)
+	at io.netty.util.concurrent.SingleThreadEventExecutor$2.run(SingleThreadEventExecutor.java:101)
+	at java.lang.Thread.run(Thread.java:750)
+
+"Netty Client IO #0" #38 daemon prio=5 os_prio=0 tid=0x00007f09cf025000 nid=0x4106 runnable [0x00007f0951bfe000]
+   java.lang.Thread.State: RUNNABLE
+	at sun.nio.ch.EPollArrayWrapper.epollWait(Native Method)
+	at sun.nio.ch.EPollArrayWrapper.poll(EPollArrayWrapper.java:269)
+	at sun.nio.ch.EPollSelectorImpl.doSelect(EPollSelectorImpl.java:93)
+	at sun.nio.ch.SelectorImpl.lockAndDoSelect(SelectorImpl.java:86)
+	- locked <0x00000000f02f5600> (a io.netty.channel.nio.SelectedSelectionKeySet)
+	- locked <0x00000000f02f13d8> (a java.util.Collections$UnmodifiableSet)
+	- locked <0x00000000f02f12c0> (a sun.nio.ch.EPollSelectorImpl)
+	at sun.nio.ch.SelectorImpl.select(SelectorImpl.java:97)
+	at io.netty.channel.nio.NioEventLoop.select(NioEventLoop.java:591)
+	at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:301)
+	at io.netty.util.concurrent.SingleThreadEventExecutor$2.run(SingleThreadEventExecutor.java:101)
+	at java.lang.Thread.run(Thread.java:750)
+
+"Netty IO #0" #33 daemon prio=5 os_prio=0 tid=0x00007f094dfd9000 nid=0x4105 runnable [0x00007f0951ffc000]
+   java.lang.Thread.State: RUNNABLE
+	at sun.nio.ch.EPollArrayWrapper.epollWait(Native Method)
+	at sun.nio.ch.EPollArrayWrapper.poll(EPollArrayWrapper.java:269)
+	at sun.nio.ch.EPollSelectorImpl.doSelect(EPollSelectorImpl.java:93)
+	at sun.nio.ch.SelectorImpl.lockAndDoSelect(SelectorImpl.java:86)
+	- locked <0x00000000fdfbef98> (a io.netty.channel.nio.SelectedSelectionKeySet)
+	- locked <0x00000000fdfc1980> (a java.util.Collections$UnmodifiableSet)
+	- locked <0x00000000fdfbeef0> (a sun.nio.ch.EPollSelectorImpl)
+	at sun.nio.ch.SelectorImpl.select(SelectorImpl.java:97)
+	at io.netty.channel.nio.NioEventLoop.select(NioEventLoop.java:591)
+	at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:301)
+	at io.netty.util.concurrent.SingleThreadEventExecutor$2.run(SingleThreadEventExecutor.java:101)
+	at java.lang.Thread.run(Thread.java:750)
+
+"Server thread" #37 prio=5 os_prio=0 tid=0x00007f09cefbf000 nid=0x40f4 waiting on condition [0x00007f09a41d8000]
+   java.lang.Thread.State: TIMED_WAITING (sleeping)
+	at java.lang.Thread.sleep(Native Method)
+	at net.minecraft.server.MinecraftServer.run(MinecraftServer.java:431)
+	at net.minecraft.server.MinecraftServer$2.run(MinecraftServer.java:685)
+
+"Snooper Timer" #32 daemon prio=5 os_prio=0 tid=0x00007f094b5c4000 nid=0x40f2 in Object.wait() [0x00007f097c0fe000]
+   java.lang.Thread.State: TIMED_WAITING (on object monitor)
+	at java.lang.Object.wait(Native Method)
+	- waiting on <0x00000000fcb9f550> (a java.util.TaskQueue)
+	at java.util.TimerThread.mainLoop(Timer.java:552)
+	- locked <0x00000000fcb9f550> (a java.util.TaskQueue)
+	at java.util.TimerThread.run(Timer.java:505)
+
+"Thread-13" #31 prio=5 os_prio=0 tid=0x00007f09441c9000 nid=0x40e5 waiting on condition [0x00007f097c5a2000]
+   java.lang.Thread.State: TIMED_WAITING (sleeping)
+	at java.lang.Thread.sleep(Native Method)
+	at paulscode.sound.SimpleThread.snooze(SimpleThread.java:196)
+	at paulscode.sound.StreamThread.run(StreamThread.java:209)
+
+"Thread-12" #30 prio=5 os_prio=0 tid=0x00007f0968002800 nid=0x40e4 waiting on condition [0x00007f09a4dfe000]
+   java.lang.Thread.State: TIMED_WAITING (sleeping)
+	at java.lang.Thread.sleep(Native Method)
+	at paulscode.sound.SimpleThread.snooze(SimpleThread.java:196)
+	at paulscode.sound.CommandThread.run(CommandThread.java:133)
+
+"Thread-10" #28 prio=5 os_prio=0 tid=0x00007f0968001000 nid=0x40e1 waiting on condition [0x00007f0950f25000]
+   java.lang.Thread.State: TIMED_WAITING (sleeping)
+	at java.lang.Thread.sleep(Native Method)
+	at paulscode.sound.SimpleThread.snooze(SimpleThread.java:196)
+	at paulscode.sound.CommandThread.run(CommandThread.java:133)
+
+"Thread-6" #23 prio=5 os_prio=0 tid=0x00007f0954004800 nid=0x40da waiting on condition [0x00007f097c1fe000]
+   java.lang.Thread.State: TIMED_WAITING (sleeping)
+	at java.lang.Thread.sleep(Native Method)
+	at paulscode.sound.SimpleThread.snooze(SimpleThread.java:196)
+	at paulscode.sound.CommandThread.run(CommandThread.java:133)
+
+"Timer hack thread" #15 daemon prio=5 os_prio=0 tid=0x00007f09ccabd800 nid=0x3f31 waiting on condition [0x00007f09a5ffe000]
+   java.lang.Thread.State: TIMED_WAITING (sleeping)
+	at java.lang.Thread.sleep(Native Method)
+	at net.minecraft.client.Minecraft$1.run(Minecraft.java:326)
+
+"Snooper Timer" #14 daemon prio=5 os_prio=0 tid=0x00007f09cca48000 nid=0x3f1e in Object.wait() [0x00007f09a63fe000]
+   java.lang.Thread.State: TIMED_WAITING (on object monitor)
+	at java.lang.Object.wait(Native Method)
+	- waiting on <0x00000000d1553fa8> (a java.util.TaskQueue)
+	at java.util.TimerThread.mainLoop(Timer.java:552)
+	- locked <0x00000000d1553fa8> (a java.util.TaskQueue)
+	at java.util.TimerThread.run(Timer.java:505)
+
+"AWT-XAWT" #13 daemon prio=6 os_prio=0 tid=0x00007f09cca3a000 nid=0x3f1d runnable [0x00007f09a69fe000]
+   java.lang.Thread.State: RUNNABLE
+	at sun.awt.X11.XToolkit.waitForEvents(Native Method)
+	at sun.awt.X11.XToolkit.run(XToolkit.java:570)
+	at sun.awt.X11.XToolkit.run(XToolkit.java:534)
+	at java.lang.Thread.run(Thread.java:750)
+
+"Java2D Disposer" #11 daemon prio=10 os_prio=0 tid=0x00007f09cca21000 nid=0x3f1c in Object.wait() [0x00007f09a73fe000]
+   java.lang.Thread.State: WAITING (on object monitor)
+	at java.lang.Object.wait(Native Method)
+	- waiting on <0x00000000d227ee48> (a java.lang.ref.ReferenceQueue$Lock)
+	at java.lang.ref.ReferenceQueue.remove(ReferenceQueue.java:144)
+	- locked <0x00000000d227ee48> (a java.lang.ref.ReferenceQueue$Lock)
+	at java.lang.ref.ReferenceQueue.remove(ReferenceQueue.java:165)
+	at sun.java2d.Disposer.run(Disposer.java:148)
+	at java.lang.Thread.run(Thread.java:750)
+
+"Service Thread" #7 daemon prio=9 os_prio=0 tid=0x00007f09cc0c3800 nid=0x3e9c runnable [0x0000000000000000]
+   java.lang.Thread.State: RUNNABLE
+
+"C1 CompilerThread1" #6 daemon prio=9 os_prio=0 tid=0x00007f09cc0bf000 nid=0x3e9b waiting on condition [0x0000000000000000]
+   java.lang.Thread.State: RUNNABLE
+
+"C2 CompilerThread0" #5 daemon prio=9 os_prio=0 tid=0x00007f09cc0bc000 nid=0x3e9a waiting on condition [0x0000000000000000]
+   java.lang.Thread.State: RUNNABLE
+
+"Signal Dispatcher" #4 daemon prio=9 os_prio=0 tid=0x00007f09cc0b7000 nid=0x3e99 waiting on condition [0x0000000000000000]
+   java.lang.Thread.State: RUNNABLE
+
+"Finalizer" #3 daemon prio=8 os_prio=0 tid=0x00007f09cc084800 nid=0x3e98 in Object.wait() [0x00007f09bc1f9000]
+   java.lang.Thread.State: WAITING (on object monitor)
+	at java.lang.Object.wait(Native Method)
+	- waiting on <0x00000000d0d06680> (a java.lang.ref.ReferenceQueue$Lock)
+	at java.lang.ref.ReferenceQueue.remove(ReferenceQueue.java:144)
+	- locked <0x00000000d0d06680> (a java.lang.ref.ReferenceQueue$Lock)
+	at java.lang.ref.ReferenceQueue.remove(ReferenceQueue.java:165)
+	at java.lang.ref.Finalizer$FinalizerThread.run(Finalizer.java:188)
+
+"Reference Handler" #2 daemon prio=10 os_prio=0 tid=0x00007f09cc080000 nid=0x3e97 in Object.wait() [0x00007f09bc2f9000]
+   java.lang.Thread.State: WAITING (on object monitor)
+	at java.lang.Object.wait(Native Method)
+	- waiting on <0x00000000d0d06718> (a java.lang.ref.Reference$Lock)
+	at java.lang.Object.wait(Object.java:502)
+	at java.lang.ref.Reference.tryHandlePending(Reference.java:191)
+	- locked <0x00000000d0d06718> (a java.lang.ref.Reference$Lock)
+	at java.lang.ref.Reference$ReferenceHandler.run(Reference.java:153)
+
+"Client thread" #1 prio=5 os_prio=0 tid=0x00007f09cc00b800 nid=0x3e93 runnable [0x00007f09d4409000]
+   java.lang.Thread.State: RUNNABLE
+	at org.lwjgl.opengl.GL11.nglCopyTexSubImage2D(Native Method)
+	at org.lwjgl.opengl.GL11.glCopyTexSubImage2D(GL11.java:750)
+	at net.minecraft.client.gui.GuiMainMenu.func_73968_a(GuiMainMenu.java:403)
+	at net.minecraft.client.gui.GuiMainMenu.func_73971_c(GuiMainMenu.java:434)
+	at net.minecraft.client.gui.GuiMainMenu.func_73863_a(GuiMainMenu.java:461)
+	at net.minecraft.client.renderer.EntityRenderer.func_78480_b(EntityRenderer.java:1061)
+	at net.minecraft.client.Minecraft.func_71411_J(Minecraft.java:1001)
+	at net.minecraft.client.Minecraft.func_99999_d(Minecraft.java:898)
+	at net.minecraft.client.main.Main.main(SourceFile:148)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at net.minecraft.launchwrapper.Launch.launch(Launch.java:135)
+	at net.minecraft.launchwrapper.Launch.main(Launch.java:28)
+
+"VM Thread" os_prio=0 tid=0x00007f09cc076800 nid=0x3e96 runnable 
+
+"GC task thread#0 (ParallelGC)" os_prio=0 tid=0x00007f09cc022000 nid=0x3e94 runnable 
+
+"GC task thread#1 (ParallelGC)" os_prio=0 tid=0x00007f09cc024000 nid=0x3e95 runnable 
+
+"VM Periodic Task Thread" os_prio=0 tid=0x00007f09cc0c6000 nid=0x3e9d waiting on condition 
+
+JNI global references: 339
+
+Heap
+ PSYoungGen      total 207360K, used 146607K [0x00000000f0000000, 0x0000000100000000, 0x0000000100000000)
+  eden space 162816K, 76% used [0x00000000f0000000,0x00000000f7942160,0x00000000f9f00000)
+  from space 44544K, 50% used [0x00000000fcb80000,0x00000000fe169b00,0x00000000ff700000)
+  to   space 45568K, 0% used [0x00000000f9f00000,0x00000000f9f00000,0x00000000fcb80000)
+ ParOldGen       total 180224K, used 88739K [0x00000000d0000000, 0x00000000db000000, 0x00000000f0000000)
+  object space 180224K, 49% used [0x00000000d0000000,0x00000000d56a8f80,0x00000000db000000)
+ Metaspace       used 37734K, capacity 38209K, committed 38784K, reserved 1083392K
+  class space    used 4527K, capacity 4677K, committed 4736K, reserved 1048576K
+

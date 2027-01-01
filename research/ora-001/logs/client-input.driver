@@ -1,0 +1,3 @@
+Note: /workspace/r2a/research/ora-001/lab/OraProbe.java uses unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+PASS client seed 42, 320 original world-end samples, 10 shape queries; original SHA-256 unchanged.

@@ -1,0 +1,233 @@
+{
+  "light_baseline_vs_arch": {
+    "air_day": {
+      "before": [
+        15,
+        12
+      ],
+      "after": [
+        0,
+        0
+      ]
+    },
+    "air_night": {
+      "before": [
+        15,
+        11
+      ],
+      "after": [
+        12,
+        11
+      ]
+    },
+    "stone_day": {
+      "before": [
+        0,
+        0
+      ],
+      "after": [
+        0,
+        0
+      ]
+    },
+    "stone_night": {
+      "before": [
+        0,
+        0
+      ],
+      "after": [
+        0,
+        0
+      ]
+    },
+    "sand_day": {
+      "before": [
+        0,
+        0
+      ],
+      "after": [
+        0,
+        0
+      ]
+    },
+    "sand_night": {
+      "before": [
+        0,
+        0
+      ],
+      "after": [
+        0,
+        0
+      ]
+    },
+    "mud_day": {
+      "before": [
+        0,
+        0
+      ],
+      "after": [
+        0,
+        0
+      ]
+    },
+    "mud_night": {
+      "before": [
+        0,
+        0
+      ],
+      "after": [
+        0,
+        0
+      ]
+    },
+    "quicksand_day": {
+      "before": [
+        0,
+        0
+      ],
+      "after": [
+        0,
+        0
+      ]
+    },
+    "quicksand_night": {
+      "before": [
+        0,
+        0
+      ],
+      "after": [
+        0,
+        0
+      ]
+    },
+    "soft_quicksand_day": {
+      "before": [
+        10,
+        10
+      ],
+      "after": [
+        10,
+        10
+      ]
+    },
+    "soft_quicksand_night": {
+      "before": [
+        7,
+        7
+      ],
+      "after": [
+        7,
+        7
+      ]
+    },
+    "wax_day": {
+      "before": [
+        15,
+        12
+      ],
+      "after": [
+        15,
+        12
+      ]
+    },
+    "wax_night": {
+      "before": [
+        15,
+        11
+      ],
+      "after": [
+        15,
+        11
+      ]
+    },
+    "soft_filled": {
+      "before": [
+        7,
+        7
+      ],
+      "after": [
+        7,
+        7
+      ]
+    },
+    "outside": {
+      "before": [
+        0,
+        0
+      ],
+      "after": [
+        0,
+        0
+      ]
+    },
+    "reload": {
+      "before": [
+        0,
+        0
+      ],
+      "after": [
+        0,
+        0
+      ]
+    }
+  },
+  "divergent_light_frames": [
+    "air_day",
+    "air_night"
+  ],
+  "camera_distances": {
+    "70@THIRD_PERSON_BACK": 1.5066519175297455,
+    "90@THIRD_PERSON_FRONT": 1.5066519175297455,
+    "165@THIRD_PERSON_BACK": 0.5196056203468759,
+    "185@THIRD_PERSON_FRONT": 0.5196056203468759
+  },
+  "actual_mined_near_far_retained": true,
+  "world_state_disk_checks": 4,
+  "wire": {
+    "dirty": 122,
+    "hash": -1058773877,
+    "same_remote_with_clean_self": true,
+    "dimension": true,
+    "back": true,
+    "respawn": true
+  },
+  "world_model_faces": {
+    "private": {
+      "morass_0": "down=[mfqm:block/original/moor_side1], up=[mfqm:block/original/moor0], north=[mfqm:block/original/moor_side0], south=[mfqm:block/original/moor_side0], west=[mfqm:block/original/moor_side0], east=[mfqm:block/original/moor_side0]",
+      "morass_1": "down=[mfqm:block/original/moor_side1], up=[mfqm:block/original/moor0], north=[mfqm:block/original/moor_side0], south=[mfqm:block/original/moor_side0], west=[mfqm:block/original/moor_side0], east=[mfqm:block/original/moor_side0]",
+      "morass_2": "down=[mfqm:block/original/moor_side1], up=[mfqm:block/original/moor1], north=[mfqm:block/original/moor_side0], south=[mfqm:block/original/moor_side0], west=[mfqm:block/original/moor_side0], east=[mfqm:block/original/moor_side0]",
+      "morass_3": "down=[mfqm:block/original/moor_side1], up=[mfqm:block/original/moor2], north=[mfqm:block/original/moor_side0], south=[mfqm:block/original/moor_side0], west=[mfqm:block/original/moor_side0], east=[mfqm:block/original/moor_side0]",
+      "morass_4": "down=[mfqm:block/original/moor_side1], up=[mfqm:block/original/moor3], north=[mfqm:block/original/moor_side0], south=[mfqm:block/original/moor_side0], west=[mfqm:block/original/moor_side0], east=[mfqm:block/original/moor_side0]",
+      "morass_5": "down=[mfqm:block/original/moor_side1], up=[mfqm:block/original/moor4], north=[mfqm:block/original/moor_side0], south=[mfqm:block/original/moor_side0], west=[mfqm:block/original/moor_side0], east=[mfqm:block/original/moor_side0]",
+      "morass_6": "down=[mfqm:block/original/moor_side1], up=[mfqm:block/original/moor5], north=[mfqm:block/original/moor_side0], south=[mfqm:block/original/moor_side0], west=[mfqm:block/original/moor_side0], east=[mfqm:block/original/moor_side0]",
+      "morass_7": "down=[mfqm:block/original/moor_side1], up=[mfqm:block/original/moor6], north=[mfqm:block/original/moor_side0], south=[mfqm:block/original/moor_side0], west=[mfqm:block/original/moor_side0], east=[mfqm:block/original/moor_side0]",
+      "morass_8": "down=[mfqm:block/original/moor_side1], up=[mfqm:block/original/moor7], north=[mfqm:block/original/moor_side0], south=[mfqm:block/original/moor_side0], west=[mfqm:block/original/moor_side0], east=[mfqm:block/original/moor_side0]",
+      "morass_9": "down=[mfqm:block/original/moor_side1], up=[mfqm:block/original/moor8], north=[mfqm:block/original/moor_side0], south=[mfqm:block/original/moor_side0], west=[mfqm:block/original/moor_side0], east=[mfqm:block/original/moor_side0]",
+      "mire_true": "down=[mfqm:block/original/mire4], up=[mfqm:block/original/mire4], north=[mfqm:block/original/mire_side1], south=[mfqm:block/original/mire_side1], west=[mfqm:block/original/mire_side1], east=[mfqm:block/original/mire_side1]",
+      "mire_false": "down=[mfqm:block/original/mire4], up=[mfqm:block/original/mire0], north=[mfqm:block/original/mire_side0], south=[mfqm:block/original/mire_side0], west=[mfqm:block/original/mire_side0], east=[mfqm:block/original/mire_side0]"
+    },
+    "public": {
+      "morass_0": "down=[minecraft:block/mud], up=[minecraft:block/moss_block], north=[minecraft:block/dirt], south=[minecraft:block/dirt], west=[minecraft:block/dirt], east=[minecraft:block/dirt]",
+      "morass_1": "down=[minecraft:block/mud], up=[minecraft:block/moss_block], north=[minecraft:block/dirt], south=[minecraft:block/dirt], west=[minecraft:block/dirt], east=[minecraft:block/dirt]",
+      "morass_2": "down=[minecraft:block/mud], up=[minecraft:block/rooted_dirt], north=[minecraft:block/dirt], south=[minecraft:block/dirt], west=[minecraft:block/dirt], east=[minecraft:block/dirt]",
+      "morass_3": "down=[minecraft:block/mud], up=[minecraft:block/rooted_dirt], north=[minecraft:block/dirt], south=[minecraft:block/dirt], west=[minecraft:block/dirt], east=[minecraft:block/dirt]",
+      "morass_4": "down=[minecraft:block/mud], up=[minecraft:block/podzol_top], north=[minecraft:block/dirt], south=[minecraft:block/dirt], west=[minecraft:block/dirt], east=[minecraft:block/dirt]",
+      "morass_5": "down=[minecraft:block/mud], up=[minecraft:block/podzol_top], north=[minecraft:block/dirt], south=[minecraft:block/dirt], west=[minecraft:block/dirt], east=[minecraft:block/dirt]",
+      "morass_6": "down=[minecraft:block/mud], up=[minecraft:block/coarse_dirt], north=[minecraft:block/dirt], south=[minecraft:block/dirt], west=[minecraft:block/dirt], east=[minecraft:block/dirt]",
+      "morass_7": "down=[minecraft:block/mud], up=[minecraft:block/coarse_dirt], north=[minecraft:block/dirt], south=[minecraft:block/dirt], west=[minecraft:block/dirt], east=[minecraft:block/dirt]",
+      "morass_8": "down=[minecraft:block/mud], up=[minecraft:block/mud], north=[minecraft:block/dirt], south=[minecraft:block/dirt], west=[minecraft:block/dirt], east=[minecraft:block/dirt]",
+      "morass_9": "down=[minecraft:block/coarse_dirt], up=[minecraft:block/coarse_dirt], north=[minecraft:block/coarse_dirt], south=[minecraft:block/coarse_dirt], west=[minecraft:block/coarse_dirt], east=[minecraft:block/coarse_dirt]",
+      "mire_true": "down=[minecraft:block/mud], up=[minecraft:block/mud], north=[minecraft:block/mud], south=[minecraft:block/mud], west=[minecraft:block/mud], east=[minecraft:block/mud]",
+      "mire_false": "down=[minecraft:block/mud], up=[minecraft:block/mud], north=[minecraft:block/mud], south=[minecraft:block/mud], west=[minecraft:block/mud], east=[minecraft:block/mud]"
+    }
+  },
+  "old_geometry": [
+    "mud=0 floor=0.6999969482421875",
+    "mud=1 floor=0.5",
+    "mud=2 floor=0.25",
+    "mud=3 floor=none",
+    "soft_stacked=0 outline=0.8500000238418579",
+    "soft_stacked=1 outline=1.0"
+  ],
+  "old_modern_geometry_scope": "Mud support and Soft Quicksand exposed/stacked outline only"
+}

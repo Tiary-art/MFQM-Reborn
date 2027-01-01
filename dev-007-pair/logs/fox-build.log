@@ -1,0 +1,20 @@
+Public clean test build
+BUILD SUCCESSFUL in 1m 51s
+16 actionable tasks: 15 executed, 1 up-to-date
+53 tests
+Private clean jar
+BUILD SUCCESSFUL in 1m 32s
+9 actionable tasks: 8 executed, 1 up-to-date
+PASS maid event references (static only)
+PASS public
+PASS duplicate MFQM rejected
+PASS snap adapter rejected
+PASS private
+PASS missing YSM rejected
+Packaged Check: public and private logs match logs/fox-height.log
+Changed package entries vs #42: pair/Atlas.class pair/Pair$State.class
+[12:16:58] [main/ERROR] [minecraft/Settings]: Failed to load properties from file: server.properties
+[12:17:04] [Yggdrasil Key Fetcher/ERROR] [mojang/YggdrasilServicesKeyInfo]: Failed to request yggdrasil public key
+[12:19:25] [Server thread/INFO] [minecraft/GameTestServer]: All 62 required tests passed :)
+[12:19:32] [Server thread/ERROR] [ne.mi.fm.co.ConfigFileTypeHandler/]: Failed to remove config ./world/serverconfig/forge-server.toml from tracker!
+BUILD SUCCESSFUL in 4m 37s

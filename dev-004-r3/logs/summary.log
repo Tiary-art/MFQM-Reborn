@@ -1,0 +1,63 @@
+original-mud3.json Counter({('MudBlock', 3): 4}) Counter({('MudBlock', 3): 4})
+original-stick.json Counter({('QuicksandBlock', 0): 4, ('BogBlock', 0): 4, ('MudBlock', 0): 4, ('SoftQuicksandBlock', 0): 4, ('MorassBlock', 0): 4}) Counter({('BogBlock', 0): 31, ('QuicksandBlock', 0): 26})
+original Counter({'bubble': 3810, 'server': 1440, 'client': 1385, 'sound': 184, 'join': 103})
+join stacks Counter({'spawnBodyBubbleRandom': 49, 'spawnDrowningBubble': 32, 'spawnBodyBubble': 16, 'spawnQSBubble': 6})
+sampled ids 100
+final.log Counter({'T': 2658, 'CREATE': 140, 'ATTEMPT': 140, 'GATE': 109, 'VISIBLE': 98, 'DRAW': 98, 'POP': 83, 'CANCEL': 49, 'RESET': 14, 'AIR': 14})
+drown queued/drawn/pop/cancel 78 38 29 42 wait_ms 700 4900
+entry queued/drawn/pop/cancel 11 11 11 0 wait_ms 200 1700
+idle queued/drawn/pop/cancel 47 46 40 6 wait_ms 0 1200
+move queued/drawn/pop/cancel 4 3 3 1 wait_ms 800 2900
+peak queue 19 actors 19
+cancel before draw 34 no terminal 8
+center error max 6.120108082541265e-07
+queued by material and path Counter({('Block{mfqm:quicksand}', 'drown'): 32, ('Block{mfqm:bog}', 'drown'): 31, ('Block{mfqm:quicksand}', 'idle'): 25, ('Block{mfqm:bog}', 'idle'): 21, ('Block{mfqm:mud}', 'drown'): 15, ('Block{mfqm:quicksand}', 'entry'): 9, ('Block{mfqm:bog}', 'move'): 2, ('Block{mfqm:mud}', 'entry'): 2, ('Block{mfqm:mud}', 'move'): 1, ('Block{mfqm:mud}', 'idle'): 1, ('Block{mfqm:quicksand}', 'move'): 1})
+pilot.log Counter({'T': 2709, 'CREATE': 137, 'ATTEMPT': 137, 'VISIBLE': 115, 'DRAW': 115, 'GATE': 114, 'POP': 101, 'CANCEL': 26, 'RESET': 14})
+drown queued/drawn/pop/cancel 80 59 51 19 wait_ms 500 5100
+entry queued/drawn/pop/cancel 14 14 14 0 wait_ms 0 1500
+idle queued/drawn/pop/cancel 42 41 35 7 wait_ms 0 1200
+move queued/drawn/pop/cancel 1 1 1 0 wait_ms 0 0
+peak queue 24 actors 18
+cancel before draw 12 no terminal 10
+center error max 3.1662008836974564e-07
+pre-latch.log Counter({'T': 2706, 'CREATE': 160, 'ATTEMPT': 160, 'VISIBLE': 144, 'DRAW': 144, 'POP': 124, 'GATE': 111, 'CANCEL': 30, 'RESET': 14, 'AIR': 13})
+drown queued/drawn/pop/cancel 74 61 47 21 wait_ms 400 4800
+entry queued/drawn/pop/cancel 17 17 17 0 wait_ms 0 1900
+idle queued/drawn/pop/cancel 66 63 57 9 wait_ms 0 1200
+move queued/drawn/pop/cancel 3 3 3 0 wait_ms 1100 2100
+peak queue 24 actors 19
+cancel before draw 11 no terminal 6
+center error max 6.91310901856923e-07
+stick-final.log Counter({'ATTEMPT': 126, 'CREATE': 80, 'VISIBLE': 74, 'DRAW': 74, 'POP': 63, 'CANCEL': 17})
+manual queued/drawn/pop/cancel 4 4 4 0 wait_ms 500 900
+stick queued/drawn/pop/cancel 76 70 59 17 wait_ms 0 2000
+peak queue 24 actors 1
+cancel before draw 6 no terminal 0
+center error max 3.5762786865234375e-07
+queued by material and path Counter({('Block{mfqm:quicksand}', 'stick'): 76, ('Block{mfqm:quicksand}', 'manual'): 4})
+stick-pilot.log Counter({'ATTEMPT': 72, 'CREATE': 36, 'VISIBLE': 36, 'DRAW': 36, 'POP': 36})
+stick queued/drawn/pop/cancel 36 36 36 0 wait_ms 0 2300
+peak queue 24 actors 1
+cancel before draw 0 no terminal 0
+center error max 2.384185791015625e-07
+stick-pre-latch.log Counter({'ATTEMPT': 145, 'CREATE': 77, 'VISIBLE': 71, 'DRAW': 71, 'POP': 61, 'CANCEL': 16})
+manual queued/drawn/pop/cancel 4 4 4 0 wait_ms 100 800
+stick queued/drawn/pop/cancel 73 67 57 16 wait_ms 0 2100
+peak queue 24 actors 1
+cancel before draw 6 no terminal 0
+center error max 2.384185791015625e-07
+walk-pre-latch.log Counter({'T': 1281, 'ATTEMPT': 28, 'CREATE': 27, 'VISIBLE': 22, 'DRAW': 22, 'GATE': 21, 'POP': 17, 'WALK': 6})
+entry queued/drawn/pop/cancel 24 19 14 0 wait_ms 0 1900
+idle queued/drawn/pop/cancel 1 1 1 0 wait_ms 0 0
+move queued/drawn/pop/cancel 2 2 2 0 wait_ms 500 1000
+peak queue 15 actors 1
+cancel before draw 0 no terminal 10
+center error max 1.766176467299374e-07
+splash gates per walk [0, 0, 3, 0, 0, 7]
+walk.log Counter({'T': 1308, 'GATE': 9, 'WALK': 6, 'CREATE': 1, 'ATTEMPT': 1, 'VISIBLE': 1, 'DRAW': 1, 'POP': 1})
+idle queued/drawn/pop/cancel 1 1 1 0 wait_ms 0 0
+peak queue 1 actors 1
+cancel before draw 0 no terminal 0
+center error max 5.294759830576368e-08
+splash gates per walk [0, 0, 0, 0, 0, 0]
+queued by material and path Counter({('Block{mfqm:quicksand}', 'idle'): 1})

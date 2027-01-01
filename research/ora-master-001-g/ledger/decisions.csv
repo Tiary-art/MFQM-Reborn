@@ -1,0 +1,25 @@
+id,feature,reviewPath,action,priority,resource,test,gap
+01,初始化与注册,registry/ModBlocks.java,KEEP,P0,注册键,旧存档加载,旧名别名
+02,方块与 metadata,content/LegacyVariants.java,ADAPT,P0,状态表,变体往返,非法meta
+03,流体,content/SafeMaterialFluid.java,KEEP,P0,流体模型,冲毁与含水,其他流体
+04,形状、碰撞与硬底,physics/MudGeometry.java,ADAPT,P0,形状,边界射线,硬底
+05,下沉与实体运动,physics/MotionRuntime.java,REWRITE,P0,D公式,入射与出界,多介质
+06,移动限制与受困,physics/SinkEngine.java,ADAPT,P0,玩家输入,跳跃与潜行,重复写
+07,氧气及伤害,physics/NativeAir.java,ADAPT,P0,HUD,脱离回气,装备组合
+08,污渍及清洗,client/coating/PixelSkin.java,IMPROVE,P1,UV,双端清洗,远端姿态
+09,摄像机与遮挡,client/MaterialView.java,IMPROVE,P0,底面图,前后视角,混合边界
+10,特殊渲染与模型,client/CoatingLayer.java,UNKNOWN,P2,模型,装备穿透,特殊模型
+11,粒子、气泡与音效,content/MaterialEffects.java,ADAPT,P1,音频,破裂与落地,冷却
+12,方块更新与传播,content/MoorSurface.java,ADAPT,P1,顶面,邻居更新,恢复条件
+13,物品、装备及合成,registry/RestoredItems.java,ADAPT,P1,配方,耐久与使用,占位功能
+14,生物、实体及 AI,UNKNOWN,UNKNOWN,P1,生物模型,AI与掉落,生态平衡
+15,方块实体,UNKNOWN,UNKNOWN,P2,方块实体,存读与渲染,数据版本
+16,世界生成和结构,worldgen/package-info.java,REWRITE,P1,群系标签,多种子统计,维度联动
+17,保存与 NBT,state/SinkState.java,KEEP,P0,存档键,重登与死亡,迁移
+18,网络,network/SinkNetwork.java,ADAPT,P0,协议,延时与重放,工具授权
+19,配置,physics/SinkConfig.java,ADAPT,P0,选项,配置矩阵,同步
+20,外部模组兼容,integration/OriginalContactBridge.java,UNKNOWN,P2,许可证,联动环境,依赖版本
+21,其他或待归类,UNKNOWN,UNKNOWN,P2,待定,静态复核,未分类
+22,装备及装备访问,registry/RestoredItems.java,UNKNOWN,P1,护甲层,靴子与背心,保护条件
+23,实体交互入口或引用,rescue/package-info.java,REPLACE,P1,合规授权,牵引与脱离,多人约束
+24,通用辅助操作或其调用者,UNKNOWN,UNKNOWN,P2,工具链,重载调用,上下文

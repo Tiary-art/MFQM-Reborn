@@ -1,0 +1,23 @@
+case,status,input_and_denominator,observed,evidence
+build,PASS,Java17 Forge47.2.0 clean test build fixture and runGameTestServer,53 JUnit no failures or skips and all 54 required GameTests passed,final.log;TEST-*.xml
+vanilla-water-replace,PASS,18 solid materials 49 registered states by 4 attack modes,baseline 196 replaced; fixed 196 retained with 0 drops,WATER_REPLACEMENT_MATRIX.csv;baseline.log;final.log
+cross-chunk-bucket,PASS,west face across chunk edge twice into air then same source,original adjacent placement retained and mud.depth=3 preserved,final.log;MaterialBoundaryTests.adjacentReactionsAndChunkEdge
+existing-machine-contract,OBSERVED,full barrel with seven diamonds and collisionless fixture machine,barrel NBT intact; native water still removed collisionless machine exactly as baseline; MFQM flows retained it,final.log;WATER_REPLACEMENT_MATRIX.csv
+MFQM-spread-728-regression,PASS,14 fluids × 26 targets × 2 directions,728 measured 4 intentional changes in vanilla water only; existing per-target assertions passed,final.log;WATER_REPLACEMENT_MATRIX.csv
+neighbor-reactions,PASS,normal and soft quicksand each with water lava and bog,6 results include dry_quicksand and sand lava conversions,final.log
+light/skylight,PASS,52 world states × 2 layers × sky and lamp,104 sealed rooms matched material-specific expected levels with air sand stone controls,LIGHT_AND_RENDER_MATRIX.csv;final.log
+original-world-comparison,PARTIAL,legacy 1.7.10 default and opaque settings 21 samples each,42 measured; roof retention recorded and temporary holes disappeared,evidence/ORIGINAL_RUNTIME.csv;original-true.log;original-false.log
+packaged-client-light,PASS,public private and pack-reloaded client with roof wall and propagated light logs,68 samples including matching thickness day/night and one read-only reopened world,evidence/CLIENT_RENDER.csv;public.log;private.log;cross.log;reopen.log
+general-render-artifacts,PARTIAL,representative room interior and exterior shots and actual model face IDs,original user video scene and arbitrary shaders not reproduced,evidence/public;KNOWN_GAPS.md
+shape/camera/mining,PASS,packaged client exterior shallow deep and both third-person directions,hit target and camera distance asserted; server and first-person scene recorded,regress-pick.log;regress-eye.png
+pixel-material-coating,PASS,public double hand sequence and separate mixed leg/hand wash,independent dirty RGB clean RGBA alpha and UV mask verification; residual leg survives water,hands.log;wash.log;evidence/hands-pixels.json
+world-save-reload,PASS,exit and restart same packaged-client world,read-only check mud.depth=3 sky=0 block=0,reopen.log
+two-client-network,PASS,dedicated server with actor and separate observer,final 123 pixels hash 1031311335 remote same with self 0; retained through dimension and respawn,actor.log;watcher.log;final-dedicated.log
+remote-local-wash,UNVERIFIED,short remote hand wash,observed 114 before and after; separate integrated-world reduction verified,actor.log;wash.log
+registry-and-creative,PASS,run dump versus pre-P1.1 R2B1 registered runtime dump,all five registry groups and 153 creative stacks equal,ARTIFACTS.json
+private-package-linux,PASS,original JAR local import build verify-only and packaged client,364 verified assets; code classes identical to public,private-build.log;private.log;ARTIFACTS.json
+windows-private-and-IDEA,NOT_RUN,P1.1 Windows JDK and Forge instance,commands and output paths supplied for local validation,../../deliverables/r2b1-mud-p1_1/README.zh-CN.md
+user-video-and-shaders,NOT_RUN,exact original video machine scene and shader setup,representative isolated scenes recorded only,KNOWN_GAPS.md
+all-55-manual-placement,NOT_REPEATED,prior placement acceptance and current fixture regression suite,not all 55 inventory items manually placed this stage,final.log
+R2B2-bubbles-and-surface,PREPARED,341 registered states 665 original bytecode call sites,no new bubble simulation; dynamic per-material oracle pending,R2B2_EVIDENCE_MATRIX.csv;evidence/R2B2_CALL_SITES.csv
+P0-to-P1-save-migration,PASS,real P0 saved world and P1.1 disk reopen,all 650 original UV codes and RGBA match; 28 new quicksand; all 678 survive restart,migrate.log;migrate-reopen.log;evidence/migration.json

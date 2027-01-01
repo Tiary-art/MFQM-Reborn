@@ -1,0 +1,92 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. See https://docs.gradle.org/8.1.1/userguide/gradle_daemon.html#sec:disabling_the_daemon.
+Daemon will be stopped at the end of the build
+> Task :clean
+> Task :stage004
+
+> Task :compileJava
+REPO/dev-004-r6/java/Vertical.java:119: error: cannot find symbol
+    boolean hard = solid(p, c);
+                            ^
+  symbol:   variable c
+  location: class Vertical
+REPO/dev-004-r6/java/Vertical.java:120: error: cannot find symbol
+    boolean pushing = own && steady && climb && cap > 0 && hard && wall(p);
+                      ^
+  symbol:   variable own
+  location: class Vertical
+REPO/dev-004-r6/java/Vertical.java:120: error: cannot find symbol
+    boolean pushing = own && steady && climb && cap > 0 && hard && wall(p);
+                                                ^
+  symbol:   variable cap
+  location: class Vertical
+REPO/dev-004-r6/java/Vertical.java:121: error: cannot find symbol
+    double y = rates.choose(d.y, steady, assist, pushing ? cap : 0);
+                                         ^
+  symbol:   variable assist
+  location: class Vertical
+REPO/dev-004-r6/java/Vertical.java:121: error: cannot find symbol
+    double y = rates.choose(d.y, steady, assist, pushing ? cap : 0);
+                                                           ^
+  symbol:   variable cap
+  location: class Vertical
+REPO/dev-004-r6/java/Vertical.java:122: error: cannot find symbol
+    if (!own) y = d.y;
+         ^
+  symbol:   variable own
+  location: class Vertical
+REPO/dev-004-r6/java/Vertical.java:136: error: cannot find symbol
+              + c.definition().id()
+                ^
+  symbol:   variable c
+  location: class Vertical
+REPO/dev-004-r6/java/Vertical.java:138: error: cannot find symbol
+              + c.depthBlocks()
+                ^
+  symbol:   variable c
+  location: class Vertical
+REPO/dev-004-r6/java/Vertical.java:140: error: cannot find symbol
+              + c.immersion()
+                ^
+  symbol:   variable c
+  location: class Vertical
+REPO/dev-004-r6/java/Vertical.java:146: error: cannot find symbol
+              + assist
+                ^
+  symbol:   variable assist
+  location: class Vertical
+REPO/dev-004-r6/java/Vertical.java:148: error: cannot find symbol
+              + cap
+                ^
+  symbol:   variable cap
+  location: class Vertical
+REPO/dev-004-r6/java/Vertical.java:150: error: cannot find symbol
+              + own
+                ^
+  symbol:   variable own
+  location: class Vertical
+REPO/dev-004-r6/java/Vertical.java:154: error: cannot find symbol
+              + jump
+                ^
+  symbol:   variable jump
+  location: class Vertical
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+13 errors
+
+> Task :compileJava FAILED
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':compileJava'.
+> Compilation failed; see the compiler error output for details.
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+
+* Get more help at https://help.gradle.org
+
+BUILD FAILED in 15s
+3 actionable tasks: 3 executed

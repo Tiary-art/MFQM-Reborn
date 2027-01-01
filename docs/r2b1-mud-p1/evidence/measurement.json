@@ -1,0 +1,13 @@
+{
+  "checked_trace_ticks_with_proposals": 224,
+  "touch_proposals": 3119,
+  "max_per_tick": 52,
+  "calculated_uplink_payload_bytes": 40995,
+  "actor_snapshot_nonzero": 116,
+  "calculated_final_snapshot_payload_bytes": 599,
+  "p0_rows": 650,
+  "v1_migrated_rows_all_samples_and_rgba_identical": true,
+  "v2_rows": 673,
+  "v2_reopened_equal": true,
+  "observer_frame": "0867-boot.png"
+}

@@ -1,0 +1,107 @@
+{
+  "bog_0": {
+    "dirty": 30,
+    "clean_rgba": 0,
+    "dirty_rgb": 0,
+    "dirty_alpha": 0,
+    "mask": 0
+  },
+  "bog_2": {
+    "dirty": 25,
+    "clean_rgba": 0,
+    "dirty_rgb": 0,
+    "dirty_alpha": 0,
+    "mask": 0
+  },
+  "final": {
+    "dirty": 74,
+    "clean_rgba": 0,
+    "dirty_rgb": 0,
+    "dirty_alpha": 0,
+    "mask": 0
+  },
+  "held": {
+    "dirty": 59,
+    "clean_rgba": 0,
+    "dirty_rgb": 0,
+    "dirty_alpha": 0,
+    "mask": 0
+  },
+  "initial": {
+    "dirty": 0,
+    "clean_rgba": 0,
+    "dirty_rgb": 0,
+    "dirty_alpha": 0,
+    "mask": 0
+  },
+  "leg_and_hand": {
+    "dirty": 59,
+    "clean_rgba": 0,
+    "dirty_rgb": 0,
+    "dirty_alpha": 0,
+    "mask": 0
+  },
+  "mire_0": {
+    "dirty": 41,
+    "clean_rgba": 0,
+    "dirty_rgb": 0,
+    "dirty_alpha": 0,
+    "mask": 0
+  },
+  "mud_0": {
+    "dirty": 43,
+    "clean_rgba": 0,
+    "dirty_rgb": 0,
+    "dirty_alpha": 0,
+    "mask": 0
+  },
+  "quicksand_0": {
+    "dirty": 52,
+    "clean_rgba": 0,
+    "dirty_rgb": 0,
+    "dirty_alpha": 0,
+    "mask": 0
+  },
+  "reloaded": {
+    "dirty": 74,
+    "clean_rgba": 0,
+    "dirty_rgb": 0,
+    "dirty_alpha": 0,
+    "mask": 0
+  },
+  "repaint_hand": {
+    "dirty": 74,
+    "clean_rgba": 0,
+    "dirty_rgb": 0,
+    "dirty_alpha": 0,
+    "mask": 0
+  },
+  "single_leg": {
+    "dirty": 18,
+    "clean_rgba": 0,
+    "dirty_rgb": 0,
+    "dirty_alpha": 0,
+    "mask": 0
+  },
+  "soft_quicksand_0": {
+    "dirty": 45,
+    "clean_rgba": 0,
+    "dirty_rgb": 0,
+    "dirty_alpha": 0,
+    "mask": 0
+  },
+  "washed_hand": {
+    "dirty": 32,
+    "clean_rgba": 0,
+    "dirty_rgb": 0,
+    "dirty_alpha": 0,
+    "mask": 0
+  },
+  "wax_0": {
+    "dirty": 51,
+    "clean_rgba": 0,
+    "dirty_rgb": 0,
+    "dirty_alpha": 0,
+    "mask": 0
+  }
+}

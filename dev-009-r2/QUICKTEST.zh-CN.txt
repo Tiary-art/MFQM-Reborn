@@ -1,0 +1,21 @@
+DEV-009-R2  Windows 临时单人世界验收
+
+01. 备份实例与存档。Java 17，Minecraft 1.20.1，Forge 47.2.0。移走旧 MFQM，只装 mfqm-dev009r2-public.jar 或下述私有包之一。无需女仆和 YSM。
+
+02. 私有材质构建需要 R2 完整仓库，在根目录 PowerShell 执行（自行替换原版文件路径）
+.\dev-009-r2\build-local.cmd "D:\MFQM\MoreFunQuicksandMod-1.1.1-1.7.10.jar"
+取 local-original-assets\dev009r2\mfqm-dev009r2-private-local.jar。仅限本地使用。不要使用 dev-009 或 dev-009-r1 的构建脚本。
+
+03. 泥潭接触默认生效，沿用之前的体验参数即可。追踪时额外加以下 JVM 参数并重启，测完删除，避免多人或大量生物时日志过多。
+-Ddev009.mireTrace=true
+
+04. 建有命令权限的平坦世界。找空地，先记下 randomTickSpeed 原值。保持原地不动，依次执行
+/gamerule randomTickSpeed 0
+/fill ~2 ~-1 ~2 ~6 ~-1 ~4 minecraft:stone
+/fill ~2 ~ ~2 ~6 ~ ~4 mfqm:mire[moisture=10,ruptured=true]
+/fill ~5 ~ ~2 ~5 ~ ~4 mfqm:morass[variant=0]
+
+05. 沿 X 正方向逐渐走向草带。分别在相对原点 X+2、+3、+4 的格子中心停留，Z 保持 +3 格中心。依次为隔两格、隔一格、直接相邻。F3 确认方块坐标和 variant。注意边界处身体可能同时接触两个来源格。排除其他生物。保持呼吸安全。
+06. 各点分别静止超过 128 游戏刻、小步行走、跳起、从高处落入。观察 variant 0 → 9，再次命中转为 mire 10。单次未命中正常。重新铺设前回到原点。最后在 +3 格向 +4 格跨界，但中心仍在 +3 格，检查来源格有无变化。
+07. 从 logs/latest.log 搜 MireContact。相同 tick 和 entity 下逐条看 source、box、active。hits 表示抽中，changes 仅统计目标实际改写。按位值相加，西北1、北2、东北4、东8、中16、西32、西南64、南128、东南256。东侧草带重点看 8。无 changes 不能仅凭画面认定来自该格。跳跃以真实位移判定，坠入以回调时 Y 速度判定。
+08. 恢复 randomTickSpeed 原值，另测天气和草面恢复。检查原运动、污渍清洗、气泡。回退时移走 R2，换回旧包并恢复备份。反馈仅需相关 tick 日志、F3 截图和相对位置。

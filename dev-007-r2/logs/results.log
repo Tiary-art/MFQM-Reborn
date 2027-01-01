@@ -1,0 +1,18 @@
+ma72 control 315 peak 0
+touhou_little_maid:hakurei_reimu 35 peak 1172 wash 1008 end 164 maxDraw 1172
+touhou_little_maid:hakurei_reimu_2 55 peak 1180 wash 912 end 268 maxDraw 1180
+touhou_little_maid:kirisame_marisa 54 peak 1237 wash 960 end 277 maxDraw 1237
+minecraft_15th:alex 108 peak 715 wash 715 end 0 maxDraw 715
+touhou_little_maid:motoori_kosuzu 63 peak 1990 wash 768 end 1222 maxDraw 1990
+PASS no optional dependencies and off switches
+sw72 control 59 peak 0
+touhou_little_maid:hakurei_reimu 20 peak 1168 wash 0 end 1168 maxDraw 1168
+touhou_little_maid:hakurei_reimu_2 39 peak 0 wash 0 end 0 maxDraw 0
+PASS dirty skin switch
+wash72 control 2585 peak 0
+touhou_little_maid:hakurei_reimu 468 peak 1176 wash 1176 end 0 maxDraw 1176
+touhou_little_maid:hakurei_reimu_2 517 peak 1180 wash 1180 end 0 maxDraw 1180
+touhou_little_maid:kirisame_marisa 500 peak 1237 wash 1237 end 0 maxDraw 1237
+minecraft_15th:alex 511 peak 715 wash 715 end 0 maxDraw 715
+touhou_little_maid:motoori_kosuzu 584 peak 2000 wash 2000 end 0 maxDraw 2000
+PASS automatic VANILLA scope and cleanup markers

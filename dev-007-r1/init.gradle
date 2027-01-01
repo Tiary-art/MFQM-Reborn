@@ -1,0 +1,14 @@
+allprojects { afterEvaluate { p ->
+ p.sourceSets.main.java.srcDir('../dev-007-r1/java')
+ p.tasks.jar.archiveClassifier.set("experiment007r1")
+ p.tasks.processResources {
+ inputs.file(p.file('../dev-007-r1/init.gradle'))
+ from('../dev-007-r1/probe.js')
+ doLast {
+ def f=new File(destinationDir,'META-INF/coremods.json')
+ def json=new groovy.json.JsonSlurper().parse(f)
+ json.probe7r='probe.js'
+ f.text=groovy.json.JsonOutput.toJson(json)
+ }
+ }
+}}

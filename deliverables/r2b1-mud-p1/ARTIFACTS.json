@@ -1,0 +1,30 @@
+{
+  "source_commit": "06c289e67073fdfb26ed09030918214560fc0540",
+  "production_source_commit": "2adfd729774c1903f92bac32df9179f8eb5b3b5b",
+  "baseline_commit": "559337b0d3ace8191f41cd4d197a94fb1cdc0bf6",
+  "main_matrix_fixture_commit": "aa6133d057b4286fc98008e78a708c64c871e496",
+  "fixture_commit": "06c289e67073fdfb26ed09030918214560fc0540",
+  "minecraft": "1.20.1",
+  "forge": "47.2.0",
+  "java": 17,
+  "artifacts": {
+    "coating-face-test.zip": {
+      "sha256": "1135a881382348c79555cc8e6cc8f51625c4735c2d8e9dbfb035a62fc4cc6596",
+      "bytes": 1077
+    },
+    "mfqm-coating-p1-test-only.jar": {
+      "sha256": "243bd85e1cffa1beebdd21c8b058383f338487b70ecaf8c2059b5ef4e3d60b96",
+      "bytes": 91696
+    },
+    "mfqm-reborn-r2b1-mud-p1-public.jar": {
+      "sha256": "ea7b54c641501dfc93f65a5646671e1cff7f4e228957cba3cef366f0cd76a4bb",
+      "bytes": 431931
+    }
+  },
+  "private_local_build": {
+    "sha256": "321d438e979a6cdccee3dc6918e63b034dd99d11c76c81e3e4538cbbea5adcab",
+    "identical_java_classes": 148,
+    "verified_original_resources": 364,
+    "windows": "NOT_RUN"
+  }
+}

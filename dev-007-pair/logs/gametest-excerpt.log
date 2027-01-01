@@ -1,0 +1,6 @@
+[16:15:36] [main/ERROR] [minecraft/Settings]: Failed to load properties from file: server.properties
+[16:15:41] [Yggdrasil Key Fetcher/ERROR] [mojang/YggdrasilServicesKeyInfo]: Failed to request yggdrasil public key
+[16:17:40] [Server thread/INFO] [minecraft/GameTestServer]: All 62 required tests passed :)
+[16:17:44] [Server thread/ERROR] [ne.mi.fm.co.ConfigFileTypeHandler/]: Failed to remove config ./world/serverconfig/forge-server.toml from tracker!
+[16:17:44] [Server thread/INFO] [minecraft/GameTestServer]: Game test server shutting down
+BUILD SUCCESSFUL in 3m 45s

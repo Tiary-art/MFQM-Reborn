@@ -1,0 +1,10 @@
+tag,variant,shallowHit,shallowMiss,tick,deepFirstState
+GRASS009,0,false,false,2,Block{mfqm:morass}[variant=0]
+GRASS009,1,false,false,2,Block{mfqm:morass}[variant=9]
+GRASS009,2,false,false,2,Block{mfqm:morass}[variant=9]
+GRASS009,3,false,false,2,Block{mfqm:morass}[variant=9]
+GRASS009,4,false,false,2,Block{mfqm:morass}[variant=9]
+GRASS009,5,true,false,2,Block{mfqm:morass}[variant=9]
+GRASS009,6,true,false,2,Block{mfqm:morass}[variant=9]
+GRASS009,7,true,true,2,Block{mfqm:morass}[variant=9]
+GRASS009,8,true,true,2,Block{mfqm:morass}[variant=9]

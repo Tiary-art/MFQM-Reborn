@@ -1,0 +1,102 @@
+edition,elapsed,gameTime,lower,upper,feetY,hp,air,head,effects
+client11v,0,20684,Block{minecraft:air},Block{minecraft:air},153.0,20.0,300,0 air,{}
+client11v,42,20726,Block{mfqm:gas}[strength=15],Block{minecraft:air},153.0,20.0,258,0 air,{}
+client11v,45,20729,Block{mfqm:gas}[strength=15],Block{minecraft:air},220.0,20.0,255,0 air,{}
+client11v,46,20730,Block{mfqm:gas}[strength=15],Block{minecraft:air},153.0,20.0,254,0 air,{}
+client11v,47,20731,Block{mfqm:gas}[strength=15],Block{minecraft:air},220.0,20.0,258,0 air,{}
+client11v,52,20736,Block{mfqm:gas}[strength=10],Block{mfqm:gas}[strength=0],220.0,20.0,283,0 air,{}
+client11v,62,20746,Block{mfqm:gas}[strength=9],Block{mfqm:gas}[strength=0],220.0,20.0,300,0 air,{}
+client11v,81,20765,Block{mfqm:gas}[strength=9],Block{mfqm:gas}[strength=0],220.0,20.0,300,0 air,"{'hunger': (1, 600), 'nausea': (0, 200)}"
+client11v,161,20845,Block{mfqm:gas}[strength=9],Block{mfqm:gas}[strength=0],220.0,20.0,300,0 air,"{'hunger': (1, 520), 'poison': (0, 200), 'nausea': (0, 155)}"
+client11v,162,20846,Block{mfqm:gas}[strength=9],Block{mfqm:gas}[strength=0],220.0,19.0,300,0 air,"{'hunger': (1, 519), 'poison': (0, 199), 'nausea': (0, 154)}"
+client11v,187,20871,Block{mfqm:gas}[strength=9],Block{mfqm:gas}[strength=0],220.0,18.0,300,0 air,"{'hunger': (1, 494), 'poison': (0, 174), 'nausea': (0, 129)}"
+client11v,212,20896,Block{mfqm:gas}[strength=9],Block{mfqm:gas}[strength=0],220.0,17.0,300,0 air,"{'hunger': (1, 469), 'poison': (0, 149), 'nausea': (0, 104)}"
+client11v,237,20921,Block{mfqm:gas}[strength=9],Block{mfqm:gas}[strength=0],220.0,16.0,300,0 air,"{'hunger': (1, 444), 'poison': (0, 124), 'nausea': (0, 79)}"
+client11v,245,20929,Block{minecraft:air},Block{mfqm:gas}[strength=5],220.0,20.0,300,1 iron_helmet,{}
+client11v,341,21025,Block{minecraft:air},Block{mfqm:gas}[strength=5],220.0,20.0,300,1 iron_helmet,"{'hunger': (2, 1200), 'weakness': (1, 200), 'nausea': (0, 600), 'slowness': (1, 200), 'mining_fatigue': (1, 200)}"
+client11v,382,21066,Block{mfqm:gas}[strength=0],Block{mfqm:gas}[strength=0],220.0,20.0,300,1 iron_helmet,"{'hunger': (2, 1159), 'weakness': (1, 159), 'nausea': (0, 559), 'slowness': (1, 159), 'mining_fatigue': (1, 159)}"
+client11v,445,21129,Block{minecraft:air},Block{mfqm:gas}[strength=5],220.0,20.0,300,1 gas_mask,{}
+client11v,645,21329,Block{minecraft:air},Block{mfqm:gas}[strength=5],220.0,20.0,300,1 iron_helmet,{}
+client11v,845,21529,Block{minecraft:air},Block{mfqm:gas}[strength=5],220.0,20.0,300,0 air,{}
+client11v,872,21556,Block{mfqm:gas}[strength=0],Block{mfqm:gas}[strength=3],220.0,20.0,300,0 air,{}
+client11v,931,21615,Block{mfqm:gas}[strength=0],Block{mfqm:gas}[strength=3],220.0,20.0,300,0 air,"{'poison': (0, 200), 'nausea': (0, 200)}"
+client11v,932,21616,Block{mfqm:gas}[strength=0],Block{mfqm:gas}[strength=3],220.0,19.0,300,0 air,"{'poison': (0, 199), 'nausea': (0, 199)}"
+client11v,957,21641,Block{mfqm:gas}[strength=0],Block{mfqm:gas}[strength=3],220.0,18.0,300,0 air,"{'poison': (0, 174), 'nausea': (0, 174)}"
+client11v,982,21666,Block{mfqm:gas}[strength=0],Block{mfqm:gas}[strength=3],220.0,17.0,300,0 air,"{'poison': (0, 149), 'nausea': (0, 149)}"
+client11v,1007,21691,Block{mfqm:gas}[strength=0],Block{mfqm:gas}[strength=3],220.0,16.0,300,0 air,"{'poison': (0, 124), 'nausea': (0, 124)}"
+client11v,1011,21695,Block{mfqm:gas}[strength=0],Block{mfqm:gas}[strength=3],220.0,16.0,300,0 air,"{'hunger': (1, 600), 'poison': (0, 120), 'nausea': (0, 200)}"
+client11v,1032,21716,Block{mfqm:gas}[strength=0],Block{mfqm:gas}[strength=3],220.0,15.0,300,0 air,"{'hunger': (1, 579), 'poison': (0, 99), 'nausea': (0, 179)}"
+client11v,1045,21729,Block{mfqm:acid}[level=0],Block{minecraft:air},220.0,20.0,300,0 air,{}
+client11v,1052,21736,Block{mfqm:acid}[level=0],Block{minecraft:air},220.0,19.0,300,0 air,{}
+client11v,1084,21768,Block{mfqm:acid}[level=0],Block{minecraft:air},220.0,18.0,300,0 air,{}
+client11v,1116,21800,Block{mfqm:acid}[level=0],Block{minecraft:air},220.0,17.0,300,0 air,{}
+client11v,1148,21832,Block{mfqm:acid}[level=0],Block{minecraft:air},220.0,16.0,300,0 air,{}
+client11v,1164,21848,Block{mfqm:acid}[level=0],Block{minecraft:air},220.0,15.0,300,0 air,{}
+client11v,1165,21849,Block{mfqm:acid}[level=0],Block{mfqm:acid}[level=0],219.5,20.0,300,1 gas_mask,{}
+client11v,1166,21850,Block{mfqm:acid}[level=0],Block{mfqm:acid}[level=0],219.98979444442986,19.0,299,1 gas_mask,{}
+client11v,1170,21854,Block{mfqm:acid}[level=0],Block{mfqm:acid}[level=0],219.89759204442987,19.0,295,1 gas_mask,{}
+client11v,1174,21858,Block{mfqm:acid}[level=0],Block{mfqm:acid}[level=0],219.89759204442987,17.0,291,1 gas_mask,{}
+client11v,1184,21868,Block{mfqm:acid}[level=0],Block{mfqm:acid}[level=0],219.89759204442987,15.0,281,1 gas_mask,{}
+client11v,1187,21871,Block{mfqm:acid}[level=0],Block{mfqm:acid}[level=0],219.8871554543883,15.0,278,1 gas_mask,{}
+client11v,1188,21872,Block{mfqm:acid}[level=0],Block{mfqm:acid}[level=0],219.87669971741218,15.0,277,1 gas_mask,{}
+client11v,1189,21873,Block{mfqm:acid}[level=0],Block{mfqm:acid}[level=0],219.8557997174122,15.0,276,1 gas_mask,{}
+client11v,1190,21874,Block{mfqm:acid}[level=0],Block{mfqm:acid}[level=0],219.8453497174122,15.0,275,1 gas_mask,{}
+client11v,1193,21877,Block{mfqm:acid}[level=0],Block{mfqm:acid}[level=0],219.82967471741222,15.0,272,1 gas_mask,{}
+client11v,1194,21878,Block{mfqm:acid}[level=0],Block{mfqm:acid}[level=0],219.81922471741223,13.0,271,1 gas_mask,{}
+client11v,1195,21879,Block{mfqm:acid}[level=0],Block{mfqm:acid}[level=0],219.81399971741223,13.0,270,1 gas_mask,{}
+client11v,1197,21881,Block{mfqm:acid}[level=0],Block{mfqm:acid}[level=0],219.80877471741223,13.0,268,1 gas_mask,{}
+client11v,1198,21882,Block{mfqm:acid}[level=0],Block{mfqm:acid}[level=0],219.79832471741224,13.0,267,1 gas_mask,{}
+client11v,1199,21883,Block{mfqm:acid}[level=0],Block{mfqm:acid}[level=0],219.79309971741225,13.0,266,1 gas_mask,{}
+client11v,1203,21887,Block{mfqm:acid}[level=0],Block{mfqm:acid}[level=0],219.77219971741226,13.0,262,1 gas_mask,{}
+client11v,1204,21888,Block{mfqm:acid}[level=0],Block{mfqm:acid}[level=0],219.76697471741227,11.0,261,1 gas_mask,{}
+client11v,1205,21889,Block{mfqm:acid}[level=0],Block{mfqm:acid}[level=0],219.76697471741227,11.0,260,1 gas_mask,{}
+client11v,1209,21893,Block{mfqm:acid}[level=0],Block{mfqm:acid}[level=0],219.74607471741228,11.0,256,1 gas_mask,{}
+client11v,1210,21894,Block{mfqm:acid}[level=0],Block{mfqm:acid}[level=0],219.7356247174123,11.0,255,1 gas_mask,{}
+client11p,0,20688,Block{minecraft:air},Block{minecraft:air},153.0,20.0,300,0 air,{}
+client11p,42,20730,Block{mfqm:gas}[strength=15],Block{minecraft:air},153.0,20.0,258,0 air,{}
+client11p,45,20733,Block{mfqm:gas}[strength=15],Block{minecraft:air},220.0,20.0,255,0 air,{}
+client11p,46,20734,Block{mfqm:gas}[strength=15],Block{minecraft:air},153.0,20.0,254,0 air,{}
+client11p,49,20737,Block{mfqm:gas}[strength=15],Block{minecraft:air},220.0,20.0,256,0 air,{}
+client11p,52,20740,Block{mfqm:gas}[strength=10],Block{mfqm:gas}[strength=0],220.0,20.0,271,0 air,{}
+client11p,62,20750,Block{mfqm:gas}[strength=9],Block{mfqm:gas}[strength=0],220.0,20.0,300,0 air,{}
+client11p,157,20845,Block{mfqm:gas}[strength=9],Block{mfqm:gas}[strength=0],220.0,20.0,300,0 air,"{'mining_fatigue': (1, 200), 'hunger': (2, 1200), 'slowness': (1, 200), 'nausea': (0, 600), 'weakness': (1, 200)}"
+client11p,207,20895,Block{mfqm:gas}[strength=9],Block{mfqm:gas}[strength=0],220.0,20.0,300,0 air,"{'mining_fatigue': (1, 150), 'hunger': (2, 1150), 'slowness': (1, 150), 'nausea': (0, 550), 'poison': (0, 200), 'weakness': (1, 150)}"
+client11p,208,20896,Block{mfqm:gas}[strength=9],Block{mfqm:gas}[strength=0],220.0,19.0,300,0 air,"{'mining_fatigue': (1, 149), 'hunger': (2, 1149), 'slowness': (1, 149), 'nausea': (0, 549), 'poison': (0, 199), 'weakness': (1, 149)}"
+client11p,233,20921,Block{mfqm:gas}[strength=9],Block{mfqm:gas}[strength=0],220.0,18.0,300,0 air,"{'mining_fatigue': (1, 124), 'hunger': (2, 1124), 'slowness': (1, 124), 'nausea': (0, 524), 'poison': (0, 174), 'weakness': (1, 124)}"
+client11p,245,20933,Block{minecraft:air},Block{mfqm:gas}[strength=5],220.0,20.0,300,1 iron_helmet,{}
+client11p,282,20970,Block{mfqm:gas}[strength=0],Block{mfqm:gas}[strength=0],220.0,20.0,300,1 iron_helmet,{}
+client11p,312,21000,Block{mfqm:gas}[strength=0],Block{mfqm:gas}[strength=0],220.0,20.0,300,1 iron_helmet,"{'nausea': (0, 200)}"
+client11p,432,21120,Block{mfqm:gas}[strength=0],Block{mfqm:gas}[strength=0],220.0,20.0,300,1 iron_helmet,"{'hunger': (0, 200), 'nausea': (0, 80)}"
+client11p,445,21133,Block{minecraft:air},Block{mfqm:gas}[strength=5],220.0,20.0,300,1 gas_mask,{}
+client11p,502,21190,Block{mfqm:gas}[strength=0],Block{mfqm:gas}[strength=3],220.0,20.0,300,1 gas_mask,{}
+client11p,645,21333,Block{minecraft:air},Block{mfqm:gas}[strength=5],220.0,20.0,300,1 iron_helmet,{}
+client11p,845,21533,Block{minecraft:air},Block{mfqm:gas}[strength=5],220.0,20.0,300,0 air,{}
+client11p,892,21580,Block{mfqm:gas}[strength=0],Block{mfqm:gas}[strength=3],220.0,20.0,300,0 air,{}
+client11p,927,21615,Block{mfqm:gas}[strength=0],Block{mfqm:gas}[strength=3],220.0,20.0,300,0 air,"{'poison': (0, 200)}"
+client11p,928,21616,Block{mfqm:gas}[strength=0],Block{mfqm:gas}[strength=3],220.0,19.0,300,0 air,"{'poison': (0, 199)}"
+client11p,953,21641,Block{mfqm:gas}[strength=0],Block{mfqm:gas}[strength=3],220.0,18.0,300,0 air,"{'poison': (0, 174)}"
+client11p,978,21666,Block{mfqm:gas}[strength=0],Block{mfqm:gas}[strength=3],220.0,17.0,300,0 air,"{'poison': (0, 149)}"
+client11p,1003,21691,Block{mfqm:gas}[strength=0],Block{mfqm:gas}[strength=3],220.0,16.0,300,0 air,"{'poison': (0, 124)}"
+client11p,1028,21716,Block{mfqm:gas}[strength=0],Block{mfqm:gas}[strength=3],220.0,15.0,300,0 air,"{'poison': (0, 99)}"
+client11p,1045,21733,Block{mfqm:acid}[level=0],Block{minecraft:air},220.0,20.0,300,0 air,{}
+client11p,1056,21744,Block{mfqm:acid}[level=0],Block{minecraft:air},220.0,19.0,300,0 air,{}
+client11p,1088,21776,Block{mfqm:acid}[level=0],Block{minecraft:air},220.0,18.0,300,0 air,{}
+client11p,1128,21816,Block{mfqm:acid}[level=0],Block{minecraft:air},220.0,17.0,300,0 air,{}
+client11p,1144,21832,Block{mfqm:acid}[level=0],Block{minecraft:air},220.0,16.0,300,0 air,{}
+client11p,1165,21853,Block{mfqm:acid}[level=0],Block{mfqm:acid}[level=0],219.5,20.0,300,1 gas_mask,{}
+client11p,1166,21854,Block{mfqm:acid}[level=0],Block{mfqm:acid}[level=0],219.98979444442986,18.0,299,1 gas_mask,{}
+client11p,1169,21857,Block{mfqm:acid}[level=0],Block{mfqm:acid}[level=0],219.89643742680718,18.0,296,1 gas_mask,{}
+client11p,1176,21864,Block{mfqm:acid}[level=0],Block{mfqm:acid}[level=0],219.89643742680718,16.0,289,1 gas_mask,{}
+client11p,1186,21874,Block{mfqm:acid}[level=0],Block{mfqm:acid}[level=0],219.89643742680718,14.0,279,1 gas_mask,{}
+client11p,1194,21882,Block{mfqm:acid}[level=0],Block{mfqm:acid}[level=0],219.88599829520976,14.0,271,1 gas_mask,{}
+client11p,1195,21883,Block{mfqm:acid}[level=0],Block{mfqm:acid}[level=0],219.8755425568366,14.0,270,1 gas_mask,{}
+client11p,1196,21884,Block{mfqm:acid}[level=0],Block{mfqm:acid}[level=0],219.8598675568366,12.0,269,1 gas_mask,{}
+client11p,1197,21885,Block{mfqm:acid}[level=0],Block{mfqm:acid}[level=0],219.8494175568366,12.0,268,1 gas_mask,{}
+client11p,1198,21886,Block{mfqm:acid}[level=0],Block{mfqm:acid}[level=0],219.84419255683662,12.0,267,1 gas_mask,{}
+client11p,1203,21891,Block{mfqm:acid}[level=0],Block{mfqm:acid}[level=0],219.83374255683663,12.0,262,1 gas_mask,{}
+client11p,1204,21892,Block{mfqm:acid}[level=0],Block{mfqm:acid}[level=0],219.82329255683663,12.0,261,1 gas_mask,{}
+client11p,1205,21893,Block{mfqm:acid}[level=0],Block{mfqm:acid}[level=0],219.81284255683664,12.0,260,1 gas_mask,{}
+client11p,1206,21894,Block{mfqm:acid}[level=0],Block{mfqm:acid}[level=0],219.80239255683665,10.0,259,1 gas_mask,{}
+client11p,1210,21898,Block{mfqm:acid}[level=0],Block{mfqm:acid}[level=0],219.79716755683665,10.0,255,1 gas_mask,{}
+client11p,1211,21899,Block{mfqm:acid}[level=0],Block{mfqm:acid}[level=0],219.78149255683667,10.0,254,1 gas_mask,{}
+client11p,1212,21900,Block{mfqm:acid}[level=0],Block{mfqm:acid}[level=0],219.77104255683668,10.0,253,1 gas_mask,{}

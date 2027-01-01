@@ -1,0 +1,32 @@
+{
+  "semantics_static_or_verified": {
+    "before": 383,
+    "delta": 12,
+    "after": 395,
+    "denominator": 1955
+  },
+  "semantics_verified": {
+    "before": 2,
+    "delta": 0,
+    "after": 2,
+    "denominator": 1955
+  },
+  "dynamic_attributed": {
+    "before": 10,
+    "delta": 9,
+    "after": 19,
+    "denominator": 1955
+  },
+  "dynamic_pass": {
+    "before": 2,
+    "delta": 0,
+    "after": 2,
+    "denominator": 1955
+  },
+  "branch_outcomes_observed": {
+    "before": 37,
+    "delta": 4,
+    "after": 41,
+    "denominator": 25971
+  }
+}

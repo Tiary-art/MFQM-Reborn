@@ -1,0 +1,11 @@
+mfqm-dev005r1-public.jar bat symbols []
+fixture []
+dev004/Client.class sand alias False
+dev004/Natural.class sand alias False
+mfqm-dev006-public.jar bat symbols ['dev006/BatSpace.class', 'dev006/BatWatch.class']
+fixture []
+dev004/Client.class sand alias True
+dev004/Natural.class sand alias True
+experiment dev-006/java/BatWatch.java
+experiment dev-006/java/BatSpace.java
+experiment dev-006/lab/Persist.java

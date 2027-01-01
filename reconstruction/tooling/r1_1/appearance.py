@@ -52,7 +52,7 @@ def overlay(archive, output):
             if ident in {"moor_grass", "tendrils"}:
                 parent = "tinted_cross" if ident == "moor_grass" else "cross"
                 put("block/" + ident, {"parent": "minecraft:block/" + parent, "textures": {"cross": tex}, "render_type": "minecraft:cutout"})
-            if ident in {"custom_lily_pad", "leaves_pile"}:
+            if ident in {"leaves_pile"}:
                 put("block/" + ident, {"parent": "minecraft:block/lily_pad", "textures": {"texture": tex, "particle": tex}, "render_type": "minecraft:cutout"})
         if ident in {"tangle_root_moss", "larvae"}:
             # BlockMoss:102-146 and BlockLarvae:96-108 define separate world/inventory bounds.

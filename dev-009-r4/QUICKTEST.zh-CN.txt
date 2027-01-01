@@ -1,0 +1,7 @@
+1. 临时单人世界，Java 17、Forge 47.2.0。备份并移走旧 MFQM，只放 mfqm-dev009r4-public.jar 或下述私有包，沿用 R3 的启动参数。
+2. 私有版在新版源码根目录运行
+.\dev-009-r4\build-local.cmd "C:\Users\32133\Downloads\MFQM-Original\[更多流沙] MoreFunQuicksandMod-1.1.1-1.7.10.jar"
+取 local-original-assets\dev009r4\mfqm-dev009r4-private-local.jar，仅限本地。
+3. 平地分别挖一格深单坑，四面紧贴草方块。用 F3 看 variant。先用 0、1、2，再用 3 对照，站在正中。未破时前三档最大下陷约 0.30、0.50、0.75 格。3 档不补底。记录是否已变 9 或 Mire。
+4. 挖掉一侧相邻草块，0–8 档均应在距顶 0.49 格处有支撑。改变邻格后重新从上面踩入。再在 Mire 中移动，检查岸边破裂节奏。
+5. 如要对照 R3，添加 JVM 参数 -Ddev009.morassFloor=false 后重启。删除参数重启恢复 R4。无需重建。回退时移走 R4，换回 R3 和测试前备份。

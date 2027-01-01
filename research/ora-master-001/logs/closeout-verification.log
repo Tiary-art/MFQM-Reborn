@@ -1,0 +1,10 @@
+Restored first submission e0d77e77f05bdc5fd300defd3bb1df9d468eda92, already present in PR 13.
+PASS baseline and SQLite integrity. 16 reviewed methods, 80 directed explanations, 30 new observed edges, 9 linked literature claims.
+PASS 7 dedicated runs (4 pilot, 3 layout-verified) and 1 client run. Raw log comparisons and release metrics match.
+Final targeted dedicated server and original input:
+Completed original game run. Input SHA-256: 2a0809e13f2267b0eb981606164e863bc52bcdc326120b0ca27fd845a2f0db6b
+PASS baseline and SQLite integrity. 16 reviewed methods, 80 directed explanations, 30 new observed edges, 9 linked literature claims.
+PASS 8 dedicated runs (4 pilot, 3 Mud layout protocols, 1 Jungle geometry matrix) and 1 client run. Raw log comparisons and release metrics match.
+Coverage matches the public database.
+{"errors": [], "matrix_rows": 3510, "unmapped": 2321}
+PASS R0 validation and coverage generator.

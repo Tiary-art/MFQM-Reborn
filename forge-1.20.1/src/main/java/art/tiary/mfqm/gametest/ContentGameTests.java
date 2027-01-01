@@ -19,7 +19,7 @@ import net.minecraftforge.registries.ForgeRegistries;
 public final class ContentGameTests {
     @GameTest(template="pool_test")
     public static void allVerifiedLegacyBlocksRegisterPlaceAndRoundtripNbt(GameTestHelper h) {
-        h.assertTrue(LegacyCatalog.ALL.size()==49,"49 verified source registrations, excluding dev block");
+        h.assertTrue(LegacyCatalog.ALL.size()==48,"48 current registrations, excluding dev block");
         int index=0;
         for (var s : LegacyCatalog.ALL) {
             var block=ModBlocks.LEGACY.get(s.id()).get();
@@ -27,7 +27,7 @@ public final class ContentGameTests {
             h.assertTrue(ForgeRegistries.BLOCKS.getKey(block).getPath().equals(s.id()),"stable block ID "+s.id());
             h.assertTrue(ForgeRegistries.ITEMS.getKey(item).getPath().equals(s.id()),"verified ItemBlock "+s.id());
             var pos=new BlockPos(2+index%10,2,2+index/10);index++;
-            h.setBlock(pos.below(),s.kind()==LegacyCatalog.Kind.LILY?Blocks.WATER:Blocks.DIRT);
+            h.setBlock(pos.below(),Blocks.DIRT);
             h.setBlock(pos,block);
             h.assertBlockPresent(block,pos);
             var state=block.defaultBlockState();

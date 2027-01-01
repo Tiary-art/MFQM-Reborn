@@ -1,0 +1,8 @@
+<testsuite name="art.tiary.mfqm.client.coating.PlayerSurfaceTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-12-20T15:15:59" hostname="b7c254265dec" time="0.597">
+<testsuite name="art.tiary.mfqm.legacy.PureComponentsTest" tests="22" skipped="0" failures="0" errors="0" timestamp="2026-12-20T15:16:00" hostname="b7c254265dec" time="0.371">
+<testsuite name="art.tiary.mfqm.legacy.QuicksandContactsTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-12-20T15:16:00" hostname="b7c254265dec" time="0.002">
+<testsuite name="art.tiary.mfqm.physics.MotionMathTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-12-20T15:16:00" hostname="b7c254265dec" time="0.007">
+<testsuite name="art.tiary.mfqm.physics.MudGeometryTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-12-20T15:16:00" hostname="b7c254265dec" time="0.013">
+<testsuite name="art.tiary.mfqm.physics.PaletteV2Test" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-12-20T15:16:00" hostname="b7c254265dec" time="0.135">
+<testsuite name="art.tiary.mfqm.physics.PixelContactTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-12-20T15:16:00" hostname="b7c254265dec" time="0.004">
+<testsuite name="art.tiary.mfqm.physics.SinkMathTest" tests="14" skipped="0" failures="0" errors="0" timestamp="2026-12-20T15:16:00" hostname="b7c254265dec" time="0.071">

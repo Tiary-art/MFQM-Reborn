@@ -65,6 +65,8 @@ public final class SpreadParity {
             level.setBlock(p,Blocks.STONE.defaultBlockState(),2);
         level.setBlock(dst.below(),Blocks.DIRT.defaultBlockState(),2);
         level.setBlock(dst,target.state,2);
+        boolean sinky=liquid==LegacyFluids.ALL.get("sinky_liquid").source().get();
+        if(sinky && direction==Direction.EAST) level.setBlock(src.below(),Blocks.GLASS.defaultBlockState(),18);
         level.setBlock(src,liquid.getSource(false).createLegacyBlock(),2);
         var box=new AABB(dst).inflate(.5);
         level.getEntitiesOfClass(ItemEntity.class,box).forEach(ItemEntity::discard);
@@ -99,10 +101,14 @@ public final class SpreadParity {
                 if(!water) h.assertTrue(after==target.state,"wrong waterlogging "+name);
             }
             case WATER_CONTROL -> { /* Compared with the water run for this block and direction. */ }
-            case STRUCTURE -> h.assertTrue(after==target.state && count==0,"structure "+name);
+            case STRUCTURE -> {
+                boolean rock=sinky && direction==Direction.DOWN && target.state.is(Blocks.STONE);
+                h.assertTrue((rock?after.is(ModBlocks.LEGACY.get("tar").get()):after==target.state) && count==0,"structure "+name);
+            }
             case CHANNEL -> h.assertTrue(after.is(Fixture.CHANNEL.get()) && after.getValue(BlockStateProperties.POWERED) && count==0,"callback "+name);
             case PROTECT -> {
-                if(!water) h.assertTrue(after==target.state && count==0 && (before==null ||
+                boolean mud=sinky && direction==Direction.DOWN && target.state.is(ModBlocks.MUD.get());
+                if(!water) h.assertTrue((mud?after==target.state.setValue(art.tiary.mfqm.physics.MudBlock.DEPTH,3):after==target.state) && count==0 && (before==null ||
                         (level.getBlockEntity(dst)==machine && before.equals(machine.saveWithFullMetadata()))),"protected "+name);
             }
         }

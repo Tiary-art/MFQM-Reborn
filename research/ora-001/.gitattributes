@@ -1,0 +1,5 @@
+# Treat the research release as byte-preserving on Windows as well as Linux.
+* -text
+# Captured evidence retains original whitespace and line endings.
+ledger/** -whitespace
+logs/** -whitespace

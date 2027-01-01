@@ -8,6 +8,9 @@
     },
     "variant=2": {
       "model": "mfqm:item/honeycomb_filled"
+    },
+    "variant=3": {
+      "model": "mfqm:item/honeycomb_filled"
     }
   }
 }

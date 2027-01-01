@@ -1,0 +1,9 @@
+PASS 2001 depth samples x 6 incoming steps, shallow bypass, 10000 bubble lifetime/growth cases
+quicksand Reference[k=1.5, x=0.0, y=-0.16, z=0.0]
+soft_quicksand Reference[k=1.3, x=0.0639, y=-0.16, z=-0.056799999999999996]
+mud Reference[k=1.5, x=0.0639, y=-0.032, z=-0.056799999999999996]
+bog Reference[k=1.5, x=0.0225, y=-0.064, z=-0.02]
+morass Reference[k=1.5, x=0.045, y=-0.25346534653465347, z=-0.04]
+PASS velocity gates only
+Stationary velocity only: checked=343 unsupported=35 mismatches=0
+Following displacement: checked=343 mismatches=0

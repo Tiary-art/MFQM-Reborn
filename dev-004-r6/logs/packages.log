@@ -1,0 +1,5 @@
+public 601c4ef7c563aaa3be2daa8bcd3847c4ed72292511ac03cdc857957301d63112 180 classes
+exact private manifest files 377
+private 24ab65099ee3bb1e58e6791bd3310a942759c98567a0d652d06f37f258e3c4dc 180 classes
+PASS identical public/private class bytes
+R5 existing classes compared 178 different ['art/tiary/mfqm/physics/MotionRuntime.class', 'dev004/Client.class']

@@ -1,0 +1,3 @@
+AssertionError: ('MFQM:SoftQuicksand/passive.EntityPig/0/0.08/-0.1/0.0', -0.05, 0.023499999999999993)
+Rejected initial assumption: common depth coordinate for SoftQuicksand.
+Rechecked BlockSoftQuicksand.func_149670_a (CFR 109-134 and pool sites). Use offset -0.2 and 1.2 <= k < 1.3 branch. Original observations retained.

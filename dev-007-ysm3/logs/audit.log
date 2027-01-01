@@ -1,0 +1,3 @@
+PASS unchanged assets and existing classes 507
+PASS only additions ['dev007/SnapshotCoat.class', 'dev007/SnapshotGate.class']
+2d44e84d125b2a619f266ddc8a12c1be37fc58da765b8143c39f2342e303507e mfqm-dev007-ysm3-public.jar

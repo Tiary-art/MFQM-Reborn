@@ -1,0 +1,8 @@
+owner,method_id,pc,literal,next_call,basis
+MoreFunQuicksandMod/main/MFQM,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V,1777,BiomesOPlenty,cpw/mods/fml/common/Loader#isModLoaded,Adjacent literal; verify operand flow
+MoreFunQuicksandMod/main/MFQM,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V,2866,TwilightForest,cpw/mods/fml/common/Loader#isModLoaded,Adjacent literal; verify operand flow
+MoreFunQuicksandMod/main/MFQM,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V,2954,thebetweenlands,cpw/mods/fml/common/Loader#isModLoaded,Adjacent literal; verify operand flow
+MoreFunQuicksandMod/main/MFQM,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V,3042,abyssalcraft,cpw/mods/fml/common/Loader#isModLoaded,Adjacent literal; verify operand flow
+MoreFunQuicksandMod/main/MFQM,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V,3480,nolpfij_wildycraft,cpw/mods/fml/common/Loader#isModLoaded,Adjacent literal; verify operand flow
+MoreFunQuicksandMod/main/MFQM,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V,3682,nevermine,cpw/mods/fml/common/Loader#isModLoaded,Adjacent literal; verify operand flow
+MoreFunQuicksandMod/main/MFQM,MoreFunQuicksandMod/main/MFQM#preInit(Lcpw/mods/fml/common/event/FMLPreInitializationEvent;)V,5182,ExtraUtilities,cpw/mods/fml/common/Loader#isModLoaded,Adjacent literal; verify operand flow

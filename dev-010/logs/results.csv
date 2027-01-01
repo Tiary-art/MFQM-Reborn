@@ -1,0 +1,31 @@
+edition,material,step,firstSpread,furthest,beforeRemoval,emptyAfterRemoval
+original,dry_quicksand,0,51,1,"0,0:0 1,0:1",5
+original,jungle_quicksand,0,64,1,"0,0:0 1,0:1",45
+original,bog,0,63,1,"0,0:0 1,0:1",42
+original,liquid_mire,0,61,2,"0,0:0 1,0:1 2,0:2",74
+original,stable_liquid_mire,0,61,2,"0,0:0 1,0:1 2,0:2",74
+original,dry_quicksand,1,51,1,"0,0:0 1,0:1 1,-1:1",10
+original,jungle_quicksand,1,64,1,"0,0:0 1,0:1 1,-1:1",90
+original,bog,1,63,1,"0,0:0 1,0:1 1,-1:1",83
+original,liquid_mire,1,61,3,"0,0:0 1,0:1 1,-1:1 2,-1:1 3,-1:2",148
+original,stable_liquid_mire,1,61,3,"0,0:0 1,0:1 1,-1:1 2,-1:1 3,-1:2",148
+public,dry_quicksand,0,5,1,"0,0:0 1,0:4",5
+public,jungle_quicksand,0,45,1,"0,0:0 1,0:4",45
+public,bog,0,42,1,"0,0:0 1,0:4",42
+public,liquid_mire,0,37,2,"0,0:0 1,0:3 2,0:6",74
+public,stable_liquid_mire,0,37,2,"0,0:0 1,0:3 2,0:6",74
+public,dry_quicksand,1,5,1,"0,0:0 1,0:4 1,-1:8",10
+public,jungle_quicksand,1,45,1,"0,0:0 1,0:4 1,-1:8",90
+public,bog,1,42,1,"0,0:0 1,0:4 1,-1:8",84
+public,liquid_mire,1,37,3,"0,0:0 1,0:3 1,-1:8 2,-1:3 3,-1:6",148
+public,stable_liquid_mire,1,37,3,"0,0:0 1,0:3 1,-1:8 2,-1:3 3,-1:6",148
+private,dry_quicksand,0,5,1,"0,0:0 1,0:4",5
+private,jungle_quicksand,0,45,1,"0,0:0 1,0:4",45
+private,bog,0,42,1,"0,0:0 1,0:4",42
+private,liquid_mire,0,37,2,"0,0:0 1,0:3 2,0:6",74
+private,stable_liquid_mire,0,37,2,"0,0:0 1,0:3 2,0:6",74
+private,dry_quicksand,1,5,1,"0,0:0 1,0:4 1,-1:8",10
+private,jungle_quicksand,1,45,1,"0,0:0 1,0:4 1,-1:8",90
+private,bog,1,42,1,"0,0:0 1,0:4 1,-1:8",84
+private,liquid_mire,1,37,3,"0,0:0 1,0:3 1,-1:8 2,-1:3 3,-1:6",148
+private,stable_liquid_mire,1,37,3,"0,0:0 1,0:3 1,-1:8 2,-1:3 3,-1:6",148

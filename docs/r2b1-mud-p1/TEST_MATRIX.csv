@@ -1,0 +1,32 @@
+test,status,observed,evidence
+clean Linux Forge production build,PASS,Java17 Forge47.2.0 gradle clean test build reobf plus final identical production artifact,delivery-rebuild.log;two-hand-fixture-build.log;artifact-verification.json
+JUnit,PASS,53 tests 0 errors failures skipped,TEST-*.xml
+Forge GameTest,PASS,51 required tests including unchanged R2-A and coating volume checks,gametests-final.log;delivery-rebuild.log
+registry and creative,PASS,whole registry dump and 153 creative stacks identical to R2-B1,artifact-verification.json
+all real states,PASS,341 distinct registered world block states of which 257 enabled,MATERIAL_COATING_MATRIX.csv;gametests-final.log
+unloaded chunk and special contact boundaries,PASS,tangle hanging air versus occupied cell plus dense web and temporary material plus fluid height,P1VolumeTests.java;gametests-final.log
+original evidence,PARTIAL,25 conditional calls 0 confirmed exclusions 6 candidate fallbacks; original client not replayed,ORIGINAL_DIRTY_ELIGIBILITY.csv;evidence/original-call-verification.csv
+public separate body contacts,PASS,44 isolated states spanning all 31 enabled families including 13 source and 13 level-2 flow,checked.log;evidence/checked-pixels.json
+other per-state body runs,NOT_RUN,213 enabled states measured only for volume and per-face assets,MATERIAL_COATING_MATRIX.csv
+mud P0 classic,PASS,53 right lower arm pixels no opposite part dirt then ankle knee waist water and lift,wide.log;evidence/wide.json
+mud P0 slim,PASS,39 right lower arm pixels no opposite part dirt then ankle knee waist water and lift,slim.log;evidence/slim.json
+world and sprite raw color,PASS,52 public stages clean/dirty RGBA and UV masks match,evidence/checked-pixels.json;evidence/gallery
+two hands,PASS,right mud 92 and left quicksand 92 hold stable after leaving; exact RGB and opaque alpha,hands.log;evidence/hands;evidence/hands-pixels.json
+mixed and local wash,PASS,mud 18 preserved; quicksand 41 to 14; soft quicksand added 36,checked.log;evidence/mixed-materials.mp4
+Mire positive and distinct identity,PASS,public shared mud sprite; private Mire sprite sampled from its own model,private2.log;MATERIAL_SPRITE_BINDINGS.csv
+wax and resource pack reload,PASS,six independently addressed vanilla sprites installed via JSON pack and reload; per-pixel outputs verified,pack.log;evidence/pack-pixels.json
+fluid spread and structural protection,PASS,728 water and 13 family test observations including redstone and machine marker,gametests-final.log
+public/private sampled faces,PASS,257 states by six faces on both packaged clients,MATERIAL_SPRITE_BINDINGS.csv
+private Linux package,PASS,364 original resource entries verified against private input; 7 independent contact states 15 export stages,private-build.log;private2.log;evidence/private2-pixels.json
+V1 world upgrade and reopen,PASS,650 old samples and RGB unchanged; add 23 normal quicksand; 673 identical after restart; full wash to zero,v1.log;v2-reopen.log;v1wash.log;evidence/migration
+separate server and observer,PASS,three materials and matching 116-pixel hash 1179413561; watcher self remains 0,actor.log;watcher.log;final-dedicated.log;evidence/network
+server local hand wash,UNVERIFIED,106 pixels before and after short wash window; singleplayer reduction verified,actor.log
+dimension and respawn,PASS,dimension return and respawn all retain 116 and identical hash,actor.log;final-dedicated.log
+reconnect after server restart,PASS,success with 1800 MiB heap; rejoin dirty 116 hash 1179413561,restart-dedicated.log;rejoin.log
+P0 client to P1 server,PASS,Forge rejected mfqm:pixel_coating before play,old-peer.log;restart-dedicated.log
+server without MFQM and reverse mixed versions,NOT_RUN,protocol optional presence guard audited; this pairing not started,PROTOCOL_SPEC.md
+application payload,MEASURED_AND_CALCULATED,trace 3119 uplink touches across 224 ticks; 40995 calculated bytes; 599-byte final snapshot,checked.log;evidence/measurement.json;evidence/network/actor-final.csv
+Windows private build and client,NOT_RUN,Linux build and packaged game only,../../deliverables/r2b1-mud-p1/README.zh-CN.md
+all historical camera mining drops and 55 manual placements,NOT_REPEATED,unchanged implementation; existing automated suite rerun only,OLD_CODE_AUDIT.md;gametests-final.log
+preliminary scene rate limit,FAILED_THEN_FIXED,first station sequence disconnected; spaced test-only operator commands; full run passed,preliminary-station-rate-limit.png;checked.log
+small heap server restart,FAILED_THEN_RETRIED,680 MiB restart OOM; same world restarted at 1800 MiB,restart-dedicated-heap-failed.log;restart-dedicated.log

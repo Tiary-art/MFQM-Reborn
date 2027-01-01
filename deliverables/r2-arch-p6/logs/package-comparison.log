@@ -1,0 +1,5 @@
+mfqm-reborn-r2-arch-p6-public.jar model graph PASS 159 classes 0 PNGs 9e16a457b0a629e61ac674ad7e3ab3898558ad086bcaf6eccb176d84ffa25295
+mfqm-reborn-r2-arch-p6-original-assets.jar model graph PASS 159 classes 9 PNGs d814b5ede852f871c80d0407cd80a38f29b04ab5e02932313e32cbeb3d7929a5
+mfqm-reborn-r2-arch-p6-original-assets-local.jar model graph PASS 159 classes 136 PNGs 429383a6a34e55c7ddc1c44db39cc1b306b824a943c11509b8bc34861fdc081c
+clean rebuild byte-identical mfqm-reborn-r2-arch-p6-public.jar
+clean rebuild byte-identical mfqm-p6-test-only.jar

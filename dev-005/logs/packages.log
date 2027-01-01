@@ -1,0 +1,6 @@
+public 3fcf1a54e80d05bfb2ca772b1886f437b84954871dc730e8024baab112a27c32 184 classes
+exact private manifest files 377
+private 80db3f8329e0dc0f35891498264c179b733d4e8d05d081dcbaa1d0fcc052c82a 184 classes
+PASS identical public/private class bytes
+R6 existing classes compared 180 different ['art/tiary/mfqm/content/LegacyBlocks$1.class', 'art/tiary/mfqm/content/LegacyBlocks$MaterialBlock.class', 'art/tiary/mfqm/content/LegacyBlocks$Plant.class', 'art/tiary/mfqm/content/LegacyBlocks$Solid.class', 'art/tiary/mfqm/content/LegacyBlocks$Thin.class', 'art/tiary/mfqm/content/LegacyBlocks$Trap.class', 'art/tiary/mfqm/content/LegacyBlocks.class', 'art/tiary/mfqm/physics/MotionRuntime.class', 'art/tiary/mfqm/physics/SinkEngine.class', 'dev004/Client.class', 'dev004/Horizontal.class', 'dev004/Natural.class', 'dev004/Swim.class', 'dev004/Vertical.class']
+PASS stable registry, coating and coremod resources

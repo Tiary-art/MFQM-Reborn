@@ -1,0 +1,20 @@
+{
+  "mode": "PRIVATE_IMPORT",
+  "files": 364,
+  "pngs": 134,
+  "confirmed_registry_ids": 25,
+  "output": "/workspace/r2a/local-original-assets/r2b1-mud-p1/resources",
+  "private_artifact": "NOT_FOR_PUBLIC_DISTRIBUTION"
+}
+{"status": "VERIFIED_ORIGINAL_BYTES_AND_REFERENCES", "files": 364, "original_jar_unchanged": true}
+{
+  "source_commit": "2adfd729774c1903f92bac32df9179f8eb5b3b5b",
+  "jar_sha256": "321d438e979a6cdccee3dc6918e63b034dd99d11c76c81e3e4538cbbea5adcab",
+  "original_jar_sha256": "2a0809e13f2267b0eb981606164e863bc52bcdc326120b0ca27fd845a2f0db6b",
+  "mapped_catalog_rows": 110,
+  "original_pngs": 247,
+  "original_pngs_without_identical_overlay_payload": 113,
+  "model_check": "REGISTERED_MODEL_ROOTS_PARENTS_ALIASES_SPRITES_VERIFIED"
+}
+Verified 364 entries in /workspace/r2a/local-original-assets/r2b1-mud-p1/mfqm-reborn-r2b1-mud-p1-private.jar
+SHA256 321d438e979a6cdccee3dc6918e63b034dd99d11c76c81e3e4538cbbea5adcab

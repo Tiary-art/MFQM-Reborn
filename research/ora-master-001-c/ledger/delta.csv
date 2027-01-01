@@ -1,0 +1,13 @@
+method,code_sha256,pc,javap_descriptor_line,semantic,dynamic,attribution
+MoreFunQuicksandMod/main/MFQM#isTrulySink(Lnet/minecraft/entity/Entity;D)Z,271a873024940cde4755149ef001e36e8070902a7364cf2ac6e6f64cddd7cb9c,0-16,11575,STATIC_UNDERSTOOD,PARTIAL,logs/trace2/offsets.log
+MoreFunQuicksandMod/main/MFQM#suctionWorldCheck(Lnet/minecraft/entity/Entity;Lnet/minecraft/world/World;D)Z,61d1dc9032d4d94d87f54a7d8b2b8eb60e2b30511954edc641618184526cf3f8,0-111,11588,STATIC_UNDERSTOOD,PARTIAL,logs/trace2/offsets.log
+MoreFunQuicksandMod/main/MFQM#minAbs(DD)D,21c18d867b911152ce78d28f990eadfcd7b2f8fcf2874fb92f26ba1dbf49b74e,0-13,13489,STATIC_UNDERSTOOD,NOT_RUN,static credit only
+MoreFunQuicksandMod/main/MFQM#Sign(D)D,1df2e359848a2637c5a6b5305dc09eb54a1cbf059c9fb85a6b684b27183a5980,0-19,13501,STATIC_UNDERSTOOD,NOT_RUN,static credit only
+MoreFunQuicksandMod/main/MFQM#setStuckEffect(Lnet/minecraft/entity/EntityLivingBase;I)V,ade42c4d3b3a7d3ce3f132f850c057462422b02072d8263ac1683182e0b5e193,0-15,13540,STATIC_UNDERSTOOD,PARTIAL,logs/trace2/offsets.log
+MoreFunQuicksandMod/main/PotionStuck#setStuckLevel(I)V,6cff898b2dda560cd709887ecfc8f322750d301dd74e22091026f4f45f8838fd,0-5,105,STATIC_UNDERSTOOD,NOT_RUN,static credit only
+MoreFunQuicksandMod/main/entity/EntityHook#getMovFactor(Lnet/minecraft/entity/EntityLivingBase;I)D,b5da4306bd0ae2b004094e0bd7c926ed8e46a4059a05933d0935b9fb60fafb9f,0-168,4838,STATIC_UNDERSTOOD,PARTIAL,logs/tools/game.log
+MoreFunQuicksandMod/main/entity/EntityHook#getMaxYSpeed(DI)D,a01d75d73a44bcebfe01e40697022e17ba17ea0af002bdfddb479640f4183f94,0-100,5601,STATIC_UNDERSTOOD,PARTIAL,logs/tools/game.log
+MoreFunQuicksandMod/main/entity/EntityRescue#getMovFactor(Lnet/minecraft/entity/EntityLivingBase;I)D,bea7ed5bc77c3d2a0a98465caf3c908ffb428c55e4602f77507930b4e9f6f74d,0-168,3118,STATIC_UNDERSTOOD,PARTIAL,logs/tools/game.log
+MoreFunQuicksandMod/main/entity/EntityRescue#getMaxYSpeed(DI)D,21567f4c40451fd2837628ad1c1d711e03da0885520d59fce9aa80f41c2740b9,0-100,3463,STATIC_UNDERSTOOD,PARTIAL,logs/tools/game.log
+MoreFunQuicksandMod/main/entity/EntityRope#getMovFactor(Lnet/minecraft/entity/EntityLivingBase;I)D,1fbc616a0c34ad32898038c421fcd1af4ed3b4ab50eba66d245e20daafa6fd4b,0-168,4636,STATIC_UNDERSTOOD,PARTIAL,logs/tools/game.log
+MoreFunQuicksandMod/main/entity/EntityRope#getMaxYSpeed(DI)D,e7c3790a9737d1ce46ee0c3d8d9664d460824b0d70ebbbaffe73478c6646991e,0-100,5097,STATIC_UNDERSTOOD,PARTIAL,logs/tools/game.log

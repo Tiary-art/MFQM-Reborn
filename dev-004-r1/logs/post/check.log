@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/workspace/r2a/dev-004-r1/check.py", line 13, in <module>
+    assert not any(120 <= t < 570 and ("fall" in v or "hurt" in v) for t, v in sounds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

@@ -1,0 +1,32 @@
+BUILD SUCCESSFUL in 1m
+16 actionable tasks: 15 executed, 1 up-to-date
+53 tests
+BUILD SUCCESSFUL in 1m 24s
+9 actionable tasks: 8 executed, 1 up-to-date
+PASS public method names, no class loading 11
+PASS package 636 entries; compared existing assets, maid, dev004, mfqm classes
+PASS custom directory, nested ZIP, non-AllBody, 2 skins, rectangular 2x UV, invalid paths, skin count mismatch
+one side=67 simulated full water ticks=15
+static 44/44
+PASS custom directory, nested ZIP, non-AllBody, 2 skins, rectangular 2x UV, invalid paths, skin count mismatch
+one side=67 simulated full water ticks=15
+static 44/44
+PASS maid event references (static only)
+PASS public
+PASS duplicate MFQM rejected
+PASS snap adapter rejected
+PASS private
+PASS missing YSM rejected
+PASS 4 recognized player skins, 6 unrecognized overrides rejected
+[14:30:39] [Yggdrasil Key Fetcher/ERROR] [mojang/YggdrasilServicesKeyInfo]: Failed to request yggdrasil public key
+[14:31:09] [Downloader 0/ERROR] [minecraft/HttpUtil]: Failed to download file
+[14:31:15] [Downloader 1/ERROR] [minecraft/HttpUtil]: Failed to download file
+[14:31:47] [Worker-Main-1/ERROR] [ne.mi.co.ForgeHooks/]: Couldn't parse element loot_tables:touhou_little_maid:grant_book_on_first_join
+SKIN46 slim/alex read64 PASS
+SKIN46 wide/steve read64 PASS
+[14:32:55] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
+[14:30:32] [main/ERROR] [minecraft/Settings]: Failed to load properties from file: server.properties
+[14:30:37] [Yggdrasil Key Fetcher/ERROR] [mojang/YggdrasilServicesKeyInfo]: Failed to request yggdrasil public key
+[14:33:43] [Server thread/INFO] [minecraft/GameTestServer]: All 62 required tests passed :)
+[14:33:48] [Server thread/ERROR] [ne.mi.fm.co.ConfigFileTypeHandler/]: Failed to remove config ./world/serverconfig/forge-server.toml from tracker!
+BUILD SUCCESSFUL in 4m 56s

@@ -1,0 +1,31 @@
+{
+  "source_commit": "2c310ddc19444f103f8cedcf8b78585a1017be58",
+  "base_commit": "e59ee0dea933707c74e2728ecf2cea9ff8b743b6",
+  "release_tooling_and_fixture_commit": "b92ca7dc964f50d2c5aa54056e2eea92f05ff624",
+  "minecraft": "1.20.1",
+  "forge": "47.2.0",
+  "java": 17,
+  "artifacts": {
+    "mfqm-p6-test-only.jar": {
+      "bytes": 116809,
+      "sha256": "0e6df6051a7b52c5fae2ea754d0ebf45d73d3acccab9948f67600a30ea2d6a75"
+    },
+    "mfqm-reborn-r2-arch-p6-original-assets.jar": {
+      "bytes": 489060,
+      "sha256": "d814b5ede852f871c80d0407cd80a38f29b04ab5e02932313e32cbeb3d7929a5"
+    },
+    "mfqm-reborn-r2-arch-p6-public.jar": {
+      "bytes": 463563,
+      "sha256": "9e16a457b0a629e61ac674ad7e3ab3898558ad086bcaf6eccb176d84ffa25295"
+    }
+  },
+  "same_gameplay_classes_all_editions": 159,
+  "public_original_pngs": 9,
+  "public_original_jar_sha256": "2a0809e13f2267b0eb981606164e863bc52bcdc326120b0ca27fd845a2f0db6b",
+  "local_original_assets": {
+    "artifact_sha256": "429383a6a34e55c7ddc1c44db39cc1b306b824a943c11509b8bc34861fdc081c",
+    "entries_verified": 377,
+    "packaged_pngs": 136,
+    "model_check": "REGISTERED_MODEL_ROOTS_PARENTS_ALIASES_SPRITES_VERIFIED"
+  }
+}

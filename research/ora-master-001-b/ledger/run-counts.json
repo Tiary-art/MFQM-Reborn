@@ -1,0 +1,107 @@
+{
+  "client-default": {
+    "blocks": 49,
+    "creative": 144,
+    "eggs": 5,
+    "entities": 16,
+    "entityNames": 16,
+    "fields": 164,
+    "fluids": 13,
+    "items": 92,
+    "recipeOutputs": 198,
+    "tiles": 4
+  },
+  "server-default": {
+    "blocks": 49,
+    "eggs": 5,
+    "entities": 16,
+    "entityNames": 16,
+    "fields": 164,
+    "fluids": 13,
+    "items": 92,
+    "recipeOutputs": 198,
+    "tiles": 1
+  },
+  "client-off": {
+    "blocks": 49,
+    "creative": 140,
+    "eggs": 1,
+    "entities": 10,
+    "entityNames": 10,
+    "fields": 164,
+    "fluids": 13,
+    "items": 92,
+    "recipeOutputs": 180,
+    "tiles": 4
+  },
+  "server-off": {
+    "blocks": 49,
+    "eggs": 1,
+    "entities": 10,
+    "entityNames": 10,
+    "fields": 164,
+    "fluids": 13,
+    "items": 92,
+    "recipeOutputs": 180,
+    "tiles": 1
+  },
+  "server-spawn-off": {
+    "blocks": 49,
+    "eggs": 5,
+    "entities": 16,
+    "entityNames": 16,
+    "fields": 164,
+    "fluids": 13,
+    "items": 92,
+    "recipeOutputs": 198,
+    "tiles": 1
+  },
+  "server-detail-default": {
+    "blocks": 49,
+    "eggs": 5,
+    "entities": 16,
+    "entityNames": 16,
+    "fields": 164,
+    "fluids": 13,
+    "items": 92,
+    "objectFields": 116,
+    "recipeOutputs": 198,
+    "spawnPools": 140,
+    "tiles": 1
+  },
+  "server-detail-spawn-off": {
+    "blocks": 49,
+    "eggs": 5,
+    "entities": 16,
+    "entityNames": 16,
+    "fields": 164,
+    "fluids": 13,
+    "items": 92,
+    "objectFields": 116,
+    "recipeOutputs": 198,
+    "spawnPools": 0,
+    "tiles": 1
+  },
+  "server-conflict": {
+    "blocks": 49,
+    "eggs": 5,
+    "entities": 16,
+    "entityNames": 16,
+    "fields": 164,
+    "fluids": 13,
+    "items": 92,
+    "recipeOutputs": 198,
+    "tiles": 1
+  },
+  "server-air-off": {
+    "blocks": 49,
+    "eggs": 5,
+    "entities": 16,
+    "entityNames": 16,
+    "fields": 164,
+    "fluids": 13,
+    "items": 92,
+    "recipeOutputs": 198,
+    "tiles": 1
+  }
+}

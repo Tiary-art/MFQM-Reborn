@@ -1,0 +1,18 @@
+// Disposable fixtures only. Reuse R4 pose and DEV-005 input clocks.
+allprojects {
+ afterEvaluate { p ->
+  def dir=new File(p.buildDir,'extra')
+  def prep=p.tasks.register('stageExtra',Sync){
+    into dir
+    from('../dev-004-r4/fixture') {
+      filter {l -> l.replace('"quicksand", "soft_quicksand", "mud", "bog", "morass", "bog", "quicksand", "bog"','"white_sinking_concrete", "red_sinking_concrete", "black_sinking_concrete", "quicksand"')
+       .replace('n == 1 || n == 6','n == 6').replace('n == 3 || n == 7','n == 7') }
+    }
+    from('../dev-005/fixture') {
+      filter {l -> l.replace('Boolean.getBoolean("walk.mix") && z >= 25 ? "mud" : ids[i]','Boolean.getBoolean("walk.mix") ? (z>=24?"black_sinking_concrete":z>=22?"red_sinking_concrete":"white_sinking_concrete") : ids[i]') }
+    }
+  }
+  p.sourceSets.r2aFixture.java.setSrcDirs([dir,p.file('src/r2aFixture/java')])
+  p.tasks.compileR2aFixtureJava.dependsOn(prep)
+ }
+}

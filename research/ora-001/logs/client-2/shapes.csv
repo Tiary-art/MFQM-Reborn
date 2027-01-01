@@ -1,0 +1,11 @@
+material,method,declaring_class,aabb
+Mud,func_149668_a,MoreFunQuicksandMod.main.blocks.BlockMud,"1069.0,160.0,750.0,1070.0,160.6999969482422,751.0"
+Mud,func_149633_g,net.minecraft.block.Block,"1069.0,160.0,750.0,1070.0,161.0,751.0"
+SoftQuicksand,func_149668_a,MoreFunQuicksandMod.main.blocks.BlockSoftQuicksand,EMPTY
+SoftQuicksand,func_149633_g,net.minecraft.block.Block,"1073.0,160.0,750.0,1074.0,160.85000002384186,751.0"
+Bog,func_149668_a,net.minecraftforge.fluids.BlockFluidBase,EMPTY
+Bog,func_149633_g,net.minecraft.block.Block,"1077.0,160.0,750.0,1078.0,161.0,751.0"
+Morass,func_149668_a,MoreFunQuicksandMod.main.blocks.BlockMorass,"1081.0,160.0,750.0,1082.0,160.51,751.0"
+Morass,func_149633_g,net.minecraft.block.Block,"1081.0,160.0,750.0,1082.0,161.0,751.0"
+Moor,func_149668_a,MoreFunQuicksandMod.main.blocks.BlockMoor,EMPTY
+Moor,func_149633_g,net.minecraft.block.Block,"1085.0,160.0,750.0,1086.0,161.0,751.0"

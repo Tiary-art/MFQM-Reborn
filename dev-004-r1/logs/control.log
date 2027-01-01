@@ -1,0 +1,9 @@
+mud ['136.25', '0.0', '20.0', '300', 'true', 'Block{mfqm:mud}[depth=0]']
+morass ['128.7', '0.0', '20.0', '300', 'true', 'Block{mfqm:morass}[variant=0]']
+quicksand ['120.0', '0.0', '20.0', '300', 'true', 'Block{mfqm:quicksand}[filled=false]']
+soft_quicksand ['112.0', '0.0', '20.0', '300', 'true', 'Block{mfqm:soft_quicksand}[filled=false]']
+bog ['104.26870928291399', '0.0', '20.0', '300', 'false', 'Block{mfqm:bog}[level=0]']
+mask [1568, 1184, 1136, 944, 512, 272, 32, 0]
+max server sample rise 0.0
+PASS bounded landing, oxygen, mask series only
+public 8fa79aa45fb817e37d8b4c2f7d6ca7859c564536bdcc4dad7fceb0b83dd90b4d
