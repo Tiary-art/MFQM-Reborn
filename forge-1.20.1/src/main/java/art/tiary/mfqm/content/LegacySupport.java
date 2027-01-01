@@ -31,7 +31,7 @@ final class LegacySupport {
     }
 
 
-    static final class Attached extends BushBlock {
+    static class Attached extends BushBlock {
         private final boolean leaves;
         private final VoxelShape outline;
         Attached(Properties p, boolean leaves, double height) {

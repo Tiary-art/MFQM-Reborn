@@ -29,6 +29,9 @@ public final class LegacyVariants {
             case "mire": return new MoorBlocks.Mire(spec, properties);
             case "wet_peat": return new MoorBlocks.WetPeat(spec, properties);
             case "moor": return new MoorBlocks.Moor(spec, properties);
+            case "blossom","meat_wall": return FleshWalls.wall(spec,properties,PROPERTIES.get(spec.id()));
+            case "temp_meat","temp_vore": return new FleshWalls.Hole(spec,properties);
+            case "swallowing_flesh": return new FleshWalls.Flesh(spec,properties);
             case "wax": return new LegacyBlocks.Wax(spec, properties);
             case "honeycomb": return new Comb(spec, properties);
             case "chocolate": return new Meltable(spec, properties);
@@ -146,6 +149,14 @@ public final class LegacyVariants {
         net.minecraft.core.Direction.UP // old switch 6 retained the previous cell
     };
 
+    static boolean releaseBee(ServerLevel l, BlockPos p, BlockState s, RandomSource random) {
+        if (s.getValue(COMB)!=0 || random.nextInt(2)!=0) return false;
+        var bee=net.minecraft.world.entity.EntityType.BEE.create(l);
+        if (bee==null) return false;
+        bee.moveTo(p.getX()+.5,p.getY()+.5,p.getZ()+.5,0,0);
+        return l.addFreshEntity(bee);
+    }
+
     private static final class Comb extends LegacyBlocks.Solid {
         Comb(LegacyCatalog.Spec spec, BlockBehaviour.Properties p) { super(spec,p.randomTicks()); }
         @Override protected void createBlockStateDefinition(StateDefinition.Builder<Block,BlockState> b) { b.add(COMB); }
@@ -157,6 +168,8 @@ public final class LegacyVariants {
         }
         @Override public void playerDestroy(Level l, net.minecraft.world.entity.player.Player player, BlockPos p,
                 BlockState s, net.minecraft.world.level.block.entity.BlockEntity be, net.minecraft.world.item.ItemStack tool) {
+            // Forge playerDestroy runs only after removal and a successful harvest.
+            if (l instanceof ServerLevel server && !player.isCreative()) releaseBee(server,p,s,l.random);
             if (l instanceof ServerLevel server && !player.isCreative() && s.getValue(COMB)==2
                     && tool.getEnchantmentLevel(net.minecraft.world.item.enchantment.Enchantments.SILK_TOUCH)==0) {
                 l.playSound(null,p,net.minecraft.sounds.SoundEvents.SILVERFISH_STEP,

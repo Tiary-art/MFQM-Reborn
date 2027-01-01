@@ -34,7 +34,7 @@ public final class LegacyBlocks {
             case TRAP -> new Trap(p);
             case SLAB -> new SlabBlock(p.noOcclusion());
             case PLANT -> s.id().equals("tendrils")
-                    ? new LegacySupport.Attached(p.noCollission().noOcclusion().instabreak(), false, s.height())
+                    ? new FleshWalls.Tent(p.noCollission().noOcclusion().instabreak(), s.height())
                     : new LegacySupport.Grass(p.noCollission().noOcclusion().instabreak());
             case LEAVES -> new LegacySupport.Attached(p.noCollission().noOcclusion().instabreak(), true, s.height());
             case GAS -> new Gas(p.noCollission().noOcclusion().replaceable().instabreak());

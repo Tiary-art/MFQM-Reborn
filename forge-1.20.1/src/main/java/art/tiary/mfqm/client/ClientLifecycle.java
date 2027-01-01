@@ -15,4 +15,18 @@ public final class ClientLifecycle {
     public static void onClientSetup(FMLClientSetupEvent event) {
         MfqmReborn.LOGGER.info("MFQM client boundary initialized; using vanilla block models/textures");
     }
+
+    @SubscribeEvent
+    public static void grassTint(net.minecraftforge.client.event.RegisterColorHandlersEvent.Block event) {
+        event.register((s,world,pos,index) -> world==null || pos==null
+                ? net.minecraft.world.level.GrassColor.getDefaultColor()
+                : net.minecraft.client.renderer.BiomeColors.getAverageGrassColor(world,pos),
+                art.tiary.mfqm.registry.ModBlocks.LEGACY.get("moor_grass").get());
+    }
+
+    @SubscribeEvent
+    public static void grassItemTint(net.minecraftforge.client.event.RegisterColorHandlersEvent.Item event) {
+        event.register((stack,index) -> net.minecraft.world.level.GrassColor.getDefaultColor(),
+                art.tiary.mfqm.registry.ModBlocks.LEGACY.get("moor_grass").get());
+    }
 }

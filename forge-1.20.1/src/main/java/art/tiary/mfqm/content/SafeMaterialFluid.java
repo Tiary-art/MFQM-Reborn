@@ -18,7 +18,7 @@ import net.minecraftforge.fluids.ForgeFlowingFluid;
 
 /** MFQM natural spread uses the vanilla transport rules with additional world-data protections. */
 public abstract class SafeMaterialFluid extends ForgeFlowingFluid {
-    private static final TagKey<Block> RESISTS_SPREAD =
+    static final TagKey<Block> RESISTS_SPREAD =
             TagKey.create(Registries.BLOCK, new ResourceLocation("mfqm", "resists_fluid_spread"));
 
     protected SafeMaterialFluid(Properties properties) { super(properties); }
