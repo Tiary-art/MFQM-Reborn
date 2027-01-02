@@ -1,0 +1,1 @@
+allprojects { afterEvaluate { p -> p.sourceSets.r2aFixture.java.srcDir('../dev-014-r1/client') } }
