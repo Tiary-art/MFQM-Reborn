@@ -1,0 +1,32 @@
+旧判据,1.20.1 环境或标签,砾石坑,等效性与限制
+BiomeGenHills 极限山地,windswept_hills,试点,山地草石面且仍用高度窗口
+极限山地变种,windswept_gravelly_hills,试点,裸砾石山面
+极限山地林地,windswept_forest,试点,森林山体且树干不替换
+BoP MineralBiomes,自定义 #mfqm:pit_hills,未启用,按生态审查后通过数据包补标签
+无同名旧群系,meadow,不纳入,花草高地与旧山地判据不同
+无同名旧群系,cherry_grove,不纳入,樱林地表与植被保护
+无同名旧群系,grove,不纳入,积雪与粉雪特殊层
+无同名旧群系,snowy_slopes,不纳入,雪层与旧石土面不同
+无同名旧群系,frozen_peaks,不纳入,冰盖与高海拔
+无同名旧群系,jagged_peaks,不纳入,陡峰超原有高度意图
+无同名旧群系,stony_peaks,待证,裸石类似但高度和方解石不同
+无同名旧群系,dripstone_caves,不纳入,滴水石顶底和地下生态
+无同名旧群系,lush_caves,不纳入,含水洞穴与植被
+无同名旧群系,deep_dark,不纳入,幽匿与古城
+无同名旧群系,mangrove_swamp,不纳入,红树根与泥层非山地
+BiomeGenDesert,desert,不纳入,后续沙丘先复核砂岩和神庙互斥
+BiomeGenJungle,jungle / sparse_jungle / bamboo_jungle,不纳入,竹林与稀疏丛林需分别复核
+BiomeGenSnow,snowy_plains / ice_spikes,不纳入,雪盖与冰刺需逐态验证
+旧沼泽,swamp,不纳入,保留水位和植被判据
+旧地狱及末地,nether_wastes / the_end,不纳入,保持维度隔离
+存疑旧山地边缘,windswept_savanna,不纳入,热带干旱稀树草原不等同旧极限山地
+花卉变体,sunflower_plains / flower_forest,不纳入,花卉地表不按地形高度归山地
+针叶林,snowy_taiga / old_growth_spruce_taiga / old_growth_pine_taiga,不纳入,灰化土林地不等同旧山地
+桦林,old_growth_birch_forest,不纳入,高树冠不替代山体判据
+旧恶地,eroded_badlands / wooded_badlands,不纳入,陶瓦侵蚀层不作山地岩面
+旧海洋,warm_ocean / lukewarm_ocean / cold_ocean,不纳入,海床和珊瑚带非山地
+旧深海,deep_lukewarm_ocean / deep_cold_ocean / deep_frozen_ocean,不纳入,深水柱与冰盖
+旧石滩,stony_shore,不纳入,临海岩滩不是山地中心群系
+无旧对应,basalt_deltas / soul_sand_valley,不纳入,下界熔岩与玄武岩环境
+无旧对应,warped_forest / crimson_forest,不纳入,下界菌林
+无旧对应,end_highlands / end_midlands / small_end_islands / end_barrens,不纳入,末地分派原为空

@@ -23,6 +23,7 @@ public final class MfqmReborn {
     public MfqmReborn() {
         IEventBus bus = FMLJavaModLoadingContext.get().getModEventBus();
         ModBlocks.BLOCKS.register(bus);
+        art.tiary.mfqm.worldgen.GravelPit.FEATURES.register(bus);
         art.tiary.mfqm.content.MaterialEffects.SOUNDS.register(bus);
         art.tiary.mfqm.content.LegacyFluids.TYPES.register(bus);
         art.tiary.mfqm.content.LegacyFluids.FLUIDS.register(bus);

@@ -43,6 +43,10 @@ public final class LegacyVariants {
         if (spec.id().equals("soft_gravel") || spec.id().equals("sinking_rug")) {
             var rule = spec.id().equals("soft_gravel") ? LoosePlacement.GRAVEL : LoosePlacement.RUG;
             return new LegacyBlocks.MaterialBlock(spec, properties.randomTicks()) {
+                @Override public net.minecraft.world.phys.shapes.VoxelShape getCollisionShape(BlockState s, net.minecraft.world.level.BlockGetter l, BlockPos pos, net.minecraft.world.phys.shapes.CollisionContext ctx) {
+                    if (rule == LoosePlacement.GRAVEL && s.getValue(variant)==0) return Block.box(0,0,0,16,12.8,16);
+                    return super.getCollisionShape(s,l,pos,ctx);
+                }
                 @Override protected void createBlockStateDefinition(StateDefinition.Builder<Block,BlockState> b) {
                     super.createBlockStateDefinition(b);
                     b.add(variant);
