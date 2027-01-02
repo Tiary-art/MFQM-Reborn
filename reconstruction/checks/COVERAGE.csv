@@ -9,11 +9,11 @@ modern_registered_runtime,244,244,0,0,0,0,0,100.0
 creative_correct_on_identified_calls,210,0,0,0,0,210,0,0.0
 asset_binding_on_original_resources,300,0,0,0,0,300,0,0.0
 name_parity_on_identified_calls,210,0,0,0,0,210,0,0.0
-behavior_parity_on_catalogued_cases,100,0,0,0,0,100,0,0.0
-original_oracle_replay_r0_on_catalogued_cases,100,0,0,0,0,100,0,0.0
+behavior_parity_on_catalogued_cases,102,0,0,0,0,102,0,0.0
+original_oracle_replay_r0_on_catalogued_cases,102,0,0,0,0,102,0,0.0
 multiplayer_on_modern_registered_objects,244,0,0,0,0,244,0,0.0
-modern_static_inventory,481,481,0,0,0,0,0,100.0
-modern_full_semantic_review,481,0,481,0,0,0,0,0.0
-approximation_candidates,481,0,481,0,0,0,0,0.0
-safe_replacements,481,0,0,481,0,0,0,0.0
+modern_static_inventory,482,482,0,0,0,0,0,100.0
+modern_full_semantic_review,482,0,482,0,0,0,0,0.0
+approximation_candidates,482,0,482,0,0,0,0,0.0
+safe_replacements,482,0,0,482,0,0,0,0.0
 actual_visual_acceptance_r0,244,0,0,0,0,244,0,0.0

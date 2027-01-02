@@ -1,0 +1,13 @@
+旧版,现代,处理
+岩石 Material,stone granite diorite andesite tuff infested_stone coal_ore iron_ore emerald_ore copper_ore,自然基底白名单，其他矿物暂保留
+草皮 Material,grass_block,不含植物草
+土 Material,dirt coarse_dirt podzol,不放宽到现代泥块和耕地
+沙 Material,gravel sand red_sand,保留砾石和沙的重力属性
+水 Material,#minecraft:water,候选格上是水终止，写集遇流体放弃
+八点 Material.isSolid,BlockState.isSolid,首坑 y-1 八方，非整形状可能有差异
+不透明方块上空,上方2至4格非 solid,旧透明度与现代固体谓词不等价
+主世界0至255,普通世界-64至319,按海平面偏移而非拉伸，所有体素检查构建高度
+洞穴净空,原高度窗从高向低搜索,不强制使用露天最高格，不向深层含水层扩展
+1.7.10 populate,TOP_LAYER_MODIFICATION,顺序不同，禁止跨3×3写入
+沙砾落顶保护,FallingBlock,向上清空终点上方重力块换石，其他悬顶风险拒绝
+SoftGravelBlock 0/1,mfqm:soft_gravel variant=0/1,同一注册键，碰撞顶0.8/无

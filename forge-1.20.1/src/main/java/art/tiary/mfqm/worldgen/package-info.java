@@ -1,2 +1,2 @@
-/** Future data-driven features and biome modifiers; no generation yet. */
+/** Experimental features require explicit world data packs. */
 package art.tiary.mfqm.worldgen;

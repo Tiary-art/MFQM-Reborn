@@ -1,0 +1,146 @@
+﻿旧注册,旧类,旧创造damage候选,现代键,blockstate键,所属场景候选不分态,类别,机制索引,现代配置,现状,测试,缺口,排期
+Acid,BlockAcid,UNKNOWN,acid,默认,W041|W042|W143,流体陷入,wave,QUICKSAND,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+BlossomBlock,BlockBlossom,0|1|10|11|2|3|4|5|6|7|8|9,blossom,variant=0,W026|W162,特殊接触,independent BlossomBlock,QUICKSAND,已注册，完整性未知,UNKNOWN,动画与吸附,场景复查
+BlossomBlock,BlockBlossom,0|1|10|11|2|3|4|5|6|7|8|9,blossom,variant=1,W026|W162,特殊接触,independent BlossomBlock,QUICKSAND,已注册，完整性未知,UNKNOWN,动画与吸附,场景复查
+BlossomBlock,BlockBlossom,0|1|10|11|2|3|4|5|6|7|8|9,blossom,variant=2,W026|W162,特殊接触,independent BlossomBlock,QUICKSAND,已注册，完整性未知,UNKNOWN,动画与吸附,场景复查
+BlossomBlock,BlockBlossom,0|1|10|11|2|3|4|5|6|7|8|9,blossom,variant=3,W026|W162,特殊接触,independent BlossomBlock,QUICKSAND,已注册，完整性未知,UNKNOWN,动画与吸附,场景复查
+BlossomBlock,BlockBlossom,0|1|10|11|2|3|4|5|6|7|8|9,blossom,variant=4,W026|W162,特殊接触,independent BlossomBlock,QUICKSAND,已注册，完整性未知,UNKNOWN,动画与吸附,场景复查
+BlossomBlock,BlockBlossom,0|1|10|11|2|3|4|5|6|7|8|9,blossom,variant=5,W026|W162,特殊接触,independent BlossomBlock,QUICKSAND,已注册，完整性未知,UNKNOWN,动画与吸附,场景复查
+BlossomBlock,BlockBlossom,0|1|10|11|2|3|4|5|6|7|8|9,blossom,variant=6,W026|W162,特殊接触,independent BlossomBlock,QUICKSAND,已注册，完整性未知,UNKNOWN,动画与吸附,场景复查
+BlossomBlock,BlockBlossom,0|1|10|11|2|3|4|5|6|7|8|9,blossom,variant=7,W026|W162,特殊接触,independent BlossomBlock,QUICKSAND,已注册，完整性未知,UNKNOWN,动画与吸附,场景复查
+BlossomBlock,BlockBlossom,0|1|10|11|2|3|4|5|6|7|8|9,blossom,variant=8,W026|W162,特殊接触,independent BlossomBlock,QUICKSAND,已注册，完整性未知,UNKNOWN,动画与吸附,场景复查
+BlossomBlock,BlockBlossom,0|1|10|11|2|3|4|5|6|7|8|9,blossom,variant=9,W026|W162,特殊接触,independent BlossomBlock,QUICKSAND,已注册，完整性未知,UNKNOWN,动画与吸附,场景复查
+BlossomBlock,BlockBlossom,0|1|10|11|2|3|4|5|6|7|8|9,blossom,variant=10,W026|W162,特殊接触,independent BlossomBlock,QUICKSAND,已注册，完整性未知,UNKNOWN,动画与吸附,场景复查
+BlossomBlock,BlockBlossom,0|1|10|11|2|3|4|5|6|7|8|9,blossom,variant=11,W026|W162,特殊接触,independent BlossomBlock,QUICKSAND,已注册，完整性未知,UNKNOWN,动画与吸附,场景复查
+BlossomBlockSlab,BlockBlossomSlab,0|1|2|3|4|5,blossom_slab,"variant=0,type=bottom",W026|W162,特殊接触,independent BlossomBlockSlab,QUICKSAND,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+BlossomBlockSlab,BlockBlossomSlab,0|1|2|3|4|5,blossom_slab,"variant=0,type=top",W026|W162,特殊接触,independent BlossomBlockSlab,QUICKSAND,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+BlossomBlockSlab,BlockBlossomSlab,0|1|2|3|4|5,blossom_slab,"variant=0,type=double",W026|W162,特殊接触,independent BlossomBlockSlab,QUICKSAND,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+BlossomBlockSlab,BlockBlossomSlab,0|1|2|3|4|5,blossom_slab,"variant=1,type=bottom",W026|W162,特殊接触,independent BlossomBlockSlab,QUICKSAND,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+BlossomBlockSlab,BlockBlossomSlab,0|1|2|3|4|5,blossom_slab,"variant=1,type=top",W026|W162,特殊接触,independent BlossomBlockSlab,QUICKSAND,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+BlossomBlockSlab,BlockBlossomSlab,0|1|2|3|4|5,blossom_slab,"variant=1,type=double",W026|W162,特殊接触,independent BlossomBlockSlab,QUICKSAND,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+BlossomBlockSlab,BlockBlossomSlab,0|1|2|3|4|5,blossom_slab,"variant=2,type=bottom",W026|W162,特殊接触,independent BlossomBlockSlab,QUICKSAND,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+BlossomBlockSlab,BlockBlossomSlab,0|1|2|3|4|5,blossom_slab,"variant=2,type=top",W026|W162,特殊接触,independent BlossomBlockSlab,QUICKSAND,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+BlossomBlockSlab,BlockBlossomSlab,0|1|2|3|4|5,blossom_slab,"variant=2,type=double",W026|W162,特殊接触,independent BlossomBlockSlab,QUICKSAND,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+BlossomBlockSlab,BlockBlossomSlab,0|1|2|3|4|5,blossom_slab,"variant=3,type=bottom",W026|W162,特殊接触,independent BlossomBlockSlab,QUICKSAND,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+BlossomBlockSlab,BlockBlossomSlab,0|1|2|3|4|5,blossom_slab,"variant=3,type=top",W026|W162,特殊接触,independent BlossomBlockSlab,QUICKSAND,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+BlossomBlockSlab,BlockBlossomSlab,0|1|2|3|4|5,blossom_slab,"variant=3,type=double",W026|W162,特殊接触,independent BlossomBlockSlab,QUICKSAND,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+BlossomBlockSlab,BlockBlossomSlab,0|1|2|3|4|5,blossom_slab,"variant=4,type=bottom",W026|W162,特殊接触,independent BlossomBlockSlab,QUICKSAND,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+BlossomBlockSlab,BlockBlossomSlab,0|1|2|3|4|5,blossom_slab,"variant=4,type=top",W026|W162,特殊接触,independent BlossomBlockSlab,QUICKSAND,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+BlossomBlockSlab,BlockBlossomSlab,0|1|2|3|4|5,blossom_slab,"variant=4,type=double",W026|W162,特殊接触,independent BlossomBlockSlab,QUICKSAND,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+BlossomBlockSlab,BlockBlossomSlab,0|1|2|3|4|5,blossom_slab,"variant=5,type=bottom",W026|W162,特殊接触,independent BlossomBlockSlab,QUICKSAND,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+BlossomBlockSlab,BlockBlossomSlab,0|1|2|3|4|5,blossom_slab,"variant=5,type=top",W026|W162,特殊接触,independent BlossomBlockSlab,QUICKSAND,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+BlossomBlockSlab,BlockBlossomSlab,0|1|2|3|4|5,blossom_slab,"variant=5,type=double",W026|W162,特殊接触,independent BlossomBlockSlab,QUICKSAND,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+Bog,BlockBog,UNKNOWN,bog,默认,W053|W127|W177|W178,流体陷入,gate -0.1/5.0,MUD,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+BrownClay,BlockBrownClay,0|4,brown_clay,variant=0,W135|W181|W182,固态陷入,gate -0.1/1.5,MUD,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+BrownClay,BlockBrownClay,0|4,brown_clay,variant=1,W135|W181|W182,固态陷入,gate -0.1/1.5,MUD,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+ChocolateBlock,BlockChocolate,UNKNOWN,chocolate,默认,UNKNOWN,外部继承/功能装饰,external,QUICKSAND,已注册，完整性未知,UNKNOWN,逐态核验,独立来源专项
+CorruptedSand,BlockCorruptedSand,UNKNOWN,corrupted_sand,默认,W139,固态陷入,gate -0.1/2.0,QUICKSAND,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+CustomLilyPad,BlockCustomLilyPad,UNKNOWN,custom_lily_pad,UNKNOWN,W027|W028|W057|W068|W093|W094|W106|W126|W127|W129|W130|W131|W166|W167|W169|W177|W178|W179|W180,外部继承/功能装饰,external,UNKNOWN,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+DenseWebbing,BlockDenseWeb,UNKNOWN,dense_webbing,默认,W155,固态陷入,gate -0.1/2.0,QUICKSAND,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+现代新增,-,UNKNOWN,dev_test_block,默认,现代测试,UNKNOWN,UNKNOWN,UNKNOWN,已注册，完整性未知,UNKNOWN,逐态核验,独立来源专项
+DryQuicksand,BlockSand,UNKNOWN,dry_quicksand,默认,W034|W086|W102|W148|W161,流体陷入,gate -0.1/2.0,QUICKSAND,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+Gas,BlockGas,UNKNOWN,gas,默认,酸反应专项,特殊接触,independent Gas,QUICKSAND,已注册，完整性未知,UNKNOWN,逐态核验,独立来源专项
+HPeat,BlockPeat,UNKNOWN,h_peat,默认,W027|W126|W166|W167|W169|W195,外部继承/功能装饰,external,QUICKSAND,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+HardenedClay,BlockHardenedClay,UNKNOWN,hardened_clay,默认,W183|W190|W191,外部继承/功能装饰,external,QUICKSAND,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+Honey,BlockHoney,UNKNOWN,honey,默认,W062|W063|W194,流体陷入,gate -0.1/1.5,QUICKSAND,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+Honeycomb,BlockHoneycomb,0|1|2,honeycomb,variant=0,W152|W153,外部继承/功能装饰,external,QUICKSAND,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+Honeycomb,BlockHoneycomb,0|1|2,honeycomb,variant=1,W152|W153,外部继承/功能装饰,external,QUICKSAND,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+Honeycomb,BlockHoneycomb,0|1|2,honeycomb,variant=2,W152|W153,外部继承/功能装饰,external,QUICKSAND,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+Honeycomb,BlockHoneycomb,0|1|2,honeycomb,variant=3,W152|W153,外部继承/功能装饰,external,QUICKSAND,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+JungleQuicksand,BlockJungleQuicksand,UNKNOWN,jungle_quicksand,默认,W024|W025|W032|W033|W050|W051|W058|W066|W067|W088|W089|W105|W118|W119|W164,流体陷入,gate -0.1/2.0,QUICKSAND,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+Larvae,BlockLarvae,UNKNOWN,larvae,默认,W158,固态陷入,gate -0.1/2.0,QUICKSAND,已注册，完整性未知,UNKNOWN,幼虫更新、空中挖掘与网,场景复查
+LeavesPile,BlockLeaves,UNKNOWN,leaves_pile,默认,W024|W025|W032|W033|W050|W051|W058|W066|W067|W088|W089|W105|W118|W119|W164,外部继承/功能装饰,external,QUICKSAND,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+LiquidChocolate,BlockLiquidChocolate,UNKNOWN,liquid_chocolate,默认,UNKNOWN,流体陷入,gate -0.1/2.0,QUICKSAND,已注册，完整性未知,UNKNOWN,逐态核验,独立来源专项
+LiquidMire0,BlockLiquidMire,UNKNOWN,liquid_mire,默认,稳定液态泥潭更新待查,流体陷入,wave,QUICKSAND,已注册，完整性未知,UNKNOWN,逐态核验,独立来源专项
+LureBlock,BlockLure,UNKNOWN,lure_block,默认,W026|W162,外部继承/功能装饰,external,QUICKSAND,已注册，完整性未知,UNKNOWN,引诱生物寻路与方块实体,场景复查
+MeatWall,BlockMeat,0|1|10|2|3|4|5|6|7|8|9,meat_wall,variant=0,W055|W056|W107|W108|W140|W141|W143|W144|W146|W147,特殊接触,independent MeatWall,QUICKSAND,已注册，完整性未知,UNKNOWN,动画与吸附,场景复查
+MeatWall,BlockMeat,0|1|10|2|3|4|5|6|7|8|9,meat_wall,variant=1,W055|W056|W107|W108|W140|W141|W143|W144|W146|W147,特殊接触,independent MeatWall,QUICKSAND,已注册，完整性未知,UNKNOWN,动画与吸附,场景复查
+MeatWall,BlockMeat,0|1|10|2|3|4|5|6|7|8|9,meat_wall,variant=2,W055|W056|W107|W108|W140|W141|W143|W144|W146|W147,特殊接触,independent MeatWall,QUICKSAND,已注册，完整性未知,UNKNOWN,动画与吸附,场景复查
+MeatWall,BlockMeat,0|1|10|2|3|4|5|6|7|8|9,meat_wall,variant=3,W055|W056|W107|W108|W140|W141|W143|W144|W146|W147,特殊接触,independent MeatWall,QUICKSAND,已注册，完整性未知,UNKNOWN,动画与吸附,场景复查
+MeatWall,BlockMeat,0|1|10|2|3|4|5|6|7|8|9,meat_wall,variant=4,W055|W056|W107|W108|W140|W141|W143|W144|W146|W147,特殊接触,independent MeatWall,QUICKSAND,已注册，完整性未知,UNKNOWN,动画与吸附,场景复查
+MeatWall,BlockMeat,0|1|10|2|3|4|5|6|7|8|9,meat_wall,variant=5,W055|W056|W107|W108|W140|W141|W143|W144|W146|W147,特殊接触,independent MeatWall,QUICKSAND,已注册，完整性未知,UNKNOWN,动画与吸附,场景复查
+MeatWall,BlockMeat,0|1|10|2|3|4|5|6|7|8|9,meat_wall,variant=6,W055|W056|W107|W108|W140|W141|W143|W144|W146|W147,特殊接触,independent MeatWall,QUICKSAND,已注册，完整性未知,UNKNOWN,动画与吸附,场景复查
+MeatWall,BlockMeat,0|1|10|2|3|4|5|6|7|8|9,meat_wall,variant=7,W055|W056|W107|W108|W140|W141|W143|W144|W146|W147,特殊接触,independent MeatWall,QUICKSAND,已注册，完整性未知,UNKNOWN,动画与吸附,场景复查
+MeatWall,BlockMeat,0|1|10|2|3|4|5|6|7|8|9,meat_wall,variant=8,W055|W056|W107|W108|W140|W141|W143|W144|W146|W147,特殊接触,independent MeatWall,QUICKSAND,已注册，完整性未知,UNKNOWN,动画与吸附,场景复查
+MeatWall,BlockMeat,0|1|10|2|3|4|5|6|7|8|9,meat_wall,variant=9,W055|W056|W107|W108|W140|W141|W143|W144|W146|W147,特殊接触,independent MeatWall,QUICKSAND,已注册，完整性未知,UNKNOWN,动画与吸附,场景复查
+MeatWall,BlockMeat,0|1|10|2|3|4|5|6|7|8|9,meat_wall,variant=10,W055|W056|W107|W108|W140|W141|W143|W144|W146|W147,特殊接触,independent MeatWall,QUICKSAND,已注册，完整性未知,UNKNOWN,动画与吸附,场景复查
+Mire,BlockMire,UNKNOWN,mire,ruptured=false,W017|W018|W019|W027|W028|W057|W068|W093|W094|W106|W126|W129|W130|W131|W132|W133|W166|W167|W169|W179|W180|W185|W187|W189|W195,固态陷入,gate -0.1/2.0,MUD,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+Mire,BlockMire,UNKNOWN,mire,ruptured=true,W017|W018|W019|W027|W028|W057|W068|W093|W094|W106|W126|W129|W130|W131|W132|W133|W166|W167|W169|W179|W180|W185|W187|W189|W195,固态陷入,gate -0.1/2.0,MUD,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+Moor,BlockMoor,UNKNOWN,moor,默认,W096,特殊接触,web-only,QUICKSAND,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+MoorGrass,BlockMoorGrass,0|1|2|3|4|5,moor_grass,默认,W027|W126|W127|W166|W167|W169|W177|W178,外部继承/功能装饰,external,QUICKSAND,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+Morass,BlockMorass,1|2|3|4|5|6|7|8,morass,variant=0,W027|W126|W166|W167|W169,固态陷入,independent Morass,MUD,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+Morass,BlockMorass,1|2|3|4|5|6|7|8,morass,variant=1,W027|W126|W166|W167|W169,固态陷入,independent Morass,MUD,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+Morass,BlockMorass,1|2|3|4|5|6|7|8,morass,variant=2,W027|W126|W166|W167|W169,固态陷入,independent Morass,MUD,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+Morass,BlockMorass,1|2|3|4|5|6|7|8,morass,variant=3,W027|W126|W166|W167|W169,固态陷入,independent Morass,MUD,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+Morass,BlockMorass,1|2|3|4|5|6|7|8,morass,variant=4,W027|W126|W166|W167|W169,固态陷入,independent Morass,MUD,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+Morass,BlockMorass,1|2|3|4|5|6|7|8,morass,variant=5,W027|W126|W166|W167|W169,固态陷入,independent Morass,MUD,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+Morass,BlockMorass,1|2|3|4|5|6|7|8,morass,variant=6,W027|W126|W166|W167|W169,固态陷入,independent Morass,MUD,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+Morass,BlockMorass,1|2|3|4|5|6|7|8,morass,variant=7,W027|W126|W166|W167|W169,固态陷入,independent Morass,MUD,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+Morass,BlockMorass,1|2|3|4|5|6|7|8,morass,variant=8,W027|W126|W166|W167|W169,固态陷入,independent Morass,MUD,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+Morass,BlockMorass,1|2|3|4|5|6|7|8,morass,variant=9,W027|W126|W166|W167|W169,固态陷入,independent Morass,MUD,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+Mucus,BlockMucus,UNKNOWN,mucus,默认,W014|W026|W162,流体陷入,gate -0.1/2.0,QUICKSAND,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+Mud,BlockMud,0|1|2|3,mud,depth=0,W005|W006|W007|W020|W023|W047|W052|W054|W069|W070|W090|W104|W113|W122|W125|W128|W134|W145|W146|W168|W176|W186|W188|W193|W195,固态陷入,gate -0.1/10.0,MUD,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+Mud,BlockMud,0|1|2|3,mud,depth=1,W005|W006|W007|W020|W023|W047|W052|W054|W069|W070|W090|W104|W113|W122|W125|W128|W134|W145|W146|W168|W176|W186|W188|W193|W195,固态陷入,gate -0.1/10.0,MUD,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+Mud,BlockMud,0|1|2|3,mud,depth=2,W005|W006|W007|W020|W023|W047|W052|W054|W069|W070|W090|W104|W113|W122|W125|W128|W134|W145|W146|W168|W176|W186|W188|W193|W195,固态陷入,gate -0.1/10.0,MUD,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+Mud,BlockMud,0|1|2|3,mud,depth=3,W005|W006|W007|W020|W023|W047|W052|W054|W069|W070|W090|W104|W113|W122|W125|W128|W134|W145|W146|W168|W176|W186|W188|W193|W195,固态陷入,gate -0.1/10.0,MUD,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+Quicksand,BlockQuicksand,UNKNOWN,quicksand,默认,W035|W074|W085|W117|W163|W192,固态陷入,gate -0.1/2.0,QUICKSAND,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+SandstoneTrapBlock,BlockSandstoneTrap,UNKNOWN,sandstone_trap,默认,W192,换块陷阱,external,QUICKSAND,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+SinkingClay,BlockSinkingClay,UNKNOWN,sinking_clay,默认,W183|W190|W191,固态陷入,gate -0.1/1.5|-0.1/10.0,MUD,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+SinkingRug,BlockSinkingWool,UNKNOWN,sinking_rug,variant=0,W044,固态陷入,gate -0.1/2.0,QUICKSAND,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+SinkingRug,BlockSinkingWool,UNKNOWN,sinking_rug,variant=1,W044,固态陷入,gate -0.1/2.0,QUICKSAND,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+SinkingRug,BlockSinkingWool,UNKNOWN,sinking_rug,variant=2,W044,固态陷入,gate -0.1/2.0,QUICKSAND,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+SinkingRug,BlockSinkingWool,UNKNOWN,sinking_rug,variant=3,W044,固态陷入,gate -0.1/2.0,QUICKSAND,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+SinkingRug,BlockSinkingWool,UNKNOWN,sinking_rug,variant=4,W044,固态陷入,gate -0.1/2.0,QUICKSAND,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+SinkingRug,BlockSinkingWool,UNKNOWN,sinking_rug,variant=5,W044,固态陷入,gate -0.1/2.0,QUICKSAND,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+SinkingRug,BlockSinkingWool,UNKNOWN,sinking_rug,variant=6,W044,固态陷入,gate -0.1/2.0,QUICKSAND,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+SinkingRug,BlockSinkingWool,UNKNOWN,sinking_rug,variant=7,W044,固态陷入,gate -0.1/2.0,QUICKSAND,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+SinkingRug,BlockSinkingWool,UNKNOWN,sinking_rug,variant=8,W044,固态陷入,gate -0.1/2.0,QUICKSAND,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+SinkingRug,BlockSinkingWool,UNKNOWN,sinking_rug,variant=9,W044,固态陷入,gate -0.1/2.0,QUICKSAND,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+SinkingRug,BlockSinkingWool,UNKNOWN,sinking_rug,variant=10,W044,固态陷入,gate -0.1/2.0,QUICKSAND,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+SinkingRug,BlockSinkingWool,UNKNOWN,sinking_rug,variant=11,W044,固态陷入,gate -0.1/2.0,QUICKSAND,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+SinkingRug,BlockSinkingWool,UNKNOWN,sinking_rug,variant=12,W044,固态陷入,gate -0.1/2.0,QUICKSAND,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+SinkingRug,BlockSinkingWool,UNKNOWN,sinking_rug,variant=13,W044,固态陷入,gate -0.1/2.0,QUICKSAND,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+SinkingRug,BlockSinkingWool,UNKNOWN,sinking_rug,variant=14,W044,固态陷入,gate -0.1/2.0,QUICKSAND,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+SinkingRug,BlockSinkingWool,UNKNOWN,sinking_rug,variant=15,W044,固态陷入,gate -0.1/2.0,QUICKSAND,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+SinkingSlime,BlockSlime,UNKNOWN,sinking_slime,默认,W036|W064|W101|W114|W115|W136|W154,流体陷入,gate -0.1/2.0,QUICKSAND,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+SinkyLiquid,BlockSinkyLiquid,UNKNOWN,sinky_liquid,默认,UNKNOWN,流体陷入,gate -0.1/2.0,QUICKSAND,已注册，完整性未知,UNKNOWN,逐态核验,独立来源专项
+Slurry,BlockSlurry,UNKNOWN,slurry,默认,W009|W010|W065|W091|W092|W123|W124|W146|W149|W150,流体陷入,gate -0.1/1.5,MUD,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+SoftGravel,BlockSoftGravel,0|1,soft_gravel,variant=0,W165,固态陷入,gate 0.0/1.5,QUICKSAND,碰撞分层 PARTIAL,PitTests,专属滑移与装备,场景复查
+SoftGravel,BlockSoftGravel,0|1,soft_gravel,variant=1,W011|W165,固态陷入,gate 0.0/1.5,QUICKSAND,碰撞分层 PARTIAL,PitTests,专属滑移与装备,场景复查
+SoftQuicksand,BlockSoftQuicksand,UNKNOWN,soft_quicksand,filled=false,W031|W049|W121|W172,固态陷入,gate -0.1/2.0,SOFT_QUICKSAND,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+SoftQuicksand,BlockSoftQuicksand,UNKNOWN,soft_quicksand,filled=true,W031|W049|W121|W172,固态陷入,gate -0.1/2.0,SOFT_QUICKSAND,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+SoftSnow,BlockSoftSnow,0|1,soft_snow,variant=0,W043|W087|W095|W120|W160,固态陷入,gate -0.1/2.0,QUICKSAND,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+SoftSnow,BlockSoftSnow,0|1,soft_snow,variant=1,W043|W087|W095|W120|W160,固态陷入,gate -0.1/2.0,QUICKSAND,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+SolidHoney,BlockSolidHoney,UNKNOWN,solid_honey,默认,W152|W153|W194,特殊接触,independent SolidHoney,QUICKSAND,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+LiquidMire1,BlockStableLiquidMire,UNKNOWN,stable_liquid_mire,默认,W016|W027|W028|W057|W068|W093|W094|W106|W126|W129|W130|W131|W166|W167|W169|W179|W180,流体陷入,wave,QUICKSAND,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+SwallowingFlesh,BlockSwallowingFlesh,UNKNOWN,swallowing_flesh,默认,W056|W108|W141,固态陷入,gate -0.1/2.0,QUICKSAND,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+TangleRootMoss,BlockMoss,UNKNOWN,tangle_root_moss,默认,W052|W053|W058|W069|W105|W128|W176,固态陷入,gate -0.1/2.0,QUICKSAND,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+Tar,BlockTar,UNKNOWN,tar,默认,W012|W015|W021|W029|W030|W037|W038|W046|W048|W059|W071|W075|W097|W100|W110|W116|W137|W138|W170|W171|W195,流体陷入,gate -0.1/2.0,QUICKSAND,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+TempMeat,BlockMeatHole,UNKNOWN,temp_meat,默认,肉壁交互,临时陷阱,independent TempMeat,QUICKSAND,已注册，完整性未知,UNKNOWN,交互临时格,独立来源专项
+TempVore,BlockVoreHole,UNKNOWN,temp_vore,默认,植物墙交互,临时陷阱,independent TempVore,QUICKSAND,已注册，完整性未知,UNKNOWN,交互临时格,独立来源专项
+Tendrils,BlockTent,0|1|2|3,tendrils,默认,W109|W142,特殊接触,web-only,QUICKSAND,已注册，完整性未知,UNKNOWN,卷须贴图,场景复查
+Wax,BlockWax,UNKNOWN,wax,variant=0,W039|W040|W151,固态陷入,gate -0.1/2.0,QUICKSAND,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+Wax,BlockWax,UNKNOWN,wax,variant=1,W039|W040|W151,固态陷入,gate -0.1/2.0,QUICKSAND,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+Wax,BlockWax,UNKNOWN,wax,variant=2,W039|W040|W151,固态陷入,gate -0.1/2.0,QUICKSAND,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+Wax,BlockWax,UNKNOWN,wax,variant=3,W039|W040|W151,固态陷入,gate -0.1/2.0,QUICKSAND,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+Wax,BlockWax,UNKNOWN,wax,variant=4,W039|W040|W151,固态陷入,gate -0.1/2.0,QUICKSAND,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+Wax,BlockWax,UNKNOWN,wax,variant=5,W039|W040|W151,固态陷入,gate -0.1/2.0,QUICKSAND,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+Wax,BlockWax,UNKNOWN,wax,variant=6,W039|W040|W151,固态陷入,gate -0.1/2.0,QUICKSAND,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+Wax,BlockWax,UNKNOWN,wax,variant=7,W039|W040|W151,固态陷入,gate -0.1/2.0,QUICKSAND,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+Wax,BlockWax,UNKNOWN,wax,variant=8,W039|W040|W151,固态陷入,gate -0.1/2.0,QUICKSAND,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+Wax,BlockWax,UNKNOWN,wax,variant=9,W039|W040|W151,固态陷入,gate -0.1/2.0,QUICKSAND,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+Wax,BlockWax,UNKNOWN,wax,variant=10,W039|W040|W151,固态陷入,gate -0.1/2.0,QUICKSAND,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+Wax,BlockWax,UNKNOWN,wax,variant=11,W039|W040|W151,固态陷入,gate -0.1/2.0,QUICKSAND,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+Wax,BlockWax,UNKNOWN,wax,variant=12,W039|W040|W151,固态陷入,gate -0.1/2.0,QUICKSAND,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+Wax,BlockWax,UNKNOWN,wax,variant=13,W039|W040|W151,固态陷入,gate -0.1/2.0,QUICKSAND,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+Wax,BlockWax,UNKNOWN,wax,variant=14,W039|W040|W151,固态陷入,gate -0.1/2.0,QUICKSAND,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+Wax,BlockWax,UNKNOWN,wax,variant=15,W039|W040|W151,固态陷入,gate -0.1/2.0,QUICKSAND,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+WaxWood,BlockWaxWood,0|4,wax_wood,variant=0,W151,外部继承/功能装饰,external,QUICKSAND,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+WaxWood,BlockWaxWood,0|4,wax_wood,variant=1,W151,外部继承/功能装饰,external,QUICKSAND,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+WaxWood,BlockWaxWood,0|4,wax_wood,variant=2,W151,外部继承/功能装饰,external,QUICKSAND,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+WaxWood,BlockWaxWood,0|4,wax_wood,variant=3,W151,外部继承/功能装饰,external,QUICKSAND,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+WaxWood,BlockWaxWood,0|4,wax_wood,variant=4,W151,外部继承/功能装饰,external,QUICKSAND,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+WaxWood,BlockWaxWood,0|4,wax_wood,variant=5,W151,外部继承/功能装饰,external,QUICKSAND,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+WaxWood,BlockWaxWood,0|4,wax_wood,variant=6,W151,外部继承/功能装饰,external,QUICKSAND,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+WaxWood,BlockWaxWood,0|4,wax_wood,variant=7,W151,外部继承/功能装饰,external,QUICKSAND,已注册，完整性未知,UNKNOWN,逐态核验,场景复查
+WetPeat,BlockWetPeat,UNKNOWN,wet_peat,默认,W027|W126|W166|W167|W169,固态陷入,gate -0.1/1.5,MUD,已注册，完整性未知,UNKNOWN,逐态核验,场景复查

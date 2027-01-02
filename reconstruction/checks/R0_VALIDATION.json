@@ -6,7 +6,7 @@
     "MODERN_MEMBERS": 1481,
     "MODERN_REGISTRY": 244,
     "MODERN_REGISTRY_RUNTIME": 244,
-    "NEW_PROJECT_INVENTORY": 481,
+    "NEW_PROJECT_INVENTORY": 482,
     "ORIGINAL_CLASSES": 161,
     "ORIGINAL_CREATIVE_OUTPUT": 67,
     "ORIGINAL_DEPENDENCY_CONDITIONS": 131,
@@ -24,6 +24,6 @@
   "matrix_rows": 3510,
   "unresolved_internal_edges": 3377,
   "unresolved_note": "inherited/virtual dispatch/reference closure unknown; not called dead code",
-  "unmapped_original": 2320,
+  "unmapped_original": 2313,
   "semantic_parity_verified": false
 }
